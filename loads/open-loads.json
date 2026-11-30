@@ -201,7 +201,7 @@
     "equipment": "Van",
     "weight_lbs": 9110,
     "carrier_rate": null,
-    "updated_at": "2026-11-30T16:29:54.061458+00:00",
+    "updated_at": "2026-11-30T17:03:20.625879+00:00",
     "lane": "BUFFALO NY-BELCAMP MD"
   },
   {
@@ -319,8 +319,8 @@
     "del_hours": "0700-1400",
     "equipment": "Van",
     "weight_lbs": 38000,
-    "carrier_rate": null,
-    "updated_at": "2026-11-30T15:25:24.417120+00:00",
+    "carrier_rate": 1800,
+    "updated_at": "2026-11-30T17:01:27.997122+00:00",
     "lane": "PHENIX CITY AL-HAMILTON MI"
   },
   {
@@ -932,7 +932,7 @@
     "equipment": "Van",
     "weight_lbs": 11280,
     "carrier_rate": 1200,
-    "updated_at": "2026-11-30T16:44:33.224625+00:00",
+    "updated_at": "2026-11-30T17:01:34.994712+00:00",
     "lane": "WINCHESTER KY-JOLIET IL"
   },
   {
