@@ -132,7 +132,7 @@
     "equipment": "26' Straight Box Truck",
     "weight_lbs": 8038,
     "carrier_rate": 500,
-    "updated_at": "2026-11-30T16:03:43.170708+00:00",
+    "updated_at": "2026-11-30T16:27:23.051568+00:00",
     "lane": "JAMESTOWN SC-THOMASVILLE NC"
   },
   {
@@ -237,6 +237,23 @@
     "carrier_rate": 3000,
     "updated_at": "2026-11-30T15:36:16.998561+00:00",
     "lane": "COLUMBUS GA-OKLAHOMA CITY OK"
+  },
+  {
+    "pro": "51618",
+    "status": "OPEN",
+    "pu_date": "2026-12-01",
+    "pu_city": "BUFFALO",
+    "pu_state": "NY",
+    "pu_hours": "1000-1500",
+    "del_date": "2026-12-02",
+    "del_city": "BELCAMP",
+    "del_state": "MD",
+    "del_hours": "0700-1500",
+    "equipment": "Van",
+    "weight_lbs": 9110,
+    "carrier_rate": null,
+    "updated_at": "2026-11-30T16:29:54.061458+00:00",
+    "lane": "BUFFALO NY-BELCAMP MD"
   },
   {
     "pro": "51529",
@@ -915,7 +932,7 @@
     "equipment": "Van",
     "weight_lbs": 41500,
     "carrier_rate": 1800,
-    "updated_at": "2026-11-30T16:21:53.376546+00:00",
+    "updated_at": "2026-11-30T16:28:21.093067+00:00",
     "lane": "OLD FORT NC-COLUMBUS GA"
   },
   {
@@ -1002,6 +1019,40 @@
     "carrier_rate": 1200,
     "updated_at": "2026-11-30T16:12:23.603483+00:00",
     "lane": "WINCHESTER KY-JOLIET IL"
+  },
+  {
+    "pro": "51602",
+    "status": "DISPATCHED",
+    "pu_date": "2026-11-30",
+    "pu_city": "BUFFALO",
+    "pu_state": "NY",
+    "pu_hours": "1000-1500",
+    "del_date": "2026-12-01",
+    "del_city": "BELCAMP",
+    "del_state": "MD",
+    "del_hours": "0700-1500",
+    "equipment": "Van",
+    "weight_lbs": 17355,
+    "carrier_rate": 2000,
+    "updated_at": "2026-11-30T15:14:52.579467+00:00",
+    "lane": "BUFFALO NY-BELCAMP MD"
+  },
+  {
+    "pro": "51603",
+    "status": "DISPATCHED",
+    "pu_date": "2026-11-30",
+    "pu_city": "BUFFALO",
+    "pu_state": "NY",
+    "pu_hours": "0900-1500",
+    "del_date": "2026-12-01",
+    "del_city": "BELCAMP",
+    "del_state": "MD",
+    "del_hours": "0700-0800",
+    "equipment": "26' Straight Box Truck",
+    "weight_lbs": 3000,
+    "carrier_rate": 900,
+    "updated_at": "2026-11-30T16:05:17.195865+00:00",
+    "lane": "BUFFALO NY-BELCAMP MD"
   },
   {
     "pro": "51608",
