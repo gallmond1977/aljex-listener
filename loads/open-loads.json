@@ -171,6 +171,40 @@
     "lane": "LAGRANGE GA-CHARLOTTE NC"
   },
   {
+    "pro": "51626",
+    "status": "OPEN",
+    "pu_date": "2026-12-01",
+    "pu_city": "COLUMBIA",
+    "pu_state": "SC",
+    "pu_hours": "0730-1530",
+    "del_date": "2026-12-02",
+    "del_city": "ATLANTA",
+    "del_state": "GA",
+    "del_hours": "0800-1600",
+    "equipment": "Van",
+    "weight_lbs": 44000,
+    "carrier_rate": 800,
+    "updated_at": "2026-11-30T20:58:51.612907+00:00",
+    "lane": "COLUMBIA SC-ATLANTA GA"
+  },
+  {
+    "pro": "51627",
+    "status": "OPEN",
+    "pu_date": "2026-12-01",
+    "pu_city": "COLUMBIA",
+    "pu_state": "SC",
+    "pu_hours": "0730-1530",
+    "del_date": "2026-12-02",
+    "del_city": "ATLANTA",
+    "del_state": "GA",
+    "del_hours": "0800-1600",
+    "equipment": "Van",
+    "weight_lbs": 44000,
+    "carrier_rate": 800,
+    "updated_at": "2026-11-30T20:59:53.515689+00:00",
+    "lane": "COLUMBIA SC-ATLANTA GA"
+  },
+  {
     "pro": "51529",
     "status": "OPEN",
     "pu_date": "2026-12-02",
@@ -864,7 +898,7 @@
     "equipment": "Van",
     "weight_lbs": 41500,
     "carrier_rate": 1800,
-    "updated_at": "2026-11-30T20:36:46.408246+00:00",
+    "updated_at": "2026-11-30T20:58:17.058202+00:00",
     "lane": "OLD FORT NC-COLUMBUS GA"
   },
   {
