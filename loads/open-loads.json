@@ -187,23 +187,6 @@
     "lane": "WINCHESTER KY-JOLIET IL"
   },
   {
-    "pro": "51600",
-    "status": "OPEN",
-    "pu_date": "2026-11-30",
-    "pu_city": "RALEIGH",
-    "pu_state": "NC",
-    "pu_hours": "0800",
-    "del_date": "2026-11-30",
-    "del_city": "WINSTON SALEM",
-    "del_state": "NC",
-    "del_hours": "0800-1500",
-    "equipment": "Van",
-    "weight_lbs": 7936,
-    "carrier_rate": 500,
-    "updated_at": "2026-11-25T12:48:41.014063+00:00",
-    "lane": "RALEIGH NC-WINSTON SALEM NC"
-  },
-  {
     "pro": "51602",
     "status": "OPEN",
     "pu_date": "2026-11-30",
@@ -951,22 +934,5 @@
     "carrier_rate": 3100,
     "updated_at": "2026-11-30T13:19:17.857187+00:00",
     "lane": "WINCHESTER KY-JACKSONVILLE FL"
-  },
-  {
-    "pro": "51601",
-    "status": "COVERED",
-    "pu_date": "2026-11-30",
-    "pu_city": "RALEIGH",
-    "pu_state": "NC",
-    "pu_hours": "0900",
-    "del_date": "2026-11-30",
-    "del_city": "WINSTON SALEM",
-    "del_state": "NC",
-    "del_hours": "0800-1500",
-    "equipment": "Van",
-    "weight_lbs": 6668,
-    "carrier_rate": 500,
-    "updated_at": "2026-11-25T14:16:29.816511+00:00",
-    "lane": "RALEIGH NC-WINSTON SALEM NC"
   }
 ]
