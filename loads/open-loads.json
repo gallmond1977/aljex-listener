@@ -205,6 +205,23 @@
     "lane": "COLUMBUS GA-OKLAHOMA CITY OK"
   },
   {
+    "pro": "51624",
+    "status": "OPEN",
+    "pu_date": "2026-12-01",
+    "pu_city": "ROANOKE",
+    "pu_state": "AL",
+    "pu_hours": "1200-1500",
+    "del_date": "",
+    "del_city": "CYPRESS",
+    "del_state": "TX",
+    "del_hours": "0700-1400",
+    "equipment": "Flatbed Hot Shot",
+    "weight_lbs": 10800,
+    "carrier_rate": null,
+    "updated_at": "2026-11-30T19:44:19.926089+00:00",
+    "lane": "ROANOKE AL-CYPRESS TX"
+  },
+  {
     "pro": "51529",
     "status": "OPEN",
     "pu_date": "2026-12-02",
