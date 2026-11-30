@@ -136,6 +136,23 @@
     "lane": "ROANOKE AL-TAMPA FL"
   },
   {
+    "pro": "51617",
+    "status": "OPEN",
+    "pu_date": "2026-11-30",
+    "pu_city": "JAMESTOWN",
+    "pu_state": "SC",
+    "pu_hours": "0800-1400",
+    "del_date": "2026-11-30",
+    "del_city": "THOMASVILLE",
+    "del_state": "NC",
+    "del_hours": "0800-1500",
+    "equipment": "26' Straight Box Truck",
+    "weight_lbs": 8038,
+    "carrier_rate": 500,
+    "updated_at": "2026-11-30T15:48:52.604812+00:00",
+    "lane": "JAMESTOWN SC-THOMASVILLE NC"
+  },
+  {
     "pro": "8890474",
     "status": "OPEN",
     "spot": true,
