@@ -337,7 +337,7 @@
     "equipment": "Van",
     "weight_lbs": 35000,
     "carrier_rate": 2100,
-    "updated_at": "2026-11-30T14:11:20.740938+00:00",
+    "updated_at": "2026-11-30T18:33:00.574421+00:00",
     "lane": "SWEDESBORO NJ-OAKLAND TN"
   },
   {
@@ -847,7 +847,7 @@
     "equipment": "Van",
     "weight_lbs": 41500,
     "carrier_rate": 1800,
-    "updated_at": "2026-11-30T16:58:22.163673+00:00",
+    "updated_at": "2026-11-30T18:34:11.878403+00:00",
     "lane": "OLD FORT NC-COLUMBUS GA"
   },
   {
