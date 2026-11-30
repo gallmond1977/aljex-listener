@@ -171,6 +171,23 @@
     "lane": "COLUMBUS GA-OKLAHOMA CITY OK"
   },
   {
+    "pro": "51620",
+    "status": "OPEN",
+    "pu_date": "2026-12-01",
+    "pu_city": "NORCROSS",
+    "pu_state": "GA",
+    "pu_hours": "0800-1000",
+    "del_date": "2026-12-01",
+    "del_city": "OPELIKA",
+    "del_state": "AL",
+    "del_hours": "",
+    "equipment": "Flatbed Hot Shot",
+    "weight_lbs": 3000,
+    "carrier_rate": null,
+    "updated_at": "2026-11-30T18:49:50.326717+00:00",
+    "lane": "NORCROSS GA-OPELIKA AL"
+  },
+  {
     "pro": "51529",
     "status": "OPEN",
     "pu_date": "2026-12-02",
