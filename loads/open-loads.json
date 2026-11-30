@@ -166,7 +166,7 @@
     "equipment": "Van",
     "weight_lbs": 36000,
     "carrier_rate": 1800,
-    "updated_at": "2026-11-30T14:44:53.660465+00:00",
+    "updated_at": "2026-11-30T14:46:29.641189+00:00",
     "lane": "ROANOKE AL-TAMPA FL"
   },
   {
@@ -367,11 +367,11 @@
     "del_date": "2026-12-04",
     "del_city": "DECATUR",
     "del_state": "GA",
-    "del_hours": "",
+    "del_hours": "REQ",
     "equipment": "Reefer",
     "weight_lbs": 21300,
     "carrier_rate": null,
-    "updated_at": "2026-11-30T14:10:50.633354+00:00",
+    "updated_at": "2026-11-30T14:50:08.311095+00:00",
     "lane": "ATLANTA GA-DECATUR GA"
   },
   {
@@ -384,11 +384,11 @@
     "del_date": "2026-12-04",
     "del_city": "DECATUR",
     "del_state": "GA",
-    "del_hours": "",
+    "del_hours": "REQ",
     "equipment": "Reefer",
     "weight_lbs": 21264,
     "carrier_rate": null,
-    "updated_at": "2026-11-30T14:44:30.604819+00:00",
+    "updated_at": "2026-11-30T14:50:00.941421+00:00",
     "lane": "ATLANTA GA-DECATUR GA"
   },
   {
