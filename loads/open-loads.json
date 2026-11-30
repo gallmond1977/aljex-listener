@@ -217,7 +217,7 @@
     "equipment": "Van",
     "weight_lbs": 44000,
     "carrier_rate": 850,
-    "updated_at": "2026-11-30T13:50:07.952167+00:00",
+    "updated_at": "2026-11-30T13:50:36.033111+00:00",
     "lane": "MONCURE NC-ATLANTA GA"
   },
   {
@@ -233,8 +233,8 @@
     "del_hours": "0800-1600",
     "equipment": "Van",
     "weight_lbs": 44000,
-    "carrier_rate": null,
-    "updated_at": "2026-11-30T13:25:11.504126+00:00",
+    "carrier_rate": 850,
+    "updated_at": "2026-11-30T13:52:33.173066+00:00",
     "lane": "MONCURE NC-ATLANTA GA"
   },
   {
@@ -250,8 +250,8 @@
     "del_hours": "0800-1600",
     "equipment": "Van",
     "weight_lbs": 44000,
-    "carrier_rate": null,
-    "updated_at": "2026-11-30T13:25:37.803027+00:00",
+    "carrier_rate": 850,
+    "updated_at": "2026-11-30T13:53:53.358217+00:00",
     "lane": "MONCURE NC-ATLANTA GA"
   },
   {
@@ -886,7 +886,7 @@
   },
   {
     "pro": "51481",
-    "status": "COVERED",
+    "status": "DISPATCHED",
     "pu_date": "2026-11-30",
     "pu_city": "WINCHESTER",
     "pu_state": "KY",
@@ -898,7 +898,7 @@
     "equipment": "Van",
     "weight_lbs": 5340,
     "carrier_rate": 3100,
-    "updated_at": "2026-11-30T13:19:17.857187+00:00",
+    "updated_at": "2026-11-30T13:51:31.624332+00:00",
     "lane": "WINCHESTER KY-JACKSONVILLE FL"
   },
   {
