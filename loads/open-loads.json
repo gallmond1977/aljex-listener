@@ -119,6 +119,40 @@
     "lane": "ROANOKE AL-TAMPA FL"
   },
   {
+    "pro": "51622",
+    "status": "OPEN",
+    "pu_date": "2026-11-30",
+    "pu_city": "LAGRANGE",
+    "pu_state": "GA",
+    "pu_hours": "0800-1700",
+    "del_date": "2026-12-02",
+    "del_city": "LENEXA",
+    "del_state": "KS",
+    "del_hours": "0700",
+    "equipment": "Van",
+    "weight_lbs": 35000,
+    "carrier_rate": 2200,
+    "updated_at": "2026-11-30T19:25:02.506732+00:00",
+    "lane": "LAGRANGE GA-LENEXA KS"
+  },
+  {
+    "pro": "51623",
+    "status": "OPEN",
+    "pu_date": "2026-11-30",
+    "pu_city": "CERRITOS",
+    "pu_state": "CA",
+    "pu_hours": "1200",
+    "del_date": "2026-11-30",
+    "del_city": "ANAHEIM",
+    "del_state": "CA",
+    "del_hours": "ETA",
+    "equipment": "26' Straight Box Truck",
+    "weight_lbs": 1000,
+    "carrier_rate": 200,
+    "updated_at": "2026-11-30T19:24:35.077730+00:00",
+    "lane": "CERRITOS CA-ANAHEIM CA"
+  },
+  {
     "pro": "8890474",
     "status": "OPEN",
     "spot": true,
@@ -937,7 +971,7 @@
   },
   {
     "pro": "51595",
-    "status": "PICKUP",
+    "status": "LOADED",
     "pu_date": "2026-11-30",
     "pu_city": "WINCHESTER",
     "pu_state": "KY",
@@ -949,7 +983,7 @@
     "equipment": "Van",
     "weight_lbs": 11280,
     "carrier_rate": 1200,
-    "updated_at": "2026-11-30T15:09:24.542068+00:00",
+    "updated_at": "2026-11-30T19:22:40.087551+00:00",
     "lane": "WINCHESTER KY-JOLIET IL"
   },
   {
