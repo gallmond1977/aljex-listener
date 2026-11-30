@@ -813,7 +813,7 @@
     "equipment": "Van Hazmat",
     "weight_lbs": 44900,
     "carrier_rate": 2600,
-    "updated_at": "2026-11-30T18:02:32.910803+00:00",
+    "updated_at": "2026-11-30T18:12:49.932099+00:00",
     "lane": "OAKLAND TN-PHENIX CITY AL"
   },
   {
@@ -886,7 +886,7 @@
   },
   {
     "pro": "51594",
-    "status": "PICKUP",
+    "status": "LOADED",
     "pu_date": "2026-11-30",
     "pu_city": "WINCHESTER",
     "pu_state": "KY",
@@ -898,7 +898,7 @@
     "equipment": "Van",
     "weight_lbs": 11280,
     "carrier_rate": 1200,
-    "updated_at": "2026-11-30T15:30:50.471754+00:00",
+    "updated_at": "2026-11-30T18:10:46.435549+00:00",
     "lane": "WINCHESTER KY-JOLIET IL"
   },
   {
