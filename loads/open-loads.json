@@ -125,14 +125,14 @@
     "pu_city": "JAMESTOWN",
     "pu_state": "SC",
     "pu_hours": "0800-1400",
-    "del_date": "2026-11-30",
+    "del_date": "2026-12-01",
     "del_city": "THOMASVILLE",
     "del_state": "NC",
-    "del_hours": "0800-1500",
+    "del_hours": "0800-1400",
     "equipment": "26' Straight Box Truck",
     "weight_lbs": 8038,
     "carrier_rate": 500,
-    "updated_at": "2026-11-30T15:58:57.602794+00:00",
+    "updated_at": "2026-11-30T16:03:43.170708+00:00",
     "lane": "JAMESTOWN SC-THOMASVILLE NC"
   },
   {
@@ -767,7 +767,7 @@
   },
   {
     "pro": "51524",
-    "status": "DELIVERED",
+    "status": "RELEASED",
     "pu_date": "2026-11-24",
     "pu_city": "WINCHESTER",
     "pu_state": "KY",
@@ -779,7 +779,7 @@
     "equipment": "Van",
     "weight_lbs": 12480,
     "carrier_rate": 1100,
-    "updated_at": "2026-11-25T14:04:55.712168+00:00",
+    "updated_at": "2026-11-30T16:00:59.829917+00:00",
     "lane": "WINCHESTER KY-JOLIET IL"
   },
   {
@@ -818,7 +818,7 @@
   },
   {
     "pro": "51462",
-    "status": "DELIVERED",
+    "status": "RELEASED",
     "pu_date": "2026-11-25",
     "pu_city": "ATLANTA",
     "pu_state": "GA",
@@ -830,12 +830,12 @@
     "equipment": "Reefer",
     "weight_lbs": 21264,
     "carrier_rate": 450,
-    "updated_at": "2026-11-25T14:43:50.623213+00:00",
+    "updated_at": "2026-11-30T16:03:28.769814+00:00",
     "lane": "ATLANTA GA-DECATUR GA"
   },
   {
     "pro": "51463",
-    "status": "DELIVERED",
+    "status": "RELEASED",
     "pu_date": "2026-11-25",
     "pu_city": "ATLANTA",
     "pu_state": "GA",
@@ -847,7 +847,7 @@
     "equipment": "Reefer",
     "weight_lbs": 21264,
     "carrier_rate": 450,
-    "updated_at": "2026-11-29T16:03:34.658579+00:00",
+    "updated_at": "2026-11-30T16:03:05.236747+00:00",
     "lane": "ATLANTA GA-DECATUR GA"
   },
   {
@@ -1000,7 +1000,7 @@
     "equipment": "Van",
     "weight_lbs": 11280,
     "carrier_rate": 1200,
-    "updated_at": "2026-11-30T14:43:40.680792+00:00",
+    "updated_at": "2026-11-30T16:04:28.308352+00:00",
     "lane": "WINCHESTER KY-JOLIET IL"
   },
   {
