@@ -184,7 +184,7 @@
     "equipment": "Van",
     "weight_lbs": 9110,
     "carrier_rate": 1700,
-    "updated_at": "2026-11-30T17:27:44.632383+00:00",
+    "updated_at": "2026-11-30T17:39:14.580832+00:00",
     "lane": "BUFFALO NY-BELCAMP MD"
   },
   {
@@ -320,7 +320,7 @@
     "equipment": "26' Straight Box Truck",
     "weight_lbs": 2000,
     "carrier_rate": 1300,
-    "updated_at": "2026-11-30T17:34:03.757867+00:00",
+    "updated_at": "2026-11-30T17:39:29.710581+00:00",
     "lane": "ONEONTA AL-FORT WORTH TX"
   },
   {
@@ -405,7 +405,7 @@
     "equipment": "Van",
     "weight_lbs": 41500,
     "carrier_rate": null,
-    "updated_at": "2026-10-16T13:45:41.404863+00:00",
+    "updated_at": "2026-11-30T17:39:34.526315+00:00",
     "lane": "OLD FORT NC-COLUMBUS GA"
   },
   {
