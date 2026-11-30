@@ -107,33 +107,16 @@
     "pu_date": "2026-11-30",
     "pu_city": "ROANOKE",
     "pu_state": "AL",
-    "pu_hours": "0800-1400",
+    "pu_hours": "0800-1530",
     "del_date": "2026-12-01",
     "del_city": "TAMPA",
     "del_state": "FL",
     "del_hours": "0700-1600",
     "equipment": "Van",
     "weight_lbs": 36000,
-    "carrier_rate": 2000,
-    "updated_at": "2026-11-30T15:45:36.547571+00:00",
+    "carrier_rate": 2200,
+    "updated_at": "2026-11-30T16:32:49.279051+00:00",
     "lane": "ROANOKE AL-TAMPA FL"
-  },
-  {
-    "pro": "51617",
-    "status": "OPEN",
-    "pu_date": "2026-11-30",
-    "pu_city": "JAMESTOWN",
-    "pu_state": "SC",
-    "pu_hours": "0800-1400",
-    "del_date": "2026-12-01",
-    "del_city": "THOMASVILLE",
-    "del_state": "NC",
-    "del_hours": "0800-1400",
-    "equipment": "26' Straight Box Truck",
-    "weight_lbs": 8038,
-    "carrier_rate": 500,
-    "updated_at": "2026-11-30T16:27:23.051568+00:00",
-    "lane": "JAMESTOWN SC-THOMASVILLE NC"
   },
   {
     "pro": "8890474",
@@ -949,7 +932,7 @@
     "equipment": "Van",
     "weight_lbs": 11280,
     "carrier_rate": 1200,
-    "updated_at": "2026-11-30T14:37:08.965290+00:00",
+    "updated_at": "2026-11-30T16:32:02.233900+00:00",
     "lane": "WINCHESTER KY-JOLIET IL"
   },
   {
@@ -1022,7 +1005,7 @@
   },
   {
     "pro": "51602",
-    "status": "DISPATCHED",
+    "status": "PICKUP",
     "pu_date": "2026-11-30",
     "pu_city": "BUFFALO",
     "pu_state": "NY",
@@ -1034,7 +1017,7 @@
     "equipment": "Van",
     "weight_lbs": 17355,
     "carrier_rate": 2000,
-    "updated_at": "2026-11-30T15:14:52.579467+00:00",
+    "updated_at": "2026-11-30T16:34:47.597872+00:00",
     "lane": "BUFFALO NY-BELCAMP MD"
   },
   {
