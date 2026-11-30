@@ -272,6 +272,23 @@
     "lane": "VILLA RICA GA-STEVENS PA"
   },
   {
+    "pro": "51606",
+    "status": "OPEN",
+    "pu_date": "2026-11-30",
+    "pu_city": "CLARENCE",
+    "pu_state": "NY",
+    "pu_hours": "0530-1600",
+    "del_date": "2026-12-01",
+    "del_city": "BELCAMP",
+    "del_state": "MD",
+    "del_hours": "0700-1500",
+    "equipment": "26' Straight Box Truck",
+    "weight_lbs": 1100,
+    "carrier_rate": null,
+    "updated_at": "2026-11-30T13:04:36.715840+00:00",
+    "lane": "CLARENCE NY-BELCAMP MD"
+  },
+  {
     "pro": "8890474",
     "status": "OPEN",
     "spot": true,
