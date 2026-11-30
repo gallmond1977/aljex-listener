@@ -358,6 +358,23 @@
     "lane": "SWEDESBORO NJ-OAKLAND TN"
   },
   {
+    "pro": "51621",
+    "status": "OPEN",
+    "pu_date": "2026-12-07",
+    "pu_city": "COLUMBIA",
+    "pu_state": "SC",
+    "pu_hours": "0800-1500",
+    "del_date": "2026-12-08",
+    "del_city": "LEBANON",
+    "del_state": "OH",
+    "del_hours": "1130",
+    "equipment": "Van",
+    "weight_lbs": 44000,
+    "carrier_rate": null,
+    "updated_at": "2026-11-30T19:14:29.975899+00:00",
+    "lane": "COLUMBIA SC-LEBANON OH"
+  },
+  {
     "pro": "50287",
     "status": "OPEN",
     "pu_date": "2026-12-08",
