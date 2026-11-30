@@ -63,8 +63,8 @@
     "del_hours": "0730-1400",
     "equipment": "Van",
     "weight_lbs": 41500,
-    "carrier_rate": 1600,
-    "updated_at": "2026-11-25T14:22:46.988489+00:00",
+    "carrier_rate": 1700,
+    "updated_at": "2026-11-30T14:04:52.148582+00:00",
     "lane": "OLD FORT NC-COLUMBUS GA"
   },
   {
@@ -100,23 +100,6 @@
     "carrier_rate": 700,
     "updated_at": "2026-11-25T16:35:51.921628+00:00",
     "lane": "MACON GA-AUGUSTA GA"
-  },
-  {
-    "pro": "51594",
-    "status": "OPEN",
-    "pu_date": "2026-11-30",
-    "pu_city": "WINCHESTER",
-    "pu_state": "KY",
-    "pu_hours": "0900-1130",
-    "del_date": "2026-11-30",
-    "del_city": "JOLIET",
-    "del_state": "IL",
-    "del_hours": "2200",
-    "equipment": "Van",
-    "weight_lbs": 11280,
-    "carrier_rate": 1100,
-    "updated_at": "2026-11-30T13:28:53.014447+00:00",
-    "lane": "WINCHESTER KY-JOLIET IL"
   },
   {
     "pro": "51595",
@@ -182,8 +165,8 @@
     "del_hours": "0700-0800",
     "equipment": "26' Straight Box Truck",
     "weight_lbs": 3000,
-    "carrier_rate": 750,
-    "updated_at": "2026-11-25T14:33:45.429833+00:00",
+    "carrier_rate": 800,
+    "updated_at": "2026-11-30T14:03:27.344770+00:00",
     "lane": "BUFFALO NY-BELCAMP MD"
   },
   {
@@ -950,6 +933,23 @@
     "weight_lbs": 12480,
     "carrier_rate": 1100,
     "updated_at": "2026-11-30T13:48:05.526428+00:00",
+    "lane": "WINCHESTER KY-JOLIET IL"
+  },
+  {
+    "pro": "51594",
+    "status": "COVERED",
+    "pu_date": "2026-11-30",
+    "pu_city": "WINCHESTER",
+    "pu_state": "KY",
+    "pu_hours": "0900-1130",
+    "del_date": "2026-11-30",
+    "del_city": "JOLIET",
+    "del_state": "IL",
+    "del_hours": "2200",
+    "equipment": "Van",
+    "weight_lbs": 11280,
+    "carrier_rate": 1200,
+    "updated_at": "2026-11-30T14:02:17.566330+00:00",
     "lane": "WINCHESTER KY-JOLIET IL"
   }
 ]
