@@ -132,7 +132,7 @@
     "equipment": "26' Straight Box Truck",
     "weight_lbs": 3000,
     "carrier_rate": 850,
-    "updated_at": "2026-11-30T14:24:20.491031+00:00",
+    "updated_at": "2026-11-30T14:27:31.423416+00:00",
     "lane": "BUFFALO NY-BELCAMP MD"
   },
   {
@@ -254,6 +254,23 @@
     "carrier_rate": 1700,
     "updated_at": "2026-11-25T16:57:55.769704+00:00",
     "lane": "ATHENS GA-OWENSBORO KY"
+  },
+  {
+    "pro": "51612",
+    "status": "OPEN",
+    "pu_date": "2026-12-01",
+    "pu_city": "SPARTA",
+    "pu_state": "NC",
+    "pu_hours": "0800-1400",
+    "del_date": "",
+    "del_city": "LITTLE FALLS",
+    "del_state": "NY",
+    "del_hours": "0800-1400",
+    "equipment": "Van",
+    "weight_lbs": 42000,
+    "carrier_rate": 1900,
+    "updated_at": "2026-11-30T14:29:43.625018+00:00",
+    "lane": "SPARTA NC-LITTLE FALLS NY"
   },
   {
     "pro": "51529",
