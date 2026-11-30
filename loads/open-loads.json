@@ -34,23 +34,6 @@
     "lane": "OAKLAND TN-PHENIX CITY AL"
   },
   {
-    "pro": "51482",
-    "status": "OPEN",
-    "pu_date": "2026-11-30",
-    "pu_city": "WINCHESTER",
-    "pu_state": "KY",
-    "pu_hours": "1300-1500",
-    "del_date": "2026-12-01",
-    "del_city": "JACKSONVILLE",
-    "del_state": "FL",
-    "del_hours": "0700",
-    "equipment": "Van",
-    "weight_lbs": 15685,
-    "carrier_rate": 3000,
-    "updated_at": "2026-11-30T14:19:58.088969+00:00",
-    "lane": "WINCHESTER KY-JACKSONVILLE FL"
-  },
-  {
     "pro": "51585",
     "status": "OPEN",
     "pu_date": "2026-11-30",
@@ -354,7 +337,7 @@
     "equipment": "Van",
     "weight_lbs": 38000,
     "carrier_rate": null,
-    "updated_at": "2026-11-30T15:23:17.102201+00:00",
+    "updated_at": "2026-11-30T15:25:24.417120+00:00",
     "lane": "PHENIX CITY AL-HAMILTON MI"
   },
   {
@@ -526,23 +509,6 @@
     "carrier_rate": null,
     "updated_at": "2026-11-05T16:51:53.885923+00:00",
     "lane": "LA PORTE TX-PIEDMONT SC"
-  },
-  {
-    "pro": "51433",
-    "status": "RELEASED",
-    "pu_date": "2026-11-18",
-    "pu_city": "WINCHESTER",
-    "pu_state": "KY",
-    "pu_hours": "1300",
-    "del_date": "2026-11-19",
-    "del_city": "JACKSONVILLE",
-    "del_state": "FL",
-    "del_hours": "1900",
-    "equipment": "Van",
-    "weight_lbs": 9078,
-    "carrier_rate": 3000,
-    "updated_at": "2026-11-24T13:03:48.794558+00:00",
-    "lane": "WINCHESTER KY-JACKSONVILLE FL"
   },
   {
     "pro": "51316",
@@ -917,23 +883,6 @@
     "carrier_rate": 1100,
     "updated_at": "2026-11-30T12:35:44.401281+00:00",
     "lane": "WINCHESTER KY-JOLIET IL"
-  },
-  {
-    "pro": "51481",
-    "status": "DISPATCHED",
-    "pu_date": "2026-11-30",
-    "pu_city": "WINCHESTER",
-    "pu_state": "KY",
-    "pu_hours": "1300-1500",
-    "del_date": "2026-12-01",
-    "del_city": "JACKSONVILLE",
-    "del_state": "FL",
-    "del_hours": "0600",
-    "equipment": "Van",
-    "weight_lbs": 5340,
-    "carrier_rate": 3100,
-    "updated_at": "2026-11-30T13:51:31.624332+00:00",
-    "lane": "WINCHESTER KY-JACKSONVILLE FL"
   },
   {
     "pro": "51557",
