@@ -85,23 +85,6 @@
     "lane": "MACON GA-AUGUSTA GA"
   },
   {
-    "pro": "51602",
-    "status": "OPEN",
-    "pu_date": "2026-11-30",
-    "pu_city": "BUFFALO",
-    "pu_state": "NY",
-    "pu_hours": "1000-1500",
-    "del_date": "2026-12-01",
-    "del_city": "BELCAMP",
-    "del_state": "MD",
-    "del_hours": "0700-1500",
-    "equipment": "Van",
-    "weight_lbs": 17355,
-    "carrier_rate": 1800,
-    "updated_at": "2026-11-30T14:20:21.056588+00:00",
-    "lane": "BUFFALO NY-BELCAMP MD"
-  },
-  {
     "pro": "51607",
     "status": "OPEN",
     "pu_date": "2026-11-30",
@@ -363,15 +346,15 @@
     "pu_date": "2026-12-04",
     "pu_city": "ATLANTA",
     "pu_state": "GA",
-    "pu_hours": "",
+    "pu_hours": "0700",
     "del_date": "2026-12-04",
     "del_city": "DECATUR",
     "del_state": "GA",
-    "del_hours": "REQ",
+    "del_hours": "1000",
     "equipment": "Reefer",
     "weight_lbs": 21300,
-    "carrier_rate": null,
-    "updated_at": "2026-11-30T14:50:08.311095+00:00",
+    "carrier_rate": 450,
+    "updated_at": "2026-11-30T14:56:56.604949+00:00",
     "lane": "ATLANTA GA-DECATUR GA"
   },
   {
@@ -380,15 +363,15 @@
     "pu_date": "2026-12-04",
     "pu_city": "ATLANTA",
     "pu_state": "GA",
-    "pu_hours": "",
+    "pu_hours": "0730",
     "del_date": "2026-12-04",
     "del_city": "DECATUR",
     "del_state": "GA",
-    "del_hours": "REQ",
+    "del_hours": "1000",
     "equipment": "Reefer",
     "weight_lbs": 21264,
-    "carrier_rate": null,
-    "updated_at": "2026-11-30T14:50:00.941421+00:00",
+    "carrier_rate": 450,
+    "updated_at": "2026-11-30T14:56:16.726741+00:00",
     "lane": "ATLANTA GA-DECATUR GA"
   },
   {
@@ -949,7 +932,7 @@
     "equipment": "Van",
     "weight_lbs": 41500,
     "carrier_rate": 1800,
-    "updated_at": "2026-11-30T14:39:12.314396+00:00",
+    "updated_at": "2026-11-30T14:59:41.593168+00:00",
     "lane": "OLD FORT NC-COLUMBUS GA"
   },
   {
@@ -1036,22 +1019,5 @@
     "carrier_rate": 1200,
     "updated_at": "2026-11-30T14:43:40.680792+00:00",
     "lane": "WINCHESTER KY-JOLIET IL"
-  },
-  {
-    "pro": "51603",
-    "status": "COVERED",
-    "pu_date": "2026-11-30",
-    "pu_city": "BUFFALO",
-    "pu_state": "NY",
-    "pu_hours": "0900-1500",
-    "del_date": "2026-12-01",
-    "del_city": "BELCAMP",
-    "del_state": "MD",
-    "del_hours": "0700-0800",
-    "equipment": "26' Straight Box Truck",
-    "weight_lbs": 3000,
-    "carrier_rate": 900,
-    "updated_at": "2026-11-30T14:43:47.370551+00:00",
-    "lane": "BUFFALO NY-BELCAMP MD"
   }
 ]
