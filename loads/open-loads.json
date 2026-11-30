@@ -34,6 +34,23 @@
     "lane": "OAKLAND TN-PHENIX CITY AL"
   },
   {
+    "pro": "51481",
+    "status": "OPEN",
+    "pu_date": "2026-11-30",
+    "pu_city": "WINCHESTER",
+    "pu_state": "KY",
+    "pu_hours": "1300-1500",
+    "del_date": "2026-12-01",
+    "del_city": "JACKSONVILLE",
+    "del_state": "FL",
+    "del_hours": "0600",
+    "equipment": "Van",
+    "weight_lbs": 5340,
+    "carrier_rate": 3100,
+    "updated_at": "2026-11-30T17:44:48.077411+00:00",
+    "lane": "WINCHESTER KY-JACKSONVILLE FL"
+  },
+  {
     "pro": "51585",
     "status": "OPEN",
     "pu_date": "2026-11-30",
@@ -320,7 +337,7 @@
     "equipment": "26' Straight Box Truck",
     "weight_lbs": 2000,
     "carrier_rate": 1300,
-    "updated_at": "2026-11-30T17:39:29.710581+00:00",
+    "updated_at": "2026-11-30T17:41:09.798900+00:00",
     "lane": "ONEONTA AL-FORT WORTH TX"
   },
   {
@@ -458,6 +475,23 @@
     "carrier_rate": null,
     "updated_at": "2026-11-05T16:51:53.885923+00:00",
     "lane": "LA PORTE TX-PIEDMONT SC"
+  },
+  {
+    "pro": "51433",
+    "status": "RELEASED",
+    "pu_date": "2026-11-18",
+    "pu_city": "WINCHESTER",
+    "pu_state": "KY",
+    "pu_hours": "1300",
+    "del_date": "2026-11-19",
+    "del_city": "JACKSONVILLE",
+    "del_state": "FL",
+    "del_hours": "1900",
+    "equipment": "Van",
+    "weight_lbs": 9078,
+    "carrier_rate": 3000,
+    "updated_at": "2026-11-24T13:03:48.794558+00:00",
+    "lane": "WINCHESTER KY-JACKSONVILLE FL"
   },
   {
     "pro": "51316",
@@ -800,6 +834,23 @@
     "lane": "WINCHESTER KY-JOLIET IL"
   },
   {
+    "pro": "51482",
+    "status": "DISPATCHED",
+    "pu_date": "2026-11-30",
+    "pu_city": "WINCHESTER",
+    "pu_state": "KY",
+    "pu_hours": "1300-1500",
+    "del_date": "2026-12-01",
+    "del_city": "JACKSONVILLE",
+    "del_state": "FL",
+    "del_hours": "0700",
+    "equipment": "Van",
+    "weight_lbs": 15685,
+    "carrier_rate": 3100,
+    "updated_at": "2026-11-30T17:20:25.581731+00:00",
+    "lane": "WINCHESTER KY-JACKSONVILLE FL"
+  },
+  {
     "pro": "51557",
     "status": "DISPATCHED",
     "pu_date": "2026-11-30",
@@ -903,7 +954,7 @@
   },
   {
     "pro": "51602",
-    "status": "PICKUP",
+    "status": "LOADED",
     "pu_date": "2026-11-30",
     "pu_city": "BUFFALO",
     "pu_state": "NY",
@@ -915,7 +966,7 @@
     "equipment": "Van",
     "weight_lbs": 17355,
     "carrier_rate": 2000,
-    "updated_at": "2026-11-30T16:34:47.597872+00:00",
+    "updated_at": "2026-11-30T17:45:05.311454+00:00",
     "lane": "BUFFALO NY-BELCAMP MD"
   },
   {
