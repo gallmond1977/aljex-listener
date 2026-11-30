@@ -154,23 +154,6 @@
     "lane": "JACKSONVILLE TX-MACON GA"
   },
   {
-    "pro": "51604",
-    "status": "OPEN",
-    "pu_date": "2026-12-01",
-    "pu_city": "ATHENS",
-    "pu_state": "GA",
-    "pu_hours": "14:00",
-    "del_date": "",
-    "del_city": "OWENSBORO",
-    "del_state": "KY",
-    "del_hours": "0800-0900",
-    "equipment": "Flatbed w/ Tarps",
-    "weight_lbs": 43000,
-    "carrier_rate": 1700,
-    "updated_at": "2026-11-30T19:54:10.816542+00:00",
-    "lane": "ATHENS GA-OWENSBORO KY"
-  },
-  {
     "pro": "51609",
     "status": "OPEN",
     "pu_date": "2026-12-01",
@@ -203,23 +186,6 @@
     "carrier_rate": 3000,
     "updated_at": "2026-11-30T15:36:16.998561+00:00",
     "lane": "COLUMBUS GA-OKLAHOMA CITY OK"
-  },
-  {
-    "pro": "51624",
-    "status": "OPEN",
-    "pu_date": "2026-12-01",
-    "pu_city": "ROANOKE",
-    "pu_state": "AL",
-    "pu_hours": "1200-1500",
-    "del_date": "2026-12-02",
-    "del_city": "CYPRESS",
-    "del_state": "TX",
-    "del_hours": "0800-1500",
-    "equipment": "Flatbed Hot Shot",
-    "weight_lbs": 10800,
-    "carrier_rate": 1500,
-    "updated_at": "2026-11-30T19:57:34.800796+00:00",
-    "lane": "ROANOKE AL-CYPRESS TX"
   },
   {
     "pro": "51529",
@@ -898,7 +864,7 @@
     "equipment": "Van",
     "weight_lbs": 15685,
     "carrier_rate": 3100,
-    "updated_at": "2026-11-30T18:55:48.729412+00:00",
+    "updated_at": "2026-11-30T20:00:41.578487+00:00",
     "lane": "WINCHESTER KY-JACKSONVILLE FL"
   },
   {
