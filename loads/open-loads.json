@@ -39,7 +39,7 @@
     "pu_date": "2026-11-30",
     "pu_city": "WINCHESTER",
     "pu_state": "KY",
-    "pu_hours": "",
+    "pu_hours": "0900-1300",
     "del_date": "2026-12-01",
     "del_city": "UXBRIDGE",
     "del_state": "MA",
@@ -47,7 +47,7 @@
     "equipment": "Van",
     "weight_lbs": 14549,
     "carrier_rate": 3700,
-    "updated_at": "2026-11-30T12:32:46.012810+00:00",
+    "updated_at": "2026-11-30T12:36:09.267551+00:00",
     "lane": "WINCHESTER KY-UXBRIDGE MA"
   },
   {
@@ -903,7 +903,7 @@
   },
   {
     "pro": "51531",
-    "status": "DELIVERED",
+    "status": "RELEASED",
     "pu_date": "2026-11-25",
     "pu_city": "WINCHESTER",
     "pu_state": "KY",
@@ -915,7 +915,7 @@
     "equipment": "Van",
     "weight_lbs": 14580,
     "carrier_rate": 1100,
-    "updated_at": "2026-11-26T05:18:03.657215+00:00",
+    "updated_at": "2026-11-30T12:35:44.401281+00:00",
     "lane": "WINCHESTER KY-JOLIET IL"
   },
   {
