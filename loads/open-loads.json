@@ -92,14 +92,14 @@
     "pu_city": "OAKLAND",
     "pu_state": "TN",
     "pu_hours": "0800-1500",
-    "del_date": "2026-12-01",
+    "del_date": "2026-12-02",
     "del_city": "PHENIX CITY",
     "del_state": "AL",
-    "del_hours": "0600-1430",
+    "del_hours": "0600-1600",
     "equipment": "Van Hazmat",
     "weight_lbs": 44900,
     "carrier_rate": 2400,
-    "updated_at": "2026-11-30T20:45:12.088398+00:00",
+    "updated_at": "2026-11-30T20:49:31.925431+00:00",
     "lane": "OAKLAND TN-PHENIX CITY AL"
   },
   {
