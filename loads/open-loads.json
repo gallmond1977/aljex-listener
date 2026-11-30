@@ -818,7 +818,7 @@
   },
   {
     "pro": "51387",
-    "status": "COVERED",
+    "status": "DISPATCHED",
     "pu_date": "2026-11-30",
     "pu_city": "OAKLAND",
     "pu_state": "TN",
@@ -830,12 +830,12 @@
     "equipment": "Van Hazmat",
     "weight_lbs": 44900,
     "carrier_rate": 2600,
-    "updated_at": "2026-11-30T18:12:49.932099+00:00",
+    "updated_at": "2026-11-30T18:58:57.851899+00:00",
     "lane": "OAKLAND TN-PHENIX CITY AL"
   },
   {
     "pro": "51482",
-    "status": "DISPATCHED",
+    "status": "PICKUP",
     "pu_date": "2026-11-30",
     "pu_city": "WINCHESTER",
     "pu_state": "KY",
@@ -847,7 +847,7 @@
     "equipment": "Van",
     "weight_lbs": 15685,
     "carrier_rate": 3100,
-    "updated_at": "2026-11-30T18:05:26.456573+00:00",
+    "updated_at": "2026-11-30T18:55:48.729412+00:00",
     "lane": "WINCHESTER KY-JACKSONVILLE FL"
   },
   {
