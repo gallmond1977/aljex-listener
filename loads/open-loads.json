@@ -188,6 +188,23 @@
     "lane": "COLUMBUS GA-OKLAHOMA CITY OK"
   },
   {
+    "pro": "51625",
+    "status": "OPEN",
+    "pu_date": "2026-12-01",
+    "pu_city": "LAGRANGE",
+    "pu_state": "GA",
+    "pu_hours": "0800-1800",
+    "del_date": "2026-12-02",
+    "del_city": "CHARLOTTE",
+    "del_state": "NC",
+    "del_hours": "",
+    "equipment": "26' Straight Box Truck",
+    "weight_lbs": 14000,
+    "carrier_rate": null,
+    "updated_at": "2026-11-30T20:27:57.912924+00:00",
+    "lane": "LAGRANGE GA-CHARLOTTE NC"
+  },
+  {
     "pro": "51529",
     "status": "OPEN",
     "pu_date": "2026-12-02",
