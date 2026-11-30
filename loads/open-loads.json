@@ -40,7 +40,7 @@
     "pu_date": "2026-12-01",
     "pu_city": "WINCHESTER",
     "pu_state": "KY",
-    "pu_hours": "1300-1500",
+    "pu_hours": "NEEDED",
     "del_date": "2026-12-01",
     "del_city": "JACKSONVILLE",
     "del_state": "FL",
@@ -48,7 +48,7 @@
     "equipment": "Van",
     "weight_lbs": 5340,
     "carrier_rate": 3000,
-    "updated_at": "2026-11-30T20:20:21.325539+00:00",
+    "updated_at": "2026-11-30T21:36:28.951257+00:00",
     "lane": "WINCHESTER KY-JACKSONVILLE FL"
   },
   {
@@ -218,7 +218,7 @@
     "equipment": "Van",
     "weight_lbs": 8277,
     "carrier_rate": null,
-    "updated_at": "2026-11-30T21:34:58.266293+00:00",
+    "updated_at": "2026-11-30T21:35:34.424714+00:00",
     "lane": "WINCHESTER KY-UXBRIDGE MA"
   },
   {
@@ -949,7 +949,7 @@
     "equipment": "Van",
     "weight_lbs": 41500,
     "carrier_rate": 1800,
-    "updated_at": "2026-11-30T21:32:00.141701+00:00",
+    "updated_at": "2026-11-30T21:38:30.821480+00:00",
     "lane": "OLD FORT NC-COLUMBUS GA"
   },
   {
