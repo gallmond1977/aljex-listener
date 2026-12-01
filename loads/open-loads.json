@@ -217,7 +217,7 @@
     "equipment": "Van",
     "weight_lbs": 43119,
     "carrier_rate": 1300,
-    "updated_at": "2026-12-01T21:20:19.277479+00:00",
+    "updated_at": "2026-12-01T21:27:01.205606+00:00",
     "lane": "COLUMBUS GA-SPRINGBORO OH"
   },
   {
@@ -237,23 +237,6 @@
     "carrier_rate": 1600,
     "updated_at": "2026-12-01T20:59:37.727134+00:00",
     "lane": "SIGEL IL-KANSAS CITY MO"
-  },
-  {
-    "pro": "51636",
-    "status": "OPEN",
-    "pu_date": "2026-12-03",
-    "pu_city": "WINCHESTER",
-    "pu_state": "KY",
-    "pu_hours": "0900-1130",
-    "del_date": "2026-12-03",
-    "del_city": "JOLIET",
-    "del_state": "IL",
-    "del_hours": "2200",
-    "equipment": "Van",
-    "weight_lbs": 11280,
-    "carrier_rate": 1000,
-    "updated_at": "2026-12-01T21:02:12.500521+00:00",
-    "lane": "WINCHESTER KY-JOLIET IL"
   },
   {
     "pro": "51481",
@@ -373,6 +356,23 @@
     "carrier_rate": 1400,
     "updated_at": "2026-11-30T19:36:06.732892+00:00",
     "lane": "COLUMBIA SC-LEBANON OH"
+  },
+  {
+    "pro": "51643",
+    "status": "OPEN",
+    "pu_date": "2026-12-07",
+    "pu_city": "WINCHESTER",
+    "pu_state": "KY",
+    "pu_hours": "NEEDED",
+    "del_date": "2026-12-08",
+    "del_city": "BURLINGTON",
+    "del_state": "NJ",
+    "del_hours": "",
+    "equipment": "Van",
+    "weight_lbs": 4000,
+    "carrier_rate": null,
+    "updated_at": "2026-12-01T21:25:51.842133+00:00",
+    "lane": "WINCHESTER KY-BURLINGTON NJ"
   },
   {
     "pro": "50287",
@@ -883,5 +883,22 @@
     "carrier_rate": 900,
     "updated_at": "2026-12-01T19:29:32.979805+00:00",
     "lane": "MONCURE NC-ATLANTA GA"
+  },
+  {
+    "pro": "51636",
+    "status": "COVERED",
+    "pu_date": "2026-12-03",
+    "pu_city": "WINCHESTER",
+    "pu_state": "KY",
+    "pu_hours": "0900-1130",
+    "del_date": "2026-12-03",
+    "del_city": "JOLIET",
+    "del_state": "IL",
+    "del_hours": "2200",
+    "equipment": "Van",
+    "weight_lbs": 11280,
+    "carrier_rate": 1100,
+    "updated_at": "2026-12-01T21:29:40.158993+00:00",
+    "lane": "WINCHESTER KY-JOLIET IL"
   }
 ]
