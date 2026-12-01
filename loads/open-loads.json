@@ -102,23 +102,6 @@
     "lane": "COLUMBIA SC-ATLANTA GA"
   },
   {
-    "pro": "51634",
-    "status": "OPEN",
-    "pu_date": "2026-12-01",
-    "pu_city": "BELCAMP",
-    "pu_state": "MD",
-    "pu_hours": "1200-1630",
-    "del_date": "2026-12-03",
-    "del_city": "CHEYENNE",
-    "del_state": "WY",
-    "del_hours": "CALL!",
-    "equipment": "Van",
-    "weight_lbs": 20000,
-    "carrier_rate": 6000,
-    "updated_at": "2026-12-01T17:34:27.227381+00:00",
-    "lane": "BELCAMP MD-CHEYENNE WY"
-  },
-  {
     "pro": "8890475",
     "status": "OPEN",
     "spot": true,
