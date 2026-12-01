@@ -132,7 +132,7 @@
     "equipment": "26' Straight Box Truck",
     "weight_lbs": 2000,
     "carrier_rate": 1300,
-    "updated_at": "2026-12-01T18:24:09.563285+00:00",
+    "updated_at": "2026-12-01T21:34:10.747412+00:00",
     "lane": "ONEONTA AL-FORT WORTH TX"
   },
   {
@@ -367,11 +367,11 @@
     "del_date": "2026-12-08",
     "del_city": "BURLINGTON",
     "del_state": "NJ",
-    "del_hours": "",
+    "del_hours": "REQ",
     "equipment": "Van",
     "weight_lbs": 4000,
     "carrier_rate": null,
-    "updated_at": "2026-12-01T21:25:51.842133+00:00",
+    "updated_at": "2026-12-01T21:33:54.515098+00:00",
     "lane": "WINCHESTER KY-BURLINGTON NJ"
   },
   {
@@ -424,6 +424,23 @@
     "carrier_rate": null,
     "updated_at": "2026-11-30T17:39:34.526315+00:00",
     "lane": "OLD FORT NC-COLUMBUS GA"
+  },
+  {
+    "pro": "51644",
+    "status": "OPEN",
+    "pu_date": "2026-12-14",
+    "pu_city": "ROCHELLE",
+    "pu_state": "IL",
+    "pu_hours": "2130",
+    "del_date": "2026-12-15",
+    "del_city": "DE PERE",
+    "del_state": "WI",
+    "del_hours": "0800",
+    "equipment": "Reefer",
+    "weight_lbs": 43500,
+    "carrier_rate": 1100,
+    "updated_at": "2026-12-01T21:30:52.170548+00:00",
+    "lane": "ROCHELLE IL-DE PERE WI"
   },
   {
     "pro": "50288",
@@ -898,7 +915,7 @@
     "equipment": "Van",
     "weight_lbs": 11280,
     "carrier_rate": 1100,
-    "updated_at": "2026-12-01T21:29:40.158993+00:00",
+    "updated_at": "2026-12-01T21:31:40.693024+00:00",
     "lane": "WINCHESTER KY-JOLIET IL"
   }
 ]
