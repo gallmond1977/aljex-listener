@@ -131,8 +131,8 @@
     "del_hours": "CALL!",
     "equipment": "Van",
     "weight_lbs": 20000,
-    "carrier_rate": 5200,
-    "updated_at": "2026-12-01T17:02:20.431206+00:00",
+    "carrier_rate": 5500,
+    "updated_at": "2026-12-01T17:07:32.763802+00:00",
     "lane": "BELCAMP MD-CHEYENNE WY"
   },
   {
@@ -830,7 +830,7 @@
     "equipment": "Van",
     "weight_lbs": 41500,
     "carrier_rate": 1800,
-    "updated_at": "2026-12-01T14:08:09.953152+00:00",
+    "updated_at": "2026-12-01T17:08:48.733463+00:00",
     "lane": "OLD FORT NC-COLUMBUS GA"
   },
   {
