@@ -164,9 +164,9 @@
     "del_state": "WY",
     "del_hours": "CALL!",
     "equipment": "Van",
-    "weight_lbs": 6900,
-    "carrier_rate": null,
-    "updated_at": "2026-12-01T16:00:05.755774+00:00",
+    "weight_lbs": 20000,
+    "carrier_rate": 5100,
+    "updated_at": "2026-12-01T16:04:54.050577+00:00",
     "lane": "BELCAMP MD-CHEYENNE WY"
   },
   {
@@ -183,8 +183,8 @@
     "del_hours": "",
     "equipment": "Flatbed w/ Tarps",
     "weight_lbs": 47500,
-    "carrier_rate": 1500,
-    "updated_at": "2026-12-01T15:51:06.055564+00:00",
+    "carrier_rate": 1600,
+    "updated_at": "2026-12-01T16:01:48.714867+00:00",
     "lane": "SIGEL IL-KANSAS CITY MO"
   },
   {
