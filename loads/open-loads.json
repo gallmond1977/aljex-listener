@@ -290,23 +290,6 @@
     "lane": "ONEONTA AL-FORT WORTH TX"
   },
   {
-    "pro": "51631",
-    "status": "OPEN",
-    "pu_date": "2026-12-02",
-    "pu_city": "HOUSTON",
-    "pu_state": "TX",
-    "pu_hours": "0800",
-    "del_date": "2026-12-04",
-    "del_city": "SANFORD",
-    "del_state": "FL",
-    "del_hours": "0700",
-    "equipment": "26' Straight Box Truck",
-    "weight_lbs": 7000,
-    "carrier_rate": 1900,
-    "updated_at": "2026-12-01T16:47:18.246528+00:00",
-    "lane": "HOUSTON TX-SANFORD FL"
-  },
-  {
     "pro": "51632",
     "status": "OPEN",
     "pu_date": "2026-12-02",
@@ -985,5 +968,22 @@
     "carrier_rate": 1100,
     "updated_at": "2026-11-30T22:04:27.143508+00:00",
     "lane": "WINCHESTER KY-JOLIET IL"
+  },
+  {
+    "pro": "51631",
+    "status": "COVERED",
+    "pu_date": "2026-12-02",
+    "pu_city": "HOUSTON",
+    "pu_state": "TX",
+    "pu_hours": "0800",
+    "del_date": "2026-12-04",
+    "del_city": "SANFORD",
+    "del_state": "FL",
+    "del_hours": "0700",
+    "equipment": "26' Straight Box Truck",
+    "weight_lbs": 7000,
+    "carrier_rate": 1900,
+    "updated_at": "2026-12-01T16:55:09.577458+00:00",
+    "lane": "HOUSTON TX-SANFORD FL"
   }
 ]
