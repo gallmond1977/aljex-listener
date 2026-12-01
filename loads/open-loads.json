@@ -12,8 +12,8 @@
     "del_hours": "0800-1600",
     "equipment": "Van",
     "weight_lbs": 44500,
-    "carrier_rate": 2100,
-    "updated_at": "2026-12-01T16:12:56.307375+00:00",
+    "carrier_rate": 2200,
+    "updated_at": "2026-12-01T16:20:31.009189+00:00",
     "lane": "JACKSONVILLE TX-MACON GA"
   },
   {
@@ -630,23 +630,6 @@
     "lane": "MACON GA-AUGUSTA GA"
   },
   {
-    "pro": "51544",
-    "status": "RELEASED",
-    "pu_date": "2026-11-20",
-    "pu_city": "MACON",
-    "pu_state": "GA",
-    "pu_hours": "0800-1630",
-    "del_date": "2026-11-23",
-    "del_city": "AUGUSTA",
-    "del_state": "GA",
-    "del_hours": "0800-1600",
-    "equipment": "Flatbed",
-    "weight_lbs": 47000,
-    "carrier_rate": 700,
-    "updated_at": "2026-11-24T16:23:45.476512+00:00",
-    "lane": "MACON GA-AUGUSTA GA"
-  },
-  {
     "pro": "51521",
     "status": "RELEASED",
     "pu_date": "2026-11-23",
@@ -881,7 +864,7 @@
     "equipment": "Van",
     "weight_lbs": 11280,
     "carrier_rate": null,
-    "updated_at": "2026-12-01T16:19:52.545015+00:00",
+    "updated_at": "2026-12-01T16:22:07.475864+00:00",
     "lane": "WINCHESTER KY-JOLIET IL"
   },
   {
