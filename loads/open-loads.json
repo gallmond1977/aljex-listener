@@ -207,7 +207,7 @@
     "pro": "51641",
     "status": "OPEN",
     "pu_date": "2026-12-02",
-    "pu_city": "VILLA RICA",
+    "pu_city": "COLUMBUS",
     "pu_state": "GA",
     "pu_hours": "0800-1500",
     "del_date": "2026-12-03",
@@ -216,9 +216,9 @@
     "del_hours": "0800-1500",
     "equipment": "Van",
     "weight_lbs": 43119,
-    "carrier_rate": null,
-    "updated_at": "2026-12-01T21:15:10.750354+00:00",
-    "lane": "VILLA RICA GA-SPRINGBORO OH"
+    "carrier_rate": 1300,
+    "updated_at": "2026-12-01T21:20:19.277479+00:00",
+    "lane": "COLUMBUS GA-SPRINGBORO OH"
   },
   {
     "pro": "8890475",
@@ -305,6 +305,23 @@
     "carrier_rate": null,
     "updated_at": "2026-12-01T21:14:39.365802+00:00",
     "lane": "MOUNT STERLING KY-MIRA LOMA CA"
+  },
+  {
+    "pro": "51642",
+    "status": "OPEN",
+    "pu_date": "2026-12-04",
+    "pu_city": "WINCHESTER",
+    "pu_state": "KY",
+    "pu_hours": "NEEDED",
+    "del_date": "2026-12-07",
+    "del_city": "JACKSONVILLE",
+    "del_state": "FL",
+    "del_hours": "",
+    "equipment": "Van",
+    "weight_lbs": 4800,
+    "carrier_rate": null,
+    "updated_at": "2026-12-01T21:20:32.409115+00:00",
+    "lane": "WINCHESTER KY-JACKSONVILLE FL"
   },
   {
     "pro": "49857",
