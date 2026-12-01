@@ -81,7 +81,7 @@
     "equipment": "Flatbed",
     "weight_lbs": 44000,
     "carrier_rate": 850,
-    "updated_at": "2026-12-01T15:24:13.240959+00:00",
+    "updated_at": "2026-12-01T15:25:23.636325+00:00",
     "lane": "MONCURE NC-ATLANTA GA"
   },
   {
@@ -131,8 +131,8 @@
     "del_hours": "0700-1600",
     "equipment": "26' Straight Box Truck",
     "weight_lbs": 5000,
-    "carrier_rate": 2000,
-    "updated_at": "2026-12-01T14:58:43.080974+00:00",
+    "carrier_rate": 2200,
+    "updated_at": "2026-12-01T15:29:31.688487+00:00",
     "lane": "BELCAMP MD-ARLINGTON TX"
   },
   {
@@ -145,11 +145,11 @@
     "del_date": "2026-12-02",
     "del_city": "ATLANTA",
     "del_state": "GA",
-    "del_hours": "CALL!",
+    "del_hours": "0700-1600",
     "equipment": "26' Straight Box Truck",
     "weight_lbs": 5000,
     "carrier_rate": 1200,
-    "updated_at": "2026-12-01T15:23:26.121368+00:00",
+    "updated_at": "2026-12-01T15:26:11.040632+00:00",
     "lane": "BELCAMP MD-ATLANTA GA"
   },
   {
