@@ -13,7 +13,7 @@
     "equipment": "Van Hazmat",
     "weight_lbs": 44900,
     "carrier_rate": 2400,
-    "updated_at": "2026-11-30T20:49:31.925431+00:00",
+    "updated_at": "2026-12-01T13:00:10.927125+00:00",
     "lane": "OAKLAND TN-PHENIX CITY AL"
   },
   {
@@ -204,23 +204,6 @@
     "lane": "COLUMBIA SC-ATLANTA GA"
   },
   {
-    "pro": "51628",
-    "status": "OPEN",
-    "pu_date": "2026-12-01",
-    "pu_city": "WINCHESTER",
-    "pu_state": "KY",
-    "pu_hours": "NEEDED",
-    "del_date": "",
-    "del_city": "UXBRIDGE",
-    "del_state": "MA",
-    "del_hours": "",
-    "equipment": "Van",
-    "weight_lbs": 8277,
-    "carrier_rate": null,
-    "updated_at": "2026-11-30T21:35:34.424714+00:00",
-    "lane": "WINCHESTER KY-UXBRIDGE MA"
-  },
-  {
     "pro": "51529",
     "status": "OPEN",
     "pu_date": "2026-12-02",
@@ -338,6 +321,23 @@
     "carrier_rate": 1300,
     "updated_at": "2026-11-30T21:24:08.303792+00:00",
     "lane": "ONEONTA AL-FORT WORTH TX"
+  },
+  {
+    "pro": "51628",
+    "status": "OPEN",
+    "pu_date": "2026-12-04",
+    "pu_city": "WINCHESTER",
+    "pu_state": "KY",
+    "pu_hours": "NEEDED",
+    "del_date": "",
+    "del_city": "UXBRIDGE",
+    "del_state": "MA",
+    "del_hours": "",
+    "equipment": "Van",
+    "weight_lbs": 8277,
+    "carrier_rate": null,
+    "updated_at": "2026-12-01T12:57:37.990945+00:00",
+    "lane": "WINCHESTER KY-UXBRIDGE MA"
   },
   {
     "pro": "49857",
@@ -987,7 +987,7 @@
   },
   {
     "pro": "51596",
-    "status": "LOADED",
+    "status": "RELEASED",
     "pu_date": "2026-11-30",
     "pu_city": "WINCHESTER",
     "pu_state": "KY",
@@ -999,7 +999,7 @@
     "equipment": "Van",
     "weight_lbs": 11280,
     "carrier_rate": 1200,
-    "updated_at": "2026-11-30T19:59:47.281123+00:00",
+    "updated_at": "2026-12-01T12:56:34.806542+00:00",
     "lane": "WINCHESTER KY-JOLIET IL"
   },
   {
