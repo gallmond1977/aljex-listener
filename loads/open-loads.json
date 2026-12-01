@@ -1,22 +1,5 @@
 [
   {
-    "pro": "51579",
-    "status": "OPEN",
-    "pu_date": "2026-12-01",
-    "pu_city": "JACKSONVILLE",
-    "pu_state": "TX",
-    "pu_hours": "0800-1500",
-    "del_date": "2026-12-02",
-    "del_city": "MACON",
-    "del_state": "GA",
-    "del_hours": "0800-1600",
-    "equipment": "Van",
-    "weight_lbs": 44500,
-    "carrier_rate": 2200,
-    "updated_at": "2026-12-01T16:46:40.268328+00:00",
-    "lane": "JACKSONVILLE TX-MACON GA"
-  },
-  {
     "pro": "51585",
     "status": "OPEN",
     "pu_date": "2026-12-01",
@@ -339,6 +322,23 @@
     "carrier_rate": 1200,
     "updated_at": "2026-12-01T16:43:53.334876+00:00",
     "lane": "LINCOLNTON NC-AUBURN AL"
+  },
+  {
+    "pro": "51638",
+    "status": "OPEN",
+    "pu_date": "2026-12-02",
+    "pu_city": "BUFFALO",
+    "pu_state": "NY",
+    "pu_hours": "1400",
+    "del_date": "2026-12-03",
+    "del_city": "BELCAMP",
+    "del_state": "MD",
+    "del_hours": "0700-0800",
+    "equipment": "Van",
+    "weight_lbs": 16925,
+    "carrier_rate": 1700,
+    "updated_at": "2026-12-01T16:58:25.821451+00:00",
+    "lane": "BUFFALO NY-BELCAMP MD"
   },
   {
     "pro": "51636",
@@ -919,6 +919,40 @@
     "lane": "WINCHESTER KY-JOLIET IL"
   },
   {
+    "pro": "51602",
+    "status": "LOADED",
+    "pu_date": "2026-11-30",
+    "pu_city": "BUFFALO",
+    "pu_state": "NY",
+    "pu_hours": "1000-1500",
+    "del_date": "2026-12-01",
+    "del_city": "BELCAMP",
+    "del_state": "MD",
+    "del_hours": "0700-1500",
+    "equipment": "Van",
+    "weight_lbs": 17355,
+    "carrier_rate": 2000,
+    "updated_at": "2026-12-01T13:58:46.709094+00:00",
+    "lane": "BUFFALO NY-BELCAMP MD"
+  },
+  {
+    "pro": "51603",
+    "status": "DELIVERED",
+    "pu_date": "2026-11-30",
+    "pu_city": "BUFFALO",
+    "pu_state": "NY",
+    "pu_hours": "0900-1500",
+    "del_date": "2026-12-01",
+    "del_city": "BELCAMP",
+    "del_state": "MD",
+    "del_hours": "0700-0800",
+    "equipment": "26' Straight Box Truck",
+    "weight_lbs": 3000,
+    "carrier_rate": 900,
+    "updated_at": "2026-12-01T14:00:11.769798+00:00",
+    "lane": "BUFFALO NY-BELCAMP MD"
+  },
+  {
     "pro": "51597",
     "status": "LOADED",
     "pu_date": "2026-12-01",
@@ -951,6 +985,23 @@
     "carrier_rate": 900,
     "updated_at": "2026-12-01T15:00:46.504218+00:00",
     "lane": "MONCURE NC-ATLANTA GA"
+  },
+  {
+    "pro": "51618",
+    "status": "LOADED",
+    "pu_date": "2026-12-01",
+    "pu_city": "BUFFALO",
+    "pu_state": "NY",
+    "pu_hours": "1000-1500",
+    "del_date": "2026-12-02",
+    "del_city": "BELCAMP",
+    "del_state": "MD",
+    "del_hours": "0700-1500",
+    "equipment": "Van",
+    "weight_lbs": 9110,
+    "carrier_rate": 1800,
+    "updated_at": "2026-12-01T16:40:54.368730+00:00",
+    "lane": "BUFFALO NY-BELCAMP MD"
   },
   {
     "pro": "51598",
