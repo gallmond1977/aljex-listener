@@ -204,6 +204,23 @@
     "lane": "CANTON OH-BEAUFORT SC"
   },
   {
+    "pro": "51641",
+    "status": "OPEN",
+    "pu_date": "2026-12-02",
+    "pu_city": "VILLA RICA",
+    "pu_state": "GA",
+    "pu_hours": "0800-1500",
+    "del_date": "2026-12-03",
+    "del_city": "SPRINGBORO",
+    "del_state": "OH",
+    "del_hours": "0800-1500",
+    "equipment": "Van",
+    "weight_lbs": 43119,
+    "carrier_rate": null,
+    "updated_at": "2026-12-01T21:15:10.750354+00:00",
+    "lane": "VILLA RICA GA-SPRINGBORO OH"
+  },
+  {
     "pro": "8890475",
     "status": "OPEN",
     "spot": true,
@@ -286,7 +303,7 @@
     "equipment": "Van",
     "weight_lbs": 9600,
     "carrier_rate": null,
-    "updated_at": "2026-12-01T21:04:38.067087+00:00",
+    "updated_at": "2026-12-01T21:14:39.365802+00:00",
     "lane": "MOUNT STERLING KY-MIRA LOMA CA"
   },
   {
