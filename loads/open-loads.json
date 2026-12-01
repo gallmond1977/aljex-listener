@@ -30,7 +30,7 @@
     "equipment": "Van",
     "weight_lbs": 44500,
     "carrier_rate": 2000,
-    "updated_at": "2026-12-01T13:14:43.388840+00:00",
+    "updated_at": "2026-12-01T13:16:03.395154+00:00",
     "lane": "JACKSONVILLE TX-MACON GA"
   },
   {
@@ -999,7 +999,7 @@
     "equipment": "Van",
     "weight_lbs": 11280,
     "carrier_rate": 1100,
-    "updated_at": "2026-11-30T22:01:51.676924+00:00",
+    "updated_at": "2026-12-01T13:17:52.607100+00:00",
     "lane": "WINCHESTER KY-JOLIET IL"
   },
   {
