@@ -115,7 +115,7 @@
     "equipment": "Van",
     "weight_lbs": 35000,
     "carrier_rate": 2200,
-    "updated_at": "2026-12-01T13:54:52.926495+00:00",
+    "updated_at": "2026-12-01T13:56:41.277503+00:00",
     "lane": "LAGRANGE GA-LENEXA KS"
   },
   {
@@ -846,7 +846,7 @@
     "equipment": "Van",
     "weight_lbs": 41500,
     "carrier_rate": 1800,
-    "updated_at": "2026-12-01T12:53:58.249918+00:00",
+    "updated_at": "2026-12-01T13:55:19.042914+00:00",
     "lane": "OLD FORT NC-COLUMBUS GA"
   },
   {
@@ -897,7 +897,7 @@
     "equipment": "Van",
     "weight_lbs": 11280,
     "carrier_rate": 1200,
-    "updated_at": "2026-11-30T18:10:46.435549+00:00",
+    "updated_at": "2026-12-01T13:57:52.358321+00:00",
     "lane": "WINCHESTER KY-JOLIET IL"
   },
   {
