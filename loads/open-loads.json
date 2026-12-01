@@ -86,23 +86,6 @@
     "lane": "SIGEL IL-KANSAS CITY MO"
   },
   {
-    "pro": "51481",
-    "status": "OPEN",
-    "pu_date": "2026-12-02",
-    "pu_city": "WINCHESTER",
-    "pu_state": "KY",
-    "pu_hours": "NEEDED",
-    "del_date": "2026-12-01",
-    "del_city": "JACKSONVILLE",
-    "del_state": "FL",
-    "del_hours": "0600",
-    "equipment": "Van",
-    "weight_lbs": 5340,
-    "carrier_rate": 3000,
-    "updated_at": "2026-12-01T13:00:33.979995+00:00",
-    "lane": "WINCHESTER KY-JACKSONVILLE FL"
-  },
-  {
     "pro": "51565",
     "status": "OPEN",
     "pu_date": "2026-12-02",
@@ -254,6 +237,23 @@
     "carrier_rate": 1000,
     "updated_at": "2026-12-01T16:16:26.188884+00:00",
     "lane": "WINCHESTER KY-JOLIET IL"
+  },
+  {
+    "pro": "51481",
+    "status": "OPEN",
+    "pu_date": "2026-12-04",
+    "pu_city": "WINCHESTER",
+    "pu_state": "KY",
+    "pu_hours": "NEEDED",
+    "del_date": "2026-12-01",
+    "del_city": "JACKSONVILLE",
+    "del_state": "FL",
+    "del_hours": "0600",
+    "equipment": "Van",
+    "weight_lbs": 5340,
+    "carrier_rate": 3000,
+    "updated_at": "2026-12-01T20:10:18.020270+00:00",
+    "lane": "WINCHESTER KY-JACKSONVILLE FL"
   },
   {
     "pro": "51628",
@@ -847,7 +847,7 @@
     "equipment": "Van",
     "weight_lbs": 14580,
     "carrier_rate": 1100,
-    "updated_at": "2026-12-01T19:38:18.267896+00:00",
+    "updated_at": "2026-12-01T20:14:14.279370+00:00",
     "lane": "WINCHESTER KY-JOLIET IL"
   },
   {
