@@ -13,7 +13,7 @@
     "equipment": "Van",
     "weight_lbs": 44500,
     "carrier_rate": 2200,
-    "updated_at": "2026-12-01T16:32:00.647185+00:00",
+    "updated_at": "2026-12-01T16:39:16.974054+00:00",
     "lane": "JACKSONVILLE TX-MACON GA"
   },
   {
@@ -341,6 +341,23 @@
     "lane": "VILLA RICA GA-SANTA ROSA BEACH FL"
   },
   {
+    "pro": "51637",
+    "status": "OPEN",
+    "pu_date": "2026-12-02",
+    "pu_city": "LINCOLNTON",
+    "pu_state": "NC",
+    "pu_hours": "0800-1500",
+    "del_date": "2026-12-03",
+    "del_city": "AUBURN",
+    "del_state": "AL",
+    "del_hours": "0700-0800",
+    "equipment": "Flatbed",
+    "weight_lbs": 30000,
+    "carrier_rate": 1200,
+    "updated_at": "2026-12-01T16:39:08.484485+00:00",
+    "lane": "LINCOLNTON NC-AUBURN AL"
+  },
+  {
     "pro": "51636",
     "status": "OPEN",
     "pu_date": "2026-12-03",
@@ -645,6 +662,23 @@
     "carrier_rate": 1100,
     "updated_at": "2026-11-25T14:04:22.272240+00:00",
     "lane": "WINCHESTER KY-JOLIET IL"
+  },
+  {
+    "pro": "51556",
+    "status": "RELEASED",
+    "pu_date": "2026-11-23",
+    "pu_city": "LINCOLNTON",
+    "pu_state": "NC",
+    "pu_hours": "1300-1500",
+    "del_date": "2026-11-24",
+    "del_city": "AUBURN",
+    "del_state": "AL",
+    "del_hours": "0700-0800",
+    "equipment": "Flatbed Hot Shot",
+    "weight_lbs": 10000,
+    "carrier_rate": 1000,
+    "updated_at": "2026-11-24T21:05:38.712008+00:00",
+    "lane": "LINCOLNTON NC-AUBURN AL"
   },
   {
     "pro": "51564",
