@@ -40,14 +40,14 @@
     "pu_city": "MACON",
     "pu_state": "GA",
     "pu_hours": "0800-1600",
-    "del_date": "2026-12-02",
+    "del_date": "2026-12-01",
     "del_city": "AUGUSTA",
     "del_state": "GA",
     "del_hours": "0800-1600",
     "equipment": "Flatbed",
     "weight_lbs": 47000,
     "carrier_rate": 700,
-    "updated_at": "2026-12-01T13:01:08.389588+00:00",
+    "updated_at": "2026-12-01T13:34:13.423862+00:00",
     "lane": "MACON GA-AUGUSTA GA"
   },
   {
@@ -678,23 +678,6 @@
     "carrier_rate": 150,
     "updated_at": "2026-11-24T14:32:00.992130+00:00",
     "lane": "WINCHESTER KY-JOLIET IL"
-  },
-  {
-    "pro": "51538",
-    "status": "DELIVERED",
-    "pu_date": "2026-11-23",
-    "pu_city": "MONCURE",
-    "pu_state": "NC",
-    "pu_hours": "0730-1600",
-    "del_date": "2026-11-24",
-    "del_city": "ATLANTA",
-    "del_state": "GA",
-    "del_hours": "0800-1600",
-    "equipment": "Van",
-    "weight_lbs": 44000,
-    "carrier_rate": 900,
-    "updated_at": "2026-11-24T13:33:08.747309+00:00",
-    "lane": "MONCURE NC-ATLANTA GA"
   },
   {
     "pro": "51564",
