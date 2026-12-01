@@ -13,7 +13,7 @@
     "equipment": "Van",
     "weight_lbs": 44500,
     "carrier_rate": 2200,
-    "updated_at": "2026-12-01T16:39:16.974054+00:00",
+    "updated_at": "2026-12-01T16:46:40.268328+00:00",
     "lane": "JACKSONVILLE TX-MACON GA"
   },
   {
@@ -303,7 +303,7 @@
     "equipment": "26' Straight Box Truck",
     "weight_lbs": 7000,
     "carrier_rate": 1900,
-    "updated_at": "2026-12-01T14:59:43.790857+00:00",
+    "updated_at": "2026-12-01T16:47:18.246528+00:00",
     "lane": "HOUSTON TX-SANFORD FL"
   },
   {
@@ -320,7 +320,7 @@
     "equipment": "26' Straight Box Truck",
     "weight_lbs": 7000,
     "carrier_rate": 1900,
-    "updated_at": "2026-12-01T14:59:25.651106+00:00",
+    "updated_at": "2026-12-01T16:47:55.418831+00:00",
     "lane": "HOUSTON TX-SANFORD FL"
   },
   {
