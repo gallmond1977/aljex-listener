@@ -238,23 +238,6 @@
     "lane": "MONTEZUMA GA-PORT SAINT LUCIE FL"
   },
   {
-    "pro": "51615",
-    "status": "OPEN",
-    "pu_date": "2026-12-02",
-    "pu_city": "PHENIX CITY",
-    "pu_state": "AL",
-    "pu_hours": "0800-1500",
-    "del_date": "2026-12-03",
-    "del_city": "HAMILTON",
-    "del_state": "MI",
-    "del_hours": "0700-1400",
-    "equipment": "Van",
-    "weight_lbs": 38000,
-    "carrier_rate": 1800,
-    "updated_at": "2026-12-01T14:51:48.565535+00:00",
-    "lane": "PHENIX CITY AL-HAMILTON MI"
-  },
-  {
     "pro": "51619",
     "status": "OPEN",
     "pu_date": "2026-12-02",
