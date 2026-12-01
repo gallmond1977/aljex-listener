@@ -132,7 +132,7 @@
     "equipment": "26' Straight Box Truck",
     "weight_lbs": 2000,
     "carrier_rate": 1300,
-    "updated_at": "2026-12-01T21:45:30.190194+00:00",
+    "updated_at": "2026-12-01T21:53:32.684813+00:00",
     "lane": "ONEONTA AL-FORT WORTH TX"
   },
   {
@@ -237,6 +237,40 @@
     "carrier_rate": 1600,
     "updated_at": "2026-12-01T20:59:37.727134+00:00",
     "lane": "SIGEL IL-KANSAS CITY MO"
+  },
+  {
+    "pro": "51646",
+    "status": "OPEN",
+    "pu_date": "2026-12-03",
+    "pu_city": "MONCURE",
+    "pu_state": "NC",
+    "pu_hours": "0730-1600",
+    "del_date": "2026-12-04",
+    "del_city": "ATLANTA",
+    "del_state": "GA",
+    "del_hours": "0800-1600",
+    "equipment": "Van",
+    "weight_lbs": 44000,
+    "carrier_rate": 900,
+    "updated_at": "2026-12-01T21:53:18.550377+00:00",
+    "lane": "MONCURE NC-ATLANTA GA"
+  },
+  {
+    "pro": "51647",
+    "status": "OPEN",
+    "pu_date": "2026-12-03",
+    "pu_city": "MONCURE",
+    "pu_state": "NC",
+    "pu_hours": "0730-1600",
+    "del_date": "2026-12-04",
+    "del_city": "ATLANTA",
+    "del_state": "GA",
+    "del_hours": "0800-1600",
+    "equipment": "Van",
+    "weight_lbs": 44000,
+    "carrier_rate": null,
+    "updated_at": "2026-12-01T21:53:12.262314+00:00",
+    "lane": "MONCURE NC-ATLANTA GA"
   },
   {
     "pro": "51481",
