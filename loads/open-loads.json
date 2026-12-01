@@ -34,24 +34,6 @@
     "lane": "MONCURE NC-ATLANTA GA"
   },
   {
-    "pro": "8890475",
-    "status": "OPEN",
-    "spot": true,
-    "pu_date": "2026-12-01",
-    "pu_city": "SIGEL",
-    "pu_state": "IL",
-    "pu_hours": "",
-    "del_date": "2026-12-02",
-    "del_city": "KANSAS CITY",
-    "del_state": "MO",
-    "del_hours": "",
-    "equipment": "Flatbed w/ Tarps",
-    "weight_lbs": 47500,
-    "carrier_rate": 1600,
-    "updated_at": "2026-12-01T18:03:22.204377+00:00",
-    "lane": "SIGEL IL-KANSAS CITY MO"
-  },
-  {
     "pro": "51565",
     "status": "OPEN",
     "pu_date": "2026-12-02",
@@ -220,6 +202,24 @@
     "carrier_rate": 2000,
     "updated_at": "2026-12-01T17:17:56.755327+00:00",
     "lane": "CANTON OH-BEAUFORT SC"
+  },
+  {
+    "pro": "8890475",
+    "status": "OPEN",
+    "spot": true,
+    "pu_date": "2026-12-02",
+    "pu_city": "SIGEL",
+    "pu_state": "IL",
+    "pu_hours": "",
+    "del_date": "2026-12-02",
+    "del_city": "KANSAS CITY",
+    "del_state": "MO",
+    "del_hours": "",
+    "equipment": "Flatbed w/ Tarps",
+    "weight_lbs": 47500,
+    "carrier_rate": 1600,
+    "updated_at": "2026-12-01T20:54:20.548924+00:00",
+    "lane": "SIGEL IL-KANSAS CITY MO"
   },
   {
     "pro": "51636",
@@ -762,7 +762,7 @@
     "equipment": "Van",
     "weight_lbs": 11280,
     "carrier_rate": null,
-    "updated_at": "2026-12-01T16:22:07.475864+00:00",
+    "updated_at": "2026-12-01T20:54:57.971165+00:00",
     "lane": "WINCHESTER KY-JOLIET IL"
   },
   {
