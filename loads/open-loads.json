@@ -125,14 +125,14 @@
     "pu_city": "ONEONTA",
     "pu_state": "AL",
     "pu_hours": "0800-1500",
-    "del_date": "",
+    "del_date": "2026-12-03",
     "del_city": "FORT WORTH",
     "del_state": "TX",
-    "del_hours": "",
+    "del_hours": "0800-1000",
     "equipment": "26' Straight Box Truck",
     "weight_lbs": 2000,
     "carrier_rate": 1300,
-    "updated_at": "2026-12-01T21:38:00.390500+00:00",
+    "updated_at": "2026-12-01T21:45:12.861401+00:00",
     "lane": "ONEONTA AL-FORT WORTH TX"
   },
   {
@@ -252,7 +252,7 @@
     "equipment": "Van",
     "weight_lbs": 5340,
     "carrier_rate": 3000,
-    "updated_at": "2026-12-01T20:10:18.020270+00:00",
+    "updated_at": "2026-12-01T21:41:34.414707+00:00",
     "lane": "WINCHESTER KY-JACKSONVILLE FL"
   },
   {
@@ -299,11 +299,11 @@
     "del_date": "2026-12-07",
     "del_city": "JACKSONVILLE",
     "del_state": "FL",
-    "del_hours": "",
+    "del_hours": "REQ",
     "equipment": "Van",
     "weight_lbs": 4800,
     "carrier_rate": null,
-    "updated_at": "2026-12-01T21:23:55.270184+00:00",
+    "updated_at": "2026-12-01T21:40:27.532073+00:00",
     "lane": "WINCHESTER KY-JACKSONVILLE FL"
   },
   {
@@ -448,15 +448,15 @@
     "pu_date": "2026-12-14",
     "pu_city": "ROCHELLE",
     "pu_state": "IL",
-    "pu_hours": "2130",
+    "pu_hours": "REQUEST!",
     "del_date": "2026-12-15",
     "del_city": "DE PERE",
     "del_state": "WI",
-    "del_hours": "0800",
+    "del_hours": "REQUEST!",
     "equipment": "Reefer",
     "weight_lbs": 43500,
     "carrier_rate": 1100,
-    "updated_at": "2026-12-01T21:30:52.170548+00:00",
+    "updated_at": "2026-12-01T21:42:07.032700+00:00",
     "lane": "ROCHELLE IL-DE PERE WI"
   },
   {
