@@ -111,11 +111,11 @@
     "del_date": "2026-12-02",
     "del_city": "LENEXA",
     "del_state": "KS",
-    "del_hours": "0700",
+    "del_hours": "0700-1100",
     "equipment": "Van",
     "weight_lbs": 35000,
     "carrier_rate": 2200,
-    "updated_at": "2026-11-30T21:15:09.372831+00:00",
+    "updated_at": "2026-12-01T13:54:52.926495+00:00",
     "lane": "LAGRANGE GA-LENEXA KS"
   },
   {
@@ -812,7 +812,7 @@
     "equipment": "Van",
     "weight_lbs": 14549,
     "carrier_rate": 3800,
-    "updated_at": "2026-11-30T21:31:58.953477+00:00",
+    "updated_at": "2026-12-01T13:52:51.563354+00:00",
     "lane": "WINCHESTER KY-UXBRIDGE MA"
   },
   {
