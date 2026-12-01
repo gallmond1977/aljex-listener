@@ -13,7 +13,7 @@
     "equipment": "Van Hazmat",
     "weight_lbs": 44900,
     "carrier_rate": 2400,
-    "updated_at": "2026-12-01T13:00:10.927125+00:00",
+    "updated_at": "2026-12-01T14:06:42.387198+00:00",
     "lane": "OAKLAND TN-PHENIX CITY AL"
   },
   {
@@ -115,7 +115,7 @@
     "equipment": "Van",
     "weight_lbs": 35000,
     "carrier_rate": 2200,
-    "updated_at": "2026-12-01T14:04:27.525151+00:00",
+    "updated_at": "2026-12-01T14:06:50.663664+00:00",
     "lane": "LAGRANGE GA-LENEXA KS"
   },
   {
@@ -132,7 +132,7 @@
     "equipment": "26' Straight Box Truck",
     "weight_lbs": 1000,
     "carrier_rate": 200,
-    "updated_at": "2026-12-01T13:44:31.005918+00:00",
+    "updated_at": "2026-12-01T14:08:16.169322+00:00",
     "lane": "CERRITOS CA-ANAHEIM CA"
   },
   {
@@ -846,7 +846,7 @@
     "equipment": "Van",
     "weight_lbs": 41500,
     "carrier_rate": 1800,
-    "updated_at": "2026-12-01T13:55:19.042914+00:00",
+    "updated_at": "2026-12-01T14:08:09.953152+00:00",
     "lane": "OLD FORT NC-COLUMBUS GA"
   },
   {
@@ -965,7 +965,7 @@
     "equipment": "Van",
     "weight_lbs": 44000,
     "carrier_rate": 900,
-    "updated_at": "2026-12-01T13:44:45.942633+00:00",
+    "updated_at": "2026-12-01T14:09:18.903698+00:00",
     "lane": "MONCURE NC-ATLANTA GA"
   },
   {
