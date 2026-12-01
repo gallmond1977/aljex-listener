@@ -80,8 +80,8 @@
     "del_hours": "0800-1600",
     "equipment": "Van",
     "weight_lbs": 44000,
-    "carrier_rate": 800,
-    "updated_at": "2026-12-01T13:14:21.593349+00:00",
+    "carrier_rate": 850,
+    "updated_at": "2026-12-01T17:53:30.433849+00:00",
     "lane": "COLUMBIA SC-ATLANTA GA"
   },
   {
@@ -97,8 +97,8 @@
     "del_hours": "0800-1600",
     "equipment": "Van",
     "weight_lbs": 44000,
-    "carrier_rate": 800,
-    "updated_at": "2026-12-01T13:41:33.441868+00:00",
+    "carrier_rate": 850,
+    "updated_at": "2026-12-01T17:53:47.534961+00:00",
     "lane": "COLUMBIA SC-ATLANTA GA"
   },
   {
