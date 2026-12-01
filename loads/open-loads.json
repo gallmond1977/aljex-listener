@@ -119,23 +119,6 @@
     "lane": "LAGRANGE GA-LENEXA KS"
   },
   {
-    "pro": "51623",
-    "status": "OPEN",
-    "pu_date": "2026-12-01",
-    "pu_city": "CERRITOS",
-    "pu_state": "CA",
-    "pu_hours": "0730",
-    "del_date": "2026-12-01",
-    "del_city": "ANAHEIM",
-    "del_state": "CA",
-    "del_hours": "0930",
-    "equipment": "26' Straight Box Truck",
-    "weight_lbs": 1000,
-    "carrier_rate": 200,
-    "updated_at": "2026-12-01T14:08:16.169322+00:00",
-    "lane": "CERRITOS CA-ANAHEIM CA"
-  },
-  {
     "pro": "51626",
     "status": "OPEN",
     "pu_date": "2026-12-01",
