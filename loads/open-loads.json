@@ -153,6 +153,23 @@
     "lane": "BELCAMP MD-ATLANTA GA"
   },
   {
+    "pro": "51634",
+    "status": "OPEN",
+    "pu_date": "2026-12-01",
+    "pu_city": "BELCAMP",
+    "pu_state": "MD",
+    "pu_hours": "1200-1500",
+    "del_date": "2026-12-03",
+    "del_city": "CHEYENNE",
+    "del_state": "WY",
+    "del_hours": "CALL!",
+    "equipment": "Van",
+    "weight_lbs": 6900,
+    "carrier_rate": null,
+    "updated_at": "2026-12-01T16:00:05.755774+00:00",
+    "lane": "BELCAMP MD-CHEYENNE WY"
+  },
+  {
     "pro": "8890475",
     "status": "OPEN",
     "spot": true,
