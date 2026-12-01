@@ -124,7 +124,7 @@
     "pu_date": "2026-12-02",
     "pu_city": "ONEONTA",
     "pu_state": "AL",
-    "pu_hours": "0800-1800",
+    "pu_hours": "0800-1500",
     "del_date": "",
     "del_city": "FORT WORTH",
     "del_state": "TX",
@@ -132,7 +132,7 @@
     "equipment": "26' Straight Box Truck",
     "weight_lbs": 2000,
     "carrier_rate": 1300,
-    "updated_at": "2026-12-01T21:34:10.747412+00:00",
+    "updated_at": "2026-12-01T21:38:00.390500+00:00",
     "lane": "ONEONTA AL-FORT WORTH TX"
   },
   {
@@ -373,6 +373,23 @@
     "carrier_rate": null,
     "updated_at": "2026-12-01T21:33:54.515098+00:00",
     "lane": "WINCHESTER KY-BURLINGTON NJ"
+  },
+  {
+    "pro": "51645",
+    "status": "OPEN",
+    "pu_date": "2026-12-07",
+    "pu_city": "WINCHESTER",
+    "pu_state": "KY",
+    "pu_hours": "NEED",
+    "del_date": "2026-12-08",
+    "del_city": "UXBRIDGE",
+    "del_state": "MA",
+    "del_hours": "REQ",
+    "equipment": "Van",
+    "weight_lbs": 4801,
+    "carrier_rate": null,
+    "updated_at": "2026-12-01T21:38:43.934439+00:00",
+    "lane": "WINCHESTER KY-UXBRIDGE MA"
   },
   {
     "pro": "50287",
