@@ -114,8 +114,8 @@
     "del_hours": "0700-1500",
     "equipment": "26' Straight Box Truck",
     "weight_lbs": 5000,
-    "carrier_rate": 2200,
-    "updated_at": "2026-12-01T15:34:23.033227+00:00",
+    "carrier_rate": 2400,
+    "updated_at": "2026-12-01T17:14:47.653524+00:00",
     "lane": "BELCAMP MD-ARLINGTON TX"
   },
   {
@@ -307,23 +307,6 @@
     "lane": "VILLA RICA GA-SANTA ROSA BEACH FL"
   },
   {
-    "pro": "51637",
-    "status": "OPEN",
-    "pu_date": "2026-12-02",
-    "pu_city": "LINCOLNTON",
-    "pu_state": "NC",
-    "pu_hours": "0800-1500",
-    "del_date": "2026-12-03",
-    "del_city": "AUBURN",
-    "del_state": "AL",
-    "del_hours": "0700-0800",
-    "equipment": "Flatbed",
-    "weight_lbs": 30000,
-    "carrier_rate": 1200,
-    "updated_at": "2026-12-01T16:43:53.334876+00:00",
-    "lane": "LINCOLNTON NC-AUBURN AL"
-  },
-  {
     "pro": "51638",
     "status": "OPEN",
     "pu_date": "2026-12-02",
@@ -336,9 +319,26 @@
     "del_hours": "0700-0800",
     "equipment": "Van",
     "weight_lbs": 16925,
-    "carrier_rate": 1700,
-    "updated_at": "2026-12-01T16:58:25.821451+00:00",
+    "carrier_rate": 1800,
+    "updated_at": "2026-12-01T17:12:09.892843+00:00",
     "lane": "BUFFALO NY-BELCAMP MD"
+  },
+  {
+    "pro": "51639",
+    "status": "OPEN",
+    "pu_date": "2026-12-02",
+    "pu_city": "CANTON",
+    "pu_state": "OH",
+    "pu_hours": "0800-1500",
+    "del_date": "2026-12-03",
+    "del_city": "BEAUFORT",
+    "del_state": "SC",
+    "del_hours": "0800-1400",
+    "equipment": "Flatbed w/ Tarps",
+    "weight_lbs": 46900,
+    "carrier_rate": null,
+    "updated_at": "2026-12-01T17:15:18.865384+00:00",
+    "lane": "CANTON OH-BEAUFORT SC"
   },
   {
     "pro": "51636",
@@ -647,23 +647,6 @@
     "lane": "WINCHESTER KY-JOLIET IL"
   },
   {
-    "pro": "51556",
-    "status": "RELEASED",
-    "pu_date": "2026-11-23",
-    "pu_city": "LINCOLNTON",
-    "pu_state": "NC",
-    "pu_hours": "1300-1500",
-    "del_date": "2026-11-24",
-    "del_city": "AUBURN",
-    "del_state": "AL",
-    "del_hours": "0700-0800",
-    "equipment": "Flatbed Hot Shot",
-    "weight_lbs": 10000,
-    "carrier_rate": 1000,
-    "updated_at": "2026-11-24T21:05:38.712008+00:00",
-    "lane": "LINCOLNTON NC-AUBURN AL"
-  },
-  {
     "pro": "51564",
     "status": "RELEASED",
     "pu_date": "2026-11-23",
@@ -830,7 +813,7 @@
     "equipment": "Van",
     "weight_lbs": 41500,
     "carrier_rate": 1800,
-    "updated_at": "2026-12-01T17:08:48.733463+00:00",
+    "updated_at": "2026-12-01T17:10:47.555927+00:00",
     "lane": "OLD FORT NC-COLUMBUS GA"
   },
   {
