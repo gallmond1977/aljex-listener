@@ -1,22 +1,5 @@
 [
   {
-    "pro": "51388",
-    "status": "OPEN",
-    "pu_date": "2026-12-01",
-    "pu_city": "OAKLAND",
-    "pu_state": "TN",
-    "pu_hours": "0800-1500",
-    "del_date": "2026-12-02",
-    "del_city": "PHENIX CITY",
-    "del_state": "AL",
-    "del_hours": "0600-1600",
-    "equipment": "Van Hazmat",
-    "weight_lbs": 44900,
-    "carrier_rate": 2400,
-    "updated_at": "2026-12-01T14:34:41.154058+00:00",
-    "lane": "OAKLAND TN-PHENIX CITY AL"
-  },
-  {
     "pro": "51579",
     "status": "OPEN",
     "pu_date": "2026-12-01",
@@ -102,23 +85,6 @@
     "lane": "MONCURE NC-ATLANTA GA"
   },
   {
-    "pro": "51622",
-    "status": "OPEN",
-    "pu_date": "2026-12-01",
-    "pu_city": "LAGRANGE",
-    "pu_state": "GA",
-    "pu_hours": "0800-1700",
-    "del_date": "2026-12-02",
-    "del_city": "LENEXA",
-    "del_state": "KS",
-    "del_hours": "0700-1100",
-    "equipment": "Van",
-    "weight_lbs": 35000,
-    "carrier_rate": 2200,
-    "updated_at": "2026-12-01T14:06:50.663664+00:00",
-    "lane": "LAGRANGE GA-LENEXA KS"
-  },
-  {
     "pro": "51626",
     "status": "OPEN",
     "pu_date": "2026-12-01",
@@ -164,9 +130,9 @@
     "del_state": "TX",
     "del_hours": "",
     "equipment": "26' Straight Box Truck",
-    "weight_lbs": 8000,
+    "weight_lbs": 5000,
     "carrier_rate": null,
-    "updated_at": "2026-12-01T14:34:15.893227+00:00",
+    "updated_at": "2026-12-01T14:39:25.209807+00:00",
     "lane": "BELCAMP MD-ARLINGTON TX"
   },
   {
@@ -746,23 +712,6 @@
     "carrier_rate": 1100,
     "updated_at": "2026-11-30T12:35:44.401281+00:00",
     "lane": "WINCHESTER KY-JOLIET IL"
-  },
-  {
-    "pro": "51387",
-    "status": "CONSIGNEE",
-    "pu_date": "2026-11-30",
-    "pu_city": "OAKLAND",
-    "pu_state": "TN",
-    "pu_hours": "0800-1400",
-    "del_date": "",
-    "del_city": "PHENIX CITY",
-    "del_state": "AL",
-    "del_hours": "0600-1000",
-    "equipment": "Van Hazmat",
-    "weight_lbs": 44900,
-    "carrier_rate": 2600,
-    "updated_at": "2026-12-01T14:33:35.798225+00:00",
-    "lane": "OAKLAND TN-PHENIX CITY AL"
   },
   {
     "pro": "51480",
