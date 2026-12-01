@@ -78,10 +78,10 @@
     "del_city": "ATLANTA",
     "del_state": "GA",
     "del_hours": "0800-1600",
-    "equipment": "Van",
+    "equipment": "Flatbed",
     "weight_lbs": 44000,
     "carrier_rate": 850,
-    "updated_at": "2026-11-30T19:49:16.961524+00:00",
+    "updated_at": "2026-12-01T15:24:13.240959+00:00",
     "lane": "MONCURE NC-ATLANTA GA"
   },
   {
@@ -134,6 +134,23 @@
     "carrier_rate": 2000,
     "updated_at": "2026-12-01T14:58:43.080974+00:00",
     "lane": "BELCAMP MD-ARLINGTON TX"
+  },
+  {
+    "pro": "51633",
+    "status": "OPEN",
+    "pu_date": "2026-12-01",
+    "pu_city": "BELCAMP",
+    "pu_state": "MD",
+    "pu_hours": "0800-1500",
+    "del_date": "2026-12-02",
+    "del_city": "ATLANTA",
+    "del_state": "GA",
+    "del_hours": "CALL!",
+    "equipment": "26' Straight Box Truck",
+    "weight_lbs": 5000,
+    "carrier_rate": 1200,
+    "updated_at": "2026-12-01T15:23:26.121368+00:00",
+    "lane": "BELCAMP MD-ATLANTA GA"
   },
   {
     "pro": "51481",
