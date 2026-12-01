@@ -132,7 +132,7 @@
     "equipment": "26' Straight Box Truck",
     "weight_lbs": 1000,
     "carrier_rate": 200,
-    "updated_at": "2026-12-01T13:27:55.170556+00:00",
+    "updated_at": "2026-12-01T13:44:31.005918+00:00",
     "lane": "CERRITOS CA-ANAHEIM CA"
   },
   {
@@ -183,7 +183,7 @@
     "equipment": "Van",
     "weight_lbs": 44000,
     "carrier_rate": 800,
-    "updated_at": "2026-11-30T21:01:00.214691+00:00",
+    "updated_at": "2026-12-01T13:41:33.441868+00:00",
     "lane": "COLUMBIA SC-ATLANTA GA"
   },
   {
@@ -812,7 +812,7 @@
     "equipment": "Van Hazmat",
     "weight_lbs": 44900,
     "carrier_rate": 2600,
-    "updated_at": "2026-11-30T21:56:04.078823+00:00",
+    "updated_at": "2026-12-01T13:43:04.139209+00:00",
     "lane": "OAKLAND TN-PHENIX CITY AL"
   },
   {
@@ -970,7 +970,7 @@
   },
   {
     "pro": "51608",
-    "status": "COVERED",
+    "status": "PICKUP",
     "pu_date": "2026-12-01",
     "pu_city": "MONCURE",
     "pu_state": "NC",
@@ -982,7 +982,7 @@
     "equipment": "Van",
     "weight_lbs": 44000,
     "carrier_rate": 900,
-    "updated_at": "2026-12-01T13:14:33.304411+00:00",
+    "updated_at": "2026-12-01T13:44:45.942633+00:00",
     "lane": "MONCURE NC-ATLANTA GA"
   },
   {
