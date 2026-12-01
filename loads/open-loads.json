@@ -12,8 +12,8 @@
     "del_hours": "0800-1600",
     "equipment": "Van",
     "weight_lbs": 44500,
-    "carrier_rate": 2000,
-    "updated_at": "2026-12-01T13:16:03.395154+00:00",
+    "carrier_rate": 2100,
+    "updated_at": "2026-12-01T16:06:55.566269+00:00",
     "lane": "JACKSONVILLE TX-MACON GA"
   },
   {
@@ -341,6 +341,23 @@
     "lane": "HOUSTON TX-SANFORD FL"
   },
   {
+    "pro": "51635",
+    "status": "OPEN",
+    "pu_date": "2026-12-02",
+    "pu_city": "VILLA RICA",
+    "pu_state": "GA",
+    "pu_hours": "1000-1500",
+    "del_date": "2026-12-03",
+    "del_city": "SANTA ROSA BEACH",
+    "del_state": "FL",
+    "del_hours": "0600-1400",
+    "equipment": "Flatbed w/ Tarps",
+    "weight_lbs": 47317,
+    "carrier_rate": 1500,
+    "updated_at": "2026-12-01T16:10:08.785642+00:00",
+    "lane": "VILLA RICA GA-SANTA ROSA BEACH FL"
+  },
+  {
     "pro": "51628",
     "status": "OPEN",
     "pu_date": "2026-12-04",
@@ -628,23 +645,6 @@
     "carrier_rate": 700,
     "updated_at": "2026-11-24T16:23:45.476512+00:00",
     "lane": "MACON GA-AUGUSTA GA"
-  },
-  {
-    "pro": "50717",
-    "status": "RELEASED",
-    "pu_date": "2026-11-23",
-    "pu_city": "OLD FORT",
-    "pu_state": "NC",
-    "pu_hours": "0800-1800",
-    "del_date": "2026-11-23",
-    "del_city": "COLUMBUS",
-    "del_state": "GA",
-    "del_hours": "0730-1400",
-    "equipment": "Van",
-    "weight_lbs": 41500,
-    "carrier_rate": 150,
-    "updated_at": "2026-11-24T16:06:31.324299+00:00",
-    "lane": "OLD FORT NC-COLUMBUS GA"
   },
   {
     "pro": "51521",
