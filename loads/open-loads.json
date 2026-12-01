@@ -132,7 +132,7 @@
     "equipment": "26' Straight Box Truck",
     "weight_lbs": 1000,
     "carrier_rate": 200,
-    "updated_at": "2026-12-01T13:02:36.777189+00:00",
+    "updated_at": "2026-12-01T13:08:51.345531+00:00",
     "lane": "CERRITOS CA-ANAHEIM CA"
   },
   {
@@ -185,6 +185,23 @@
     "carrier_rate": 800,
     "updated_at": "2026-11-30T21:01:00.214691+00:00",
     "lane": "COLUMBIA SC-ATLANTA GA"
+  },
+  {
+    "pro": "51629",
+    "status": "OPEN",
+    "pu_date": "2026-12-01",
+    "pu_city": "OPELIKA",
+    "pu_state": "AL",
+    "pu_hours": "0800-1500",
+    "del_date": "2026-12-01",
+    "del_city": "COLUMBIA",
+    "del_state": "AL",
+    "del_hours": "0530-1900",
+    "equipment": "Flatbed",
+    "weight_lbs": 47000,
+    "carrier_rate": null,
+    "updated_at": "2026-12-01T13:10:22.579094+00:00",
+    "lane": "OPELIKA AL-COLUMBIA AL"
   },
   {
     "pro": "51481",
@@ -284,8 +301,8 @@
     "del_hours": "0500",
     "equipment": "Reefer",
     "weight_lbs": 19500,
-    "carrier_rate": null,
-    "updated_at": "2026-11-30T14:40:13.101925+00:00",
+    "carrier_rate": 1800,
+    "updated_at": "2026-12-01T13:06:08.521133+00:00",
     "lane": "MONTEZUMA GA-PORT SAINT LUCIE FL"
   },
   {
@@ -319,7 +336,7 @@
     "equipment": "26' Straight Box Truck",
     "weight_lbs": 2000,
     "carrier_rate": 1300,
-    "updated_at": "2026-11-30T21:24:08.303792+00:00",
+    "updated_at": "2026-12-01T13:08:31.011392+00:00",
     "lane": "ONEONTA AL-FORT WORTH TX"
   },
   {
