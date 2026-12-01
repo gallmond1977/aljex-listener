@@ -125,14 +125,14 @@
     "pu_city": "BELCAMP",
     "pu_state": "MD",
     "pu_hours": "0800-1500",
-    "del_date": "",
+    "del_date": "2026-12-03",
     "del_city": "ARLINGTON",
     "del_state": "TX",
-    "del_hours": "",
+    "del_hours": "0700-1600",
     "equipment": "26' Straight Box Truck",
     "weight_lbs": 5000,
-    "carrier_rate": null,
-    "updated_at": "2026-12-01T14:39:25.209807+00:00",
+    "carrier_rate": 2400,
+    "updated_at": "2026-12-01T14:45:08.802545+00:00",
     "lane": "BELCAMP MD-ARLINGTON TX"
   },
   {
