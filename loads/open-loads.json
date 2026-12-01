@@ -17,23 +17,6 @@
     "lane": "OAKLAND TN-PHENIX CITY AL"
   },
   {
-    "pro": "51481",
-    "status": "OPEN",
-    "pu_date": "2026-12-01",
-    "pu_city": "WINCHESTER",
-    "pu_state": "KY",
-    "pu_hours": "NEEDED",
-    "del_date": "2026-12-01",
-    "del_city": "JACKSONVILLE",
-    "del_state": "FL",
-    "del_hours": "0600",
-    "equipment": "Van",
-    "weight_lbs": 5340,
-    "carrier_rate": 3000,
-    "updated_at": "2026-11-30T21:36:28.951257+00:00",
-    "lane": "WINCHESTER KY-JACKSONVILLE FL"
-  },
-  {
     "pro": "51579",
     "status": "OPEN",
     "pu_date": "2026-12-01",
@@ -47,7 +30,7 @@
     "equipment": "Van",
     "weight_lbs": 44500,
     "carrier_rate": 1950,
-    "updated_at": "2026-11-30T20:53:52.413672+00:00",
+    "updated_at": "2026-12-01T13:03:40.946594+00:00",
     "lane": "JACKSONVILLE TX-MACON GA"
   },
   {
@@ -64,7 +47,7 @@
     "equipment": "Flatbed",
     "weight_lbs": 47000,
     "carrier_rate": 700,
-    "updated_at": "2026-11-30T21:23:33.779696+00:00",
+    "updated_at": "2026-12-01T13:01:08.389588+00:00",
     "lane": "MACON GA-AUGUSTA GA"
   },
   {
@@ -81,7 +64,7 @@
     "equipment": "Flatbed",
     "weight_lbs": 47000,
     "carrier_rate": 700,
-    "updated_at": "2026-11-30T21:23:49.131949+00:00",
+    "updated_at": "2026-12-01T13:02:50.956592+00:00",
     "lane": "MACON GA-AUGUSTA GA"
   },
   {
@@ -149,7 +132,7 @@
     "equipment": "26' Straight Box Truck",
     "weight_lbs": 1000,
     "carrier_rate": 200,
-    "updated_at": "2026-11-30T22:34:05.098971+00:00",
+    "updated_at": "2026-12-01T13:02:36.777189+00:00",
     "lane": "CERRITOS CA-ANAHEIM CA"
   },
   {
@@ -202,6 +185,23 @@
     "carrier_rate": 800,
     "updated_at": "2026-11-30T21:01:00.214691+00:00",
     "lane": "COLUMBIA SC-ATLANTA GA"
+  },
+  {
+    "pro": "51481",
+    "status": "OPEN",
+    "pu_date": "2026-12-02",
+    "pu_city": "WINCHESTER",
+    "pu_state": "KY",
+    "pu_hours": "NEEDED",
+    "del_date": "2026-12-01",
+    "del_city": "JACKSONVILLE",
+    "del_state": "FL",
+    "del_hours": "0600",
+    "equipment": "Van",
+    "weight_lbs": 5340,
+    "carrier_rate": 3000,
+    "updated_at": "2026-12-01T13:00:33.979995+00:00",
+    "lane": "WINCHESTER KY-JACKSONVILLE FL"
   },
   {
     "pro": "51529",
@@ -508,40 +508,6 @@
     "carrier_rate": 3800,
     "updated_at": "2026-11-24T20:56:27.515832+00:00",
     "lane": "WINCHESTER KY-UXBRIDGE MA"
-  },
-  {
-    "pro": "51433",
-    "status": "RELEASED",
-    "pu_date": "2026-11-18",
-    "pu_city": "WINCHESTER",
-    "pu_state": "KY",
-    "pu_hours": "1300",
-    "del_date": "2026-11-19",
-    "del_city": "JACKSONVILLE",
-    "del_state": "FL",
-    "del_hours": "1900",
-    "equipment": "Van",
-    "weight_lbs": 9078,
-    "carrier_rate": 3000,
-    "updated_at": "2026-11-24T13:03:48.794558+00:00",
-    "lane": "WINCHESTER KY-JACKSONVILLE FL"
-  },
-  {
-    "pro": "51316",
-    "status": "RELEASED",
-    "pu_date": "2026-11-20",
-    "pu_city": "LA PORTE",
-    "pu_state": "TX",
-    "pu_hours": "0800-1430",
-    "del_date": "2026-11-23",
-    "del_city": "PIEDMONT",
-    "del_state": "SC",
-    "del_hours": "0630-1300",
-    "equipment": "Van",
-    "weight_lbs": 41328,
-    "carrier_rate": 2800,
-    "updated_at": "2026-11-24T13:03:22.884187+00:00",
-    "lane": "LA PORTE TX-PIEDMONT SC"
   },
   {
     "pro": "51473",
