@@ -132,7 +132,7 @@
     "equipment": "26' Straight Box Truck",
     "weight_lbs": 5000,
     "carrier_rate": 2000,
-    "updated_at": "2026-12-01T14:53:53.221749+00:00",
+    "updated_at": "2026-12-01T14:58:43.080974+00:00",
     "lane": "BELCAMP MD-ARLINGTON TX"
   },
   {
@@ -270,6 +270,40 @@
     "carrier_rate": 1300,
     "updated_at": "2026-12-01T14:05:03.849319+00:00",
     "lane": "ONEONTA AL-FORT WORTH TX"
+  },
+  {
+    "pro": "51631",
+    "status": "OPEN",
+    "pu_date": "2026-12-02",
+    "pu_city": "HOUSTON",
+    "pu_state": "TX",
+    "pu_hours": "0800",
+    "del_date": "2026-12-04",
+    "del_city": "SANFORD",
+    "del_state": "FL",
+    "del_hours": "0700",
+    "equipment": "26' Straight Box Truck",
+    "weight_lbs": 7000,
+    "carrier_rate": 1900,
+    "updated_at": "2026-12-01T14:59:43.790857+00:00",
+    "lane": "HOUSTON TX-SANFORD FL"
+  },
+  {
+    "pro": "51632",
+    "status": "OPEN",
+    "pu_date": "2026-12-02",
+    "pu_city": "HOUSTON",
+    "pu_state": "TX",
+    "pu_hours": "1230",
+    "del_date": "2026-12-04",
+    "del_city": "SANFORD",
+    "del_state": "FL",
+    "del_hours": "0900",
+    "equipment": "26' Straight Box Truck",
+    "weight_lbs": 7000,
+    "carrier_rate": 1900,
+    "updated_at": "2026-12-01T14:59:25.651106+00:00",
+    "lane": "HOUSTON TX-SANFORD FL"
   },
   {
     "pro": "51628",
