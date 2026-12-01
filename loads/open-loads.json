@@ -102,23 +102,6 @@
     "lane": "COLUMBIA SC-ATLANTA GA"
   },
   {
-    "pro": "51630",
-    "status": "OPEN",
-    "pu_date": "2026-12-01",
-    "pu_city": "BELCAMP",
-    "pu_state": "MD",
-    "pu_hours": "0800-1500",
-    "del_date": "2026-12-03",
-    "del_city": "ARLINGTON",
-    "del_state": "TX",
-    "del_hours": "0700-1500",
-    "equipment": "26' Straight Box Truck",
-    "weight_lbs": 5000,
-    "carrier_rate": 2400,
-    "updated_at": "2026-12-01T17:24:50.783987+00:00",
-    "lane": "BELCAMP MD-ARLINGTON TX"
-  },
-  {
     "pro": "51634",
     "status": "OPEN",
     "pu_date": "2026-12-01",
