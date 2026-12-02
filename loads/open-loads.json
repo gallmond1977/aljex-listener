@@ -12,8 +12,8 @@
     "del_hours": "1500",
     "equipment": "Van",
     "weight_lbs": 12015,
-    "carrier_rate": 2400,
-    "updated_at": "2026-12-01T20:23:53.901321+00:00",
+    "carrier_rate": 2550,
+    "updated_at": "2026-12-02T14:17:59.308953+00:00",
     "lane": "WINCHESTER KY-BURLINGTON NJ"
   },
   {
@@ -29,8 +29,8 @@
     "del_hours": "1500",
     "equipment": "Van",
     "weight_lbs": 15149,
-    "carrier_rate": 2400,
-    "updated_at": "2026-12-01T20:24:03.169054+00:00",
+    "carrier_rate": 2550,
+    "updated_at": "2026-12-02T14:17:09.904740+00:00",
     "lane": "WINCHESTER KY-BURLINGTON NJ"
   },
   {
@@ -132,7 +132,7 @@
     "equipment": "Flatbed w/ Tarps",
     "weight_lbs": 46900,
     "carrier_rate": 2200,
-    "updated_at": "2026-12-02T14:13:37.641554+00:00",
+    "updated_at": "2026-12-02T14:18:19.465425+00:00",
     "lane": "CANTON OH-BEAUFORT SC"
   },
   {
@@ -151,23 +151,6 @@
     "carrier_rate": 2800,
     "updated_at": "2026-12-02T14:07:04.687950+00:00",
     "lane": "BANGOR ME-ROANOKE AL"
-  },
-  {
-    "pro": "51651",
-    "status": "OPEN",
-    "pu_date": "2026-12-02",
-    "pu_city": "COLUMBUS",
-    "pu_state": "GA",
-    "pu_hours": "0800-1500",
-    "del_date": "2026-12-02",
-    "del_city": "CHATTANOOGA",
-    "del_state": "TN",
-    "del_hours": "0800-1700",
-    "equipment": "Flatbed Hot Shot",
-    "weight_lbs": 15000,
-    "carrier_rate": 800,
-    "updated_at": "2026-12-02T14:09:51.661746+00:00",
-    "lane": "COLUMBUS GA-CHATTANOOGA TN"
   },
   {
     "pro": "8890475",
@@ -500,7 +483,7 @@
     "pu_date": "2026-12-14",
     "pu_city": "ROCHELLE",
     "pu_state": "IL",
-    "pu_hours": "REQUEST!",
+    "pu_hours": "1500",
     "del_date": "2026-12-15",
     "del_city": "DE PERE",
     "del_state": "WI",
@@ -508,7 +491,7 @@
     "equipment": "Reefer",
     "weight_lbs": 43500,
     "carrier_rate": 1100,
-    "updated_at": "2026-12-02T13:59:40.030406+00:00",
+    "updated_at": "2026-12-02T14:15:48.724957+00:00",
     "lane": "ROCHELLE IL-DE PERE WI"
   },
   {
