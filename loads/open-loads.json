@@ -546,6 +546,23 @@
     "lane": "WINCHESTER KY-JOLIET IL"
   },
   {
+    "pro": "51540",
+    "status": "RELEASED",
+    "pu_date": "2026-11-20",
+    "pu_city": "MACON",
+    "pu_state": "GA",
+    "pu_hours": "0800-1630",
+    "del_date": "2026-11-20",
+    "del_city": "AUGUSTA",
+    "del_state": "GA",
+    "del_hours": "0800-1600",
+    "equipment": "Van",
+    "weight_lbs": 47000,
+    "carrier_rate": null,
+    "updated_at": "2026-12-02T15:19:31.108785+00:00",
+    "lane": "MACON GA-AUGUSTA GA"
+  },
+  {
     "pro": "51479",
     "status": "DELIVERED",
     "pu_date": "2026-11-24",
