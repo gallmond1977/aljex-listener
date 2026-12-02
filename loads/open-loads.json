@@ -397,7 +397,7 @@
     "pu_date": "2026-12-07",
     "pu_city": "WINCHESTER",
     "pu_state": "KY",
-    "pu_hours": "",
+    "pu_hours": "1200-1300",
     "del_date": "2026-12-08",
     "del_city": "UXBRIDGE",
     "del_state": "MA",
@@ -405,7 +405,7 @@
     "equipment": "Van",
     "weight_lbs": 4801,
     "carrier_rate": null,
-    "updated_at": "2026-12-02T12:34:08.035182+00:00",
+    "updated_at": "2026-12-02T12:37:48.891851+00:00",
     "lane": "WINCHESTER KY-UXBRIDGE MA"
   },
   {
