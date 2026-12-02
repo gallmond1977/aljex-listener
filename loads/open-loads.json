@@ -185,7 +185,7 @@
     "equipment": "Van",
     "weight_lbs": 44000,
     "carrier_rate": 900,
-    "updated_at": "2026-12-01T21:53:18.550377+00:00",
+    "updated_at": "2026-12-02T15:33:17.217132+00:00",
     "lane": "MONCURE NC-ATLANTA GA"
   },
   {
@@ -202,7 +202,7 @@
     "equipment": "Van",
     "weight_lbs": 44000,
     "carrier_rate": null,
-    "updated_at": "2026-12-01T21:53:12.262314+00:00",
+    "updated_at": "2026-12-02T15:35:09.252434+00:00",
     "lane": "MONCURE NC-ATLANTA GA"
   },
   {
@@ -904,7 +904,7 @@
   },
   {
     "pro": "51599",
-    "status": "PICKUP",
+    "status": "LOADED",
     "pu_date": "2026-12-02",
     "pu_city": "WINCHESTER",
     "pu_state": "KY",
@@ -916,7 +916,7 @@
     "equipment": "Van",
     "weight_lbs": 11280,
     "carrier_rate": 1100,
-    "updated_at": "2026-12-02T14:49:20.085616+00:00",
+    "updated_at": "2026-12-02T15:33:18.747407+00:00",
     "lane": "WINCHESTER KY-JOLIET IL"
   },
   {
