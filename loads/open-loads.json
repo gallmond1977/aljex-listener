@@ -149,7 +149,7 @@
     "equipment": "26' Straight Box Truck",
     "weight_lbs": 4800,
     "carrier_rate": 2800,
-    "updated_at": "2026-12-02T14:07:04.687950+00:00",
+    "updated_at": "2026-12-02T14:26:43.013405+00:00",
     "lane": "BANGOR ME-ROANOKE AL"
   },
   {
@@ -819,7 +819,7 @@
   },
   {
     "pro": "51608",
-    "status": "LOADED",
+    "status": "DELIVERED",
     "pu_date": "2026-12-01",
     "pu_city": "MONCURE",
     "pu_state": "NC",
@@ -831,7 +831,7 @@
     "equipment": "Van",
     "weight_lbs": 44000,
     "carrier_rate": 900,
-    "updated_at": "2026-12-02T13:49:18.724362+00:00",
+    "updated_at": "2026-12-02T14:28:09.071806+00:00",
     "lane": "MONCURE NC-ATLANTA GA"
   },
   {
