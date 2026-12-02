@@ -117,7 +117,7 @@
     "equipment": "Flatbed w/ Tarps",
     "weight_lbs": 47500,
     "carrier_rate": 1600,
-    "updated_at": "2026-12-02T21:16:40.812187+00:00",
+    "updated_at": "2026-12-02T21:28:20.266397+00:00",
     "lane": "SIGEL IL-KANSAS CITY MO"
   },
   {
@@ -373,7 +373,7 @@
     "equipment": "26' Straight Box Truck",
     "weight_lbs": 7700,
     "carrier_rate": 1300,
-    "updated_at": "2026-12-02T21:06:43.369757+00:00",
+    "updated_at": "2026-12-02T21:29:46.219217+00:00",
     "lane": "RICHMOND VA-FISHERS ISLAND NY"
   },
   {
@@ -390,7 +390,7 @@
     "equipment": "26' Straight Box Truck",
     "weight_lbs": 8100,
     "carrier_rate": 1300,
-    "updated_at": "2026-12-02T21:06:31.773860+00:00",
+    "updated_at": "2026-12-02T21:30:15.903131+00:00",
     "lane": "RICHMOND VA-FISHERS ISLAND NY"
   },
   {
@@ -917,7 +917,7 @@
     "equipment": "Van",
     "weight_lbs": 11280,
     "carrier_rate": 1100,
-    "updated_at": "2026-12-02T21:25:12.805827+00:00",
+    "updated_at": "2026-12-02T21:25:56.651898+00:00",
     "lane": "WINCHESTER KY-JOLIET IL"
   },
   {
