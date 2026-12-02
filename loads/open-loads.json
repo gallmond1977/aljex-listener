@@ -404,8 +404,8 @@
     "del_hours": "1900",
     "equipment": "Van",
     "weight_lbs": 4801,
-    "carrier_rate": null,
-    "updated_at": "2026-12-02T12:37:48.891851+00:00",
+    "carrier_rate": 3600,
+    "updated_at": "2026-12-02T12:49:11.224046+00:00",
     "lane": "WINCHESTER KY-UXBRIDGE MA"
   },
   {
