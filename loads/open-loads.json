@@ -100,7 +100,7 @@
     "equipment": "Van",
     "weight_lbs": 11280,
     "carrier_rate": 1100,
-    "updated_at": "2026-12-02T19:30:13.483067+00:00",
+    "updated_at": "2026-12-02T21:10:28.162103+00:00",
     "lane": "WINCHESTER KY-JOLIET IL"
   },
   {
@@ -246,15 +246,15 @@
     "pu_date": "2026-12-07",
     "pu_city": "MOUNT STERLING",
     "pu_state": "KY",
-    "pu_hours": "NEEDED",
-    "del_date": "2026-12-09",
+    "pu_hours": "",
+    "del_date": "2026-12-10",
     "del_city": "MIRA LOMA",
     "del_state": "CA",
-    "del_hours": "0530",
+    "del_hours": "0430",
     "equipment": "Van",
     "weight_lbs": 9600,
     "carrier_rate": null,
-    "updated_at": "2026-12-02T20:29:59.955562+00:00",
+    "updated_at": "2026-12-02T21:09:00.449779+00:00",
     "lane": "MOUNT STERLING KY-MIRA LOMA CA"
   },
   {
@@ -390,7 +390,7 @@
     "equipment": "26' Straight Box Truck",
     "weight_lbs": 7700,
     "carrier_rate": 1300,
-    "updated_at": "2026-12-02T19:29:35.358965+00:00",
+    "updated_at": "2026-12-02T21:06:43.369757+00:00",
     "lane": "RICHMOND VA-FISHERS ISLAND NY"
   },
   {
@@ -407,7 +407,7 @@
     "equipment": "26' Straight Box Truck",
     "weight_lbs": 8100,
     "carrier_rate": 1300,
-    "updated_at": "2026-12-02T19:29:19.322095+00:00",
+    "updated_at": "2026-12-02T21:06:31.773860+00:00",
     "lane": "RICHMOND VA-FISHERS ISLAND NY"
   },
   {
