@@ -166,7 +166,7 @@
     "equipment": "26' Straight Box Truck",
     "weight_lbs": 4800,
     "carrier_rate": 2600,
-    "updated_at": "2026-12-02T13:41:30.861140+00:00",
+    "updated_at": "2026-12-02T13:47:03.424015+00:00",
     "lane": "BANGOR ME-ROANOKE AL"
   },
   {
@@ -442,6 +442,40 @@
     "carrier_rate": 1000,
     "updated_at": "2026-11-23T20:58:57.497525+00:00",
     "lane": "WINCHESTER KY-JOLIET IL"
+  },
+  {
+    "pro": "51649",
+    "status": "OPEN",
+    "pu_date": "2026-12-09",
+    "pu_city": "RICHMOND",
+    "pu_state": "VA",
+    "pu_hours": "0800-1400",
+    "del_date": "2026-12-10",
+    "del_city": "FISHERS ISLAND",
+    "del_state": "NY",
+    "del_hours": "",
+    "equipment": "26' Straight Box Truck",
+    "weight_lbs": 7700,
+    "carrier_rate": null,
+    "updated_at": "2026-12-02T13:47:54.278402+00:00",
+    "lane": "RICHMOND VA-FISHERS ISLAND NY"
+  },
+  {
+    "pro": "51650",
+    "status": "OPEN",
+    "pu_date": "2026-12-10",
+    "pu_city": "RICHMOND",
+    "pu_state": "VA",
+    "pu_hours": "0800-1400",
+    "del_date": "2026-12-11",
+    "del_city": "FISHERS ISLAND",
+    "del_state": "NY",
+    "del_hours": "",
+    "equipment": "26' Straight Box Truck",
+    "weight_lbs": 8100,
+    "carrier_rate": null,
+    "updated_at": "2026-12-02T13:49:12.610599+00:00",
+    "lane": "RICHMOND VA-FISHERS ISLAND NY"
   },
   {
     "pro": "50924",
@@ -882,7 +916,7 @@
     "equipment": "Van",
     "weight_lbs": 44000,
     "carrier_rate": 900,
-    "updated_at": "2026-12-01T15:00:46.504218+00:00",
+    "updated_at": "2026-12-02T13:49:18.724362+00:00",
     "lane": "MONCURE NC-ATLANTA GA"
   },
   {
@@ -899,7 +933,7 @@
     "equipment": "Van",
     "weight_lbs": 14580,
     "carrier_rate": 1100,
-    "updated_at": "2026-12-02T13:23:41.957076+00:00",
+    "updated_at": "2026-12-02T13:47:03.543854+00:00",
     "lane": "WINCHESTER KY-JOLIET IL"
   },
   {
