@@ -1,22 +1,5 @@
 [
   {
-    "pro": "51565",
-    "status": "OPEN",
-    "pu_date": "2026-12-02",
-    "pu_city": "WINCHESTER",
-    "pu_state": "KY",
-    "pu_hours": "1300",
-    "del_date": "2026-12-03",
-    "del_city": "BURLINGTON",
-    "del_state": "NJ",
-    "del_hours": "1500",
-    "equipment": "Van",
-    "weight_lbs": 12015,
-    "carrier_rate": 3000,
-    "updated_at": "2026-12-02T15:10:49.889322+00:00",
-    "lane": "WINCHESTER KY-BURLINGTON NJ"
-  },
-  {
     "pro": "51566",
     "status": "OPEN",
     "pu_date": "2026-12-02",
@@ -114,8 +97,8 @@
     "del_hours": "0800-1400",
     "equipment": "Flatbed w/ Tarps",
     "weight_lbs": 46900,
-    "carrier_rate": 2400,
-    "updated_at": "2026-12-02T14:44:28.676882+00:00",
+    "carrier_rate": 2600,
+    "updated_at": "2026-12-02T16:07:53.740725+00:00",
     "lane": "CANTON OH-BEAUFORT SC"
   },
   {
@@ -631,23 +614,6 @@
     "lane": "WINCHESTER KY-JOLIET IL"
   },
   {
-    "pro": "51567",
-    "status": "RELEASED",
-    "pu_date": "2026-11-24",
-    "pu_city": "MACON",
-    "pu_state": "GA",
-    "pu_hours": "0800-1600",
-    "del_date": "2026-11-25",
-    "del_city": "AUGUSTA",
-    "del_state": "GA",
-    "del_hours": "0800-1600",
-    "equipment": "Flatbed",
-    "weight_lbs": 47000,
-    "carrier_rate": 700,
-    "updated_at": "2026-11-25T16:09:48.158518+00:00",
-    "lane": "MACON GA-AUGUSTA GA"
-  },
-  {
     "pro": "51528",
     "status": "RELEASED",
     "pu_date": "2026-11-25",
@@ -884,6 +850,23 @@
     "carrier_rate": 1100,
     "updated_at": "2026-12-02T16:00:31.142744+00:00",
     "lane": "WINCHESTER KY-JOLIET IL"
+  },
+  {
+    "pro": "51565",
+    "status": "COVERED",
+    "pu_date": "2026-12-02",
+    "pu_city": "WINCHESTER",
+    "pu_state": "KY",
+    "pu_hours": "1300",
+    "del_date": "2026-12-03",
+    "del_city": "BURLINGTON",
+    "del_state": "NJ",
+    "del_hours": "1500",
+    "equipment": "Van",
+    "weight_lbs": 12015,
+    "carrier_rate": 3000,
+    "updated_at": "2026-12-02T16:05:44.906502+00:00",
+    "lane": "WINCHESTER KY-BURLINGTON NJ"
   },
   {
     "pro": "51585",
