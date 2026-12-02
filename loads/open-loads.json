@@ -100,7 +100,7 @@
     "equipment": "Van",
     "weight_lbs": 11280,
     "carrier_rate": 1100,
-    "updated_at": "2026-12-02T15:25:32.359147+00:00",
+    "updated_at": "2026-12-02T19:30:13.483067+00:00",
     "lane": "WINCHESTER KY-JOLIET IL"
   },
   {
@@ -390,7 +390,7 @@
     "equipment": "26' Straight Box Truck",
     "weight_lbs": 7700,
     "carrier_rate": 1300,
-    "updated_at": "2026-12-02T14:40:27.313701+00:00",
+    "updated_at": "2026-12-02T19:29:35.358965+00:00",
     "lane": "RICHMOND VA-FISHERS ISLAND NY"
   },
   {
@@ -407,7 +407,7 @@
     "equipment": "26' Straight Box Truck",
     "weight_lbs": 8100,
     "carrier_rate": 1300,
-    "updated_at": "2026-12-02T14:40:46.880267+00:00",
+    "updated_at": "2026-12-02T19:29:19.322095+00:00",
     "lane": "RICHMOND VA-FISHERS ISLAND NY"
   },
   {
