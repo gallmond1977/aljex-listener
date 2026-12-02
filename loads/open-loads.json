@@ -270,8 +270,8 @@
     "del_hours": "1000",
     "equipment": "Van",
     "weight_lbs": 4800,
-    "carrier_rate": null,
-    "updated_at": "2026-12-02T15:13:09.775491+00:00",
+    "carrier_rate": 2900,
+    "updated_at": "2026-12-02T20:31:19.147336+00:00",
     "lane": "WINCHESTER KY-JACKSONVILLE FL"
   },
   {
