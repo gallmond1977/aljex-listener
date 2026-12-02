@@ -69,23 +69,6 @@
     "lane": "COLUMBIA SC-ATLANTA GA"
   },
   {
-    "pro": "51636",
-    "status": "OPEN",
-    "pu_date": "2026-12-03",
-    "pu_city": "WINCHESTER",
-    "pu_state": "KY",
-    "pu_hours": "0900-1130",
-    "del_date": "2026-12-03",
-    "del_city": "JOLIET",
-    "del_state": "IL",
-    "del_hours": "2200",
-    "equipment": "Van",
-    "weight_lbs": 11280,
-    "carrier_rate": 1100,
-    "updated_at": "2026-12-02T21:10:28.162103+00:00",
-    "lane": "WINCHESTER KY-JOLIET IL"
-  },
-  {
     "pro": "51646",
     "status": "OPEN",
     "pu_date": "2026-12-03",
@@ -616,7 +599,7 @@
   },
   {
     "pro": "51480",
-    "status": "DELIVERED",
+    "status": "RELEASED",
     "pu_date": "2026-11-30",
     "pu_city": "WINCHESTER",
     "pu_state": "KY",
@@ -628,7 +611,7 @@
     "equipment": "Van",
     "weight_lbs": 14549,
     "carrier_rate": 3800,
-    "updated_at": "2026-12-01T19:07:07.245849+00:00",
+    "updated_at": "2026-12-02T21:24:28.577725+00:00",
     "lane": "WINCHESTER KY-UXBRIDGE MA"
   },
   {
@@ -919,6 +902,23 @@
     "carrier_rate": 900,
     "updated_at": "2026-12-01T19:29:32.979805+00:00",
     "lane": "MONCURE NC-ATLANTA GA"
+  },
+  {
+    "pro": "51636",
+    "status": "COVERED",
+    "pu_date": "2026-12-03",
+    "pu_city": "WINCHESTER",
+    "pu_state": "KY",
+    "pu_hours": "0900-1130",
+    "del_date": "2026-12-03",
+    "del_city": "JOLIET",
+    "del_state": "IL",
+    "del_hours": "2200",
+    "equipment": "Van",
+    "weight_lbs": 11280,
+    "carrier_rate": 1100,
+    "updated_at": "2026-12-02T21:25:12.805827+00:00",
+    "lane": "WINCHESTER KY-JOLIET IL"
   },
   {
     "pro": "51657",
