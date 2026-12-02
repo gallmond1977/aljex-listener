@@ -1312,3 +1312,133 @@ def serve_crm_page():
         "Content-Type": "text/html; charset=utf-8",
         "Cache-Control": "no-store, max-age=0",
     })
+
+
+def _ensure_note_history_table(conn):
+    """
+    Creates the note history table on first use, and seeds it once from
+    whatever is already in service_notes.notes.
+
+    Before this, a customer had a single notes field that each save
+    overwrote, so there was no record of what was said on an earlier call.
+    That field stays exactly as it is — it's the standing summary of where
+    an account stands. This table is the separate append-only log beside
+    it: one row per call logged, never edited, never overwritten.
+
+    The seed matters because the old field is all the history that exists
+    for most customers. Each non-empty one becomes that customer's first
+    entry, dated from when it was last updated, so nothing a rep typed
+    disappears the day this ships. It runs once, guarded by app_meta.
+    """
+    conn.execute(
+        """
+        CREATE TABLE IF NOT EXISTS customer_note_history (
+            id INTEGER PRIMARY KEY AUTOINCREMENT,
+            customer_id TEXT NOT NULL,
+            note TEXT,
+            created_by TEXT,
+            created_at TEXT
+        )
+        """
+    )
+    conn.execute(
+        "CREATE INDEX IF NOT EXISTS idx_note_history_customer ON customer_note_history (customer_id)"
+    )
+    conn.execute(
+        """
+        CREATE TABLE IF NOT EXISTS app_meta (
+            key TEXT PRIMARY KEY,
+            value TEXT
+        )
+        """
+    )
+
+    seeded = conn.execute(
+        "SELECT value FROM app_meta WHERE key = 'note_history_seeded'"
+    ).fetchone()
+    if seeded:
+        return
+
+    existing = conn.execute(
+        """
+        SELECT customer_id, notes, updated_at FROM service_notes
+        WHERE notes IS NOT NULL AND TRIM(notes) != ''
+        """
+    ).fetchall()
+    for row in existing:
+        conn.execute(
+            """
+            INSERT INTO customer_note_history (customer_id, note, created_by, created_at)
+            VALUES (?, ?, ?, ?)
+            """,
+            (
+                row["customer_id"],
+                row["notes"],
+                "",
+                row["updated_at"] or datetime.now(timezone.utc).isoformat(),
+            ),
+        )
+    conn.execute(
+        "INSERT INTO app_meta (key, value) VALUES ('note_history_seeded', '1')"
+    )
+
+
+@crm_bp.route("/note-history", methods=["GET"])
+@requires_auth
+def get_all_note_history():
+    """
+    Returns every logged note across every customer, newest first. The
+    whole set comes back in one call because the front end already loads
+    its other tables this way and keeps them in memory.
+    """
+    conn = get_db()
+    _ensure_note_history_table(conn)
+    conn.commit()
+    rows = conn.execute(
+        "SELECT * FROM customer_note_history ORDER BY created_at DESC, id DESC"
+    ).fetchall()
+    conn.close()
+    return jsonify([dict(r) for r in rows])
+
+
+@crm_bp.route("/note-history/<customer_id>", methods=["POST"])
+@requires_auth
+def add_note_history(customer_id):
+    """
+    Appends one entry to a customer's log. Nothing here ever updates or
+    deletes an existing row — that's the point of the table.
+
+    Expects JSON body:
+        {"note": "Called Sandy, 3 loads out of Canton", "created_by": "Bud Mealor"}
+
+    An empty note is allowed and stored as an empty string: logging a call
+    where nothing was said is still a record that the call happened, and
+    forcing a rep to invent text would make the log less honest, not more.
+    """
+    body = request.get_json(force=True, silent=True) or {}
+    note = str(body.get("note", "")).strip()
+    created_by = str(body.get("created_by", "")).strip()
+
+    conn = get_db()
+    _ensure_note_history_table(conn)
+    now = datetime.now(timezone.utc).isoformat()
+    cur = conn.execute(
+        """
+        INSERT INTO customer_note_history (customer_id, note, created_by, created_at)
+        VALUES (?, ?, ?, ?)
+        """,
+        (str(customer_id).strip(), note, created_by, now),
+    )
+    new_id = cur.lastrowid
+    conn.commit()
+    row = conn.execute(
+        "SELECT * FROM customer_note_history WHERE id = ?", (new_id,)
+    ).fetchone()
+    conn.close()
+    return jsonify(dict(row))
+
+
+@crm_bp.route("/note-history", methods=["OPTIONS"])
+@crm_bp.route("/note-history/<path:_subpath>", methods=["OPTIONS"])
+def cors_preflight_note_history(_subpath=None):
+    return "", 204
