@@ -34,23 +34,6 @@
     "lane": "WINCHESTER KY-BURLINGTON NJ"
   },
   {
-    "pro": "51585",
-    "status": "OPEN",
-    "pu_date": "2026-12-02",
-    "pu_city": "MACON",
-    "pu_state": "GA",
-    "pu_hours": "0800-1600",
-    "del_date": "2026-12-03",
-    "del_city": "AUGUSTA",
-    "del_state": "GA",
-    "del_hours": "0800-1600",
-    "equipment": "Flatbed",
-    "weight_lbs": 47000,
-    "carrier_rate": 700,
-    "updated_at": "2026-12-02T13:30:01.061566+00:00",
-    "lane": "MACON GA-AUGUSTA GA"
-  },
-  {
     "pro": "51586",
     "status": "OPEN",
     "pu_date": "2026-12-02",
@@ -901,6 +884,23 @@
     "carrier_rate": 1100,
     "updated_at": "2026-12-02T13:23:41.957076+00:00",
     "lane": "WINCHESTER KY-JOLIET IL"
+  },
+  {
+    "pro": "51585",
+    "status": "COVERED",
+    "pu_date": "2026-12-02",
+    "pu_city": "MACON",
+    "pu_state": "GA",
+    "pu_hours": "0800-1600",
+    "del_date": "2026-12-03",
+    "del_city": "AUGUSTA",
+    "del_state": "GA",
+    "del_hours": "0800-1600",
+    "equipment": "Flatbed",
+    "weight_lbs": 47000,
+    "carrier_rate": 700,
+    "updated_at": "2026-12-02T13:32:35.342609+00:00",
+    "lane": "MACON GA-AUGUSTA GA"
   },
   {
     "pro": "51599",
