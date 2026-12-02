@@ -169,6 +169,12 @@
   }
   .roster select:focus, .roster input:focus { outline: none; border-color: var(--brand-blue); }
   .roster input[type=text] { min-width: 140px; }
+  /* Next action and Notes hold sentences, not keywords. Dropping the
+     140px floor lets them take the width the table gives them instead of
+     forcing a horizontal scroll, and the title attribute carries the full
+     text on hover when it still doesn't fit. */
+  .roster td:nth-child(6) input[type=text],
+  .roster td:nth-child(7) input[type=text] { min-width: 0; width: 100%; }
 
   .save-state {
     font-family: 'IBM Plex Mono', monospace; font-size: 10px; color: var(--chalk-dim);
@@ -246,6 +252,13 @@
     padding: 10px 12px; margin-bottom: 8px;
   }
   .pcard-top-row { display: flex; align-items: center; gap: 6px; }
+  .pcard-summary {
+    display: flex; justify-content: space-between; align-items: center; gap: 8px;
+    font-size: 11px; color: var(--chalk-dim); cursor: pointer;
+    margin-top: 3px; padding: 2px 0;
+  }
+  .pcard-summary:hover { color: var(--chalk); }
+  .pcard-chevron { font-size: 11px; flex: 0 0 auto; }
   .pcard-name { font-weight: 600; font-size: 13px; }
   .pcard-name-input {
     display: block; flex: 1; min-width: 0; background: transparent; border: none; border-bottom: 1px dashed transparent;
@@ -336,6 +349,20 @@
 
   /* Service tab */
   .contact-primary { font-weight: 600; font-size: 12px; }
+  .log-call-btn {
+    display: inline-block; margin-top: 4px; margin-right: 6px;
+    background: transparent; border: 1px solid var(--brand-blue);
+    color: var(--brand-blue); font-family: 'IBM Plex Mono', monospace;
+    font-size: 11px; padding: 2px 7px; border-radius: 4px; cursor: pointer;
+  }
+  .log-call-btn:hover { background: var(--brand-blue-dim); color: var(--chalk); }
+  .log-call-row td { background: var(--surface-2); padding: 8px 12px; }
+  .log-call-panel { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
+  .roster input[type=text].log-call-input {
+    flex: 1; min-width: 220px; background: var(--surface); border: 1px solid var(--line);
+    color: var(--chalk); font-size: 12px; padding: 5px 7px; border-radius: 4px;
+  }
+  .log-call-done { font-size: 12px; color: var(--active-teal); }
   .contact-loc-line:empty { display: none; }
   .contact-loc {
     font-size: 11px; color: var(--chalk-dim); font-weight: 400;
@@ -616,12 +643,12 @@
         <table>
           <thead>
             <tr>
-              <th style="width:14%">Customer</th>
-              <th style="width:18%">Contact</th>
-              <th style="width:11%">Last touched</th>
-              <th style="width:13%">Last load</th>
-              <th style="width:10%">Next touch</th>
-              <th style="width:12%">Next action</th>
+              <th style="width:13%">Customer</th>
+              <th style="width:16%">Contact</th>
+              <th style="width:9%">Last touched</th>
+              <th style="width:10%">Last load</th>
+              <th style="width:9%">Next touch</th>
+              <th style="width:15%">Next action</th>
               <th style="width:auto">Notes</th>
             </tr>
           </thead>
@@ -697,6 +724,9 @@
   // These stay out of the Operations CRM list even though Aljex keeps
   // syncing them.
   let hiddenCustomers = {};
+  // Append-only call log, keyed by customer id, newest entry first. The
+  // standing notes field is separate and still lives in serviceNotesByCustomer.
+  let noteHistoryByCustomer = {};
   let deletedLeadKeys = new Set();
   let manualLeads = [];
   let leadQuotesByKey = {};
@@ -796,7 +826,7 @@
   }
 
   async function loadAll() {
-    const [custRes, repRes, loadRes, notesRes, leadsStatusRes, assignRes, serviceAssignRes, serviceNotesRes, contactsRes, deletedLeadsRes, manualLeadsRes, leadQuotesRes, hiddenRes] = await Promise.all([
+    const [custRes, repRes, loadRes, notesRes, leadsStatusRes, assignRes, serviceAssignRes, serviceNotesRes, contactsRes, deletedLeadsRes, manualLeadsRes, leadQuotesRes, hiddenRes, noteHistRes] = await Promise.all([
       fetchJson("/records/customers?limit=all"),
       fetchJson("/records/salesreps?limit=all"),
       fetchJson("/records/loads?limit=all"),
@@ -810,6 +840,7 @@
       fetchJson("/manual-leads"),
       fetchJson("/lead-quotes"),
       fetchJsonOptional("/hidden-customers", []),
+      fetchJsonOptional("/note-history", []),
     ]);
 
     customers = custRes.map(r => r.data);
@@ -863,6 +894,16 @@
 
     hiddenCustomers = {};
     (hiddenRes || []).forEach(h => { hiddenCustomers[h.customer_id] = h; });
+
+    // Grouped per customer, newest first, so a row can show its log
+    // without filtering the whole list on every render.
+    noteHistoryByCustomer = {};
+    (noteHistRes || []).forEach(n => {
+      (noteHistoryByCustomer[n.customer_id] = noteHistoryByCustomer[n.customer_id] || []).push(n);
+    });
+    Object.keys(noteHistoryByCustomer).forEach(cid => {
+      noteHistoryByCustomer[cid].sort((a, b) => String(b.created_at).localeCompare(String(a.created_at)));
+    });
 
     leadQuotesByKey = {};
     leadQuotesRes.forEach(q => {
@@ -1673,6 +1714,16 @@
         <button class="ptoggle" onclick="addLeadQuote('${escapeAttr(l.key)}')">+ Add quote</button>
       </div>`;
 
+    // Collapsed, a card shows only what a rep scans for: who to call and
+    // when. Everything else waits behind a click, so a board of thirty
+    // leads is readable without scrolling past thirty sets of inputs.
+    const followupDate = (s.next_followup || '').trim();
+    const summaryLine = [
+      name1 || 'No contact yet',
+      formatPhone(phone1),
+      followupDate ? 'follow up ' + formatDateMDY(followupDate) : '',
+    ].filter(Boolean).join(' \u00b7 ');
+
     return `<div class="pcard" draggable="true"
                  ondragstart="handleLeadDragStart('${escapeAttr(l.key)}', event)"
                  data-lead-key="${escapeAttr(l.key)}">
@@ -1683,6 +1734,12 @@
                 ondragstart="handleLeadDragStart('${escapeAttr(l.key)}', event)"
                 title="Drag to move this lead">⠿⠿</span>
         </div>
+        <div class="pcard-summary" onclick="toggleLeadCard(this)">
+          <span>${escapeHtml(summaryLine)}</span>
+          <span class="pcard-chevron">\u25be</span>
+        </div>
+
+        <div class="pcard-body" style="display:none;">
         <div class="pcard-loc">${escapeHtml([l.city, l.state].filter(Boolean).join(', ') || '—')}</div>
         <div class="pcard-meta">${escapeHtml(deliveryLine)}</div>
 
@@ -1721,7 +1778,22 @@
           <select class="pcard-select" style="flex:1;" onchange="reassignLead('${escapeAttr(l.key)}', this.value)">${reassignOptions}</select>
         </div>
         <button class="undo-link" style="color:var(--alert-red); margin-top:6px;" onclick="deleteSingleLead('${escapeAttr(l.key)}')">Delete</button>
+        </div>
       </div>`;
+  }
+
+  // Expanding is per-card and deliberately not remembered across a
+  // re-render — the board redraws on every save, and restoring a dozen
+  // open cards each time would undo the point of collapsing them.
+  function toggleLeadCard(el) {
+    const card = el.closest('.pcard');
+    if (!card) return;
+    const body = card.querySelector('.pcard-body');
+    const chev = el.querySelector('.pcard-chevron');
+    if (!body) return;
+    const opening = body.style.display === 'none';
+    body.style.display = opening ? 'block' : 'none';
+    if (chev) chev.textContent = opening ? '\u25b4' : '\u25be';
   }
 
   function renderLeads() {
@@ -2140,6 +2212,10 @@
       return;
     }
 
+    const cust = customers.find(c => c.id === customerId);
+    const custLabel = cust ? (cust.name || customerId) : customerId;
+    if (!confirm(`Assign ${custLabel} to ${repLabel}?\n\nThis only changes who it shows under here. Nothing in Aljex changes.`)) return;
+
     try {
       const res = await fetch(endpoint + "/customer-assignments/" + encodeURIComponent(customerId), {
         method: "POST",
@@ -2476,6 +2552,7 @@
         <td>
           <div class="cust-name">${escapeHtml(c.name || "—")}</div>
           <div class="cust-id" title="${escapeAttr(fullAddressOf(cid))}">${cid}${cityStateOf(cid) ? ' · ' + escapeHtml(cityStateOf(cid)) : ''}</div>
+          <button class="log-call-btn" onclick="openLogCall('${escapeAttr(cid)}')">Log call</button>
           <button class="release-btn" onclick="removeFromServiceList('${escapeAttr(cid)}', '${escapeAttr(c.name || cid)}')">Remove from my list</button>
         </td>
         <td>${primaryHtml}${othersToggle}${addContactHtml}</td>
@@ -2485,11 +2562,14 @@
         </td>
         <td>${lastLoadHtml}</td>
         <td><input type="date" value="${note.next_touch_date || ''}" onchange="scheduleServiceSave('${escapeAttr(cid)}')" data-service-field="next_touch_date" /></td>
-        <td><input type="text" value="${escapeAttr(note.next_action || '')}" placeholder="Call" onchange="scheduleServiceSave('${escapeAttr(cid)}')" data-service-field="next_action" /></td>
+        <td><input type="text" value="${escapeAttr(note.next_action || '')}" placeholder="Call" title="${escapeAttr(note.next_action || '')}" onchange="scheduleServiceSave('${escapeAttr(cid)}')" data-service-field="next_action" /></td>
         <td>
-          <input type="text" value="${escapeAttr(note.notes || '')}" placeholder="Notes" onchange="scheduleServiceSave('${escapeAttr(cid)}')" data-service-field="notes" />
+          <input type="text" value="${escapeAttr(note.notes || '')}" placeholder="Notes" title="${escapeAttr(note.notes || '')}" onchange="scheduleServiceSave('${escapeAttr(cid)}')" data-service-field="notes" />
           <div class="save-state" id="service-save-${leadDomId(cid)}"></div>
         </td>
+      </tr>
+      <tr class="log-call-row" id="log-call-${leadDomId(cid)}" style="display:none;">
+        <td colspan="7"></td>
       </tr>`;
 
       const extraRows = others.map(ct => `
@@ -2552,6 +2632,100 @@
   function scheduleServiceSave(cid) {
     clearTimeout(serviceSaveTimers[cid]);
     serviceSaveTimers[cid] = setTimeout(() => saveServiceRow(cid), 400);
+  }
+
+  // -----------------------------------------------------------------
+  // Log call: one click stamps today as the last touch, appends a dated
+  // entry to the customer's history, and offers a next touch date. The
+  // note is deliberately optional — a call where nothing was said is
+  // still worth recording, and making the box mandatory would just get
+  // filled with "n/a".
+  // -----------------------------------------------------------------
+  function openLogCall(cid) {
+    const row = document.getElementById('log-call-' + leadDomId(cid));
+    if (!row) return;
+    const open = row.style.display !== 'none';
+    document.querySelectorAll('.log-call-row').forEach(r => {
+      r.style.display = 'none';
+      r.querySelector('td').innerHTML = '';
+    });
+    if (open) return;
+
+    row.style.display = '';
+    row.querySelector('td').innerHTML = `
+      <div class="log-call-panel">
+        <input type="text" id="log-call-note-${leadDomId(cid)}" class="log-call-input"
+               placeholder="What came out of the call? (optional)"
+               onkeydown="if(event.key==='Enter'){event.preventDefault();saveLogCall('${escapeAttr(cid)}');}" />
+        <button class="refresh-btn" onclick="saveLogCall('${escapeAttr(cid)}')">Save</button>
+        <button class="refresh-btn" onclick="openLogCall('${escapeAttr(cid)}')">Cancel</button>
+      </div>`;
+    const input = document.getElementById('log-call-note-' + leadDomId(cid));
+    if (input) input.focus();
+  }
+
+  function isoDaysFromToday(days) {
+    const d = new Date();
+    d.setDate(d.getDate() + days);
+    return d.toISOString().slice(0, 10);
+  }
+
+  async function saveLogCall(cid) {
+    const input = document.getElementById('log-call-note-' + leadDomId(cid));
+    const note = input ? input.value.trim() : '';
+    const who = document.getElementById('service-whoami-select').value || '';
+    const today = new Date().toISOString().slice(0, 10);
+
+    try {
+      await fetch(endpoint + "/note-history/" + encodeURIComponent(cid), {
+        method: "POST",
+        headers: { "Authorization": authHeader, "Content-Type": "application/json" },
+        body: JSON.stringify({ note: note, created_by: who }),
+      });
+      // The standing Notes field is left alone on purpose — it's the
+      // summary of where the account stands, not a log of each call.
+      await fetch(endpoint + "/service-notes/" + encodeURIComponent(cid), {
+        method: "POST",
+        headers: { "Authorization": authHeader, "Content-Type": "application/json" },
+        body: JSON.stringify({ last_touched: today }),
+      });
+      serviceNotesByCustomer[cid] = Object.assign({}, serviceNotesByCustomer[cid] || {}, { last_touched: today });
+      noteHistoryByCustomer[cid] = [
+        { customer_id: cid, note: note, created_by: who, created_at: new Date().toISOString() },
+        ...(noteHistoryByCustomer[cid] || []),
+      ];
+      showNextTouchPicks(cid);
+    } catch (e) {
+      alert("Couldn't log that call — check your connection and try again.");
+    }
+  }
+
+  function showNextTouchPicks(cid) {
+    const row = document.getElementById('log-call-' + leadDomId(cid));
+    if (!row) return;
+    row.querySelector('td').innerHTML = `
+      <div class="log-call-panel">
+        <span class="log-call-done">Logged. Set next touch:</span>
+        <button class="refresh-btn" onclick="setNextTouch('${escapeAttr(cid)}', 1)">Tomorrow</button>
+        <button class="refresh-btn" onclick="setNextTouch('${escapeAttr(cid)}', 7)">+1 week</button>
+        <button class="refresh-btn" onclick="setNextTouch('${escapeAttr(cid)}', 14)">+2 weeks</button>
+        <button class="refresh-btn" onclick="openLogCall('${escapeAttr(cid)}')">Skip</button>
+      </div>`;
+  }
+
+  async function setNextTouch(cid, days) {
+    const next = isoDaysFromToday(days);
+    try {
+      await fetch(endpoint + "/service-notes/" + encodeURIComponent(cid), {
+        method: "POST",
+        headers: { "Authorization": authHeader, "Content-Type": "application/json" },
+        body: JSON.stringify({ next_touch_date: next }),
+      });
+      serviceNotesByCustomer[cid] = Object.assign({}, serviceNotesByCustomer[cid] || {}, { next_touch_date: next });
+      renderServiceRoster();
+    } catch (e) {
+      alert("Couldn't set the next touch date — check your connection and try again.");
+    }
   }
 
   async function removeFromServiceList(cid, custName) {
@@ -3012,6 +3186,11 @@
       alert("Pick a rep first.");
       return;
     }
+
+    const cust = customers.find(c => c.id === customerId);
+    const custLabel = cust ? (cust.name || customerId) : customerId;
+    if (!confirm(`Add ${custLabel} to ${repName}'s list?\n\nThis only changes who it shows under here. Nothing in Aljex changes.`)) return;
+
     try {
       await fetch(endpoint + "/service-assignments/" + encodeURIComponent(customerId), {
         method: "POST",
