@@ -121,23 +121,6 @@
     "lane": "MONCURE NC-ATLANTA GA"
   },
   {
-    "pro": "51658",
-    "status": "OPEN",
-    "pu_date": "2026-12-03",
-    "pu_city": "PENDERGRASS",
-    "pu_state": "GA",
-    "pu_hours": "NEEDED",
-    "del_date": "",
-    "del_city": "ZEBULON",
-    "del_state": "NC",
-    "del_hours": "0700-0900",
-    "equipment": "Van",
-    "weight_lbs": 40124,
-    "carrier_rate": 1200,
-    "updated_at": "2026-12-02T17:59:40.992423+00:00",
-    "lane": "PENDERGRASS GA-ZEBULON NC"
-  },
-  {
     "pro": "8890477",
     "status": "OPEN",
     "spot": true,
@@ -786,7 +769,7 @@
   },
   {
     "pro": "51608",
-    "status": "DELIVERED",
+    "status": "RELEASED",
     "pu_date": "2026-12-01",
     "pu_city": "MONCURE",
     "pu_state": "NC",
@@ -798,7 +781,7 @@
     "equipment": "Van",
     "weight_lbs": 44000,
     "carrier_rate": 900,
-    "updated_at": "2026-12-02T14:28:09.071806+00:00",
+    "updated_at": "2026-12-02T20:04:04.334296+00:00",
     "lane": "MONCURE NC-ATLANTA GA"
   },
   {
@@ -832,7 +815,7 @@
     "equipment": "Van",
     "weight_lbs": 12015,
     "carrier_rate": 3000,
-    "updated_at": "2026-12-02T19:52:09.221086+00:00",
+    "updated_at": "2026-12-02T20:01:13.477805+00:00",
     "lane": "WINCHESTER KY-BURLINGTON NJ"
   },
   {
@@ -871,7 +854,7 @@
   },
   {
     "pro": "51607",
-    "status": "PICKUP",
+    "status": "LOADED",
     "pu_date": "2026-12-02",
     "pu_city": "MONCURE",
     "pu_state": "NC",
@@ -883,7 +866,7 @@
     "equipment": "Van",
     "weight_lbs": 44000,
     "carrier_rate": 900,
-    "updated_at": "2026-12-02T18:54:14.502852+00:00",
+    "updated_at": "2026-12-02T20:01:52.561867+00:00",
     "lane": "MONCURE NC-ATLANTA GA"
   },
   {
@@ -919,23 +902,6 @@
     "carrier_rate": 900,
     "updated_at": "2026-12-01T19:29:32.979805+00:00",
     "lane": "MONCURE NC-ATLANTA GA"
-  },
-  {
-    "pro": "51657",
-    "status": "COVERED",
-    "pu_date": "2026-12-03",
-    "pu_city": "PENDERGRASS",
-    "pu_state": "GA",
-    "pu_hours": "1300",
-    "del_date": "2026-12-04",
-    "del_city": "ZEBULON",
-    "del_state": "NC",
-    "del_hours": "0700-0900",
-    "equipment": "Van",
-    "weight_lbs": 40124,
-    "carrier_rate": 1300,
-    "updated_at": "2026-12-02T19:32:50.805322+00:00",
-    "lane": "PENDERGRASS GA-ZEBULON NC"
   },
   {
     "pro": "51647",
