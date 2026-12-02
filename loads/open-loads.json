@@ -153,6 +153,23 @@
     "lane": "COLUMBUS GA-SPRINGBORO OH"
   },
   {
+    "pro": "51648",
+    "status": "OPEN",
+    "pu_date": "2026-12-02",
+    "pu_city": "BANGOR",
+    "pu_state": "ME",
+    "pu_hours": "0700-1530",
+    "del_date": "",
+    "del_city": "ROANOKE",
+    "del_state": "AL",
+    "del_hours": "0800-1200",
+    "equipment": "26' Straight Box Truck",
+    "weight_lbs": 4800,
+    "carrier_rate": 2600,
+    "updated_at": "2026-12-02T13:39:04.850365+00:00",
+    "lane": "BANGOR ME-ROANOKE AL"
+  },
+  {
     "pro": "8890475",
     "status": "OPEN",
     "spot": true,
@@ -916,7 +933,7 @@
     "equipment": "Van",
     "weight_lbs": 11280,
     "carrier_rate": 1100,
-    "updated_at": "2026-12-02T13:10:12.624798+00:00",
+    "updated_at": "2026-12-02T13:36:03.672996+00:00",
     "lane": "WINCHESTER KY-JOLIET IL"
   },
   {
