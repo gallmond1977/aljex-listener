@@ -321,7 +321,7 @@
     "equipment": "Van",
     "weight_lbs": 4000,
     "carrier_rate": 2400,
-    "updated_at": "2026-12-02T16:50:07.728450+00:00",
+    "updated_at": "2026-12-02T16:53:05.351334+00:00",
     "lane": "WINCHESTER KY-BURLINGTON NJ"
   },
   {
@@ -899,7 +899,7 @@
     "equipment": "Flatbed",
     "weight_lbs": 47000,
     "carrier_rate": 700,
-    "updated_at": "2026-12-02T16:18:12.406997+00:00",
+    "updated_at": "2026-12-02T16:54:57.384669+00:00",
     "lane": "MACON GA-AUGUSTA GA"
   },
   {
