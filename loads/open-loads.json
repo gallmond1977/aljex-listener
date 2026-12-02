@@ -158,7 +158,7 @@
     "pu_date": "2026-12-02",
     "pu_city": "BANGOR",
     "pu_state": "ME",
-    "pu_hours": "0700-1530",
+    "pu_hours": "1030-1100",
     "del_date": "",
     "del_city": "ROANOKE",
     "del_state": "AL",
@@ -166,7 +166,7 @@
     "equipment": "26' Straight Box Truck",
     "weight_lbs": 4800,
     "carrier_rate": 2600,
-    "updated_at": "2026-12-02T13:47:03.424015+00:00",
+    "updated_at": "2026-12-02T13:53:24.962509+00:00",
     "lane": "BANGOR ME-ROANOKE AL"
   },
   {
@@ -253,7 +253,7 @@
     "equipment": "Van",
     "weight_lbs": 5340,
     "carrier_rate": 3000,
-    "updated_at": "2026-12-01T21:41:34.414707+00:00",
+    "updated_at": "2026-12-02T13:52:52.986398+00:00",
     "lane": "WINCHESTER KY-JACKSONVILLE FL"
   },
   {
@@ -470,11 +470,11 @@
     "del_date": "2026-12-11",
     "del_city": "FISHERS ISLAND",
     "del_state": "NY",
-    "del_hours": "",
+    "del_hours": "CALL!",
     "equipment": "26' Straight Box Truck",
     "weight_lbs": 8100,
     "carrier_rate": null,
-    "updated_at": "2026-12-02T13:49:12.610599+00:00",
+    "updated_at": "2026-12-02T13:50:56.165621+00:00",
     "lane": "RICHMOND VA-FISHERS ISLAND NY"
   },
   {
@@ -578,40 +578,6 @@
     "carrier_rate": 1100,
     "updated_at": "2026-11-30T16:37:23.254510+00:00",
     "lane": "WINCHESTER KY-JOLIET IL"
-  },
-  {
-    "pro": "51536",
-    "status": "RELEASED",
-    "pu_date": "2026-11-20",
-    "pu_city": "MONCURE",
-    "pu_state": "NC",
-    "pu_hours": "0730-1600",
-    "del_date": "2026-11-23",
-    "del_city": "ATLANTA",
-    "del_state": "GA",
-    "del_hours": "0800-1600",
-    "equipment": "Van",
-    "weight_lbs": 44000,
-    "carrier_rate": 900,
-    "updated_at": "2026-11-25T13:51:53.802186+00:00",
-    "lane": "MONCURE NC-ATLANTA GA"
-  },
-  {
-    "pro": "51537",
-    "status": "RELEASED",
-    "pu_date": "2026-11-20",
-    "pu_city": "MONCURE",
-    "pu_state": "NC",
-    "pu_hours": "0730-1600",
-    "del_date": "2026-11-23",
-    "del_city": "ATLANTA",
-    "del_state": "GA",
-    "del_hours": "0800-1600",
-    "equipment": "Van",
-    "weight_lbs": 44000,
-    "carrier_rate": 900,
-    "updated_at": "2026-11-25T13:52:17.327620+00:00",
-    "lane": "MONCURE NC-ATLANTA GA"
   },
   {
     "pro": "51540",
