@@ -905,7 +905,7 @@
   },
   {
     "pro": "51607",
-    "status": "DISPATCHED",
+    "status": "PICKUP",
     "pu_date": "2026-12-02",
     "pu_city": "MONCURE",
     "pu_state": "NC",
@@ -917,7 +917,7 @@
     "equipment": "Van",
     "weight_lbs": 44000,
     "carrier_rate": 900,
-    "updated_at": "2026-12-02T17:39:20.442755+00:00",
+    "updated_at": "2026-12-02T18:54:14.502852+00:00",
     "lane": "MONCURE NC-ATLANTA GA"
   },
   {
