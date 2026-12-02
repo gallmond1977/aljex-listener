@@ -114,8 +114,8 @@
     "del_hours": "0800-1400",
     "equipment": "Flatbed w/ Tarps",
     "weight_lbs": 46900,
-    "carrier_rate": 2200,
-    "updated_at": "2026-12-02T14:30:45.419569+00:00",
+    "carrier_rate": 2400,
+    "updated_at": "2026-12-02T14:44:28.676882+00:00",
     "lane": "CANTON OH-BEAUFORT SC"
   },
   {
@@ -406,7 +406,7 @@
     "equipment": "26' Straight Box Truck",
     "weight_lbs": 7700,
     "carrier_rate": 1300,
-    "updated_at": "2026-12-02T14:39:09.054746+00:00",
+    "updated_at": "2026-12-02T14:40:27.313701+00:00",
     "lane": "RICHMOND VA-FISHERS ISLAND NY"
   },
   {
@@ -422,8 +422,8 @@
     "del_hours": "CALL!",
     "equipment": "26' Straight Box Truck",
     "weight_lbs": 8100,
-    "carrier_rate": null,
-    "updated_at": "2026-12-02T13:50:56.165621+00:00",
+    "carrier_rate": 1300,
+    "updated_at": "2026-12-02T14:40:46.880267+00:00",
     "lane": "RICHMOND VA-FISHERS ISLAND NY"
   },
   {
