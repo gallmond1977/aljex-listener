@@ -1,22 +1,5 @@
 [
   {
-    "pro": "51566",
-    "status": "OPEN",
-    "pu_date": "2026-12-02",
-    "pu_city": "WINCHESTER",
-    "pu_state": "KY",
-    "pu_hours": "1400",
-    "del_date": "2026-12-03",
-    "del_city": "BURLINGTON",
-    "del_state": "NJ",
-    "del_hours": "TBA",
-    "equipment": "Van",
-    "weight_lbs": 15149,
-    "carrier_rate": 3000,
-    "updated_at": "2026-12-02T16:24:52.325087+00:00",
-    "lane": "WINCHESTER KY-BURLINGTON NJ"
-  },
-  {
     "pro": "51586",
     "status": "OPEN",
     "pu_date": "2026-12-02",
@@ -236,7 +219,7 @@
     "equipment": "Van",
     "weight_lbs": 40000,
     "carrier_rate": 4200,
-    "updated_at": "2026-12-02T16:19:53.537077+00:00",
+    "updated_at": "2026-12-02T16:25:20.371915+00:00",
     "lane": "PHENIX CITY AL-ROCKLAND ME"
   },
   {
@@ -935,6 +918,23 @@
     "carrier_rate": 1100,
     "updated_at": "2026-12-02T15:33:18.747407+00:00",
     "lane": "WINCHESTER KY-JOLIET IL"
+  },
+  {
+    "pro": "51566",
+    "status": "COVERED",
+    "pu_date": "2026-12-03",
+    "pu_city": "WINCHESTER",
+    "pu_state": "KY",
+    "pu_hours": "1400",
+    "del_date": "2026-12-04",
+    "del_city": "BURLINGTON",
+    "del_state": "NJ",
+    "del_hours": "TBA",
+    "equipment": "Van",
+    "weight_lbs": 15149,
+    "carrier_rate": 3000,
+    "updated_at": "2026-12-02T16:29:47.914861+00:00",
+    "lane": "WINCHESTER KY-BURLINGTON NJ"
   },
   {
     "pro": "51609",
