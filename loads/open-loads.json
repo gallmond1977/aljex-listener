@@ -18,6 +18,23 @@
     "lane": "SIGEL IL-KANSAS CITY MO"
   },
   {
+    "pro": "51546",
+    "status": "OPEN",
+    "pu_date": "2026-12-03",
+    "pu_city": "MACON",
+    "pu_state": "GA",
+    "pu_hours": "0800-1630",
+    "del_date": "2026-12-04",
+    "del_city": "AUGUSTA",
+    "del_state": "GA",
+    "del_hours": "0800-1600",
+    "equipment": "Flatbed",
+    "weight_lbs": 47000,
+    "carrier_rate": 700,
+    "updated_at": "2026-12-02T21:51:53.104691+00:00",
+    "lane": "MACON GA-AUGUSTA GA"
+  },
+  {
     "pro": "51586",
     "status": "OPEN",
     "pu_date": "2026-12-03",
