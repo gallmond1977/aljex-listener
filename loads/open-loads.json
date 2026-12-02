@@ -410,6 +410,23 @@
     "lane": "RICHMOND VA-FISHERS ISLAND NY"
   },
   {
+    "pro": "51656",
+    "status": "OPEN",
+    "pu_date": "2026-12-10",
+    "pu_city": "CLAXTON",
+    "pu_state": "GA",
+    "pu_hours": "0800-1500",
+    "del_date": "2026-12-11",
+    "del_city": "CHARLESTON",
+    "del_state": "SC",
+    "del_hours": "0800-1400",
+    "equipment": "Van",
+    "weight_lbs": 44000,
+    "carrier_rate": 700,
+    "updated_at": "2026-12-02T17:13:45.361322+00:00",
+    "lane": "CLAXTON GA-CHARLESTON SC"
+  },
+  {
     "pro": "50924",
     "status": "OPEN",
     "pu_date": "2026-12-11",
@@ -458,40 +475,6 @@
     "weight_lbs": 41667,
     "carrier_rate": null,
     "updated_at": "2026-10-22T18:15:37.833153+00:00",
-    "lane": "LA PORTE TX-PIEDMONT SC"
-  },
-  {
-    "pro": "51317",
-    "status": "OPEN",
-    "pu_date": "2027-01-05",
-    "pu_city": "LA PORTE",
-    "pu_state": "TX",
-    "pu_hours": "0800-1430",
-    "del_date": "2027-01-07",
-    "del_city": "PIEDMONT",
-    "del_state": "SC",
-    "del_hours": "0630-1300",
-    "equipment": "Van",
-    "weight_lbs": 42000,
-    "carrier_rate": null,
-    "updated_at": "2026-11-05T16:49:52.031209+00:00",
-    "lane": "LA PORTE TX-PIEDMONT SC"
-  },
-  {
-    "pro": "51318",
-    "status": "OPEN",
-    "pu_date": "2027-01-12",
-    "pu_city": "LA PORTE",
-    "pu_state": "TX",
-    "pu_hours": "0800-1430",
-    "del_date": "2027-01-14",
-    "del_city": "PIEDMONT",
-    "del_state": "SC",
-    "del_hours": "0630-1300",
-    "equipment": "Van",
-    "weight_lbs": 41328,
-    "carrier_rate": null,
-    "updated_at": "2026-11-05T16:51:53.885923+00:00",
     "lane": "LA PORTE TX-PIEDMONT SC"
   },
   {
@@ -831,7 +814,7 @@
     "equipment": "Van",
     "weight_lbs": 14580,
     "carrier_rate": 1100,
-    "updated_at": "2026-12-02T16:17:39.619344+00:00",
+    "updated_at": "2026-12-02T17:11:40.716770+00:00",
     "lane": "WINCHESTER KY-JOLIET IL"
   },
   {
@@ -848,7 +831,7 @@
     "equipment": "Van",
     "weight_lbs": 12015,
     "carrier_rate": 3000,
-    "updated_at": "2026-12-02T16:13:40.215421+00:00",
+    "updated_at": "2026-12-02T17:10:37.366969+00:00",
     "lane": "WINCHESTER KY-BURLINGTON NJ"
   },
   {
