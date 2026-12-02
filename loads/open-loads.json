@@ -1,22 +1,5 @@
 [
   {
-    "pro": "51586",
-    "status": "OPEN",
-    "pu_date": "2026-12-02",
-    "pu_city": "MACON",
-    "pu_state": "GA",
-    "pu_hours": "0800-1600",
-    "del_date": "2026-12-02",
-    "del_city": "AUGUSTA",
-    "del_state": "GA",
-    "del_hours": "0800-1200",
-    "equipment": "Flatbed",
-    "weight_lbs": 47000,
-    "carrier_rate": 700,
-    "updated_at": "2026-12-01T18:17:18.152188+00:00",
-    "lane": "MACON GA-AUGUSTA GA"
-  },
-  {
     "pro": "8890475",
     "status": "OPEN",
     "spot": true,
@@ -51,6 +34,23 @@
     "carrier_rate": 1600,
     "updated_at": "2026-12-02T13:00:39.377861+00:00",
     "lane": "SIGEL IL-KANSAS CITY MO"
+  },
+  {
+    "pro": "51586",
+    "status": "OPEN",
+    "pu_date": "2026-12-03",
+    "pu_city": "MACON",
+    "pu_state": "GA",
+    "pu_hours": "0800-1600",
+    "del_date": "2026-12-03",
+    "del_city": "AUGUSTA",
+    "del_state": "GA",
+    "del_hours": "0800-1200",
+    "equipment": "Flatbed",
+    "weight_lbs": 47000,
+    "carrier_rate": 700,
+    "updated_at": "2026-12-02T20:41:38.614529+00:00",
+    "lane": "MACON GA-AUGUSTA GA"
   },
   {
     "pro": "51626",
@@ -288,7 +288,7 @@
     "equipment": "Van",
     "weight_lbs": 4000,
     "carrier_rate": 2400,
-    "updated_at": "2026-12-02T16:53:05.351334+00:00",
+    "updated_at": "2026-12-02T20:40:13.271358+00:00",
     "lane": "WINCHESTER KY-BURLINGTON NJ"
   },
   {
