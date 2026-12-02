@@ -149,7 +149,7 @@
     "equipment": "Van",
     "weight_lbs": 43119,
     "carrier_rate": 1400,
-    "updated_at": "2026-12-02T13:29:07.577221+00:00",
+    "updated_at": "2026-12-02T14:09:12.165940+00:00",
     "lane": "COLUMBUS GA-SPRINGBORO OH"
   },
   {
@@ -166,8 +166,25 @@
     "equipment": "26' Straight Box Truck",
     "weight_lbs": 4800,
     "carrier_rate": 2800,
-    "updated_at": "2026-12-02T14:04:54.410151+00:00",
+    "updated_at": "2026-12-02T14:07:04.687950+00:00",
     "lane": "BANGOR ME-ROANOKE AL"
+  },
+  {
+    "pro": "51651",
+    "status": "OPEN",
+    "pu_date": "2026-12-02",
+    "pu_city": "COLUMBUS",
+    "pu_state": "GA",
+    "pu_hours": "0800-1500",
+    "del_date": "2026-12-02",
+    "del_city": "CHATTANOOGA",
+    "del_state": "TN",
+    "del_hours": "0800-1700",
+    "equipment": "Flatbed Hot Shot",
+    "weight_lbs": 15000,
+    "carrier_rate": 800,
+    "updated_at": "2026-12-02T14:09:51.661746+00:00",
+    "lane": "COLUMBUS GA-CHATTANOOGA TN"
   },
   {
     "pro": "8890475",
