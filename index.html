@@ -246,6 +246,16 @@
   .pcol-empty { font-size: 12px; color: var(--chalk-dim); padding: 10px 4px; }
   .pdrop { min-height: 80px; border-radius: 8px; transition: background 0.1s; }
   .pdrop.drop-hover { background: var(--surface-2); }
+  .pcol-wide { flex: 1 1 100%; min-width: 0; }
+  /* auto-fill rather than auto-fit: with two cards left, auto-fit would
+     stretch them across the whole screen. This keeps them card-sized and
+     leaves the empty tracks empty. */
+  .pdrop-grid {
+    display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+    gap: 8px; align-items: start;
+  }
+  .pdrop-grid .pcard { margin-bottom: 0; }
+  .pdrop-grid .pcol-empty { grid-column: 1 / -1; }
 
   .pcard {
     background: var(--surface); border: 1px solid var(--line); border-radius: 6px;
@@ -1878,12 +1888,17 @@
         .filter(l => statusOf(l) === stage.key)
         .sort((a, b) => new Date(b.lastDate || 0) - new Date(a.lastDate || 0));
 
-      return `<div class="pcol" id="lead-col-${stage.key}" style="${isolated ? 'flex:0 0 220px;' : ''}">
+      // Viewing one stage on its own used to pin the column to 220px and
+      // leave the rest of the page empty — which got much more obvious
+      // once the cards collapsed to a single line. On its own, a stage
+      // spans the full width and its cards flow into as many columns as
+      // fit. Side by side with other stages, each keeps its own column.
+      return `<div class="pcol${isolated ? ' pcol-wide' : ''}" id="lead-col-${stage.key}">
         <div class="pcol-header" style="border-bottom-color:${stage.color};">
           <span class="pcol-title" style="color:${stage.color};">${escapeHtml(stage.label)}</span>
           <span class="pcol-count">${stageLeads.length}</span>
         </div>
-        <div class="pdrop"
+        <div class="pdrop${isolated ? ' pdrop-grid' : ''}"
              ondragover="handleColumnDragOver(event)"
              ondragleave="handleColumnDragLeave(event)"
              ondrop="handleColumnDrop('${stage.key}', event)">
