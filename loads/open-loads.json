@@ -296,15 +296,15 @@
     "pu_date": "2026-12-04",
     "pu_city": "MOUNT STERLING",
     "pu_state": "KY",
-    "pu_hours": "",
+    "pu_hours": "NEEDED",
     "del_date": "2026-12-07",
     "del_city": "MIRA LOMA",
     "del_state": "CA",
-    "del_hours": "",
+    "del_hours": "REQ",
     "equipment": "Van",
     "weight_lbs": 9600,
     "carrier_rate": null,
-    "updated_at": "2026-12-01T21:14:39.365802+00:00",
+    "updated_at": "2026-12-02T13:07:34.979235+00:00",
     "lane": "MOUNT STERLING KY-MIRA LOMA CA"
   },
   {
@@ -933,7 +933,7 @@
     "equipment": "Van",
     "weight_lbs": 11280,
     "carrier_rate": 1100,
-    "updated_at": "2026-12-02T13:02:32.941755+00:00",
+    "updated_at": "2026-12-02T13:06:23.814482+00:00",
     "lane": "WINCHESTER KY-JOLIET IL"
   },
   {
