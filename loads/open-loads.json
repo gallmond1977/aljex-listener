@@ -156,23 +156,6 @@
     "lane": "MINERVA OH-ATLANTA GA"
   },
   {
-    "pro": "51481",
-    "status": "OPEN",
-    "pu_date": "2026-12-04",
-    "pu_city": "WINCHESTER",
-    "pu_state": "KY",
-    "pu_hours": "NEEDED",
-    "del_date": "2026-12-01",
-    "del_city": "JACKSONVILLE",
-    "del_state": "FL",
-    "del_hours": "0600",
-    "equipment": "Van",
-    "weight_lbs": 5340,
-    "carrier_rate": 3000,
-    "updated_at": "2026-12-02T16:43:17.165073+00:00",
-    "lane": "WINCHESTER KY-JACKSONVILLE FL"
-  },
-  {
     "pro": "51628",
     "status": "OPEN",
     "pu_date": "2026-12-04",
@@ -205,6 +188,23 @@
     "carrier_rate": 4100,
     "updated_at": "2026-12-02T20:09:11.930596+00:00",
     "lane": "PHENIX CITY AL-ROCKLAND ME"
+  },
+  {
+    "pro": "51481",
+    "status": "OPEN",
+    "pu_date": "2026-12-07",
+    "pu_city": "WINCHESTER",
+    "pu_state": "KY",
+    "pu_hours": "NEEDED",
+    "del_date": "2026-12-01",
+    "del_city": "JACKSONVILLE",
+    "del_state": "FL",
+    "del_hours": "0600",
+    "equipment": "Van",
+    "weight_lbs": 5340,
+    "carrier_rate": 3000,
+    "updated_at": "2026-12-02T20:49:36.957432+00:00",
+    "lane": "WINCHESTER KY-JACKSONVILLE FL"
   },
   {
     "pro": "51592",
@@ -837,7 +837,7 @@
   },
   {
     "pro": "51585",
-    "status": "PICKUP",
+    "status": "LOADED",
     "pu_date": "2026-12-02",
     "pu_city": "MACON",
     "pu_state": "GA",
@@ -849,7 +849,7 @@
     "equipment": "Flatbed",
     "weight_lbs": 47000,
     "carrier_rate": 700,
-    "updated_at": "2026-12-02T17:44:17.432466+00:00",
+    "updated_at": "2026-12-02T20:45:35.489849+00:00",
     "lane": "MACON GA-AUGUSTA GA"
   },
   {
@@ -900,7 +900,7 @@
     "equipment": "Van",
     "weight_lbs": 15149,
     "carrier_rate": 3000,
-    "updated_at": "2026-12-02T16:30:42.485451+00:00",
+    "updated_at": "2026-12-02T20:47:16.443848+00:00",
     "lane": "WINCHESTER KY-BURLINGTON NJ"
   },
   {
