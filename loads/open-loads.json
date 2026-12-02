@@ -119,23 +119,6 @@
     "lane": "CANTON OH-BEAUFORT SC"
   },
   {
-    "pro": "51652",
-    "status": "OPEN",
-    "pu_date": "2026-12-02",
-    "pu_city": "ATLANTA",
-    "pu_state": "GA",
-    "pu_hours": "1130-1200",
-    "del_date": "2026-12-02",
-    "del_city": "JACKSON",
-    "del_state": "GA",
-    "del_hours": "0800-1600",
-    "equipment": "Sprinter Van",
-    "weight_lbs": 40,
-    "carrier_rate": 275,
-    "updated_at": "2026-12-02T14:33:10.585178+00:00",
-    "lane": "ATLANTA GA-JACKSON GA"
-  },
-  {
     "pro": "8890475",
     "status": "OPEN",
     "spot": true,
@@ -422,8 +405,8 @@
     "del_hours": "",
     "equipment": "26' Straight Box Truck",
     "weight_lbs": 7700,
-    "carrier_rate": null,
-    "updated_at": "2026-12-02T13:47:54.278402+00:00",
+    "carrier_rate": 1300,
+    "updated_at": "2026-12-02T14:39:09.054746+00:00",
     "lane": "RICHMOND VA-FISHERS ISLAND NY"
   },
   {
@@ -836,7 +819,7 @@
   },
   {
     "pro": "51585",
-    "status": "COVERED",
+    "status": "DISPATCHED",
     "pu_date": "2026-12-02",
     "pu_city": "MACON",
     "pu_state": "GA",
@@ -848,7 +831,7 @@
     "equipment": "Flatbed",
     "weight_lbs": 47000,
     "carrier_rate": 700,
-    "updated_at": "2026-12-02T13:32:35.342609+00:00",
+    "updated_at": "2026-12-02T14:39:19.564898+00:00",
     "lane": "MACON GA-AUGUSTA GA"
   },
   {
