@@ -556,7 +556,7 @@
       <div class="rep-row">
         <div class="who">
           <label for="service-whoami-select">You are</label>
-          <select id="service-whoami-select" onchange="serviceStatusFilter='all'; renderServiceRoster()"></select>
+          <select id="service-whoami-select" onchange="rememberWhoami(this.value); serviceStatusFilter='all'; renderServiceRoster()"></select>
         </div>
         <button class="refresh-btn" onclick="loadAll()">Refresh</button>
       </div>
@@ -747,6 +747,11 @@
 
     try {
       await loadAll();
+      // Held in session storage, not local storage: a refresh or a stray
+      // back-navigation no longer throws you back to the login screen, but
+      // closing the tab still logs you out, so a shared machine isn't left
+      // signed in. Wrapped because private windows can refuse storage.
+      try { sessionStorage.setItem('crmAuth', authHeader); } catch (err) {}
       document.getElementById('gate').style.display = 'none';
       document.getElementById('app-view').style.display = 'block';
     } catch (e) {
@@ -813,11 +818,19 @@
 
     loadsByCustomer = {};
     loadDetailsByCustomer = {};
+    // Aljex carries loads that are booked but haven't delivered yet. Taking
+    // the plain maximum delivery date picked those up, which made "days
+    // since load" negative and let a customer with a future booking look
+    // freshly touched. Only loads dated today or earlier count here.
+    const endOfToday = new Date();
+    endOfToday.setHours(23, 59, 59, 999);
     allLoads.forEach(l => {
       const cid = l.customer_id;
       if (!cid) return;
       const d = l.delivery_date || l.pickup_date;
       if (!d) return;
+      const parsed = parseLocalDate(d);
+      if (!parsed || parsed > endOfToday) return;
       if (!loadsByCustomer[cid] || new Date(d) > new Date(loadsByCustomer[cid])) {
         loadsByCustomer[cid] = d;
         loadDetailsByCustomer[cid] = { date: d, pro: l.id || '' };
@@ -1176,6 +1189,30 @@
   // -----------------------------------------------------------------
   // Leads pool
   // -----------------------------------------------------------------
+  // The Sales Reps and Operations CRM tabs list different people, so they
+  // can't share one dropdown — but they can share who you said you are.
+  // Whichever tab you set it on, the other picks the same person if that
+  // person is on its list, instead of each tab defaulting to its own first
+  // name alphabetically.
+  function rememberWhoami(name) {
+    if (!name) return;
+    try { sessionStorage.setItem('crmWhoami', name); } catch (err) {}
+  }
+
+  function storedWhoami() {
+    try { return sessionStorage.getItem('crmWhoami') || ''; } catch (err) { return ''; }
+  }
+
+  function pickWhoami(select, names, current) {
+    const remembered = storedWhoami();
+    if (current && names.includes(current)) { select.value = current; return; }
+    if (remembered && names.includes(remembered)) { select.value = remembered; return; }
+    const partial = remembered
+      ? names.find(n => n.trim().toUpperCase().split(/\s+/)[0] === remembered.trim().toUpperCase().split(/\s+/)[0])
+      : null;
+    if (partial) select.value = partial;
+  }
+
   function populateWhoamiSelect() {
     const select = document.getElementById('whoami-select');
     const current = select.value;
@@ -1186,11 +1223,12 @@
       .filter(n => allowedFirstNames.some(first => n.trim().toUpperCase().startsWith(first)))
       .filter(n => !isExcludedRep(n));
     select.innerHTML = names.map(n => `<option value="${escapeAttr(n)}">${n}</option>`).join("");
-    if (current && names.includes(current)) select.value = current;
+    pickWhoami(select, names, current);
   }
 
   function syncLeadsFilterToWhoami() {
     const whoami = document.getElementById('whoami-select').value;
+    rememberWhoami(whoami);
     const repFilterSelect = document.getElementById('leads-rep-filter-select');
     if (repFilterSelect && whoami) {
       repFilterSelect.value = whoami;
@@ -2146,7 +2184,7 @@
     const current = select.value;
     const names = getServiceRepNames();
     select.innerHTML = names.map(n => `<option value="${escapeAttr(n)}">${n}</option>`).join("");
-    if (current && names.includes(current)) select.value = current;
+    pickWhoami(select, names, current);
   }
 
   function customerLastLoadDate(customerId) {
@@ -2251,10 +2289,14 @@
   function daysSinceLastContact(cid, lastTouchedDate) {
     const loadDate = cid && loadDetailsByCustomer[cid] ? parseLocalDate(loadDetailsByCustomer[cid].date) : null;
     const touchDate = lastTouchedDate ? parseLocalDate(lastTouchedDate) : null;
-    const candidates = [loadDate, touchDate].filter(Boolean);
+    // A future date here can only mean bad data — a typo'd last-touched, or
+    // a load that slipped past the filter. Either way it must not produce a
+    // negative count, so anything ahead of today reads as 0 days.
+    const now = new Date();
+    const candidates = [loadDate, touchDate].filter(d => d && d <= now);
     if (candidates.length === 0) return null;
     const mostRecent = candidates.sort((a, b) => b - a)[0];
-    return Math.floor((new Date() - mostRecent) / (1000 * 60 * 60 * 24));
+    return Math.max(0, Math.floor((now - mostRecent) / (1000 * 60 * 60 * 24)));
   }
 
   function renderOverdueReport() {
@@ -2984,6 +3026,24 @@
       alert("Couldn't save that assignment — check your connection and try again.");
     }
   }
+
+  // Runs once on load: if this tab already signed in, go straight to the
+  // app. A stored header that the server now rejects (password changed)
+  // falls through to the login screen rather than leaving a dead page.
+  (async function restoreSession() {
+    let saved = null;
+    try { saved = sessionStorage.getItem('crmAuth'); } catch (err) {}
+    if (!saved) return;
+    authHeader = saved;
+    try {
+      await loadAll();
+      document.getElementById('gate').style.display = 'none';
+      document.getElementById('app-view').style.display = 'block';
+    } catch (e) {
+      authHeader = "";
+      try { sessionStorage.removeItem('crmAuth'); } catch (err) {}
+    }
+  })();
 </script>
 </body>
 </html>
