@@ -68,23 +68,6 @@
     "lane": "MACON GA-AUGUSTA GA"
   },
   {
-    "pro": "51598",
-    "status": "OPEN",
-    "pu_date": "2026-12-02",
-    "pu_city": "WINCHESTER",
-    "pu_state": "KY",
-    "pu_hours": "0900-1130",
-    "del_date": "2026-12-02",
-    "del_city": "JOLIET",
-    "del_state": "IL",
-    "del_hours": "2130",
-    "equipment": "Van",
-    "weight_lbs": 11280,
-    "carrier_rate": 1000,
-    "updated_at": "2026-12-02T13:00:38.903939+00:00",
-    "lane": "WINCHESTER KY-JOLIET IL"
-  },
-  {
     "pro": "51607",
     "status": "OPEN",
     "pu_date": "2026-12-02",
@@ -442,6 +425,23 @@
     "carrier_rate": null,
     "updated_at": "2026-10-22T18:14:45.039672+00:00",
     "lane": "LA PORTE TX-PIEDMONT SC"
+  },
+  {
+    "pro": "51598",
+    "status": "OPEN",
+    "pu_date": "2026-12-08",
+    "pu_city": "WINCHESTER",
+    "pu_state": "KY",
+    "pu_hours": "0900-1130",
+    "del_date": "",
+    "del_city": "JOLIET",
+    "del_state": "IL",
+    "del_hours": "",
+    "equipment": "Van",
+    "weight_lbs": 11280,
+    "carrier_rate": 1000,
+    "updated_at": "2026-12-02T13:02:28.812384+00:00",
+    "lane": "WINCHESTER KY-JOLIET IL"
   },
   {
     "pro": "51530",
@@ -916,7 +916,7 @@
     "equipment": "Van",
     "weight_lbs": 14580,
     "carrier_rate": 1100,
-    "updated_at": "2026-12-01T21:59:36.723490+00:00",
+    "updated_at": "2026-12-02T13:02:36.221491+00:00",
     "lane": "WINCHESTER KY-JOLIET IL"
   },
   {
@@ -933,7 +933,7 @@
     "equipment": "Van",
     "weight_lbs": 11280,
     "carrier_rate": 1100,
-    "updated_at": "2026-12-02T13:00:30.429771+00:00",
+    "updated_at": "2026-12-02T13:02:32.941755+00:00",
     "lane": "WINCHESTER KY-JOLIET IL"
   },
   {
