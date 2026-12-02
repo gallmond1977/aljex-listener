@@ -68,6 +68,23 @@
     "lane": "CANTON OH-BEAUFORT SC"
   },
   {
+    "pro": "51657",
+    "status": "OPEN",
+    "pu_date": "2026-12-02",
+    "pu_city": "PENDERGRASS",
+    "pu_state": "GA",
+    "pu_hours": "NEEDED",
+    "del_date": "2026-12-03",
+    "del_city": "ZEBULON",
+    "del_state": "NC",
+    "del_hours": "0700-0900",
+    "equipment": "Van",
+    "weight_lbs": 40124,
+    "carrier_rate": 1200,
+    "updated_at": "2026-12-02T18:09:53.458951+00:00",
+    "lane": "PENDERGRASS GA-ZEBULON NC"
+  },
+  {
     "pro": "8890475",
     "status": "OPEN",
     "spot": true,
@@ -136,23 +153,6 @@
     "carrier_rate": 900,
     "updated_at": "2026-12-02T15:33:17.217132+00:00",
     "lane": "MONCURE NC-ATLANTA GA"
-  },
-  {
-    "pro": "51657",
-    "status": "OPEN",
-    "pu_date": "2026-12-03",
-    "pu_city": "PENDERGRASS",
-    "pu_state": "GA",
-    "pu_hours": "NEEDED",
-    "del_date": "",
-    "del_city": "ZEBULON",
-    "del_state": "NC",
-    "del_hours": "0700-0900",
-    "equipment": "Van",
-    "weight_lbs": 40124,
-    "carrier_rate": 1200,
-    "updated_at": "2026-12-02T17:59:44.024405+00:00",
-    "lane": "PENDERGRASS GA-ZEBULON NC"
   },
   {
     "pro": "51658",
@@ -831,7 +831,7 @@
     "equipment": "Van",
     "weight_lbs": 14580,
     "carrier_rate": 1100,
-    "updated_at": "2026-12-02T18:02:22.053755+00:00",
+    "updated_at": "2026-12-02T18:07:59.509858+00:00",
     "lane": "WINCHESTER KY-JOLIET IL"
   },
   {
