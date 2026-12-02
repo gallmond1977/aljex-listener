@@ -17,40 +17,6 @@
     "lane": "MACON GA-AUGUSTA GA"
   },
   {
-    "pro": "51626",
-    "status": "OPEN",
-    "pu_date": "2026-12-02",
-    "pu_city": "COLUMBIA",
-    "pu_state": "SC",
-    "pu_hours": "0730-1530",
-    "del_date": "2026-12-03",
-    "del_city": "ATLANTA",
-    "del_state": "GA",
-    "del_hours": "0800-1600",
-    "equipment": "Van",
-    "weight_lbs": 44000,
-    "carrier_rate": 850,
-    "updated_at": "2026-12-01T20:24:38.807565+00:00",
-    "lane": "COLUMBIA SC-ATLANTA GA"
-  },
-  {
-    "pro": "51627",
-    "status": "OPEN",
-    "pu_date": "2026-12-02",
-    "pu_city": "COLUMBIA",
-    "pu_state": "SC",
-    "pu_hours": "0730-1530",
-    "del_date": "2026-12-02",
-    "del_city": "ATLANTA",
-    "del_state": "GA",
-    "del_hours": "0800-1600",
-    "equipment": "Van",
-    "weight_lbs": 44000,
-    "carrier_rate": 850,
-    "updated_at": "2026-12-01T20:25:16.011349+00:00",
-    "lane": "COLUMBIA SC-ATLANTA GA"
-  },
-  {
     "pro": "8890475",
     "status": "OPEN",
     "spot": true,
@@ -87,6 +53,40 @@
     "lane": "SIGEL IL-KANSAS CITY MO"
   },
   {
+    "pro": "51626",
+    "status": "OPEN",
+    "pu_date": "2026-12-03",
+    "pu_city": "COLUMBIA",
+    "pu_state": "SC",
+    "pu_hours": "0730-1530",
+    "del_date": "2026-12-03",
+    "del_city": "ATLANTA",
+    "del_state": "GA",
+    "del_hours": "0800-1600",
+    "equipment": "Van",
+    "weight_lbs": 44000,
+    "carrier_rate": 850,
+    "updated_at": "2026-12-02T20:21:53.173199+00:00",
+    "lane": "COLUMBIA SC-ATLANTA GA"
+  },
+  {
+    "pro": "51627",
+    "status": "OPEN",
+    "pu_date": "2026-12-03",
+    "pu_city": "COLUMBIA",
+    "pu_state": "SC",
+    "pu_hours": "0730-1530",
+    "del_date": "2026-12-04",
+    "del_city": "ATLANTA",
+    "del_state": "GA",
+    "del_hours": "0800-1600",
+    "equipment": "Van",
+    "weight_lbs": 44000,
+    "carrier_rate": 850,
+    "updated_at": "2026-12-02T20:22:10.007842+00:00",
+    "lane": "COLUMBIA SC-ATLANTA GA"
+  },
+  {
     "pro": "51636",
     "status": "OPEN",
     "pu_date": "2026-12-03",
@@ -121,6 +121,23 @@
     "lane": "MONCURE NC-ATLANTA GA"
   },
   {
+    "pro": "51658",
+    "status": "OPEN",
+    "pu_date": "2026-12-03",
+    "pu_city": "PENDERGRASS",
+    "pu_state": "GA",
+    "pu_hours": "",
+    "del_date": "2026-12-04",
+    "del_city": "ZEBULON",
+    "del_state": "NC",
+    "del_hours": "0700-0900",
+    "equipment": "Van",
+    "weight_lbs": 40124,
+    "carrier_rate": 1200,
+    "updated_at": "2026-12-02T20:23:59.774500+00:00",
+    "lane": "PENDERGRASS GA-ZEBULON NC"
+  },
+  {
     "pro": "8890477",
     "status": "OPEN",
     "spot": true,
@@ -135,7 +152,7 @@
     "equipment": "Flatbed w/ Tarps",
     "weight_lbs": 28000,
     "carrier_rate": 2700,
-    "updated_at": "2026-12-02T18:42:08.107336+00:00",
+    "updated_at": "2026-12-02T20:22:48.294090+00:00",
     "lane": "MINERVA OH-ATLANTA GA"
   },
   {
@@ -798,7 +815,7 @@
     "equipment": "Van",
     "weight_lbs": 14580,
     "carrier_rate": 1100,
-    "updated_at": "2026-12-02T18:07:59.509858+00:00",
+    "updated_at": "2026-12-02T20:22:35.886208+00:00",
     "lane": "WINCHESTER KY-JOLIET IL"
   },
   {
@@ -902,6 +919,23 @@
     "carrier_rate": 900,
     "updated_at": "2026-12-01T19:29:32.979805+00:00",
     "lane": "MONCURE NC-ATLANTA GA"
+  },
+  {
+    "pro": "51657",
+    "status": "COVERED",
+    "pu_date": "2026-12-03",
+    "pu_city": "PENDERGRASS",
+    "pu_state": "GA",
+    "pu_hours": "1300",
+    "del_date": "2026-12-04",
+    "del_city": "ZEBULON",
+    "del_state": "NC",
+    "del_hours": "0700-0900",
+    "equipment": "Van",
+    "weight_lbs": 40124,
+    "carrier_rate": 1300,
+    "updated_at": "2026-12-02T19:32:50.805322+00:00",
+    "lane": "PENDERGRASS GA-ZEBULON NC"
   },
   {
     "pro": "51647",
