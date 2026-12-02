@@ -138,6 +138,23 @@
     "lane": "MONCURE NC-ATLANTA GA"
   },
   {
+    "pro": "51657",
+    "status": "OPEN",
+    "pu_date": "2026-12-03",
+    "pu_city": "PENDERGRASS",
+    "pu_state": "GA",
+    "pu_hours": "NEEDED",
+    "del_date": "",
+    "del_city": "ZEBULON",
+    "del_state": "NC",
+    "del_hours": "0700-0900",
+    "equipment": "Van",
+    "weight_lbs": 40124,
+    "carrier_rate": 1200,
+    "updated_at": "2026-12-02T17:40:16.472784+00:00",
+    "lane": "PENDERGRASS GA-ZEBULON NC"
+  },
+  {
     "pro": "51481",
     "status": "OPEN",
     "pu_date": "2026-12-04",
@@ -853,7 +870,7 @@
   },
   {
     "pro": "51607",
-    "status": "COVERED",
+    "status": "DISPATCHED",
     "pu_date": "2026-12-02",
     "pu_city": "MONCURE",
     "pu_state": "NC",
@@ -865,7 +882,7 @@
     "equipment": "Van",
     "weight_lbs": 44000,
     "carrier_rate": 900,
-    "updated_at": "2026-12-02T17:34:09.687503+00:00",
+    "updated_at": "2026-12-02T17:39:20.442755+00:00",
     "lane": "MONCURE NC-ATLANTA GA"
   },
   {
