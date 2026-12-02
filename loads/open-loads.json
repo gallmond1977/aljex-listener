@@ -51,23 +51,6 @@
     "lane": "COLUMBIA SC-ATLANTA GA"
   },
   {
-    "pro": "51639",
-    "status": "OPEN",
-    "pu_date": "2026-12-02",
-    "pu_city": "CANTON",
-    "pu_state": "OH",
-    "pu_hours": "0800-1500",
-    "del_date": "2026-12-03",
-    "del_city": "BEAUFORT",
-    "del_state": "SC",
-    "del_hours": "0800-1400",
-    "equipment": "Flatbed w/ Tarps",
-    "weight_lbs": 46900,
-    "carrier_rate": 2600,
-    "updated_at": "2026-12-02T16:07:53.740725+00:00",
-    "lane": "CANTON OH-BEAUFORT SC"
-  },
-  {
     "pro": "8890475",
     "status": "OPEN",
     "spot": true,
@@ -917,7 +900,7 @@
     "equipment": "Van",
     "weight_lbs": 40124,
     "carrier_rate": 1300,
-    "updated_at": "2026-12-02T19:12:11.402126+00:00",
+    "updated_at": "2026-12-02T19:17:07.741532+00:00",
     "lane": "PENDERGRASS GA-ZEBULON NC"
   },
   {
