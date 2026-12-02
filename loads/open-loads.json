@@ -73,15 +73,15 @@
     "pu_date": "2026-12-02",
     "pu_city": "PENDERGRASS",
     "pu_state": "GA",
-    "pu_hours": "NEEDED",
+    "pu_hours": "1300",
     "del_date": "2026-12-03",
     "del_city": "ZEBULON",
     "del_state": "NC",
     "del_hours": "0700-0900",
     "equipment": "Van",
     "weight_lbs": 40124,
-    "carrier_rate": 1200,
-    "updated_at": "2026-12-02T18:09:53.458951+00:00",
+    "carrier_rate": 1300,
+    "updated_at": "2026-12-02T19:09:37.168864+00:00",
     "lane": "PENDERGRASS GA-ZEBULON NC"
   },
   {
