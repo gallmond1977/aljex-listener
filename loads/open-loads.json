@@ -68,23 +68,6 @@
     "lane": "CANTON OH-BEAUFORT SC"
   },
   {
-    "pro": "51657",
-    "status": "OPEN",
-    "pu_date": "2026-12-02",
-    "pu_city": "PENDERGRASS",
-    "pu_state": "GA",
-    "pu_hours": "1300",
-    "del_date": "2026-12-03",
-    "del_city": "ZEBULON",
-    "del_state": "NC",
-    "del_hours": "0700-0900",
-    "equipment": "Van",
-    "weight_lbs": 40124,
-    "carrier_rate": 1300,
-    "updated_at": "2026-12-02T19:09:37.168864+00:00",
-    "lane": "PENDERGRASS GA-ZEBULON NC"
-  },
-  {
     "pro": "8890475",
     "status": "OPEN",
     "spot": true,
@@ -919,6 +902,23 @@
     "carrier_rate": 900,
     "updated_at": "2026-12-02T18:54:14.502852+00:00",
     "lane": "MONCURE NC-ATLANTA GA"
+  },
+  {
+    "pro": "51657",
+    "status": "COVERED",
+    "pu_date": "2026-12-02",
+    "pu_city": "PENDERGRASS",
+    "pu_state": "GA",
+    "pu_hours": "1300",
+    "del_date": "2026-12-03",
+    "del_city": "ZEBULON",
+    "del_state": "NC",
+    "del_hours": "0700-0900",
+    "equipment": "Van",
+    "weight_lbs": 40124,
+    "carrier_rate": 1300,
+    "updated_at": "2026-12-02T19:12:11.402126+00:00",
+    "lane": "PENDERGRASS GA-ZEBULON NC"
   },
   {
     "pro": "51566",
