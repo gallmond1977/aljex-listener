@@ -155,6 +155,23 @@
     "lane": "SIGEL IL-KANSAS CITY MO"
   },
   {
+    "pro": "51636",
+    "status": "OPEN",
+    "pu_date": "2026-12-03",
+    "pu_city": "WINCHESTER",
+    "pu_state": "KY",
+    "pu_hours": "0900-1130",
+    "del_date": "2026-12-03",
+    "del_city": "JOLIET",
+    "del_state": "IL",
+    "del_hours": "2200",
+    "equipment": "Van",
+    "weight_lbs": 11280,
+    "carrier_rate": 1100,
+    "updated_at": "2026-12-02T15:25:32.359147+00:00",
+    "lane": "WINCHESTER KY-JOLIET IL"
+  },
+  {
     "pro": "51646",
     "status": "OPEN",
     "pu_date": "2026-12-03",
@@ -918,22 +935,5 @@
     "carrier_rate": 900,
     "updated_at": "2026-12-01T19:29:32.979805+00:00",
     "lane": "MONCURE NC-ATLANTA GA"
-  },
-  {
-    "pro": "51636",
-    "status": "COVERED",
-    "pu_date": "2026-12-03",
-    "pu_city": "WINCHESTER",
-    "pu_state": "KY",
-    "pu_hours": "0900-1130",
-    "del_date": "2026-12-03",
-    "del_city": "JOLIET",
-    "del_state": "IL",
-    "del_hours": "2200",
-    "equipment": "Van",
-    "weight_lbs": 11280,
-    "carrier_rate": 1100,
-    "updated_at": "2026-12-01T21:31:40.693024+00:00",
-    "lane": "WINCHESTER KY-JOLIET IL"
   }
 ]
