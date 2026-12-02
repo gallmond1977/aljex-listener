@@ -244,6 +244,61 @@
   }
   .pcol-count { font-family: 'IBM Plex Mono', monospace; font-size: 11px; color: var(--chalk-dim); }
   .pcol-empty { font-size: 12px; color: var(--chalk-dim); padding: 10px 4px; }
+  .unassigned-toggle {
+    display: flex; align-items: center; gap: 6px; font-size: 12px;
+    color: var(--chalk-dim); cursor: pointer;
+  }
+  .unassigned-toggle input { width: auto; }
+  .global-search-wrap { position: relative; margin-bottom: 14px; }
+  .global-search-input {
+    width: 100%; background: var(--surface-2); border: 1px solid var(--line);
+    color: var(--chalk); font-family: 'Inter', sans-serif; font-size: 13px;
+    padding: 9px 12px; border-radius: 6px;
+  }
+  .global-search-input:focus { outline: none; border-color: var(--brand-blue); }
+  .global-search-results {
+    position: absolute; left: 0; right: 0; top: 100%; z-index: 60;
+    background: var(--surface-2); border: 1px solid var(--line); border-top: none;
+    border-radius: 0 0 6px 6px; max-height: 320px; overflow-y: auto;
+  }
+  .global-search-results:empty { display: none; }
+  .gs-row { padding: 8px 12px; cursor: pointer; display: flex; justify-content: space-between; gap: 10px; }
+  .gs-row:hover { background: var(--surface); }
+  .gs-name { font-size: 13px; color: var(--brand-blue); }
+  .gs-meta { font-family: 'IBM Plex Mono', monospace; font-size: 11px; color: var(--chalk-dim); white-space: nowrap; }
+  .gs-none { padding: 9px 12px; font-size: 12px; color: var(--chalk-dim); }
+
+  .detail-overlay {
+    position: fixed; inset: 0; background: rgba(0,0,0,0.55); z-index: 90;
+    display: flex; align-items: flex-start; justify-content: center; padding: 40px 16px;
+  }
+  .detail-panel {
+    background: var(--surface-2); border: 1px solid var(--line); border-radius: 10px;
+    width: 720px; max-width: 100%; max-height: 82vh; display: flex; flex-direction: column;
+  }
+  .detail-head {
+    display: flex; justify-content: space-between; align-items: flex-start; gap: 12px;
+    padding: 14px 16px; border-bottom: 1px solid var(--line);
+  }
+  .detail-name { font-family: 'Oswald', sans-serif; font-size: 16px; text-transform: uppercase; letter-spacing: 0.03em; }
+  .detail-sub { font-size: 12px; color: var(--chalk-dim); margin-top: 3px; }
+  .detail-body { padding: 14px 16px; overflow-y: auto; }
+  .detail-section { margin-bottom: 18px; }
+  .detail-section:last-child { margin-bottom: 0; }
+  .detail-section-title {
+    font-family: 'Oswald', sans-serif; font-size: 11px; text-transform: uppercase;
+    letter-spacing: 0.05em; color: var(--chalk-dim); margin-bottom: 7px;
+    border-bottom: 1px solid var(--line); padding-bottom: 4px;
+  }
+  .detail-row { display: flex; justify-content: space-between; gap: 12px; font-size: 12px; padding: 3px 0; }
+  .detail-row-sub { color: var(--chalk-dim); }
+  .detail-note { border-left: 2px solid var(--line); padding: 3px 0 3px 9px; margin-bottom: 7px; }
+  .detail-note-text { font-size: 12px; }
+  .detail-note-meta { font-size: 11px; color: var(--chalk-dim); margin-top: 2px; }
+  .detail-empty { font-size: 12px; color: var(--chalk-dim); }
+  .cust-name-link { cursor: pointer; }
+  .cust-name-link:hover { color: var(--brand-blue); }
+
   .pdrop { min-height: 80px; border-radius: 8px; transition: background 0.1s; }
   .pdrop.drop-hover { background: var(--surface-2); }
   .pcol-wide { flex: 1 1 100%; min-width: 0; }
@@ -473,10 +528,16 @@
     </div>
     <button class="go-btn" onclick="connect()">Connect</button>
     <p class="gate-error" id="gate-error">Couldn't connect. Check the username and password.</p>
-    <p class="gate-note">This uses the same login you gave Aljex for Live Sync. Nothing is saved — you'll enter it again next time you open this page.</p>
+    <p class="gate-note">This uses the same login you gave Aljex for Live Sync. It's kept for as long as this tab stays open, so a refresh won't sign you out — closing the tab will.</p>
   </div>
 
   <div id="app-view">
+    <div class="global-search-wrap">
+      <input type="text" id="global-search" class="global-search-input" autocomplete="off"
+             placeholder="Search any customer by name or number…"
+             oninput="renderGlobalSearch()" onfocus="renderGlobalSearch()" />
+      <div id="global-search-results" class="global-search-results"></div>
+    </div>
     <div class="tab-row">
       <button class="tab-btn active" id="tab-btn-customers" onclick="switchTab('customers')">Sales Reps</button>
       <button class="tab-btn" id="tab-btn-leads" onclick="switchTab('leads')">Leads<span class="count-pill" id="leads-count-pill">0</span></button>
@@ -573,15 +634,29 @@
         <button class="refresh-btn" onclick="clearUnassignedSelection()">Clear selection</button>
       </div>
 
+      <div class="leads-row" style="flex-wrap:wrap;">
+        <div class="who">
+          <label for="unassigned-state-filter">State</label>
+          <select id="unassigned-state-filter" onchange="renderUnassigned()">
+            <option value="all">All states</option>
+          </select>
+        </div>
+        <label class="unassigned-toggle">
+          <input type="checkbox" id="unassigned-include-locations" onchange="renderUnassigned()" />
+          Include new delivery locations
+        </label>
+      </div>
+
       <div class="roster">
         <table>
           <thead>
             <tr>
               <th style="width:4%"><input type="checkbox" id="unassigned-select-all" onchange="toggleSelectAllUnassigned(this)" /></th>
-              <th style="width:24%">Customer</th>
-              <th style="width:16%">City / State</th>
-              <th style="width:26%">Assign to</th>
-              <th style="width:26%"></th>
+              <th style="width:22%">Customer</th>
+              <th style="width:15%">City / State</th>
+              <th style="width:12%">Last load</th>
+              <th style="width:25%">Assign to</th>
+              <th style="width:22%"></th>
             </tr>
           </thead>
           <tbody id="unassigned-body"></tbody>
@@ -694,6 +769,19 @@
           <tbody id="overdue-body"></tbody>
         </table>
       </div>
+    </div>
+  </div>
+
+  <div id="customer-detail-overlay" class="detail-overlay" style="display:none;" onclick="if(event.target===this) closeCustomerDetail()">
+    <div class="detail-panel">
+      <div class="detail-head">
+        <div>
+          <div class="detail-name" id="detail-name"></div>
+          <div class="detail-sub" id="detail-sub"></div>
+        </div>
+        <button class="refresh-btn" onclick="closeCustomerDetail()">Close</button>
+      </div>
+      <div class="detail-body" id="detail-body"></div>
     </div>
   </div>
 
@@ -1146,7 +1234,7 @@
 
       return `<tr data-cid="${cid}">
         <td>
-          <div class="cust-name">${c.name || "—"}</div>
+          <div class="cust-name cust-name-link" onclick="openCustomerDetail('${escapeAttr(cid)}')" title="Open customer detail">${c.name || "—"}</div>
           <div class="cust-id">${cid}</div>
           ${customerAssignments[cid] ? `<button class="release-btn" onclick="releaseCustomerOverride('${cid}', '${escapeAttr(c.name || cid)}')">Release manual assignment</button>` : ''}
         </td>
@@ -2021,7 +2109,31 @@
       state: l.state,
     }));
 
-    const all = [...unassignedCustomers, ...unclaimedLeads].sort((a, b) => a.sortKey.localeCompare(b.sortKey));
+    // Delivery locations are consignees pulled off load history, not
+    // accounts — thousands of them, mostly one-off drops. They drowned the
+    // real unassigned customers, so they're off by default and come back
+    // with the checkbox for anyone prospecting them.
+    const includeLocations = !!(document.getElementById('unassigned-include-locations') || {}).checked;
+    const pool = includeLocations ? [...unassignedCustomers, ...unclaimedLeads] : [...unassignedCustomers];
+
+    // Most recent load first: the ones worth assigning are the ones that
+    // have shipped lately. Anything with no load at all sorts to the end
+    // rather than the top, which a plain date sort would do.
+    const all = pool
+      .map(item => {
+        const lastLoad = item.type === 'customer' ? (loadsByCustomer[item.id] || '') : '';
+        return Object.assign({}, item, { lastLoad });
+      })
+      .sort((a, b) => {
+        if (a.lastLoad && b.lastLoad) return String(b.lastLoad).localeCompare(String(a.lastLoad));
+        if (a.lastLoad) return -1;
+        if (b.lastLoad) return 1;
+        return a.sortKey.localeCompare(b.sortKey);
+      });
+
+    populateUnassignedStateFilter(all);
+    const stateFilterEl = document.getElementById('unassigned-state-filter');
+    const stateFilter = stateFilterEl ? stateFilterEl.value : 'all';
     document.getElementById('unassigned-count-pill').textContent = all.length;
 
     // Drop selections for anything no longer in the unassigned pool.
@@ -2032,8 +2144,11 @@
     const q = (searchEl.value || '').trim().toUpperCase();
 
     let filtered = all;
+    if (stateFilter && stateFilter !== 'all') {
+      filtered = filtered.filter(item => (item.state || '').toUpperCase() === stateFilter);
+    }
     if (q) {
-      filtered = all.filter(item =>
+      filtered = filtered.filter(item =>
         (item.name || '').toUpperCase().includes(q) ||
         (item.city || '').toUpperCase().includes(q)
       );
@@ -2043,7 +2158,7 @@
     if (all.length === 0) {
       noteEl.textContent = "Nothing unassigned right now — every customer and lead has an owner.";
     } else if (!q) {
-      noteEl.textContent = `${all.length} unassigned (customers and new delivery locations combined). Showing the first ${Math.min(UNASSIGNED_DISPLAY_LIMIT, all.length)} — search by name or city to narrow this down.`;
+      noteEl.textContent = `${all.length} unassigned, most recent load first. Showing the first ${Math.min(UNASSIGNED_DISPLAY_LIMIT, all.length)} — filter by state or search by name or city to narrow this down.`;
     } else {
       noteEl.textContent = `${filtered.length} match${filtered.length === 1 ? '' : 'es'} for "${searchEl.value}".`;
     }
@@ -2054,7 +2169,7 @@
     updateBulkAssignBar();
 
     if (shown.length === 0) {
-      body.innerHTML = `<tr><td colspan="5"><div class="empty-note">No matching results.</div></td></tr>`;
+      body.innerHTML = `<tr><td colspan="6"><div class="empty-note">No matching results.</div></td></tr>`;
       return;
     }
 
@@ -2082,6 +2197,9 @@
           ${idLine}
         </td>
         <td>${[item.city, item.state].filter(Boolean).map(escapeHtml).join(', ') || '—'}</td>
+        <td>${item.lastLoad
+              ? escapeHtml(formatDateMDY(item.lastLoad))
+              : '<span style="color:var(--chalk-dim)">No loads yet</span>'}</td>
         <td>
           <select id="assign-select-${domId}">
             <option value="">Select a rep...</option>
@@ -2094,6 +2212,18 @@
         </td>
       </tr>`;
     }).join("");
+  }
+
+  // Rebuilt from whatever is in the pool rather than a fixed list, so a
+  // state only appears once something unassigned is actually in it.
+  function populateUnassignedStateFilter(items) {
+    const select = document.getElementById('unassigned-state-filter');
+    if (!select) return;
+    const current = select.value || 'all';
+    const states = [...new Set(items.map(i => (i.state || '').trim().toUpperCase()).filter(Boolean))].sort();
+    select.innerHTML = `<option value="all">All states</option>` +
+      states.map(st => `<option value="${escapeAttr(st)}">${escapeHtml(st)}</option>`).join("");
+    select.value = states.includes(current) || current === 'all' ? current : 'all';
   }
 
   function toggleUnassignedSelection(selKey, isChecked) {
@@ -2438,7 +2568,7 @@
     body.innerHTML = rows.map(r => `
       <tr>
         <td>
-          <div class="cust-name">${escapeHtml(r.name)}</div>
+          <div class="cust-name cust-name-link" onclick="openCustomerDetail('${escapeAttr(r.cid)}')" title="Open customer detail">${escapeHtml(r.name)}</div>
           <div class="cust-id">${escapeHtml(r.cid)}</div>
         </td>
         <td>${escapeHtml(r.rep)}</td>
@@ -2506,7 +2636,7 @@
 
     const body = document.getElementById('service-body');
     if (assignedCustomerIds.length === 0) {
-      body.innerHTML = `<tr><td colspan="6"><div class="empty-note">No customers assigned to this rep yet. Use the search box above to assign some.</div></td></tr>`;
+      body.innerHTML = `<tr><td colspan="7"><div class="empty-note">No customers assigned to this rep yet. Use the search box above to assign some.</div></td></tr>`;
       return;
     }
 
@@ -2517,7 +2647,7 @@
       : assignedCustomerIds.filter(cid => serviceStatusOf(cid) === serviceStatusFilter);
 
     if (filteredIds.length === 0) {
-      body.innerHTML = `<tr><td colspan="6"><div class="empty-note">No customers in this category.</div></td></tr>`;
+      body.innerHTML = `<tr><td colspan="7"><div class="empty-note">No customers in this category.</div></td></tr>`;
       return;
     }
 
@@ -2565,7 +2695,7 @@
 
       const primaryRow = `<tr data-service-cid="${cid}">
         <td>
-          <div class="cust-name">${escapeHtml(c.name || "—")}</div>
+          <div class="cust-name cust-name-link" onclick="openCustomerDetail('${escapeAttr(cid)}')" title="Open customer detail">${escapeHtml(c.name || "—")}</div>
           <div class="cust-id" title="${escapeAttr(fullAddressOf(cid))}">${cid}${cityStateOf(cid) ? ' · ' + escapeHtml(cityStateOf(cid)) : ''}</div>
           <button class="log-call-btn" onclick="openLogCall('${escapeAttr(cid)}')">Log call</button>
           <button class="release-btn" onclick="removeFromServiceList('${escapeAttr(cid)}', '${escapeAttr(c.name || cid)}')">Remove from my list</button>
@@ -3154,6 +3284,118 @@
     } catch (e) {
       el.innerHTML = `<div class="empty-note">Couldn't apply — ${escapeHtml(e.message)}</div>`;
     }
+  }
+
+  // -----------------------------------------------------------------
+  // Global search and the customer detail panel. The search covers every
+  // customer regardless of which tab is open or who they're assigned to,
+  // including branches rolled up under a corporate account — those are
+  // hidden from the lists on purpose, but a rep looking one up by name
+  // should still find it and be told where it went.
+  // -----------------------------------------------------------------
+  function renderGlobalSearch() {
+    const box = document.getElementById('global-search');
+    const out = document.getElementById('global-search-results');
+    if (!box || !out) return;
+    const q = box.value.trim().toUpperCase();
+    if (q.length < 2) { out.innerHTML = ''; return; }
+
+    const matches = customers.filter(c =>
+      (c.name || '').toUpperCase().includes(q) || String(c.id || '').includes(q)
+    ).slice(0, 12);
+
+    if (matches.length === 0) {
+      out.innerHTML = `<div class="gs-none">No customer matches that.</div>`;
+      return;
+    }
+
+    out.innerHTML = matches.map(c => {
+      const rolled = hiddenCustomers[c.id];
+      const corp = rolled ? customers.find(x => x.id === rolled.rolled_into) : null;
+      const meta = rolled
+        ? `${c.id} · under ${corp ? (corp.name || rolled.rolled_into) : rolled.rolled_into}`
+        : `${c.id}${cityStateOf(c.id) ? ' · ' + cityStateOf(c.id) : ''}`;
+      return `<div class="gs-row" onclick="openCustomerDetail('${escapeAttr(c.id)}')">
+        <span class="gs-name">${escapeHtml(c.name || c.id)}</span>
+        <span class="gs-meta">${escapeHtml(meta)}</span>
+      </div>`;
+    }).join("");
+  }
+
+  function closeCustomerDetail() {
+    document.getElementById('customer-detail-overlay').style.display = 'none';
+  }
+
+  function openCustomerDetail(cid) {
+    const c = customers.find(x => x.id === cid);
+    document.getElementById('global-search-results').innerHTML = '';
+
+    document.getElementById('detail-name').textContent = c ? (c.name || cid) : cid;
+    const addr = fullAddressOf(cid);
+    document.getElementById('detail-sub').textContent = addr ? `${cid} · ${addr}` : cid;
+
+    const contacts = contactsByCustomer[cid] || [];
+    const contactsHtml = contacts.length
+      ? contacts.map(ct => `<div class="detail-row">
+          <span>${escapeHtml(ct.name || '—')}${ct.is_primary ? ' (primary)' : ''}</span>
+          <span class="detail-row-sub">${escapeHtml([formatPhone(ct.phone), ct.email].filter(Boolean).join(' · ') || '—')}</span>
+        </div>`).join("")
+      : `<div class="detail-empty">No contacts on file.</div>`;
+
+    const history = noteHistoryByCustomer[cid] || [];
+    const historyHtml = history.length
+      ? history.map(n => `<div class="detail-note">
+          <div class="detail-note-text">${escapeHtml(n.note || '(no note)')}</div>
+          <div class="detail-note-meta">${escapeHtml(formatNoteStamp(n.created_at))}${n.created_by ? ' · ' + escapeHtml(n.created_by) : ''}</div>
+        </div>`).join("")
+      : `<div class="detail-empty">Nothing logged yet. Use Log call on the Operations CRM tab.</div>`;
+
+    // Newest first, and only loads that have actually run — a booked load
+    // in the list would read as history it isn't.
+    const now = new Date();
+    const loads = allLoads
+      .filter(l => String(l.customer_id) === String(cid))
+      .map(l => ({ raw: l, d: parseLocalDate(l.delivery_date || l.pickup_date) }))
+      .filter(x => x.d && x.d <= now)
+      .sort((a, b) => b.d - a.d)
+      .slice(0, 10);
+
+    const loadsHtml = loads.length
+      ? loads.map(x => {
+          const l = x.raw;
+          const from = [l.origin_city, l.origin_state].filter(Boolean).join(', ');
+          const to = [l.dest_city, l.dest_state].filter(Boolean).join(', ');
+          const lane = from && to ? `${from} → ${to}` : (from || to || '—');
+          return `<div class="detail-row">
+            <span>${escapeHtml(formatDateMDY(l.delivery_date || l.pickup_date))}${l.id ? ' · Pro #' + escapeHtml(String(l.id)) : ''}</span>
+            <span class="detail-row-sub">${escapeHtml(lane)}</span>
+          </div>`;
+        }).join("")
+      : `<div class="detail-empty">No delivered loads on record.</div>`;
+
+    document.getElementById('detail-body').innerHTML = `
+      <div class="detail-section">
+        <div class="detail-section-title">Contacts</div>
+        ${contactsHtml}
+      </div>
+      <div class="detail-section">
+        <div class="detail-section-title">Notes history</div>
+        ${historyHtml}
+      </div>
+      <div class="detail-section">
+        <div class="detail-section-title">Last ${loads.length || ''} load${loads.length === 1 ? '' : 's'}</div>
+        ${loadsHtml}
+      </div>`;
+
+    document.getElementById('customer-detail-overlay').style.display = 'flex';
+  }
+
+  // Note stamps are stored as UTC ISO strings; shown as a plain local date.
+  function formatNoteStamp(iso) {
+    if (!iso) return '';
+    const d = new Date(iso);
+    if (isNaN(d)) return String(iso).slice(0, 10);
+    return d.toLocaleDateString('en-US', { year: 'numeric', month: 'short', day: 'numeric' });
   }
 
   function renderServiceSearchResults() {
