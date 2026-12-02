@@ -240,23 +240,6 @@
     "lane": "MOUNT STERLING KY-MIRA LOMA CA"
   },
   {
-    "pro": "51642",
-    "status": "OPEN",
-    "pu_date": "2026-12-04",
-    "pu_city": "WINCHESTER",
-    "pu_state": "KY",
-    "pu_hours": "NEEDED",
-    "del_date": "2026-12-07",
-    "del_city": "JACKSONVILLE",
-    "del_state": "FL",
-    "del_hours": "REQ",
-    "equipment": "Van",
-    "weight_lbs": 4800,
-    "carrier_rate": null,
-    "updated_at": "2026-12-01T21:40:27.532073+00:00",
-    "lane": "WINCHESTER KY-JACKSONVILLE FL"
-  },
-  {
     "pro": "49857",
     "status": "OPEN",
     "pu_date": "2026-12-07",
@@ -308,6 +291,23 @@
     "lane": "COLUMBIA SC-LEBANON OH"
   },
   {
+    "pro": "51642",
+    "status": "OPEN",
+    "pu_date": "2026-12-07",
+    "pu_city": "WINCHESTER",
+    "pu_state": "KY",
+    "pu_hours": "",
+    "del_date": "2026-12-08",
+    "del_city": "JACKSONVILLE",
+    "del_state": "FL",
+    "del_hours": "1000",
+    "equipment": "Van",
+    "weight_lbs": 4800,
+    "carrier_rate": null,
+    "updated_at": "2026-12-02T15:04:36.396059+00:00",
+    "lane": "WINCHESTER KY-JACKSONVILLE FL"
+  },
+  {
     "pro": "51643",
     "status": "OPEN",
     "pu_date": "2026-12-07",
@@ -355,7 +355,7 @@
     "equipment": "Van",
     "weight_lbs": 40000,
     "carrier_rate": 250,
-    "updated_at": "2026-12-02T15:00:20.625029+00:00",
+    "updated_at": "2026-12-02T15:01:22.978371+00:00",
     "lane": "COLUMBUS GA-COLUMBUS GA"
   },
   {
@@ -836,7 +836,7 @@
   },
   {
     "pro": "51529",
-    "status": "COVERED",
+    "status": "DISPATCHED",
     "pu_date": "2026-12-02",
     "pu_city": "WINCHESTER",
     "pu_state": "KY",
@@ -848,7 +848,7 @@
     "equipment": "Van",
     "weight_lbs": 14580,
     "carrier_rate": 1100,
-    "updated_at": "2026-12-02T14:56:26.461622+00:00",
+    "updated_at": "2026-12-02T15:01:58.533937+00:00",
     "lane": "WINCHESTER KY-JOLIET IL"
   },
   {
