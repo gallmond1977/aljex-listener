@@ -155,23 +155,6 @@
     "lane": "MONCURE NC-ATLANTA GA"
   },
   {
-    "pro": "51647",
-    "status": "OPEN",
-    "pu_date": "2026-12-03",
-    "pu_city": "MONCURE",
-    "pu_state": "NC",
-    "pu_hours": "0730-1600",
-    "del_date": "2026-12-04",
-    "del_city": "ATLANTA",
-    "del_state": "GA",
-    "del_hours": "0800-1600",
-    "equipment": "Van",
-    "weight_lbs": 44000,
-    "carrier_rate": null,
-    "updated_at": "2026-12-02T15:35:34.965273+00:00",
-    "lane": "MONCURE NC-ATLANTA GA"
-  },
-  {
     "pro": "51481",
     "status": "OPEN",
     "pu_date": "2026-12-04",
@@ -899,7 +882,7 @@
     "equipment": "Flatbed",
     "weight_lbs": 47000,
     "carrier_rate": 700,
-    "updated_at": "2026-12-02T16:54:57.384669+00:00",
+    "updated_at": "2026-12-02T16:55:58.733621+00:00",
     "lane": "MACON GA-AUGUSTA GA"
   },
   {
@@ -951,6 +934,23 @@
     "weight_lbs": 44000,
     "carrier_rate": 900,
     "updated_at": "2026-12-01T19:29:32.979805+00:00",
+    "lane": "MONCURE NC-ATLANTA GA"
+  },
+  {
+    "pro": "51647",
+    "status": "COVERED",
+    "pu_date": "2026-12-04",
+    "pu_city": "MONCURE",
+    "pu_state": "NC",
+    "pu_hours": "0730-1600",
+    "del_date": "2026-12-07",
+    "del_city": "ATLANTA",
+    "del_state": "GA",
+    "del_hours": "0800-1600",
+    "equipment": "Van",
+    "weight_lbs": 44000,
+    "carrier_rate": 900,
+    "updated_at": "2026-12-02T16:57:55.172260+00:00",
     "lane": "MONCURE NC-ATLANTA GA"
   }
 ]
