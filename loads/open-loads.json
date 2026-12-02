@@ -12,8 +12,8 @@
     "del_hours": "1500",
     "equipment": "Van",
     "weight_lbs": 12015,
-    "carrier_rate": 2550,
-    "updated_at": "2026-12-02T14:17:59.308953+00:00",
+    "carrier_rate": 2700,
+    "updated_at": "2026-12-02T14:31:34.167622+00:00",
     "lane": "WINCHESTER KY-BURLINGTON NJ"
   },
   {
@@ -29,8 +29,8 @@
     "del_hours": "1500",
     "equipment": "Van",
     "weight_lbs": 15149,
-    "carrier_rate": 2550,
-    "updated_at": "2026-12-02T14:24:20.064528+00:00",
+    "carrier_rate": 2700,
+    "updated_at": "2026-12-02T14:31:45.641356+00:00",
     "lane": "WINCHESTER KY-BURLINGTON NJ"
   },
   {
@@ -102,23 +102,6 @@
     "lane": "COLUMBIA SC-ATLANTA GA"
   },
   {
-    "pro": "51635",
-    "status": "OPEN",
-    "pu_date": "2026-12-02",
-    "pu_city": "VILLA RICA",
-    "pu_state": "GA",
-    "pu_hours": "1000-1500",
-    "del_date": "2026-12-03",
-    "del_city": "SANTA ROSA BEACH",
-    "del_state": "FL",
-    "del_hours": "0600-1400",
-    "equipment": "Flatbed w/ Tarps",
-    "weight_lbs": 47536,
-    "carrier_rate": 1500,
-    "updated_at": "2026-12-01T20:25:30.791070+00:00",
-    "lane": "VILLA RICA GA-SANTA ROSA BEACH FL"
-  },
-  {
     "pro": "51639",
     "status": "OPEN",
     "pu_date": "2026-12-02",
@@ -132,25 +115,25 @@
     "equipment": "Flatbed w/ Tarps",
     "weight_lbs": 46900,
     "carrier_rate": 2200,
-    "updated_at": "2026-12-02T14:22:37.952061+00:00",
+    "updated_at": "2026-12-02T14:30:45.419569+00:00",
     "lane": "CANTON OH-BEAUFORT SC"
   },
   {
-    "pro": "51648",
+    "pro": "51652",
     "status": "OPEN",
     "pu_date": "2026-12-02",
-    "pu_city": "BANGOR",
-    "pu_state": "ME",
-    "pu_hours": "1030-1100",
-    "del_date": "",
-    "del_city": "ROANOKE",
-    "del_state": "AL",
-    "del_hours": "0800-1200",
-    "equipment": "26' Straight Box Truck",
-    "weight_lbs": 4800,
-    "carrier_rate": 2800,
-    "updated_at": "2026-12-02T14:26:43.013405+00:00",
-    "lane": "BANGOR ME-ROANOKE AL"
+    "pu_city": "ATLANTA",
+    "pu_state": "GA",
+    "pu_hours": "1130-1200",
+    "del_date": "2026-12-02",
+    "del_city": "JACKSON",
+    "del_state": "GA",
+    "del_hours": "0800-1600",
+    "equipment": "Sprinter Van",
+    "weight_lbs": 40,
+    "carrier_rate": 275,
+    "updated_at": "2026-12-02T14:33:10.585178+00:00",
+    "lane": "ATLANTA GA-JACKSON GA"
   },
   {
     "pro": "8890475",
@@ -848,7 +831,7 @@
     "equipment": "Van",
     "weight_lbs": 14580,
     "carrier_rate": 1100,
-    "updated_at": "2026-12-02T13:47:03.543854+00:00",
+    "updated_at": "2026-12-02T14:30:41.955868+00:00",
     "lane": "WINCHESTER KY-JOLIET IL"
   },
   {
