@@ -1,22 +1,5 @@
 [
   {
-    "pro": "51546",
-    "status": "OPEN",
-    "pu_date": "2026-12-03",
-    "pu_city": "MACON",
-    "pu_state": "GA",
-    "pu_hours": "0800-1630",
-    "del_date": "2026-12-04",
-    "del_city": "AUGUSTA",
-    "del_state": "GA",
-    "del_hours": "0800-1600",
-    "equipment": "Flatbed",
-    "weight_lbs": 47000,
-    "carrier_rate": 700,
-    "updated_at": "2026-12-03T14:33:24.041138+00:00",
-    "lane": "MACON GA-AUGUSTA GA"
-  },
-  {
     "pro": "8890476",
     "status": "OPEN",
     "spot": true,
@@ -51,6 +34,23 @@
     "carrier_rate": 2700,
     "updated_at": "2026-12-02T20:22:48.294090+00:00",
     "lane": "MINERVA OH-ATLANTA GA"
+  },
+  {
+    "pro": "51546",
+    "status": "OPEN",
+    "pu_date": "2026-12-04",
+    "pu_city": "MACON",
+    "pu_state": "GA",
+    "pu_hours": "0800-1630",
+    "del_date": "2026-12-07",
+    "del_city": "AUGUSTA",
+    "del_state": "GA",
+    "del_hours": "0800-1600",
+    "equipment": "Flatbed",
+    "weight_lbs": 47000,
+    "carrier_rate": 700,
+    "updated_at": "2026-12-03T20:59:00.139305+00:00",
+    "lane": "MACON GA-AUGUSTA GA"
   },
   {
     "pro": "51586",
@@ -802,7 +802,7 @@
   },
   {
     "pro": "51626",
-    "status": "PICKUP",
+    "status": "LOADED",
     "pu_date": "2026-12-03",
     "pu_city": "COLUMBIA",
     "pu_state": "SC",
@@ -814,7 +814,7 @@
     "equipment": "Van",
     "weight_lbs": 44000,
     "carrier_rate": 875,
-    "updated_at": "2026-12-03T19:55:48.598172+00:00",
+    "updated_at": "2026-12-03T20:58:19.585910+00:00",
     "lane": "COLUMBIA SC-ATLANTA GA"
   },
   {
