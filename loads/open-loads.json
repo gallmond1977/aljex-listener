@@ -34,23 +34,6 @@
     "lane": "MACON GA-AUGUSTA GA"
   },
   {
-    "pro": "51671",
-    "status": "OPEN",
-    "pu_date": "2026-12-03",
-    "pu_city": "COLUMBUS",
-    "pu_state": "GA",
-    "pu_hours": "0800-1200",
-    "del_date": "2026-12-04",
-    "del_city": "PENSACOLA",
-    "del_state": "FL",
-    "del_hours": "0800-1700",
-    "equipment": "26' Straight Box Truck",
-    "weight_lbs": 42000,
-    "carrier_rate": 600,
-    "updated_at": "2026-12-03T19:52:51.325043+00:00",
-    "lane": "COLUMBUS GA-PENSACOLA FL"
-  },
-  {
     "pro": "8890476",
     "status": "OPEN",
     "spot": true,
@@ -768,7 +751,7 @@
   },
   {
     "pro": "51626",
-    "status": "DISPATCHED",
+    "status": "PICKUP",
     "pu_date": "2026-12-03",
     "pu_city": "COLUMBIA",
     "pu_state": "SC",
@@ -780,7 +763,7 @@
     "equipment": "Van",
     "weight_lbs": 44000,
     "carrier_rate": 875,
-    "updated_at": "2026-12-03T18:55:39.581112+00:00",
+    "updated_at": "2026-12-03T19:55:48.598172+00:00",
     "lane": "COLUMBIA SC-ATLANTA GA"
   },
   {
