@@ -62,9 +62,9 @@
     "del_state": "NC",
     "del_hours": "0600-1100",
     "equipment": "Van Hazmat",
-    "weight_lbs": 42000,
+    "weight_lbs": 44940,
     "carrier_rate": 3000,
-    "updated_at": "2026-12-03T16:34:14.818726+00:00",
+    "updated_at": "2026-12-03T17:40:33.200289+00:00",
     "lane": "OAKLAND TN-SALISBURY NC"
   },
   {
@@ -136,23 +136,6 @@
     "carrier_rate": null,
     "updated_at": "2026-12-03T13:57:55.419768+00:00",
     "lane": "COLUMBUS GA-STEVENS PA"
-  },
-  {
-    "pro": "51669",
-    "status": "OPEN",
-    "pu_date": "2026-12-04",
-    "pu_city": "COLUMBUS",
-    "pu_state": "GA",
-    "pu_hours": "0800-1000",
-    "del_date": "2026-12-04",
-    "del_city": "ATLANTA",
-    "del_state": "GA",
-    "del_hours": "0800-1500",
-    "equipment": "26' Straight Box Truck",
-    "weight_lbs": 9000,
-    "carrier_rate": 350,
-    "updated_at": "2026-12-03T17:35:46.274199+00:00",
-    "lane": "COLUMBUS GA-ATLANTA GA"
   },
   {
     "pro": "51592",
@@ -797,7 +780,7 @@
     "equipment": "Van",
     "weight_lbs": 44000,
     "carrier_rate": 875,
-    "updated_at": "2026-12-03T17:14:17.023547+00:00",
+    "updated_at": "2026-12-03T17:41:14.307678+00:00",
     "lane": "COLUMBIA SC-ATLANTA GA"
   },
   {
