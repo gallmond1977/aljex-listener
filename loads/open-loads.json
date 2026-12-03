@@ -1,23 +1,5 @@
 [
   {
-    "pro": "8890475",
-    "status": "OPEN",
-    "spot": true,
-    "pu_date": "2026-12-02",
-    "pu_city": "SIGEL",
-    "pu_state": "IL",
-    "pu_hours": "",
-    "del_date": "2026-12-02",
-    "del_city": "KANSAS CITY",
-    "del_state": "MO",
-    "del_hours": "",
-    "equipment": "Flatbed w/ Tarps",
-    "weight_lbs": 47500,
-    "carrier_rate": 1600,
-    "updated_at": "2026-12-01T20:59:37.727134+00:00",
-    "lane": "SIGEL IL-KANSAS CITY MO"
-  },
-  {
     "pro": "51546",
     "status": "OPEN",
     "pu_date": "2026-12-03",
