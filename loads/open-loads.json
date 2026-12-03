@@ -34,23 +34,6 @@
     "lane": "MACON GA-AUGUSTA GA"
   },
   {
-    "pro": "51626",
-    "status": "OPEN",
-    "pu_date": "2026-12-03",
-    "pu_city": "COLUMBIA",
-    "pu_state": "SC",
-    "pu_hours": "0730-1530",
-    "del_date": "2026-12-03",
-    "del_city": "ATLANTA",
-    "del_state": "GA",
-    "del_hours": "0800-1600",
-    "equipment": "Van",
-    "weight_lbs": 44000,
-    "carrier_rate": 875,
-    "updated_at": "2026-12-03T13:44:28.313808+00:00",
-    "lane": "COLUMBIA SC-ATLANTA GA"
-  },
-  {
     "pro": "51627",
     "status": "OPEN",
     "pu_date": "2026-12-03",
@@ -884,6 +867,23 @@
     "carrier_rate": 900,
     "updated_at": "2026-12-03T14:35:29.196030+00:00",
     "lane": "MONCURE NC-ATLANTA GA"
+  },
+  {
+    "pro": "51626",
+    "status": "COVERED",
+    "pu_date": "2026-12-03",
+    "pu_city": "COLUMBIA",
+    "pu_state": "SC",
+    "pu_hours": "0730-1530",
+    "del_date": "2026-12-03",
+    "del_city": "ATLANTA",
+    "del_state": "GA",
+    "del_hours": "0800-1600",
+    "equipment": "Van",
+    "weight_lbs": 44000,
+    "carrier_rate": 875,
+    "updated_at": "2026-12-03T16:44:37.353555+00:00",
+    "lane": "COLUMBIA SC-ATLANTA GA"
   },
   {
     "pro": "51636",
