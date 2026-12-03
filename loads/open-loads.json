@@ -861,11 +861,11 @@
     "del_date": "2026-12-04",
     "del_city": "BURLINGTON",
     "del_state": "NJ",
-    "del_hours": "TBA",
+    "del_hours": "1500",
     "equipment": "Van",
     "weight_lbs": 15149,
     "carrier_rate": 3000,
-    "updated_at": "2026-12-02T20:47:16.443848+00:00",
+    "updated_at": "2026-12-03T12:21:11.433123+00:00",
     "lane": "WINCHESTER KY-BURLINGTON NJ"
   },
   {
