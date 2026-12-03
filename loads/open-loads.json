@@ -47,7 +47,7 @@
     "equipment": "26' Straight Box Truck",
     "weight_lbs": 1000,
     "carrier_rate": 200,
-    "updated_at": "2026-12-03T20:04:45.767529+00:00",
+    "updated_at": "2026-12-03T20:13:50.457339+00:00",
     "lane": "CERRITOS CA-ANAHEIM CA"
   },
   {
@@ -238,6 +238,23 @@
     "carrier_rate": 3600,
     "updated_at": "2026-12-02T12:49:11.224046+00:00",
     "lane": "WINCHESTER KY-UXBRIDGE MA"
+  },
+  {
+    "pro": "51673",
+    "status": "OPEN",
+    "pu_date": "2026-12-07",
+    "pu_city": "ALPHARETTA",
+    "pu_state": "GA",
+    "pu_hours": "0900-1600",
+    "del_date": "2026-12-08",
+    "del_city": "BELCAMP",
+    "del_state": "MD",
+    "del_hours": "0700-1500",
+    "equipment": "Flatbed w/ Tarps",
+    "weight_lbs": 42000,
+    "carrier_rate": 3000,
+    "updated_at": "2026-12-03T20:14:27.121446+00:00",
+    "lane": "ALPHARETTA GA-BELCAMP MD"
   },
   {
     "pro": "50287",
