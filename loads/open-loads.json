@@ -98,7 +98,7 @@
     "equipment": "Van",
     "weight_lbs": 40124,
     "carrier_rate": 1200,
-    "updated_at": "2026-12-02T20:38:39.109383+00:00",
+    "updated_at": "2026-12-03T12:35:37.184381+00:00",
     "lane": "PENDERGRASS GA-ZEBULON NC"
   },
   {
@@ -151,7 +151,7 @@
     "equipment": "Van",
     "weight_lbs": 8277,
     "carrier_rate": 3600,
-    "updated_at": "2026-12-02T17:16:53.399936+00:00",
+    "updated_at": "2026-12-03T12:38:23.631699+00:00",
     "lane": "WINCHESTER KY-UXBRIDGE MA"
   },
   {
@@ -510,6 +510,23 @@
     "carrier_rate": null,
     "updated_at": "2026-12-02T15:19:31.108785+00:00",
     "lane": "MACON GA-AUGUSTA GA"
+  },
+  {
+    "pro": "51538",
+    "status": "RELEASED",
+    "pu_date": "2026-11-23",
+    "pu_city": "MONCURE",
+    "pu_state": "NC",
+    "pu_hours": "0730-1600",
+    "del_date": "2026-11-24",
+    "del_city": "ATLANTA",
+    "del_state": "GA",
+    "del_hours": "0800-1600",
+    "equipment": "Van",
+    "weight_lbs": 44000,
+    "carrier_rate": 900,
+    "updated_at": "2026-12-03T12:39:58.200729+00:00",
+    "lane": "MONCURE NC-ATLANTA GA"
   },
   {
     "pro": "51524",
@@ -916,7 +933,7 @@
     "equipment": "Van",
     "weight_lbs": 40124,
     "carrier_rate": 1300,
-    "updated_at": "2026-12-03T12:35:09.823901+00:00",
+    "updated_at": "2026-12-03T12:35:40.464419+00:00",
     "lane": "PENDERGRASS GA-ZEBULON NC"
   },
   {
