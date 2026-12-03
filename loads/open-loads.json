@@ -797,7 +797,7 @@
     "equipment": "Flatbed",
     "weight_lbs": 47000,
     "carrier_rate": 700,
-    "updated_at": "2026-12-02T20:45:35.489849+00:00",
+    "updated_at": "2026-12-03T14:19:25.882291+00:00",
     "lane": "MACON GA-AUGUSTA GA"
   },
   {
@@ -814,12 +814,12 @@
     "equipment": "Van",
     "weight_lbs": 11280,
     "carrier_rate": 1100,
-    "updated_at": "2026-12-03T03:47:51.881929+00:00",
+    "updated_at": "2026-12-03T14:16:01.753837+00:00",
     "lane": "WINCHESTER KY-JOLIET IL"
   },
   {
     "pro": "51607",
-    "status": "LOADED",
+    "status": "CONSIGNEE",
     "pu_date": "2026-12-02",
     "pu_city": "MONCURE",
     "pu_state": "NC",
@@ -831,7 +831,7 @@
     "equipment": "Van",
     "weight_lbs": 44000,
     "carrier_rate": 900,
-    "updated_at": "2026-12-02T20:01:52.561867+00:00",
+    "updated_at": "2026-12-03T14:18:52.260342+00:00",
     "lane": "MONCURE NC-ATLANTA GA"
   },
   {
