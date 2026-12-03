@@ -85,6 +85,23 @@
     "lane": "OAKLAND TN-SALISBURY NC"
   },
   {
+    "pro": "51668",
+    "status": "OPEN",
+    "pu_date": "2026-12-03",
+    "pu_city": "AMERICUS",
+    "pu_state": "GA",
+    "pu_hours": "0630-1700",
+    "del_date": "",
+    "del_city": "LILLINGTON",
+    "del_state": "NC",
+    "del_hours": "0800",
+    "equipment": "Sprinter Van",
+    "weight_lbs": 2200,
+    "carrier_rate": 650,
+    "updated_at": "2026-12-03T16:54:29.597385+00:00",
+    "lane": "AMERICUS GA-LILLINGTON NC"
+  },
+  {
     "pro": "8890476",
     "status": "OPEN",
     "spot": true,
@@ -134,7 +151,7 @@
     "equipment": "Van Hazmat",
     "weight_lbs": 44900,
     "carrier_rate": 2000,
-    "updated_at": "2026-12-03T16:49:18.517964+00:00",
+    "updated_at": "2026-12-03T16:50:30.849617+00:00",
     "lane": "OAKLAND TN-MONTICELLO IL"
   },
   {
