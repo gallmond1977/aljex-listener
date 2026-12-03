@@ -85,23 +85,6 @@
     "lane": "MONCURE NC-ATLANTA GA"
   },
   {
-    "pro": "51664",
-    "status": "OPEN",
-    "pu_date": "2026-12-03",
-    "pu_city": "CANTON",
-    "pu_state": "OH",
-    "pu_hours": "0800-1500",
-    "del_date": "2026-12-04",
-    "del_city": "BEAUFORT",
-    "del_state": "SC",
-    "del_hours": "0800-1600",
-    "equipment": "Flatbed w/ Tarps",
-    "weight_lbs": 46900,
-    "carrier_rate": 2600,
-    "updated_at": "2026-12-03T15:07:40.443507+00:00",
-    "lane": "CANTON OH-BEAUFORT SC"
-  },
-  {
     "pro": "8890476",
     "status": "OPEN",
     "spot": true,
