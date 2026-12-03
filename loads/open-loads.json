@@ -151,7 +151,7 @@
     "equipment": "Van",
     "weight_lbs": 8277,
     "carrier_rate": 3600,
-    "updated_at": "2026-12-03T12:38:23.631699+00:00",
+    "updated_at": "2026-12-03T13:24:04.893202+00:00",
     "lane": "WINCHESTER KY-UXBRIDGE MA"
   },
   {
@@ -235,8 +235,8 @@
     "del_hours": "0430",
     "equipment": "Van",
     "weight_lbs": 9600,
-    "carrier_rate": null,
-    "updated_at": "2026-12-03T13:20:08.578779+00:00",
+    "carrier_rate": 4300,
+    "updated_at": "2026-12-03T13:21:57.123083+00:00",
     "lane": "MOUNT STERLING KY-MIRA LOMA CA"
   },
   {
@@ -904,7 +904,7 @@
   },
   {
     "pro": "51609",
-    "status": "DISPATCHED",
+    "status": "PICKUP",
     "pu_date": "2026-12-03",
     "pu_city": "MONCURE",
     "pu_state": "NC",
@@ -916,7 +916,7 @@
     "equipment": "Van",
     "weight_lbs": 44000,
     "carrier_rate": 900,
-    "updated_at": "2026-12-03T13:02:39.760322+00:00",
+    "updated_at": "2026-12-03T13:24:42.886953+00:00",
     "lane": "MONCURE NC-ATLANTA GA"
   },
   {
