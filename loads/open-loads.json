@@ -183,9 +183,9 @@
     "del_state": "TX",
     "del_hours": "0800-1500",
     "equipment": "Van",
-    "weight_lbs": 36000,
+    "weight_lbs": 33000,
     "carrier_rate": 2100,
-    "updated_at": "2026-12-03T16:14:39.969695+00:00",
+    "updated_at": "2026-12-03T16:18:29.637349+00:00",
     "lane": "LAGRANGE GA-DALLAS TX"
   },
   {
