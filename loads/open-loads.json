@@ -359,6 +359,23 @@
     "lane": "CLAXTON GA-CHARLESTON SC"
   },
   {
+    "pro": "51665",
+    "status": "OPEN",
+    "pu_date": "2026-12-10",
+    "pu_city": "BELCAMP",
+    "pu_state": "MD",
+    "pu_hours": "0700-1500",
+    "del_date": "2026-12-14",
+    "del_city": "EL PASO",
+    "del_state": "TX",
+    "del_hours": "0630-1500",
+    "equipment": "Van",
+    "weight_lbs": 8000,
+    "carrier_rate": 4200,
+    "updated_at": "2026-12-03T15:28:40.619438+00:00",
+    "lane": "BELCAMP MD-EL PASO TX"
+  },
+  {
     "pro": "50924",
     "status": "OPEN",
     "pu_date": "2026-12-11",
