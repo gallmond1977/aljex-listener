@@ -780,7 +780,7 @@
     "equipment": "Van",
     "weight_lbs": 44000,
     "carrier_rate": 875,
-    "updated_at": "2026-12-03T20:58:19.585910+00:00",
+    "updated_at": "2026-12-03T21:13:44.936459+00:00",
     "lane": "COLUMBIA SC-ATLANTA GA"
   },
   {
@@ -814,7 +814,7 @@
     "equipment": "Van Hazmat",
     "weight_lbs": 44900,
     "carrier_rate": 2100,
-    "updated_at": "2026-12-03T18:13:39.475492+00:00",
+    "updated_at": "2026-12-03T21:13:36.955026+00:00",
     "lane": "OAKLAND TN-MONTICELLO IL"
   }
 ]
