@@ -97,8 +97,8 @@
     "del_hours": "0600-1100",
     "equipment": "Van Hazmat",
     "weight_lbs": 42000,
-    "carrier_rate": 2800,
-    "updated_at": "2026-12-03T16:07:23.458188+00:00",
+    "carrier_rate": 3000,
+    "updated_at": "2026-12-03T16:15:08.414566+00:00",
     "lane": "OAKLAND TN-SALISBURY NC"
   },
   {
@@ -170,6 +170,23 @@
     "carrier_rate": null,
     "updated_at": "2026-12-03T13:57:55.419768+00:00",
     "lane": "COLUMBUS GA-STEVENS PA"
+  },
+  {
+    "pro": "51667",
+    "status": "OPEN",
+    "pu_date": "2026-12-04",
+    "pu_city": "LAGRANGE",
+    "pu_state": "GA",
+    "pu_hours": "0800-1500",
+    "del_date": "2026-12-07",
+    "del_city": "DALLAS",
+    "del_state": "TX",
+    "del_hours": "0800-1500",
+    "equipment": "Van",
+    "weight_lbs": 36000,
+    "carrier_rate": 2100,
+    "updated_at": "2026-12-03T16:14:39.969695+00:00",
+    "lane": "LAGRANGE GA-DALLAS TX"
   },
   {
     "pro": "51481",
