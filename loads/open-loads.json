@@ -102,6 +102,23 @@
     "lane": "CALHOUN GA-LINCOLNTON NC"
   },
   {
+    "pro": "51664",
+    "status": "OPEN",
+    "pu_date": "2026-12-03",
+    "pu_city": "CANTON",
+    "pu_state": "OH",
+    "pu_hours": "0800-1500",
+    "del_date": "2026-12-04",
+    "del_city": "BEAUFORT",
+    "del_state": "SC",
+    "del_hours": "0800-1400",
+    "equipment": "Flatbed w/ Tarps",
+    "weight_lbs": 46900,
+    "carrier_rate": 2500,
+    "updated_at": "2026-12-03T14:30:08.639804+00:00",
+    "lane": "CANTON OH-BEAUFORT SC"
+  },
+  {
     "pro": "8890476",
     "status": "OPEN",
     "spot": true,
