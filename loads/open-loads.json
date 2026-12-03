@@ -23,14 +23,14 @@
     "pu_city": "MACON",
     "pu_state": "GA",
     "pu_hours": "0800-1600",
-    "del_date": "2026-12-03",
+    "del_date": "2026-12-04",
     "del_city": "AUGUSTA",
     "del_state": "GA",
     "del_hours": "0800-1200",
     "equipment": "Flatbed",
     "weight_lbs": 47000,
     "carrier_rate": 700,
-    "updated_at": "2026-12-02T20:41:38.614529+00:00",
+    "updated_at": "2026-12-03T18:29:59.190382+00:00",
     "lane": "MACON GA-AUGUSTA GA"
   },
   {
@@ -66,23 +66,6 @@
     "carrier_rate": 3000,
     "updated_at": "2026-12-03T17:40:33.200289+00:00",
     "lane": "OAKLAND TN-SALISBURY NC"
-  },
-  {
-    "pro": "51670",
-    "status": "OPEN",
-    "pu_date": "2026-12-03",
-    "pu_city": "MACON",
-    "pu_state": "GA",
-    "pu_hours": "1530-1700",
-    "del_date": "2026-12-04",
-    "del_city": "OPP",
-    "del_state": "AL",
-    "del_hours": "0800",
-    "equipment": "Flatbed Hot Shot",
-    "weight_lbs": 3800,
-    "carrier_rate": 500,
-    "updated_at": "2026-12-03T18:24:41.793364+00:00",
-    "lane": "MACON GA-OPP AL"
   },
   {
     "pro": "8890476",
