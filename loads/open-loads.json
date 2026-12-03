@@ -799,22 +799,5 @@
     "carrier_rate": 2100,
     "updated_at": "2026-12-03T18:13:39.475492+00:00",
     "lane": "OAKLAND TN-MONTICELLO IL"
-  },
-  {
-    "pro": "51628",
-    "status": "COVERED",
-    "pu_date": "2026-12-04",
-    "pu_city": "WINCHESTER",
-    "pu_state": "KY",
-    "pu_hours": "1000-1200",
-    "del_date": "2026-12-05",
-    "del_city": "UXBRIDGE",
-    "del_state": "MA",
-    "del_hours": "1700",
-    "equipment": "Van",
-    "weight_lbs": 8277,
-    "carrier_rate": 3800,
-    "updated_at": "2026-12-03T18:44:27.371433+00:00",
-    "lane": "WINCHESTER KY-UXBRIDGE MA"
   }
 ]
