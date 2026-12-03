@@ -85,23 +85,6 @@
     "lane": "OAKLAND TN-SALISBURY NC"
   },
   {
-    "pro": "51668",
-    "status": "OPEN",
-    "pu_date": "2026-12-03",
-    "pu_city": "AMERICUS",
-    "pu_state": "GA",
-    "pu_hours": "0630-1700",
-    "del_date": "2026-12-04",
-    "del_city": "LILLINGTON",
-    "del_state": "NC",
-    "del_hours": "0800",
-    "equipment": "Sprinter Van",
-    "weight_lbs": 2200,
-    "carrier_rate": 650,
-    "updated_at": "2026-12-03T17:01:20.251680+00:00",
-    "lane": "AMERICUS GA-LILLINGTON NC"
-  },
-  {
     "pro": "8890476",
     "status": "OPEN",
     "spot": true,
@@ -404,9 +387,9 @@
     "del_state": "TX",
     "del_hours": "0630-1500",
     "equipment": "Van",
-    "weight_lbs": 8000,
+    "weight_lbs": 15000,
     "carrier_rate": 4200,
-    "updated_at": "2026-12-03T15:54:13.760744+00:00",
+    "updated_at": "2026-12-03T17:11:24.385236+00:00",
     "lane": "BELCAMP MD-EL PASO TX"
   },
   {
@@ -887,7 +870,7 @@
   },
   {
     "pro": "51626",
-    "status": "COVERED",
+    "status": "DISPATCHED",
     "pu_date": "2026-12-03",
     "pu_city": "COLUMBIA",
     "pu_state": "SC",
@@ -899,7 +882,7 @@
     "equipment": "Van",
     "weight_lbs": 44000,
     "carrier_rate": 875,
-    "updated_at": "2026-12-03T16:44:37.353555+00:00",
+    "updated_at": "2026-12-03T17:14:17.023547+00:00",
     "lane": "COLUMBIA SC-ATLANTA GA"
   },
   {
