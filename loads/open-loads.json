@@ -91,14 +91,14 @@
     "pu_city": "AMERICUS",
     "pu_state": "GA",
     "pu_hours": "0630-1700",
-    "del_date": "",
+    "del_date": "2026-12-04",
     "del_city": "LILLINGTON",
     "del_state": "NC",
     "del_hours": "0800",
     "equipment": "Sprinter Van",
     "weight_lbs": 2200,
     "carrier_rate": 650,
-    "updated_at": "2026-12-03T16:54:29.597385+00:00",
+    "updated_at": "2026-12-03T17:01:20.251680+00:00",
     "lane": "AMERICUS GA-LILLINGTON NC"
   },
   {
@@ -116,7 +116,7 @@
     "equipment": "Flatbed w/ Tarps",
     "weight_lbs": 47500,
     "carrier_rate": 1600,
-    "updated_at": "2026-12-02T21:28:20.266397+00:00",
+    "updated_at": "2026-12-03T17:02:26.942324+00:00",
     "lane": "SIGEL IL-KANSAS CITY MO"
   },
   {
@@ -819,7 +819,7 @@
   },
   {
     "pro": "51585",
-    "status": "CONSIGNEE",
+    "status": "DELIVERED",
     "pu_date": "2026-12-02",
     "pu_city": "MACON",
     "pu_state": "GA",
@@ -831,7 +831,7 @@
     "equipment": "Flatbed",
     "weight_lbs": 47000,
     "carrier_rate": 700,
-    "updated_at": "2026-12-03T16:26:29.699743+00:00",
+    "updated_at": "2026-12-03T17:02:48.842593+00:00",
     "lane": "MACON GA-AUGUSTA GA"
   },
   {
