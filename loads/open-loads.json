@@ -85,23 +85,6 @@
     "lane": "MONCURE NC-ATLANTA GA"
   },
   {
-    "pro": "51658",
-    "status": "OPEN",
-    "pu_date": "2026-12-03",
-    "pu_city": "PENDERGRASS",
-    "pu_state": "GA",
-    "pu_hours": "1430",
-    "del_date": "2026-12-04",
-    "del_city": "ZEBULON",
-    "del_state": "NC",
-    "del_hours": "0700-0900",
-    "equipment": "Van",
-    "weight_lbs": 40124,
-    "carrier_rate": 1200,
-    "updated_at": "2026-12-03T12:40:20.902260+00:00",
-    "lane": "PENDERGRASS GA-ZEBULON NC"
-  },
-  {
     "pro": "51660",
     "status": "OPEN",
     "pu_date": "2026-12-03",
@@ -245,7 +228,7 @@
     "pu_date": "2026-12-07",
     "pu_city": "MOUNT STERLING",
     "pu_state": "KY",
-    "pu_hours": "",
+    "pu_hours": "1100",
     "del_date": "2026-12-10",
     "del_city": "MIRA LOMA",
     "del_state": "CA",
@@ -253,7 +236,7 @@
     "equipment": "Van",
     "weight_lbs": 9600,
     "carrier_rate": null,
-    "updated_at": "2026-12-02T21:09:00.449779+00:00",
+    "updated_at": "2026-12-03T13:20:08.578779+00:00",
     "lane": "MOUNT STERLING KY-MIRA LOMA CA"
   },
   {
@@ -952,23 +935,6 @@
     "carrier_rate": 1100,
     "updated_at": "2026-12-03T01:10:15.190243+00:00",
     "lane": "WINCHESTER KY-JOLIET IL"
-  },
-  {
-    "pro": "51657",
-    "status": "COVERED",
-    "pu_date": "2026-12-03",
-    "pu_city": "PENDERGRASS",
-    "pu_state": "GA",
-    "pu_hours": "1300",
-    "del_date": "2026-12-04",
-    "del_city": "ZEBULON",
-    "del_state": "NC",
-    "del_hours": "0700-0900",
-    "equipment": "Van",
-    "weight_lbs": 40124,
-    "carrier_rate": 1300,
-    "updated_at": "2026-12-03T12:40:57.745419+00:00",
-    "lane": "PENDERGRASS GA-ZEBULON NC"
   },
   {
     "pro": "51647",
