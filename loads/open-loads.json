@@ -68,6 +68,23 @@
     "lane": "OAKLAND TN-SALISBURY NC"
   },
   {
+    "pro": "51670",
+    "status": "OPEN",
+    "pu_date": "2026-12-03",
+    "pu_city": "MACON",
+    "pu_state": "GA",
+    "pu_hours": "1530-1700",
+    "del_date": "2026-12-04",
+    "del_city": "OPP",
+    "del_state": "AL",
+    "del_hours": "0800",
+    "equipment": "Flatbed Hot Shot",
+    "weight_lbs": 3800,
+    "carrier_rate": 600,
+    "updated_at": "2026-12-03T18:03:51.918316+00:00",
+    "lane": "MACON GA-OPP AL"
+  },
+  {
     "pro": "8890476",
     "status": "OPEN",
     "spot": true,
