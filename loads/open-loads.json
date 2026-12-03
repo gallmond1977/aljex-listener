@@ -85,6 +85,40 @@
     "lane": "MONCURE NC-ATLANTA GA"
   },
   {
+    "pro": "51661",
+    "status": "OPEN",
+    "pu_date": "2026-12-03",
+    "pu_city": "CALHOUN",
+    "pu_state": "GA",
+    "pu_hours": "0800-1400",
+    "del_date": "2026-12-04",
+    "del_city": "RICHMOND",
+    "del_state": "VA",
+    "del_hours": "0700-1500",
+    "equipment": "Reefer",
+    "weight_lbs": 31000,
+    "carrier_rate": 2400,
+    "updated_at": "2026-12-03T13:36:52.688741+00:00",
+    "lane": "CALHOUN GA-RICHMOND VA"
+  },
+  {
+    "pro": "51662",
+    "status": "OPEN",
+    "pu_date": "2026-12-03",
+    "pu_city": "CALHOUN",
+    "pu_state": "GA",
+    "pu_hours": "0800-1400",
+    "del_date": "2026-12-04",
+    "del_city": "LINCOLNTON",
+    "del_state": "NC",
+    "del_hours": "0700-1200",
+    "equipment": "Reefer",
+    "weight_lbs": 34000,
+    "carrier_rate": 1850,
+    "updated_at": "2026-12-03T13:38:39.390002+00:00",
+    "lane": "CALHOUN GA-LINCOLNTON NC"
+  },
+  {
     "pro": "8890476",
     "status": "OPEN",
     "spot": true,
@@ -870,7 +904,7 @@
   },
   {
     "pro": "51636",
-    "status": "PICKUP",
+    "status": "LOADED",
     "pu_date": "2026-12-03",
     "pu_city": "WINCHESTER",
     "pu_state": "KY",
@@ -882,7 +916,7 @@
     "equipment": "Van",
     "weight_lbs": 11280,
     "carrier_rate": 1100,
-    "updated_at": "2026-12-03T01:10:15.190243+00:00",
+    "updated_at": "2026-12-03T13:40:15.346161+00:00",
     "lane": "WINCHESTER KY-JOLIET IL"
   },
   {
