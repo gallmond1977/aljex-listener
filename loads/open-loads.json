@@ -904,7 +904,7 @@
   },
   {
     "pro": "51657",
-    "status": "PICKUP",
+    "status": "LOADED",
     "pu_date": "2026-12-03",
     "pu_city": "PENDERGRASS",
     "pu_state": "GA",
@@ -916,7 +916,7 @@
     "equipment": "Van",
     "weight_lbs": 40124,
     "carrier_rate": 1300,
-    "updated_at": "2026-12-03T04:27:52.511860+00:00",
+    "updated_at": "2026-12-03T10:37:12.140777+00:00",
     "lane": "PENDERGRASS GA-ZEBULON NC"
   },
   {
