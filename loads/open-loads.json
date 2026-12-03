@@ -85,23 +85,6 @@
     "lane": "MONCURE NC-ATLANTA GA"
   },
   {
-    "pro": "51662",
-    "status": "OPEN",
-    "pu_date": "2026-12-03",
-    "pu_city": "CALHOUN",
-    "pu_state": "GA",
-    "pu_hours": "0800-1400",
-    "del_date": "2026-12-04",
-    "del_city": "LINCOLNTON",
-    "del_state": "NC",
-    "del_hours": "0700-1200",
-    "equipment": "Reefer",
-    "weight_lbs": 34000,
-    "carrier_rate": 1800,
-    "updated_at": "2026-12-03T14:32:18.282416+00:00",
-    "lane": "CALHOUN GA-LINCOLNTON NC"
-  },
-  {
     "pro": "51664",
     "status": "OPEN",
     "pu_date": "2026-12-03",
@@ -853,7 +836,7 @@
   },
   {
     "pro": "51609",
-    "status": "PICKUP",
+    "status": "LOADED",
     "pu_date": "2026-12-03",
     "pu_city": "MONCURE",
     "pu_state": "NC",
@@ -865,7 +848,7 @@
     "equipment": "Van",
     "weight_lbs": 44000,
     "carrier_rate": 900,
-    "updated_at": "2026-12-03T13:25:31.195570+00:00",
+    "updated_at": "2026-12-03T14:35:29.196030+00:00",
     "lane": "MONCURE NC-ATLANTA GA"
   },
   {
