@@ -113,9 +113,9 @@
     "del_state": "NC",
     "del_hours": "0600-1100",
     "equipment": "Van Hazmat",
-    "weight_lbs": 44900,
+    "weight_lbs": 42000,
     "carrier_rate": 2800,
-    "updated_at": "2026-12-03T15:54:47.615125+00:00",
+    "updated_at": "2026-12-03T15:58:47.662772+00:00",
     "lane": "OAKLAND TN-SALISBURY NC"
   },
   {
