@@ -865,7 +865,7 @@
     "equipment": "Van",
     "weight_lbs": 15149,
     "carrier_rate": 3000,
-    "updated_at": "2026-12-03T12:25:27.544359+00:00",
+    "updated_at": "2026-12-03T12:33:51.173624+00:00",
     "lane": "WINCHESTER KY-BURLINGTON NJ"
   },
   {
@@ -904,7 +904,7 @@
   },
   {
     "pro": "51657",
-    "status": "LOADED",
+    "status": "COVERED",
     "pu_date": "2026-12-03",
     "pu_city": "PENDERGRASS",
     "pu_state": "GA",
@@ -916,7 +916,7 @@
     "equipment": "Van",
     "weight_lbs": 40124,
     "carrier_rate": 1300,
-    "updated_at": "2026-12-03T10:37:12.140777+00:00",
+    "updated_at": "2026-12-03T12:35:09.823901+00:00",
     "lane": "PENDERGRASS GA-ZEBULON NC"
   },
   {
