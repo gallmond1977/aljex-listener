@@ -172,23 +172,6 @@
     "lane": "COLUMBUS GA-STEVENS PA"
   },
   {
-    "pro": "51667",
-    "status": "OPEN",
-    "pu_date": "2026-12-04",
-    "pu_city": "LAGRANGE",
-    "pu_state": "GA",
-    "pu_hours": "0800-1500",
-    "del_date": "2026-12-07",
-    "del_city": "DALLAS",
-    "del_state": "TX",
-    "del_hours": "0800-1500",
-    "equipment": "Van",
-    "weight_lbs": 33000,
-    "carrier_rate": 2100,
-    "updated_at": "2026-12-03T16:18:29.637349+00:00",
-    "lane": "LAGRANGE GA-DALLAS TX"
-  },
-  {
     "pro": "51481",
     "status": "OPEN",
     "pu_date": "2026-12-07",
