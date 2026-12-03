@@ -819,7 +819,7 @@
   },
   {
     "pro": "51585",
-    "status": "DELIVERED",
+    "status": "RELEASED",
     "pu_date": "2026-12-02",
     "pu_city": "MACON",
     "pu_state": "GA",
@@ -831,12 +831,12 @@
     "equipment": "Flatbed",
     "weight_lbs": 47000,
     "carrier_rate": 700,
-    "updated_at": "2026-12-03T17:02:48.842593+00:00",
+    "updated_at": "2026-12-03T17:08:11.966748+00:00",
     "lane": "MACON GA-AUGUSTA GA"
   },
   {
     "pro": "51599",
-    "status": "DELIVERED",
+    "status": "RELEASED",
     "pu_date": "2026-12-02",
     "pu_city": "WINCHESTER",
     "pu_state": "KY",
@@ -848,7 +848,7 @@
     "equipment": "Van",
     "weight_lbs": 11280,
     "carrier_rate": 1100,
-    "updated_at": "2026-12-03T14:16:01.753837+00:00",
+    "updated_at": "2026-12-03T17:09:21.195704+00:00",
     "lane": "WINCHESTER KY-JOLIET IL"
   },
   {
