@@ -51,23 +51,6 @@
     "lane": "COLUMBIA SC-ATLANTA GA"
   },
   {
-    "pro": "51666",
-    "status": "OPEN",
-    "pu_date": "2026-12-03",
-    "pu_city": "OAKLAND",
-    "pu_state": "TN",
-    "pu_hours": "1000-1500",
-    "del_date": "2026-12-04",
-    "del_city": "SALISBURY",
-    "del_state": "NC",
-    "del_hours": "0600-1100",
-    "equipment": "Van Hazmat",
-    "weight_lbs": 44940,
-    "carrier_rate": 3000,
-    "updated_at": "2026-12-03T17:40:33.200289+00:00",
-    "lane": "OAKLAND TN-SALISBURY NC"
-  },
-  {
     "pro": "8890476",
     "status": "OPEN",
     "spot": true,
@@ -116,9 +99,26 @@
     "del_hours": "0700",
     "equipment": "Van",
     "weight_lbs": 44106,
-    "carrier_rate": null,
-    "updated_at": "2026-12-03T13:57:55.419768+00:00",
+    "carrier_rate": 2600,
+    "updated_at": "2026-12-03T19:32:00.124556+00:00",
     "lane": "COLUMBUS GA-STEVENS PA"
+  },
+  {
+    "pro": "51666",
+    "status": "OPEN",
+    "pu_date": "2026-12-04",
+    "pu_city": "OAKLAND",
+    "pu_state": "TN",
+    "pu_hours": "1000-1500",
+    "del_date": "2026-12-07",
+    "del_city": "SALISBURY",
+    "del_state": "NC",
+    "del_hours": "0600-1100",
+    "equipment": "Van Hazmat",
+    "weight_lbs": 44940,
+    "carrier_rate": 2000,
+    "updated_at": "2026-12-03T19:31:02.834246+00:00",
+    "lane": "OAKLAND TN-SALISBURY NC"
   },
   {
     "pro": "51592",
