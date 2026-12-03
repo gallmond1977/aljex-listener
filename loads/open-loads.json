@@ -80,8 +80,8 @@
     "del_hours": "0800",
     "equipment": "Flatbed Hot Shot",
     "weight_lbs": 3800,
-    "carrier_rate": 600,
-    "updated_at": "2026-12-03T18:03:51.918316+00:00",
+    "carrier_rate": 500,
+    "updated_at": "2026-12-03T18:12:13.302618+00:00",
     "lane": "MACON GA-OPP AL"
   },
   {
@@ -119,23 +119,6 @@
     "carrier_rate": 2700,
     "updated_at": "2026-12-02T20:22:48.294090+00:00",
     "lane": "MINERVA OH-ATLANTA GA"
-  },
-  {
-    "pro": "51392",
-    "status": "OPEN",
-    "pu_date": "2026-12-04",
-    "pu_city": "OAKLAND",
-    "pu_state": "TN",
-    "pu_hours": "0800-1400",
-    "del_date": "2026-12-07",
-    "del_city": "MONTICELLO",
-    "del_state": "IL",
-    "del_hours": "0600-1400",
-    "equipment": "Van Hazmat",
-    "weight_lbs": 44900,
-    "carrier_rate": 2000,
-    "updated_at": "2026-12-03T16:50:30.849617+00:00",
-    "lane": "OAKLAND TN-MONTICELLO IL"
   },
   {
     "pro": "51663",
@@ -816,6 +799,23 @@
     "carrier_rate": 1100,
     "updated_at": "2026-12-03T13:48:33.365620+00:00",
     "lane": "WINCHESTER KY-JOLIET IL"
+  },
+  {
+    "pro": "51392",
+    "status": "COVERED",
+    "pu_date": "2026-12-04",
+    "pu_city": "OAKLAND",
+    "pu_state": "TN",
+    "pu_hours": "0800-1400",
+    "del_date": "2026-12-07",
+    "del_city": "MONTICELLO",
+    "del_state": "IL",
+    "del_hours": "0600-1400",
+    "equipment": "Van Hazmat",
+    "weight_lbs": 44900,
+    "carrier_rate": 2100,
+    "updated_at": "2026-12-03T18:13:39.475492+00:00",
+    "lane": "OAKLAND TN-MONTICELLO IL"
   },
   {
     "pro": "51628",
