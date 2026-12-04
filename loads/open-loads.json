@@ -92,33 +92,16 @@
     "pu_date": "2026-12-07",
     "pu_city": "WINCHESTER",
     "pu_state": "KY",
-    "pu_hours": "1200-1300",
+    "pu_hours": "1200-1400",
     "del_date": "2026-12-08",
     "del_city": "UXBRIDGE",
     "del_state": "MA",
     "del_hours": "1900",
     "equipment": "Van",
-    "weight_lbs": 4801,
+    "weight_lbs": 13078,
     "carrier_rate": 3600,
-    "updated_at": "2026-12-02T12:49:11.224046+00:00",
+    "updated_at": "2026-12-04T17:47:20.574878+00:00",
     "lane": "WINCHESTER KY-UXBRIDGE MA"
-  },
-  {
-    "pro": "51678",
-    "status": "OPEN",
-    "pu_date": "2026-12-07",
-    "pu_city": "MIDLAND",
-    "pu_state": "GA",
-    "pu_hours": "0730-0800",
-    "del_date": "2026-12-07",
-    "del_city": "ATLANTA",
-    "del_state": "GA",
-    "del_hours": "",
-    "equipment": "Flatbed Hot Shot",
-    "weight_lbs": 3700,
-    "carrier_rate": 500,
-    "updated_at": "2026-12-04T17:44:51.638246+00:00",
-    "lane": "MIDLAND GA-ATLANTA GA"
   },
   {
     "pro": "50287",
@@ -181,11 +164,11 @@
     "del_date": "2026-12-11",
     "del_city": "FISHERS ISLAND",
     "del_state": "NY",
-    "del_hours": "",
+    "del_hours": "CALL!",
     "equipment": "26' Straight Box Truck",
     "weight_lbs": 7700,
     "carrier_rate": 1300,
-    "updated_at": "2026-12-04T17:44:56.116594+00:00",
+    "updated_at": "2026-12-04T17:47:43.028768+00:00",
     "lane": "RICHMOND VA-FISHERS ISLAND NY"
   },
   {
@@ -287,7 +270,7 @@
     "equipment": "26' Straight Box Truck",
     "weight_lbs": 8100,
     "carrier_rate": 1300,
-    "updated_at": "2026-12-04T17:42:22.064284+00:00",
+    "updated_at": "2026-12-04T17:45:48.366032+00:00",
     "lane": "RICHMOND VA-FISHERS ISLAND NY"
   },
   {
@@ -627,7 +610,7 @@
     "equipment": "Van Hazmat",
     "weight_lbs": 44900,
     "carrier_rate": 2100,
-    "updated_at": "2026-12-04T17:45:05.269087+00:00",
+    "updated_at": "2026-12-04T17:46:07.063891+00:00",
     "lane": "OAKLAND TN-MONTICELLO IL"
   },
   {
