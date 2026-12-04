@@ -478,6 +478,23 @@
     "lane": "MACON GA-AUGUSTA GA"
   },
   {
+    "pro": "51479",
+    "status": "RELEASED",
+    "pu_date": "2026-11-24",
+    "pu_city": "WINCHESTER",
+    "pu_state": "KY",
+    "pu_hours": "1300",
+    "del_date": "2026-11-25",
+    "del_city": "BURLINGTON",
+    "del_state": "NJ",
+    "del_hours": "1500",
+    "equipment": "Van",
+    "weight_lbs": 5775,
+    "carrier_rate": 2950,
+    "updated_at": "2026-12-04T12:29:44.856138+00:00",
+    "lane": "WINCHESTER KY-BURLINGTON NJ"
+  },
+  {
     "pro": "51524",
     "status": "RELEASED",
     "pu_date": "2026-11-24",
