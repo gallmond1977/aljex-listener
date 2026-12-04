@@ -274,14 +274,7 @@
 
   .pipeline-board { display: flex; gap: 12px; overflow-x: auto; padding-bottom: 8px; align-items: flex-start; }
   .pcol { flex: 1; min-width: 220px; }
-  .pcol-header {
-    display: flex; align-items: center; justify-content: space-between;
-    padding: 8px 4px; border-bottom: 2px solid var(--line); margin-bottom: 10px;
-  }
-  .pcol-title {
-    font-family: 'Oswald', sans-serif; font-size: 12px; text-transform: uppercase; letter-spacing: 0.04em;
-  }
-  .pcol-count { font-family: 'IBM Plex Mono', monospace; font-size: 11px; color: var(--chalk-dim); }
+  /* pcol-header / title / count restyled with the shared section headers below */
   .pcol-empty { font-size: 12px; color: var(--chalk-dim); padding: 10px 4px; }
   .unassigned-toggle {
     display: flex; align-items: center; gap: 6px; font-size: 12px;
@@ -585,8 +578,61 @@
   .day-stat .l { font-size: 11px; color: var(--chalk-dim); margin-top: 5px; }
   .day-stat.alert .n { color: var(--alert-red); }
   .day-section { margin-bottom: 24px; }
-  .day-section-hd { display: flex; justify-content: space-between; align-items: baseline; margin-bottom: 7px; }
-  .day-section h2 { font-size: 14px; font-weight: 650; margin: 0; }
+  /* Section headers — a tinted bar, a thick colored left edge, and a
+     colored count pill, so the start of each list is easy to spot. */
+  .sec-hd, .day-section-hd {
+    --sec: #4eb3e0;
+    --sec-bg: #17303c;
+    display: flex; align-items: center; justify-content: space-between; gap: 10px;
+    background: var(--sec-bg);
+    border: 1px solid var(--line);
+    border-left: 6px solid var(--sec);
+    border-radius: 8px;
+    padding: 8px 12px;
+    margin-bottom: 8px;
+  }
+  .sec-hd h2, .day-section-hd h2, .day-section h2 {
+    font-family: 'Oswald', sans-serif; font-size: 16px; font-weight: 600; margin: 0;
+    text-transform: uppercase; letter-spacing: 0.04em; color: var(--chalk);
+    display: flex; align-items: center; gap: 10px; line-height: 1.2;
+  }
+  .sec-hd .count-pill, .day-section-hd .count-pill {
+    background: var(--sec); color: #10151b;
+    font-family: 'IBM Plex Mono', monospace; font-size: 13px; font-weight: 600;
+    padding: 2px 8px; border-radius: 999px; letter-spacing: 0; text-transform: none;
+  }
+  .sec-hd .btn-link, .day-section-hd .btn-link { color: var(--chalk); }
+  .tone-due { --sec: #4eb3e0; --sec-bg: #17303c; }          /* blue */
+  .tone-overdue { --sec: #e0a72e; --sec-bg: #2a2214; }      /* amber */
+  .tone-shipped { --sec: #4cbe96; --sec-bg: #15241f; }      /* green */
+  .tone-quiet { --sec: #9b8ec4; --sec-bg: #1e1c28; }        /* purple */
+  .tone-logged { --sec: #7aa8c4; --sec-bg: #18242c; }       /* steel */
+
+  /* Same header treatment on the other tabs, so every section starts the same way. */
+  .cp-box > h2, .tool-box > h2 {
+    font-family: 'Oswald', sans-serif; font-size: 15px; font-weight: 600; margin: -14px -14px 14px;
+    text-transform: uppercase; letter-spacing: 0.04em;
+    background: #17303c; border-left: 6px solid #4eb3e0;
+    padding: 9px 14px; border-radius: 10px 10px 0 0;
+  }
+  .pcol-header {
+    display: flex; align-items: center; justify-content: space-between; gap: 8px;
+    background: color-mix(in srgb, var(--stage, var(--line)) 16%, var(--surface));
+    border: 1px solid var(--line);
+    border-left: 6px solid var(--stage, var(--line));
+    border-radius: 8px;
+    padding: 8px 12px;
+    margin-bottom: 10px;
+  }
+  .pcol-title {
+    font-family: 'Oswald', sans-serif; font-size: 15px; font-weight: 600;
+    text-transform: uppercase; letter-spacing: 0.04em; color: var(--chalk);
+  }
+  .pcol-count {
+    background: var(--stage, var(--chalk-dim)); color: #10151b;
+    font-family: 'IBM Plex Mono', monospace; font-size: 13px; font-weight: 600;
+    padding: 2px 8px; border-radius: 999px;
+  }
   .day-card { background: var(--surface); border: 1px solid var(--line); border-radius: 10px; overflow: hidden; }
   .day-item { display: grid; grid-template-columns: minmax(180px, 1.15fr) minmax(170px, 1fr) auto;
     gap: 12px; align-items: center; padding: 9px 14px; border-bottom: 1px solid var(--line); min-height: 52px; }
@@ -660,7 +706,6 @@
   .cp-grid { display: grid; grid-template-columns: 1fr 1.25fr; gap: 16px; margin-bottom: 16px; }
   @media (max-width: 900px) { .cp-grid { grid-template-columns: 1fr; } }
   .cp-box { background: var(--surface); border: 1px solid var(--line); border-radius: 10px; padding: 14px; margin-bottom: 16px; }
-  .cp-box h2 { font-size: 14px; margin: 0 0 12px; }
   .cp-fields { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; margin-bottom: 12px; }
   .cp-box input[type=text], .cp-box input[type=date], .cp-box textarea, .modal-box textarea, .modal-box input[type=date] {
     width: 100%; background: var(--surface-2); border: 1px solid var(--line); color: var(--chalk);
@@ -708,7 +753,6 @@
 
   /* Tools */
   .tool-box { background: var(--surface); border: 1px solid var(--line); border-radius: 10px; padding: 14px; margin-bottom: 14px; }
-  .tool-box h2 { font-size: 14px; margin: 0 0 4px; }
   .tool-box .tool-sub { font-size: 12px; color: var(--chalk-dim); margin: 0 0 10px; }
   .tool-box .leads-row { margin-bottom: 8px; }
   /* Empty dates read as a blank box, not mm/dd/yyyy */
@@ -2061,8 +2105,8 @@
       // spans the full width and its cards flow into as many columns as
       // fit. Side by side with other stages, each keeps its own column.
       return `<div class="pcol${isolated ? ' pcol-wide' : ''}" id="lead-col-${stage.key}">
-        <div class="pcol-header" style="border-bottom-color:${stage.color};">
-          <span class="pcol-title" style="color:${stage.color};">${escapeHtml(stage.label)}</span>
+        <div class="pcol-header" style="--stage:${stage.color};">
+          <span class="pcol-title">${escapeHtml(stage.label)}</span>
           <span class="pcol-count">${stageLeads.length}</span>
         </div>
         <div class="pdrop${isolated ? ' pdrop-grid' : ''}"
@@ -3711,7 +3755,7 @@
       ? `<button class="btn-link" onclick="dayExpanded['${key}']=!dayExpanded['${key}']; renderMyDay()">${dayExpanded[key] ? 'Show fewer' : `View all ${items.length}`}</button>`
       : '';
     return `<div class="day-section" id="day-sec-${key}">
-      <div class="day-section-hd"><h2>${title} <span class="count-pill">${items.length}</span></h2>${more}</div>
+      <div class="sec-hd tone-${key}"><h2>${title}<span class="count-pill">${items.length}</span></h2>${more}</div>
       <div class="day-card">${show.length ? show.map(renderItem).join('') : `<div class="day-empty">${emptyText}</div>`}</div>
     </div>`;
   }
@@ -3802,7 +3846,7 @@
       (logged.length ? daySectionHtml('logged', 'Logged today', logged, loggedItem, '', 5) : '') +
       daySectionHtml('overdue', 'Overdue follow-ups', overdue, overdueItem, 'Nobody is overdue.', 8) +
       daySectionHtml('shipped', 'Shipped this week', shipped, shippedItem, 'No loads yet this week.', 8) +
-      daySectionHtml('quiet', 'Gone quiet — 30+ days without a load', quiet, quietItem, 'Nobody has gone quiet.', 8);
+      daySectionHtml('quiet', 'Gone quiet', quiet, quietItem, 'Nobody has gone quiet.', 8);
   }
 
   function openOverdueFromDay() {
@@ -3936,7 +3980,8 @@
         : `<p class="empty" style="padding:6px 0">No contacts yet.</p>`;
     }
     const contactsHtml = `<div class="cp-box">
-      <div class="day-section-hd"><h2 style="margin:0">Contacts</h2>
+      <div class="sec-hd" style="margin:-14px -14px 12px; border-radius:10px 10px 0 0; border-top:0; border-right:0;">
+        <h2>Contacts</h2>
         <button class="btn-link" onclick="toggleAddContactForm('${safe}')">+ Add contact</button></div>
       ${contactsInner}
       <div class="contact-add-form" id="add-contact-form-${safe}" style="display:${customerPageOpenAdd ? 'block' : 'none'}; margin-top:10px">
