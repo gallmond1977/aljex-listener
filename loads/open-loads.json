@@ -87,23 +87,6 @@
     "lane": "COLUMBIA SC-ATLANTA GA"
   },
   {
-    "pro": "51675",
-    "status": "OPEN",
-    "pu_date": "2026-12-04",
-    "pu_city": "BUENA VISTA",
-    "pu_state": "GA",
-    "pu_hours": "1200-1430",
-    "del_date": "2026-12-07",
-    "del_city": "INDIAN TRAIL",
-    "del_state": "NC",
-    "del_hours": "0700-1500",
-    "equipment": "Van",
-    "weight_lbs": 43500,
-    "carrier_rate": 1200,
-    "updated_at": "2026-12-03T21:49:03.747222+00:00",
-    "lane": "BUENA VISTA GA-INDIAN TRAIL NC"
-  },
-  {
     "pro": "51592",
     "status": "OPEN",
     "pu_date": "2026-12-07",
