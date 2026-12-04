@@ -189,6 +189,23 @@
     "lane": "WINCHESTER KY-UXBRIDGE MA"
   },
   {
+    "pro": "51676",
+    "status": "OPEN",
+    "pu_date": "2026-12-07",
+    "pu_city": "COLUMBUS",
+    "pu_state": "GA",
+    "pu_hours": "0800-1500",
+    "del_date": "2026-12-08",
+    "del_city": "PANAMA CITY",
+    "del_state": "FL",
+    "del_hours": "0630-1500",
+    "equipment": "Flatbed w/ Tarps",
+    "weight_lbs": 47045,
+    "carrier_rate": 1000,
+    "updated_at": "2026-12-04T14:08:43.604039+00:00",
+    "lane": "COLUMBUS GA-PANAMA CITY FL"
+  },
+  {
     "pro": "50287",
     "status": "OPEN",
     "pu_date": "2026-12-08",
