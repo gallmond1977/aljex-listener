@@ -544,6 +544,178 @@
     background: var(--surface-2); border: 1px solid var(--line); color: var(--chalk);
     border-radius: 4px; padding: 5px 8px; font-family: 'Inter', sans-serif; font-size: 12px;
   }
+  /* ---------------------------------------------------------------
+     Redesign (Dec 2026): My Day home, customer page, Log call dialog,
+     one actions menu per row, Tools area, consistent fields.
+     --------------------------------------------------------------- */
+  .tab-row { display: flex; align-items: flex-end; }
+  .tab-row .tab-spacer { flex: 1; }
+  .tab-btn.tools-tab { font-size: 12px; }
+  .page-title { font-size: 20px; font-weight: 650; margin: 0 0 4px; letter-spacing: -.01em; }
+  .page-sub { color: var(--chalk-dim); margin: 0 0 18px; font-size: 13px; }
+  .back-link { background: none; border: 0; color: var(--brand-blue); padding: 0; margin: 0 0 12px; font-size: 12px; cursor: pointer; font-family: 'Inter', sans-serif; }
+
+  .field-label {
+    display: block; font-family: 'IBM Plex Mono', monospace; font-size: 10px;
+    letter-spacing: .04em; text-transform: uppercase; color: var(--chalk-dim); margin-bottom: 5px;
+  }
+  .pick { background: var(--surface-2); border: 1px solid var(--line); color: var(--chalk);
+    border-radius: 6px; padding: 7px 9px; font-family: 'Inter', sans-serif; font-size: 13px; min-width: 200px; }
+  .head-row { display: flex; align-items: flex-end; justify-content: space-between; gap: 12px; flex-wrap: wrap; margin-bottom: 16px; }
+  .head-row .who-pick { display: flex; flex-direction: column; }
+
+  .btn { display: inline-flex; align-items: center; justify-content: center; gap: 6px;
+    height: 32px; padding: 0 12px; border-radius: 6px; font-size: 12px; font-weight: 600;
+    font-family: 'Inter', sans-serif; border: 1px solid var(--line); background: var(--surface-2);
+    color: var(--chalk); cursor: pointer; white-space: nowrap; }
+  .btn:hover { border-color: var(--chalk-dim); }
+  .btn-primary { background: var(--brand-blue); border-color: var(--brand-blue); color: #fff; }
+  .btn-primary:hover { filter: brightness(1.08); border-color: var(--brand-blue); }
+  .btn-log { background: var(--brand-blue-dim); border-color: var(--brand-blue); color: var(--chalk); height: 28px; font-size: 11px; }
+  .btn-danger { background: #3a1a17; border-color: var(--alert-red); color: #ffd0cd; }
+  .btn-big { height: 40px; padding: 0 20px; font-size: 14px; }
+  .btn-link { background: none; border: 0; color: var(--brand-blue); padding: 0; font-size: 12px; cursor: pointer; font-family: 'Inter', sans-serif; }
+
+  /* My Day */
+  .day-stats { display: flex; gap: 10px; flex-wrap: wrap; margin-bottom: 20px; }
+  .day-stat { background: var(--surface); border: 1px solid var(--line); border-radius: 10px;
+    padding: 11px 15px; min-width: 140px; text-align: left; cursor: pointer; color: var(--chalk); font-family: 'Inter', sans-serif; }
+  .day-stat:hover { border-color: var(--brand-blue); }
+  .day-stat .n { font-size: 21px; font-weight: 650; line-height: 1; }
+  .day-stat .l { font-size: 11px; color: var(--chalk-dim); margin-top: 5px; }
+  .day-stat.alert .n { color: var(--alert-red); }
+  .day-section { margin-bottom: 24px; }
+  .day-section-hd { display: flex; justify-content: space-between; align-items: baseline; margin-bottom: 7px; }
+  .day-section h2 { font-size: 14px; font-weight: 650; margin: 0; }
+  .day-card { background: var(--surface); border: 1px solid var(--line); border-radius: 10px; overflow: hidden; }
+  .day-item { display: grid; grid-template-columns: minmax(180px, 1.15fr) minmax(170px, 1fr) auto;
+    gap: 12px; align-items: center; padding: 9px 14px; border-bottom: 1px solid var(--line); min-height: 52px; }
+  .day-item.team { grid-template-columns: minmax(180px, 1.15fr) 110px minmax(170px, 1fr) auto; }
+  .day-item:last-child { border-bottom: 0; }
+  .day-item:hover { background: var(--surface-2); }
+  .day-item.done { background: #15231f; }
+  .day-why { font-size: 12px; }
+  .day-why.bad { color: var(--alert-red); }
+  .day-why.ok { color: var(--active-teal); }
+  .day-why .snip { display: block; color: var(--chalk-dim); font-size: 11px; margin-top: 2px;
+    white-space: nowrap; overflow: hidden; text-overflow: ellipsis; max-width: 420px; }
+  .day-who { font-size: 11px; color: var(--chalk-dim); }
+  .day-empty { padding: 15px 14px; color: var(--chalk-dim); font-size: 12px; }
+
+  /* Rows: name + chip on one line, number · city under it */
+  .nm-line { display: flex; align-items: center; gap: 7px; min-width: 0; }
+  .nm-line .cust-name { white-space: nowrap; overflow: hidden; text-overflow: ellipsis; min-width: 0; }
+  .id-line { font-family: 'IBM Plex Mono', monospace; font-size: 10px; color: var(--chalk-dim);
+    margin-top: 2px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  .chip { display: inline-block; flex: none; font-family: 'IBM Plex Mono', monospace; font-size: 8.5px;
+    line-height: 1; text-transform: uppercase; letter-spacing: .04em; padding: 3px 5px; border-radius: 3px;
+    border: 1px solid var(--line); color: var(--chalk-dim); background: var(--surface-2); }
+  .chip.also { border-color: #4a7a62; color: #9dceb3; background: transparent; }
+
+  .ct { display: flex; align-items: flex-start; gap: 6px; min-width: 0; }
+  .ct .ct-txt { min-width: 0; flex: 1; }
+  .ct .ct-name { font-weight: 600; font-size: 12px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  .ct .ct-sub { font-size: 11px; color: var(--chalk-dim); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  .icon-btn { flex: none; width: 22px; height: 22px; border: 1px solid var(--line); border-radius: 4px;
+    background: transparent; color: var(--chalk-dim); font-size: 14px; line-height: 1; padding: 0; cursor: pointer; }
+  .icon-btn:hover { border-color: var(--brand-blue); color: var(--brand-blue); }
+  .more-chip { font-family: 'IBM Plex Mono', monospace; font-size: 10px; color: var(--brand-blue);
+    background: none; border: 0; padding: 0; cursor: pointer; }
+
+  .days-cell { display: inline-flex; align-items: center; gap: 7px; white-space: nowrap; }
+  .days-date { font-family: 'IBM Plex Mono', monospace; font-size: 10px; color: var(--chalk-dim); }
+
+  .my-customers-table tbody tr[data-service-cid] { height: 54px; }
+  .my-customers-table td { vertical-align: middle; position: relative; }
+  .my-customers-table input[type=text], .my-customers-table input[type=date] { height: 30px; }
+  .my-customers-table .save-state { position: absolute; right: 12px; bottom: 1px; height: auto; margin: 0; }
+  .my-customers-table .dash { color: var(--chalk-dim); }
+  .status-pick { display: flex; align-items: center; gap: 8px; margin-left: auto; }
+  .status-pick label { font-family: 'IBM Plex Mono', monospace; font-size: 10px; color: var(--chalk-dim); text-transform: uppercase; }
+  .status-pick select { background: var(--surface-2); border: 1px solid var(--line); color: var(--chalk);
+    border-radius: 6px; padding: 6px 8px; font-family: 'Inter', sans-serif; font-size: 12px; }
+  .filter-line { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; margin-bottom: 14px; }
+  .filter-line .filter-row { margin-bottom: 0; }
+
+  /* One actions menu per row */
+  .act { position: relative; display: inline-block; }
+  .act-btn { width: 30px; height: 30px; border-radius: 6px; border: 1px solid var(--line); background: transparent;
+    color: var(--chalk); font-size: 15px; line-height: 1; letter-spacing: 1px; cursor: pointer; padding: 0; }
+  .act-btn:hover, .act.open .act-btn { border-color: var(--brand-blue); color: var(--brand-blue); }
+  .act-menu { display: none; position: absolute; right: 0; top: 34px; min-width: 200px; z-index: 30;
+    background: var(--surface); border: 1px solid var(--line); border-radius: 8px;
+    box-shadow: 0 10px 28px rgba(0,0,0,.45); padding: 4px; text-align: left; }
+  .act.open .act-menu { display: block; }
+  .act-menu button { display: block; width: 100%; text-align: left; background: none; border: 0; color: var(--chalk);
+    padding: 7px 10px; border-radius: 5px; font-size: 12px; cursor: pointer; font-family: 'Inter', sans-serif; }
+  .act-menu button:hover { background: var(--surface-2); }
+  .act-menu button.danger { color: var(--alert-red); }
+
+  /* Customer page */
+  .cust-hero { display: flex; justify-content: space-between; align-items: flex-start; gap: 16px; margin-bottom: 4px; }
+  .cust-hero .page-title { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
+  .who-box { background: var(--surface); border: 1px solid var(--line); border-radius: 10px;
+    padding: 11px 14px; margin: 12px 0 18px; color: var(--chalk-dim); font-size: 13px; }
+  .who-box strong { color: var(--chalk); font-weight: 600; }
+  .cp-grid { display: grid; grid-template-columns: 1fr 1.25fr; gap: 16px; margin-bottom: 16px; }
+  @media (max-width: 900px) { .cp-grid { grid-template-columns: 1fr; } }
+  .cp-box { background: var(--surface); border: 1px solid var(--line); border-radius: 10px; padding: 14px; margin-bottom: 16px; }
+  .cp-box h2 { font-size: 14px; margin: 0 0 12px; }
+  .cp-fields { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; margin-bottom: 12px; }
+  .cp-box input[type=text], .cp-box input[type=date], .cp-box textarea, .modal-box textarea, .modal-box input[type=date] {
+    width: 100%; background: var(--surface-2); border: 1px solid var(--line); color: var(--chalk);
+    border-radius: 6px; padding: 7px 9px; font-family: 'Inter', sans-serif; font-size: 13px; }
+  .cp-box textarea, .modal-box textarea { resize: none; overflow: hidden; min-height: 60px; line-height: 1.45; }
+  .cp-box input:focus, .cp-box textarea:focus, .modal-box textarea:focus, .modal-box input:focus { outline: none; border-color: var(--brand-blue); }
+  .cp-contact { padding: 10px 0; border-bottom: 1px solid var(--line); }
+  .cp-contact:last-of-type { border-bottom: 0; }
+  .cp-contact-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
+  .cp-contact-grid .full { grid-column: 1 / -1; }
+  .cp-contact-actions { display: flex; gap: 12px; margin-top: 6px; align-items: center; }
+  .cp-note { padding: 9px 0; border-bottom: 1px solid var(--line); }
+  .cp-note:last-child { border-bottom: 0; }
+  .cp-note-meta { font-family: 'IBM Plex Mono', monospace; font-size: 10px; color: var(--chalk-dim); margin-bottom: 3px;
+    display: flex; gap: 10px; align-items: center; }
+  .cp-note-text { font-size: 13px; white-space: pre-wrap; }
+  .cp-loads { width: 100%; border-collapse: collapse; }
+  .cp-loads th { text-align: left; font-family: 'IBM Plex Mono', monospace; font-size: 10px; text-transform: uppercase;
+    color: var(--chalk-dim); padding: 7px 8px; border-bottom: 1px solid var(--line); background: var(--surface-2); font-weight: 500; }
+  .cp-loads td { padding: 7px 8px; border-bottom: 1px solid var(--line); font-size: 12px; }
+  .cp-loads tr:last-child td { border-bottom: 0; }
+  .cp-small-actions { display: flex; gap: 14px; flex-wrap: wrap; margin-top: 4px; }
+
+  /* Log call + Are you sure? dialogs */
+  .modal-overlay { display: none; position: fixed; inset: 0; background: rgba(8,10,14,.66); z-index: 200;
+    align-items: center; justify-content: center; padding: 20px; }
+  .modal-overlay.open { display: flex; }
+  .modal-box { background: var(--surface); border: 1px solid var(--line); border-radius: 12px; width: 100%;
+    max-width: 500px; padding: 18px 18px 14px; box-shadow: 0 20px 50px rgba(0,0,0,.5); }
+  .modal-box h2 { margin: 0 0 3px; font-size: 16px; }
+  .modal-box .modal-sub { margin: 0 0 14px; color: var(--chalk-dim); font-size: 12px; white-space: pre-line; }
+  .modal-field { margin-bottom: 13px; }
+  .choice-row { display: flex; flex-wrap: wrap; gap: 6px; }
+  .choice { background: var(--surface-2); border: 1px solid var(--line); border-radius: 16px; padding: 5px 11px;
+    color: var(--chalk); font-size: 12px; font-weight: 500; cursor: pointer; font-family: 'Inter', sans-serif; }
+  .choice.on { border-color: var(--brand-blue); color: #fff; background: var(--brand-blue-dim); }
+  .modal-actions { display: flex; justify-content: flex-end; gap: 8px; margin-top: 6px; }
+  .modal-error { color: var(--alert-red); font-size: 12px; margin: 0 0 8px; display: none; }
+
+  .toast { display: none; position: fixed; bottom: 18px; right: 18px; z-index: 210; background: #1f3a30;
+    color: var(--active-teal); border: 1px solid var(--active-teal); border-radius: 8px; padding: 9px 12px;
+    font-size: 12px; font-weight: 500; align-items: center; gap: 12px; }
+  .toast.open { display: flex; }
+  .toast .btn-link { color: #fff; text-decoration: underline; }
+
+  /* Tools */
+  .tool-box { background: var(--surface); border: 1px solid var(--line); border-radius: 10px; padding: 14px; margin-bottom: 14px; }
+  .tool-box h2 { font-size: 14px; margin: 0 0 4px; }
+  .tool-box .tool-sub { font-size: 12px; color: var(--chalk-dim); margin: 0 0 10px; }
+  .tool-box .leads-row { margin-bottom: 8px; }
+  /* Empty dates read as a blank box, not mm/dd/yyyy */
+  input[type=date].dt:invalid:not(:focus)::-webkit-datetime-edit { color: transparent; }
+  .my-customers-table td { padding-top: 7px; padding-bottom: 7px; }
+  #unassigned-body td { font-size: 13px; padding-top: 8px; padding-bottom: 8px; vertical-align: middle; }
+  #unassigned-body tr { height: 54px; }
 </style>
 </head>
 <body>
@@ -578,10 +750,34 @@
       <div id="global-search-results" class="global-search-results"></div>
     </div>
     <div class="tab-row">
-      <button class="tab-btn active" id="tab-btn-service" onclick="switchTab('service')">My Customers<span class="count-pill" id="service-count-pill">0</span></button>
+      <button class="tab-btn active" id="tab-btn-day" onclick="switchTab('day')">My Day</button>
+      <button class="tab-btn" id="tab-btn-service" onclick="switchTab('service')">My Customers<span class="count-pill" id="service-count-pill">0</span></button>
       <button class="tab-btn" id="tab-btn-leads" onclick="switchTab('leads')">Leads<span class="count-pill" id="leads-count-pill">0</span></button>
       <button class="tab-btn" id="tab-btn-unassigned" onclick="switchTab('unassigned')">Unassigned<span class="count-pill" id="unassigned-count-pill">0</span></button>
-      <button class="tab-btn" id="tab-btn-overdue" onclick="switchTab('overdue')">Overdue Touches<span class="count-pill alert-pill" id="overdue-count-pill">0</span></button>
+      <span class="tab-spacer"></span>
+      <button class="tab-btn tools-tab" id="tab-btn-tools" onclick="switchTab('tools')">Tools</button>
+      <span id="overdue-count-pill" style="display:none;">0</span>
+    </div>
+
+    <div class="tab-panel active" id="tab-panel-day">
+      <div class="head-row">
+        <div>
+          <h1 class="page-title" id="day-title">My Day</h1>
+          <p class="page-sub" id="day-sub" style="margin:0;"></p>
+        </div>
+        <div style="display:flex; gap:8px; align-items:flex-end;">
+          <div class="who-pick">
+            <label class="field-label" for="day-person-select">Working as</label>
+            <select id="day-person-select" class="pick" onchange="onDayPersonChange()"></select>
+          </div>
+          <button class="btn" onclick="loadAll()" title="Reload everything">Refresh</button>
+        </div>
+      </div>
+      <div id="day-body"><p class="empty-note">Loading…</p></div>
+    </div>
+
+    <div class="tab-panel" id="tab-panel-customer">
+      <div id="customer-page"></div>
     </div>
 
     <div class="tab-panel" id="tab-panel-leads">
@@ -675,80 +871,41 @@
       </div>
     </div>
 
-    <div class="tab-panel active" id="tab-panel-service">
-      <div class="rep-row">
-        <div class="who">
-          <label for="service-whoami-select">Showing</label>
-          <select id="service-whoami-select" onchange="rememberWhoami(this.value); serviceStatusFilter='all'; serviceKindFilter='all'; renderServiceRoster()"></select>
+    <div class="tab-panel" id="tab-panel-service">
+      <div class="head-row">
+        <div>
+          <h1 class="page-title">My Customers</h1>
+          <p class="page-sub" style="margin:0;">Commission and operations accounts in one list. Click a name to open the customer.</p>
         </div>
-        <button class="refresh-btn" onclick="loadAll()">Refresh</button>
+        <div style="display:flex; gap:8px; align-items:flex-end;">
+          <div class="who-pick">
+            <label class="field-label" for="service-whoami-select">Showing</label>
+            <select id="service-whoami-select" class="pick" onchange="rememberWhoami(this.value); serviceStatusFilter='all'; serviceKindFilter='all'; renderServiceRoster()"></select>
+          </div>
+          <button class="btn" onclick="loadAll()">Refresh</button>
+        </div>
       </div>
 
-      <div class="filter-row" id="kind-filter-row"></div>
-
-      <div class="dash-row" id="service-dashboard"></div>
-
-      <div class="leads-row" style="margin-top:0.5rem;">
-        <input type="text" id="service-search" placeholder="Search any customer to assign a service rep..."
-               oninput="renderServiceSearchResults()"
-               style="flex:1; max-width:420px; background:var(--surface-2); border:1px solid var(--line); color:var(--chalk); border-radius:4px; padding:8px 10px; font-family:'Inter',sans-serif; font-size:13px;" />
-        <button class="refresh-btn" onclick="toggleFixIdForm()">Fix wrong customer #</button>
-        <button class="refresh-btn" onclick="toggleRollUpForm()">Roll up branch to corporate</button>
+      <div class="filter-line">
+        <div class="filter-row" id="kind-filter-row"></div>
+        <div class="status-pick">
+          <label for="service-dashboard">Show</label>
+          <select id="service-dashboard" onchange="setServiceStatusFilter(this.value)"></select>
+        </div>
       </div>
-      <div id="service-search-results" style="margin-bottom:1.25rem;"></div>
-
-      <div class="leads-row" id="roll-up-form" style="display:none; flex-wrap:wrap;">
-        <div class="who">
-          <label for="roll-up-branch">Branch customer #</label>
-          <input type="text" id="roll-up-branch" class="text-input" placeholder="e.g. 102687" style="width:140px;" oninput="previewRollUp()" />
-        </div>
-        <div class="who">
-          <label for="roll-up-corp">Corporate customer #</label>
-          <input type="text" id="roll-up-corp" class="text-input" placeholder="e.g. 102683" style="width:140px;" oninput="previewRollUp()" />
-        </div>
-        <div class="who">
-          <label for="roll-up-label">Branch label</label>
-          <input type="text" id="roll-up-label" class="text-input" placeholder="e.g. Atlanta" style="width:140px;" />
-        </div>
-        <button class="refresh-btn" onclick="runRollUpBranch()">Roll it up</button>
-        <button class="refresh-btn" onclick="previewBackfillLinks()">Reconnect branch addresses</button>
-        <button class="refresh-btn" onclick="toggleRollUpForm()">Cancel</button>
-        <div id="backfill-result" style="flex-basis:100%; margin-top:8px;"></div>
-        <div id="rolled-up-list" style="flex-basis:100%; margin-top:10px;"></div>
-      </div>
-      <p class="empty-note" id="roll-up-preview" style="display:none; margin-bottom:0.5rem;"></p>
-      <p class="empty-note" id="roll-up-result" style="display:none; margin-bottom:1.25rem;"></p>
-
-      <div class="leads-row" id="fix-id-form" style="display:none; flex-wrap:wrap;">
-        <div class="who">
-          <label for="fix-id-old">Wrong customer #</label>
-          <input type="text" id="fix-id-old" class="text-input" placeholder="e.g. 104706" style="width:140px;" />
-        </div>
-        <div class="who">
-          <label for="fix-id-new">Correct Aljex customer #</label>
-          <input type="text" id="fix-id-new" class="text-input" placeholder="e.g. 100591" style="width:140px;" />
-        </div>
-        <label style="display:flex; align-items:center; gap:6px; font-family:'IBM Plex Mono',monospace; font-size:11px; color:var(--chalk-dim);">
-          <input type="checkbox" id="fix-id-force" />
-          Overwrite if the correct # already has its own info
-        </label>
-        <button class="refresh-btn" onclick="runFixCustomerId()">Fix it</button>
-        <button class="refresh-btn" onclick="toggleFixIdForm()">Cancel</button>
-      </div>
-      <p class="empty-note" id="fix-id-result" style="display:none; margin-bottom:1.25rem;"></p>
 
       <div class="roster">
         <table class="my-customers-table">
           <thead>
             <tr>
-              <th style="width:13%">Customer</th>
-              <th style="width:15%">Contact</th>
-              <th style="width:7%">Days since load</th>
-              <th style="width:12%">Last touched</th>
-              <th style="width:12%">Next touch</th>
-              <th style="width:10%">Next action</th>
+              <th style="width:20%">Customer</th>
+              <th style="width:18%">Contact</th>
+              <th style="width:10%">Days since load</th>
+              <th style="width:12%">Next call</th>
+              <th style="width:12%">Next action</th>
               <th style="width:12%">Commission exp.</th>
               <th style="width:auto">Notes</th>
+              <th style="width:46px"></th>
             </tr>
           </thead>
           <tbody id="service-body"></tbody>
@@ -757,8 +914,10 @@
     </div>
 
     <div class="tab-panel" id="tab-panel-overdue">
+      <button class="back-link" onclick="switchTab('day')">← Back to My Day</button>
+      <h1 class="page-title">Overdue follow-ups</h1>
+      <p class="page-sub">Operations accounts with no load and no logged call in 15+ days. Click a name to open it and log a call.</p>
       <div class="rep-row">
-        <p class="empty-note" style="margin:0;">Accounts with no load and no logged touch in 15+ days — these aren't being worked. Read-only — go to My Customers to update one.</p>
         <div class="who">
           <label for="overdue-rep-filter">Rep</label>
           <select id="overdue-rep-filter" onchange="renderOverdueReport()">
@@ -784,20 +943,107 @@
         </table>
       </div>
     </div>
-  </div>
 
-  <div id="customer-detail-overlay" class="detail-overlay" style="display:none;" onclick="if(event.target===this) closeCustomerDetail()">
-    <div class="detail-panel">
-      <div class="detail-head">
-        <div>
-          <div class="detail-name" id="detail-name"></div>
-          <div class="detail-sub" id="detail-sub"></div>
+    <div class="tab-panel" id="tab-panel-tools">
+      <h1 class="page-title">Tools</h1>
+      <p class="page-sub">Admin jobs you only need now and then. Every change asks "Are you sure?" first.</p>
+
+      <div class="tool-box">
+        <h2>Add a customer to someone's operations list</h2>
+        <p class="tool-sub">Search any customer, pick the person, and assign. Nothing changes in Aljex.</p>
+        <div class="leads-row">
+        <input type="text" id="service-search" placeholder="Search any customer to assign a service rep..."
+               oninput="renderServiceSearchResults()"
+               style="flex:1; max-width:420px; background:var(--surface-2); border:1px solid var(--line); color:var(--chalk); border-radius:4px; padding:8px 10px; font-family:'Inter',sans-serif; font-size:13px;" />
         </div>
-        <button class="refresh-btn" onclick="closeCustomerDetail()">Close</button>
+        <div id="service-search-results"></div>
       </div>
-      <div class="detail-body" id="detail-body"></div>
+
+      <div class="tool-box">
+        <h2>Fix a wrong customer number</h2>
+        <p class="tool-sub">Moves notes, contacts and assignments from a wrong number to the right Aljex number.</p>
+        <button class="btn" onclick="toggleFixIdForm()">Open</button>
+        <div style="margin-top:10px;"></div>
+      <div class="leads-row" id="fix-id-form" style="display:none; flex-wrap:wrap;">
+        <div class="who">
+          <label for="fix-id-old">Wrong customer #</label>
+          <input type="text" id="fix-id-old" class="text-input" placeholder="e.g. 104706" style="width:140px;" />
+        </div>
+        <div class="who">
+          <label for="fix-id-new">Correct Aljex customer #</label>
+          <input type="text" id="fix-id-new" class="text-input" placeholder="e.g. 100591" style="width:140px;" />
+        </div>
+        <label style="display:flex; align-items:center; gap:6px; font-family:'IBM Plex Mono',monospace; font-size:11px; color:var(--chalk-dim);">
+          <input type="checkbox" id="fix-id-force" />
+          Overwrite if the correct # already has its own info
+        </label>
+        <button class="refresh-btn" onclick="runFixCustomerId()">Fix it</button>
+        <button class="refresh-btn" onclick="toggleFixIdForm()">Cancel</button>
+      </div>
+      <p class="empty-note" id="fix-id-result" style="display:none; margin-bottom:1.25rem;"></p>
+
+      </div>
+
+      <div class="tool-box">
+        <h2>Roll a branch up to corporate</h2>
+        <p class="tool-sub">Hides a branch under its corporate account and moves its notes up. Can be undone below.</p>
+        <button class="btn" onclick="toggleRollUpForm()">Open</button>
+        <div style="margin-top:10px;"></div>
+      <div class="leads-row" id="roll-up-form" style="display:none; flex-wrap:wrap;">
+        <div class="who">
+          <label for="roll-up-branch">Branch customer #</label>
+          <input type="text" id="roll-up-branch" class="text-input" placeholder="e.g. 102687" style="width:140px;" oninput="previewRollUp()" />
+        </div>
+        <div class="who">
+          <label for="roll-up-corp">Corporate customer #</label>
+          <input type="text" id="roll-up-corp" class="text-input" placeholder="e.g. 102683" style="width:140px;" oninput="previewRollUp()" />
+        </div>
+        <div class="who">
+          <label for="roll-up-label">Branch label</label>
+          <input type="text" id="roll-up-label" class="text-input" placeholder="e.g. Atlanta" style="width:140px;" />
+        </div>
+        <button class="refresh-btn" onclick="runRollUpBranch()">Roll it up</button>
+        <button class="refresh-btn" onclick="previewBackfillLinks()">Reconnect branch addresses</button>
+        <button class="refresh-btn" onclick="toggleRollUpForm()">Cancel</button>
+        <div id="backfill-result" style="flex-basis:100%; margin-top:8px;"></div>
+        <div id="rolled-up-list" style="flex-basis:100%; margin-top:10px;"></div>
+      </div>
+      <p class="empty-note" id="roll-up-preview" style="display:none; margin-bottom:0.5rem;"></p>
+      <p class="empty-note" id="roll-up-result" style="display:none; margin-bottom:1.25rem;"></p>
+
+      </div>
     </div>
   </div>
+
+  <div id="log-call-modal" class="modal-overlay" onclick="if(event.target===this) closeLogCall()">
+    <div class="modal-box" role="dialog" aria-labelledby="log-call-title">
+      <h2 id="log-call-title">Log a call</h2>
+      <p class="modal-sub" id="log-call-sub"></p>
+      <div class="modal-field"><span class="field-label">How did it go?</span><div class="choice-row" id="log-call-results"></div></div>
+      <div class="modal-field"><label class="field-label" for="log-call-note">Note</label>
+        <textarea id="log-call-note" rows="2" placeholder="A short note about the call (optional)" oninput="autoGrow(this)"></textarea></div>
+      <div class="modal-field"><span class="field-label">Call them again</span><div class="choice-row" id="log-call-when"></div>
+        <input type="date" id="log-call-date" style="display:none; margin-top:8px; max-width:180px;" /></div>
+      <p class="modal-error" id="log-call-error"></p>
+      <div class="modal-actions">
+        <button class="btn" onclick="closeLogCall()">Cancel</button>
+        <button class="btn btn-primary" id="log-call-save" onclick="saveLogCall()">Save call</button>
+      </div>
+    </div>
+  </div>
+
+  <div id="confirm-modal" class="modal-overlay" onclick="if(event.target===this) finishConfirm(false)">
+    <div class="modal-box" role="alertdialog" aria-labelledby="confirm-title" style="max-width:440px;">
+      <h2 id="confirm-title">Are you sure?</h2>
+      <p class="modal-sub" id="confirm-body"></p>
+      <div class="modal-actions">
+        <button class="btn" id="confirm-cancel" onclick="finishConfirm(false)">Cancel</button>
+        <button class="btn btn-danger" id="confirm-ok" onclick="finishConfirm(true)">Yes</button>
+      </div>
+    </div>
+  </div>
+
+  <div id="toast" class="toast" role="status"><span id="toast-text"></span><button class="btn-link" id="toast-undo" style="display:none;">Undo</button></div>
 
   <div id="overdue-reminder-modal" style="display:none;" class="reminder-overlay">
     <div class="reminder-modal">
@@ -901,18 +1147,6 @@
         : "Couldn't load data — " + (e.message || 'unknown error') + ". Your login may be fine; the server may be down or still redeploying.";
       errEl.style.display = 'block';
     }
-  }
-
-  function switchTab(tab) {
-    document.getElementById('tab-btn-leads').classList.toggle('active', tab === 'leads');
-    document.getElementById('tab-btn-unassigned').classList.toggle('active', tab === 'unassigned');
-    document.getElementById('tab-btn-service').classList.toggle('active', tab === 'service');
-    document.getElementById('tab-btn-overdue').classList.toggle('active', tab === 'overdue');
-    document.getElementById('tab-panel-leads').classList.toggle('active', tab === 'leads');
-    document.getElementById('tab-panel-unassigned').classList.toggle('active', tab === 'unassigned');
-    document.getElementById('tab-panel-service').classList.toggle('active', tab === 'service');
-    document.getElementById('tab-panel-overdue').classList.toggle('active', tab === 'overdue');
-    if (tab === 'overdue') renderOverdueReport();
   }
 
   async function fetchJson(path) {
@@ -1027,6 +1261,8 @@
     renderRolledUpList();
     renderOverdueReport();
     syncLeadsFilterToWhoami();
+    populateDaySelect();
+    renderMyDay();
   }
 
   // Aljex stores a customer's sales rep inconsistently — sometimes as a
@@ -1152,7 +1388,7 @@
   }
 
   async function releaseCustomerOverride(cid, custName) {
-    if (!confirm(`Remove the manual assignment for ${custName || cid}? This only clears a leftover override in this tool — it won't touch anything in Aljex. After this, the customer will follow whatever Aljex's own Sales Rep field says.`)) return;
+    if (!await askConfirm(`Remove the manual assignment for ${custName || cid}? This only clears a leftover override in this tool — it won't touch anything in Aljex. After this, the customer will follow whatever Aljex's own Sales Rep field says.`, 'Yes, release')) return;
     try {
       await fetch(endpoint + "/customer-assignments/" + encodeURIComponent(cid), {
         method: "POST",
@@ -1450,7 +1686,7 @@
   }
 
   async function deleteSingleLead(key) {
-    if (!confirm("Delete this lead permanently? This can't be undone from the tool.")) return;
+    if (!await askConfirm("Delete this lead permanently? This can't be undone from the tool.", 'Yes, delete')) return;
     await deleteLeadKeys([key]);
     renderLeads();
     renderUnassigned();
@@ -1522,7 +1758,7 @@
   }
 
   async function removeLeadQuote(quoteId, leadKey) {
-    if (!confirm("Remove this quote? This can't be undone.")) return;
+    if (!await askConfirm("Remove this quote? This can't be undone.", 'Yes, remove')) return;
     try {
       await fetch(endpoint + "/lead-quotes/" + quoteId, {
         method: "DELETE",
@@ -2115,6 +2351,7 @@
       return;
     }
     if (unassignedSelection.size === 0) return;
+    if (!await askConfirm(`Assign ${unassignedSelection.size} selected to ${titleName(repName)}? Nothing changes in Aljex.`, 'Yes, assign')) return;
 
     const items = [...unassignedSelection];
     let failCount = 0;
@@ -2159,7 +2396,7 @@
     if (customerHideKeys.length) parts.push(`${customerHideKeys.length} customer(s) from this list (not from Aljex)`);
     if (parts.length === 0) return;
 
-    if (!confirm(`Remove ${parts.join(' and ')}? This can't be undone from the tool.`)) return;
+    if (!await askConfirm(`Remove ${parts.join(' and ')}? This can't be undone from the tool.`, 'Yes, remove')) return;
 
     await deleteLeadKeys([...leadKeys, ...customerHideKeys]);
     unassignedSelection.clear();
@@ -2174,6 +2411,7 @@
       alert("Pick a rep first.");
       return;
     }
+    if (!await askConfirm(`Assign this lead to ${titleName(repName)}?`, 'Yes, assign')) return;
     await saveLeadFields(key, { assigned_rep: repName, marked_by: repName, status: 'new' });
     renderUnassigned();
     renderLeads();
@@ -2186,6 +2424,7 @@
       alert("Pick a rep first.");
       return;
     }
+    if (!await askConfirm(`Make ${customerNameOf(customerId)} a lead for ${titleName(repName)}?`, 'Yes, assign')) return;
     await saveLeadFields(customerLeadKey(customerId), { assigned_rep: repName, marked_by: repName, status: 'new' });
     renderUnassigned();
     renderLeads();
@@ -2201,7 +2440,7 @@
 
     const cust = customers.find(c => c.id === customerId);
     const custLabel = cust ? (cust.name || customerId) : customerId;
-    if (!confirm(`Assign ${custLabel} to ${repLabel}?\n\nThis only changes who it shows under here. Nothing in Aljex changes.`)) return;
+    if (!await askConfirm(`Assign ${custLabel} to ${repLabel}?\n\nThis only changes who it shows under here. Nothing in Aljex changes.`, 'Yes, assign')) return;
 
     try {
       const res = await fetch(endpoint + "/customer-assignments/" + encodeURIComponent(customerId), {
@@ -2349,52 +2588,7 @@
   // Status cards (Active / Slipping / Cold / Never loaded / Commission
   // expiring / Overdue follow-ups) — same cards both old tabs had, now
   // counted over whichever of All / Commission / Operations is selected.
-  function renderServiceDashboard(rows) {
-    const counts = { active: 0, slipping: 0, cold: 0, never: 0 };
-    let overdueCount = 0;
-    let commissionCount = 0;
-    let nearestCommissionDays = null;
-    const today = new Date();
-    today.setHours(0, 0, 0, 0);
 
-    rows.forEach(r => {
-      counts[serviceStatusOf(r.cid)]++;
-      const note = r.note;
-      if (isOverdueFollowup(note.next_touch_date, r.cid, note.last_touched)) overdueCount++;
-      if (r.isSales && ['soon', 'expired'].includes(r.commissionStatus)) {
-        commissionCount++;
-        const d = parseLocalDate(r.repNote.commission_expiration);
-        const diffDays = Math.round((d - today) / (1000 * 60 * 60 * 24));
-        if (nearestCommissionDays === null || diffDays < nearestCommissionDays) nearestCommissionDays = diffDays;
-      }
-    });
-
-    let commissionSub = '';
-    if (nearestCommissionDays !== null) {
-      commissionSub = nearestCommissionDays < 0
-        ? `Nearest: expired ${Math.abs(nearestCommissionDays)}d ago`
-        : `Nearest: ${nearestCommissionDays}d left`;
-    }
-
-    const cards = [
-      { key: 'all', label: 'All customers', count: rows.length, color: 'var(--brand-blue)' },
-      { key: 'active', label: SERVICE_STATUS_META.active.label, count: counts.active, color: SERVICE_STATUS_META.active.color },
-      { key: 'slipping', label: SERVICE_STATUS_META.slipping.label, count: counts.slipping, color: SERVICE_STATUS_META.slipping.color },
-      { key: 'cold', label: SERVICE_STATUS_META.cold.label, count: counts.cold, color: SERVICE_STATUS_META.cold.color },
-      { key: 'never', label: SERVICE_STATUS_META.never.label, count: counts.never, color: SERVICE_STATUS_META.never.color },
-      { key: 'commission', label: 'Commission expiring', sublabel: commissionSub, count: commissionCount, color: '#6fa8dc' },
-      { key: 'overdue', label: 'Overdue follow-ups', count: overdueCount, color: '#6fa8dc' },
-    ];
-
-    document.getElementById('service-dashboard').innerHTML = cards.map(c => `
-      <div class="dash-card ${serviceStatusFilter === c.key ? 'active' : ''}" style="--dash-color:${c.color};"
-           onclick="setServiceStatusFilter('${c.key}')">
-        <div class="dash-num">${c.count}</div>
-        <div class="dash-label">${escapeHtml(c.label)}</div>
-        ${c.sublabel ? `<div class="dash-sublabel">${escapeHtml(c.sublabel)}</div>` : ''}
-      </div>
-    `).join("");
-  }
 
   function daysOverdue(dateStr) {
     return daysSince(dateStr);
@@ -2580,6 +2774,32 @@
     ).join('');
   }
 
+  // Status picker (Active / Slipping / Cold / Never loaded / Commission
+  // expiring / Overdue follow-ups), counted over whichever of All /
+  // Commission / Operations is selected.
+  function renderServiceDashboard(rows) {
+    const counts = { active: 0, slipping: 0, cold: 0, never: 0 };
+    let overdueCount = 0, commissionCount = 0;
+    rows.forEach(r => {
+      counts[serviceStatusOf(r.cid)]++;
+      if (isOverdueFollowup(r.note.next_touch_date, r.cid, r.note.last_touched)) overdueCount++;
+      if (r.isSales && ['soon', 'expired'].includes(r.commissionStatus)) commissionCount++;
+    });
+    const opts = [
+      ['all', 'All statuses', rows.length],
+      ['active', 'Active — load in last 14 days', counts.active],
+      ['slipping', 'Slipping — 14 to 30 days', counts.slipping],
+      ['cold', 'Cold — 30+ days', counts.cold],
+      ['never', 'Never loaded', counts.never],
+      ['commission', 'Commission expiring', commissionCount],
+      ['overdue', 'Overdue follow-ups', overdueCount],
+    ];
+    const sel = document.getElementById('service-dashboard');
+    if (!sel) return;
+    sel.innerHTML = opts.map(([k, l, n]) => `<option value="${k}">${l} (${n})</option>`).join('');
+    sel.value = serviceStatusFilter;
+  }
+
   function renderServiceRoster() {
     const repName = document.getElementById('service-whoami-select').value;
     const allRows = buildMyCustomerRows(repName);
@@ -2588,13 +2808,11 @@
 
     const kindRows = serviceKindFilter === 'all' ? allRows : allRows.filter(r => r.kind === serviceKindFilter);
     renderServiceDashboard(kindRows);
-    // The "you have overdue accounts" pop-up is about the service list only,
-    // same as before.
-    maybeShowOverdueReminder(repName, allRows.filter(r => r.isService).map(r => r.cid));
+    afterRosterRender();
 
     const body = document.getElementById('service-body');
     if (allRows.length === 0) {
-      body.innerHTML = `<tr><td colspan="8"><div class="empty-note">No customers for this person yet. Use the search box above to assign some to their service list.</div></td></tr>`;
+      body.innerHTML = `<tr><td colspan="8"><div class="empty-note">No customers for this person yet. Use Tools → Add a customer to someone's operations list.</div></td></tr>`;
       return;
     }
 
@@ -2613,145 +2831,103 @@
     body.innerHTML = rows.map(r => {
       const c = r.c;
       const cid = c.id;
+      const safe = escapeAttr(cid);
+      const dom = leadDomId(cid);
       const note = r.note;
+
+      // Contact: plain text here; editing lives on the customer page.
       const contacts = contactsByCustomer[cid] || [];
       const primary = contacts.find(ct => ct.is_primary) || contacts[0];
-      const others = contacts.filter(ct => ct !== primary);
-
-      let primaryHtml;
+      let nm, sub;
       if (primary) {
-        primaryHtml = `<input type="text" class="contact-name-input" value="${escapeAttr(primary.name || '')}" placeholder="Contact name"
-                  onchange="scheduleContactFieldSave('${escapeAttr(cid)}', ${primary.id}, 'name', this.value)" />
-           <div class="contact-loc-line">${contactLocationHtml(primary, cid)}</div>
-           <div class="contact-sub contact-detail-line">
-             <input type="text" class="contact-detail-input contact-phone-input" value="${escapeAttr(formatPhone(primary.phone))}" placeholder="Phone"
-                    onchange="saveContactPhone('${escapeAttr(cid)}', ${primary.id}, this)" />
-             <input type="text" class="contact-detail-input contact-email-input" value="${escapeAttr(primary.email || '')}" placeholder="Email"
-                    onchange="scheduleContactFieldSave('${escapeAttr(cid)}', ${primary.id}, 'email', this.value)" />
-           </div>`;
-      } else if ([c.contact1, c.phone1, c.email1].some(Boolean)) {
-        // No saved CRM contact yet — show the contact Aljex has on file,
-        // the way the Sales Reps tab did.
-        primaryHtml = `<div class="contact-primary">${escapeHtml(c.contact1 || '')}</div><div class="contact-sub">${[formatPhone(c.phone1), c.email1].filter(Boolean).map(escapeHtml).join(' · ')}</div>`;
+        nm = primary.name || '';
+        sub = [formatPhone(primary.phone), primary.email].filter(Boolean).join(' · ');
       } else {
-        primaryHtml = `<div class="contact-sub">No contact on file</div>`;
+        nm = c.contact1 || '';
+        sub = [formatPhone(c.phone1), c.email1].filter(Boolean).join(' · ');
       }
-
-      const othersToggle = others.length > 0
-        ? `<button class="ptoggle" onclick="toggleContactRows('${escapeAttr(cid)}')" id="contact-toggle-${escapeAttr(cid)}">+${others.length} more contact${others.length === 1 ? '' : 's'}</button>`
+      if (!nm && sub) { nm = sub; sub = ''; }
+      const more = contacts.length > 1
+        ? `<button class="more-chip" onclick="openCustomerDetail('${safe}')" title="See all ${contacts.length} contacts">+${contacts.length - 1} more</button> `
         : '';
-
-      const addContactHtml = `
-        <button class="ptoggle" onclick="toggleAddContactForm('${escapeAttr(cid)}')">+ Add contact</button>
-        <div class="add-contact-form" id="add-contact-form-${escapeAttr(cid)}" style="display:none;">
-          <input type="text" class="pcard-input" placeholder="Name" id="add-contact-name-${escapeAttr(cid)}" />
-          <input type="text" class="pcard-input" placeholder="Phone" id="add-contact-phone-${escapeAttr(cid)}" />
-          <input type="text" class="pcard-input" placeholder="Email" id="add-contact-email-${escapeAttr(cid)}" />
-          <button class="refresh-btn" style="margin-top:4px;" onclick="addServiceContact('${escapeAttr(cid)}')">Save contact</button>
+      const contactHtml = `<div class="ct">
+          <div class="ct-txt">
+            ${nm ? `<div class="ct-name" title="${escapeAttr(nm)}">${escapeHtml(nm)}</div>` : `<div class="ct-sub">No contact on file</div>`}
+            ${sub || more ? `<div class="ct-sub" title="${escapeAttr(sub)}">${more}${escapeHtml(sub)}</div>` : ''}
+          </div>
+          <button class="icon-btn" title="Add a contact" onclick="openCustomerDetail('${safe}', {addContact: true})">+</button>
         </div>`;
 
       const loadDetail = loadDetailsByCustomer[cid];
       const days = daysSince(loadsByCustomer[cid]);
       let daysHtml;
       if (days === null) {
-        daysHtml = `<span class="days-none">no loads yet</span>`;
+        daysHtml = `<span class="days-none">No loads</span>`;
       } else {
         const cls = days >= 30 ? "days-alert" : days >= 14 ? "days-warn" : "days-ok";
-        daysHtml = `<span class="days-badge ${cls}">${days}</span>`;
+        const tip = loadDetail ? `Last load ${formatDateMDY(loadDetail.date)}${loadDetail.pro ? ' · Pro #' + loadDetail.pro : ''}` : '';
+        daysHtml = `<span class="days-cell" title="${escapeAttr(tip)}"><span class="days-badge ${cls}">${days}</span><span class="days-date">${escapeHtml(formatDateMDY(loadsByCustomer[cid]).replace(/\/(\d{2})(\d{2})$/, '/$2'))}</span></span>`;
       }
-      const lastLoadSub = loadDetail
-        ? `<div class="contact-sub">${escapeHtml(formatDateMDY(loadDetail.date))}${loadDetail.pro ? ` · Pro #${escapeHtml(loadDetail.pro)}` : ''}</div>`
-        : '';
 
-      // Commission date: sales rows only, saved to the same place the old
-      // Sales Reps tab saved it.
+      // Commission date: sales rows only, saved to the same place as before.
       const commissionHtml = r.isSales
-        ? `<input type="date" value="${escapeAttr(r.repNote.commission_expiration || '')}" onchange="saveCommissionExp('${escapeAttr(cid)}', this.value)" data-commission-field="1" />
-           ${commissionCountdownHtml(r.repNote)}
-           <div class="save-state" id="commission-save-${leadDomId(cid)}"></div>`
-        : `<span class="days-none">—</span>`;
+        ? `<input type="date" value="${escapeAttr(r.repNote.commission_expiration || '')}" onchange="saveCommissionExp('${safe}', this.value)" data-commission-field="1" title="Commission expires" class="dt" required />
+           <div class="save-state" id="commission-save-${dom}"></div>`
+        : `<span class="dash">—</span>`;
 
-      const tagHtml = r.isSales
-        ? (r.isService ? `<span class="dual-tag">Also operations</span>` : '')
-        : `<span class="service-tag">Operations</span>`;
+      const chip = r.isSales
+        ? (r.isService ? `<span class="chip also" title="Also on the operations list">+ Ops</span>` : '')
+        : `<span class="chip">Ops</span>`;
 
       const rowClass = r.isSales
         ? (['soon', 'expired'].includes(r.commissionStatus) ? 'row-warn' : 'row-commission')
         : 'row-service';
 
-      // If the Sales Reps tab had a different note for this customer, keep
-      // it visible instead of hiding it behind the Operations note.
       const rep = r.repNote;
-      const otherNoteHtml = (rep.notes && rep.notes !== note.notes)
-        ? `<div class="other-note" title="${escapeAttr(rep.notes)}">Earlier sales note: ${escapeHtml(rep.notes)}</div>`
-        : '';
+      const notesTitle = [note.notes, (rep.notes && rep.notes !== note.notes) ? 'Earlier sales note: ' + rep.notes : ''].filter(Boolean).join('\n');
 
-      const primaryRow = `<tr class="${rowClass}" data-service-cid="${cid}" data-kind="${r.kind}">
+      const menuItems = [
+        `<button onclick="closeActMenus(); openLogCall('${safe}')">Log call</button>`,
+        `<button onclick="closeActMenus(); openCustomerDetail('${safe}')">Open customer</button>`,
+        r.isService ? `<button class="danger" onclick="closeActMenus(); removeFromServiceList('${safe}', customerNameOf('${safe}'))">Remove from my list</button>` : '',
+        (r.isSales && customerAssignments[cid] && customerAssignments[cid].assigned_rep)
+          ? `<button class="danger" onclick="closeActMenus(); releaseCustomerOverride('${safe}', customerNameOf('${safe}'))">Release assignment</button>` : '',
+      ].join('');
+
+      return `<tr class="${rowClass}" data-service-cid="${safe}" data-kind="${r.kind}">
         <td>
-          <div class="cust-name cust-name-link" onclick="openCustomerDetail('${escapeAttr(cid)}')" title="Open customer detail">${escapeHtml(c.name || "—")}</div>
-          <div class="cust-id" title="${escapeAttr(fullAddressOf(cid))}">${cid}${cityStateOf(cid) ? ' · ' + escapeHtml(cityStateOf(cid)) : ''}</div>
-          ${tagHtml}
-          <button class="log-call-btn" onclick="openLogCall('${escapeAttr(cid)}')">Log call</button>
-          ${r.isService ? `<button class="release-btn" onclick="removeFromServiceList('${escapeAttr(cid)}', '${escapeAttr(c.name || cid)}')">Remove from my list</button>` : ''}
-          ${r.isSales && customerAssignments[cid] ? `<button class="release-btn" onclick="releaseCustomerOverride('${escapeAttr(cid)}', '${escapeAttr(c.name || cid)}')">Release manual assignment</button>` : ''}
+          <div class="nm-line"><span class="cust-name cust-name-link" onclick="openCustomerDetail('${safe}')" title="${escapeAttr(c.name || '')} — open customer">${escapeHtml(c.name || "—")}</span>${chip}</div>
+          <div class="id-line" title="${escapeAttr(fullAddressOf(cid))}">${idCityLine(cid)}</div>
+          <input type="hidden" value="${escapeAttr(note.last_touched || '')}" data-service-field="last_touched" />
         </td>
-        <td>${primaryHtml}${othersToggle}${addContactHtml}</td>
-        <td>${daysHtml}${lastLoadSub}</td>
-        <td>
-          <input type="date" value="${note.last_touched || ''}"
-                 onchange="scheduleServiceSave('${escapeAttr(cid)}')" data-service-field="last_touched" />
-        </td>
-        <td><input type="date" value="${note.next_touch_date || ''}" onchange="scheduleServiceSave('${escapeAttr(cid)}')" data-service-field="next_touch_date" /></td>
-        <td><input type="text" value="${escapeAttr(note.next_action || '')}" placeholder="Call" title="${escapeAttr(note.next_action || '')}" onchange="scheduleServiceSave('${escapeAttr(cid)}')" data-service-field="next_action" /></td>
+        <td>${contactHtml}</td>
+        <td>${daysHtml}</td>
+        <td><input type="date" value="${escapeAttr(note.next_touch_date || '')}" onchange="scheduleServiceSave('${safe}')" data-service-field="next_touch_date" title="Next call" class="dt" required /></td>
+        <td><input type="text" value="${escapeAttr(note.next_action || '')}" placeholder="—" title="${escapeAttr(note.next_action || '')}" onchange="scheduleServiceSave('${safe}')" data-service-field="next_action" /></td>
         <td>${commissionHtml}</td>
         <td>
-          <input type="text" value="${escapeAttr(note.notes || '')}" placeholder="Notes" title="${escapeAttr(note.notes || '')}" onchange="scheduleServiceSave('${escapeAttr(cid)}')" data-service-field="notes" />
-          ${otherNoteHtml}
-          <div class="save-state" id="service-save-${leadDomId(cid)}"></div>
+          <input type="text" value="${escapeAttr(note.notes || '')}" placeholder="—" title="${escapeAttr(notesTitle)}" onchange="scheduleServiceSave('${safe}')" data-service-field="notes" />
+          <div class="save-state" id="service-save-${dom}"></div>
         </td>
-      </tr>
-      <tr class="log-call-row" id="log-call-${leadDomId(cid)}" style="display:none;">
-        <td colspan="8"></td>
+        <td style="text-align:right">
+          <div class="act" id="act-${dom}">
+            <button class="act-btn" title="Actions" aria-label="Actions" onclick="toggleActMenu(event, 'act-${dom}')">···</button>
+            <div class="act-menu">${menuItems}</div>
+          </div>
+        </td>
       </tr>`;
-
-      const extraRows = others.map(ct => `
-        <tr class="contact-extra-row ${rowClass}" data-parent-cid="${escapeAttr(cid)}" style="display:none;">
-          <td></td>
-          <td>
-            <input type="text" class="contact-name-input" value="${escapeAttr(ct.name || '')}" placeholder="Contact name"
-                   onchange="scheduleContactFieldSave('${escapeAttr(cid)}', ${ct.id}, 'name', this.value)" />
-            <div class="contact-loc-line">${contactLocationHtml(ct, cid)}</div>
-            <div class="contact-sub contact-detail-line">
-              <input type="text" class="contact-detail-input contact-phone-input" value="${escapeAttr(formatPhone(ct.phone))}" placeholder="Phone"
-                     onchange="saveContactPhone('${escapeAttr(cid)}', ${ct.id}, this)" />
-              <input type="text" class="contact-detail-input contact-email-input" value="${escapeAttr(ct.email || '')}" placeholder="Email"
-                     onchange="scheduleContactFieldSave('${escapeAttr(cid)}', ${ct.id}, 'email', this.value)" />
-            </div>
-            <button class="make-primary-btn" onclick="makeContactPrimary('${escapeAttr(cid)}', ${ct.id})">Make primary</button>
-          </td>
-          <td></td>
-          <td>
-            <input type="date" value="${ct.last_touched || ''}"
-                   onchange="scheduleContactFieldSave('${escapeAttr(cid)}', ${ct.id}, 'last_touched', this.value)" />
-          </td>
-          <td>
-            <input type="date" value="${ct.next_touch_date || ''}"
-                   onchange="scheduleContactFieldSave('${escapeAttr(cid)}', ${ct.id}, 'next_touch_date', this.value)" />
-          </td>
-          <td>
-            <input type="text" value="${escapeAttr(ct.next_action || '')}" placeholder="Call"
-                   onchange="scheduleContactFieldSave('${escapeAttr(cid)}', ${ct.id}, 'next_action', this.value)" />
-          </td>
-          <td></td>
-          <td>
-            <input type="text" value="${escapeAttr(ct.notes || '')}" placeholder="Notes"
-                   onchange="scheduleContactFieldSave('${escapeAttr(cid)}', ${ct.id}, 'notes', this.value)" />
-          </td>
-        </tr>
-      `).join("");
-
-      return primaryRow + extraRows;
     }).join("");
+  }
+
+  // Keep the customer page and My Day in step with any change made from
+  // the list, without yanking a field someone is typing in.
+  function afterRosterRender() {
+    if (currentTab === 'customer') {
+      const a = document.activeElement;
+      const typing = a && a.closest && a.closest('#customer-page') && a.matches('input, textarea, select');
+      if (!typing) renderCustomerPage();
+    }
+    if (currentTab !== '__quiet__') renderMyDay();
   }
 
   // Commission exp. date — saved to the Sales Reps notes record, exactly as
@@ -2825,95 +3001,8 @@
   // still worth recording, and making the box mandatory would just get
   // filled with "n/a".
   // -----------------------------------------------------------------
-  function openLogCall(cid) {
-    const row = document.getElementById('log-call-' + leadDomId(cid));
-    if (!row) return;
-    const open = row.style.display !== 'none';
-    document.querySelectorAll('.log-call-row').forEach(r => {
-      r.style.display = 'none';
-      r.querySelector('td').innerHTML = '';
-    });
-    if (open) return;
-
-    row.style.display = '';
-    row.querySelector('td').innerHTML = `
-      <div class="log-call-panel">
-        <input type="text" id="log-call-note-${leadDomId(cid)}" class="log-call-input"
-               placeholder="What came out of the call? (optional)"
-               onkeydown="if(event.key==='Enter'){event.preventDefault();saveLogCall('${escapeAttr(cid)}');}" />
-        <button class="refresh-btn" onclick="saveLogCall('${escapeAttr(cid)}')">Save</button>
-        <button class="refresh-btn" onclick="openLogCall('${escapeAttr(cid)}')">Cancel</button>
-      </div>`;
-    const input = document.getElementById('log-call-note-' + leadDomId(cid));
-    if (input) input.focus();
-  }
-
-  function isoDaysFromToday(days) {
-    const d = new Date();
-    d.setDate(d.getDate() + days);
-    return d.toISOString().slice(0, 10);
-  }
-
-  async function saveLogCall(cid) {
-    const input = document.getElementById('log-call-note-' + leadDomId(cid));
-    const note = input ? input.value.trim() : '';
-    const who = document.getElementById('service-whoami-select').value || '';
-    const today = new Date().toISOString().slice(0, 10);
-
-    try {
-      await fetch(endpoint + "/note-history/" + encodeURIComponent(cid), {
-        method: "POST",
-        headers: { "Authorization": authHeader, "Content-Type": "application/json" },
-        body: JSON.stringify({ note: note, created_by: who }),
-      });
-      // The standing Notes field is left alone on purpose — it's the
-      // summary of where the account stands, not a log of each call.
-      await fetch(endpoint + "/service-notes/" + encodeURIComponent(cid), {
-        method: "POST",
-        headers: { "Authorization": authHeader, "Content-Type": "application/json" },
-        body: JSON.stringify({ last_touched: today }),
-      });
-      serviceNotesByCustomer[cid] = Object.assign({}, serviceNotesByCustomer[cid] || {}, { last_touched: today });
-      noteHistoryByCustomer[cid] = [
-        { customer_id: cid, note: note, created_by: who, created_at: new Date().toISOString() },
-        ...(noteHistoryByCustomer[cid] || []),
-      ];
-      showNextTouchPicks(cid);
-    } catch (e) {
-      alert("Couldn't log that call — check your connection and try again.");
-    }
-  }
-
-  function showNextTouchPicks(cid) {
-    const row = document.getElementById('log-call-' + leadDomId(cid));
-    if (!row) return;
-    row.querySelector('td').innerHTML = `
-      <div class="log-call-panel">
-        <span class="log-call-done">Logged. Set next touch:</span>
-        <button class="refresh-btn" onclick="setNextTouch('${escapeAttr(cid)}', 1)">Tomorrow</button>
-        <button class="refresh-btn" onclick="setNextTouch('${escapeAttr(cid)}', 7)">+1 week</button>
-        <button class="refresh-btn" onclick="setNextTouch('${escapeAttr(cid)}', 14)">+2 weeks</button>
-        <button class="refresh-btn" onclick="openLogCall('${escapeAttr(cid)}')">Skip</button>
-      </div>`;
-  }
-
-  async function setNextTouch(cid, days) {
-    const next = isoDaysFromToday(days);
-    try {
-      await fetch(endpoint + "/service-notes/" + encodeURIComponent(cid), {
-        method: "POST",
-        headers: { "Authorization": authHeader, "Content-Type": "application/json" },
-        body: JSON.stringify({ next_touch_date: next }),
-      });
-      serviceNotesByCustomer[cid] = Object.assign({}, serviceNotesByCustomer[cid] || {}, { next_touch_date: next });
-      renderServiceRoster();
-    } catch (e) {
-      alert("Couldn't set the next touch date — check your connection and try again.");
-    }
-  }
-
   async function removeFromServiceList(cid, custName) {
-    if (!confirm(`Remove ${custName || cid} from this rep's service list? This only clears the service-rep assignment in this tool — it won't touch Aljex or delete any notes.`)) return;
+    if (!await askConfirm(`Remove ${custName || cid} from this rep's service list? This only clears the service-rep assignment in this tool — it won't touch Aljex or delete any notes.`, 'Yes, remove')) return;
     try {
       await fetch(endpoint + "/service-assignments/" + encodeURIComponent(cid), {
         method: "POST",
@@ -3053,7 +3142,7 @@
     const confirmMsg = force
       ? `Move everything from customer # ${oldId} to # ${newId}, OVERWRITING any of ${newId}'s own info where they conflict? This can't be undone.`
       : `Move all notes, contacts, and rep assignments from customer # ${oldId} to # ${newId}? Anything ${newId} already has of its own will be left alone. The wrong ID (${oldId}) will end up with nothing left on it.`;
-    if (!confirm(confirmMsg)) return;
+    if (!await askConfirm(confirmMsg, 'Yes, fix it')) return;
 
     try {
       const res = await fetch(endpoint + "/fix-customer-id", {
@@ -3153,7 +3242,7 @@
     const branchName = branch ? (branch.name || branchId) : branchId;
     const corpName = corp ? (corp.name || corpId) : corpId;
 
-    if (!confirm(`Move ${branchName}'s contacts and touch history under ${corpName}, and stop listing ${branchId} on its own?\n\nNothing in Aljex changes. You can undo this later.`)) return;
+    if (!await askConfirm(`Move ${branchName}'s contacts and touch history under ${corpName}, and stop listing ${branchId} on its own?\n\nNothing in Aljex changes. You can undo this later.`, 'Yes, roll it up')) return;
 
     try {
       const res = await fetch(endpoint + "/roll-up-branch", {
@@ -3211,7 +3300,7 @@
   }
 
   async function undoRollUp(cid, branchName) {
-    if (!confirm(`Put ${branchName} back in the customer list?\n\nContacts already moved onto the corporate record stay where they are — delete them by hand if you don't want them there.`)) return;
+    if (!await askConfirm(`Put ${branchName} back in the customer list?\n\nContacts already moved onto the corporate record stay where they are — delete them by hand if you don't want them there.`, 'Yes, put it back')) return;
     try {
       const res = await fetch(endpoint + "/roll-up-branch/undo/" + encodeURIComponent(cid), {
         method: "POST",
@@ -3361,75 +3450,6 @@
     }).join("");
   }
 
-  function closeCustomerDetail() {
-    document.getElementById('customer-detail-overlay').style.display = 'none';
-  }
-
-  function openCustomerDetail(cid) {
-    const c = customers.find(x => x.id === cid);
-    document.getElementById('global-search-results').innerHTML = '';
-
-    document.getElementById('detail-name').textContent = c ? (c.name || cid) : cid;
-    const addr = fullAddressOf(cid);
-    document.getElementById('detail-sub').textContent = addr ? `${cid} · ${addr}` : cid;
-
-    const contacts = contactsByCustomer[cid] || [];
-    const contactsHtml = contacts.length
-      ? contacts.map(ct => `<div class="detail-row">
-          <span>${escapeHtml(ct.name || '—')}${ct.is_primary ? ' (primary)' : ''}</span>
-          <span class="detail-row-sub">${escapeHtml([formatPhone(ct.phone), ct.email].filter(Boolean).join(' · ') || '—')}</span>
-        </div>`).join("")
-      : `<div class="detail-empty">No contacts on file.</div>`;
-
-    const history = noteHistoryByCustomer[cid] || [];
-    const historyHtml = history.length
-      ? history.map(n => `<div class="detail-note">
-          <div class="detail-note-text">${escapeHtml(n.note || '(no note)')}</div>
-          <div class="detail-note-meta">${escapeHtml(formatNoteStamp(n.created_at))}${n.created_by ? ' · ' + escapeHtml(n.created_by) : ''}</div>
-        </div>`).join("")
-      : `<div class="detail-empty">Nothing logged yet. Use Log call on the My Customers tab.</div>`;
-
-    // Newest first, and only loads that have actually run — a booked load
-    // in the list would read as history it isn't.
-    const now = new Date();
-    const loads = allLoads
-      .filter(l => String(l.customer_id) === String(cid))
-      .map(l => ({ raw: l, d: parseLocalDate(l.delivery_date || l.pickup_date) }))
-      .filter(x => x.d && x.d <= now)
-      .sort((a, b) => b.d - a.d)
-      .slice(0, 10);
-
-    const loadsHtml = loads.length
-      ? loads.map(x => {
-          const l = x.raw;
-          const from = [l.origin_city, l.origin_state].filter(Boolean).join(', ');
-          const to = [l.dest_city, l.dest_state].filter(Boolean).join(', ');
-          const lane = from && to ? `${from} → ${to}` : (from || to || '—');
-          return `<div class="detail-row">
-            <span>${escapeHtml(formatDateMDY(l.delivery_date || l.pickup_date))}${l.id ? ' · Pro #' + escapeHtml(String(l.id)) : ''}</span>
-            <span class="detail-row-sub">${escapeHtml(lane)}</span>
-          </div>`;
-        }).join("")
-      : `<div class="detail-empty">No delivered loads on record.</div>`;
-
-    document.getElementById('detail-body').innerHTML = `
-      <div class="detail-section">
-        <div class="detail-section-title">Contacts</div>
-        ${contactsHtml}
-      </div>
-      <div class="detail-section">
-        <div class="detail-section-title">Notes history</div>
-        ${historyHtml}
-      </div>
-      <div class="detail-section">
-        <div class="detail-section-title">Last ${loads.length || ''} load${loads.length === 1 ? '' : 's'}</div>
-        ${loadsHtml}
-      </div>`;
-
-    document.getElementById('customer-detail-overlay').style.display = 'flex';
-  }
-
-  // Note stamps are stored as UTC ISO strings; shown as a plain local date.
   function formatNoteStamp(iso) {
     if (!iso) return '';
     const d = new Date(iso);
@@ -3485,7 +3505,7 @@
 
     const cust = customers.find(c => c.id === customerId);
     const custLabel = cust ? (cust.name || customerId) : customerId;
-    if (!confirm(`Add ${custLabel} to ${repName}'s list?\n\nThis only changes who it shows under here. Nothing in Aljex changes.`)) return;
+    if (!await askConfirm(`Add ${custLabel} to ${repName}'s list?\n\nThis only changes who it shows under here. Nothing in Aljex changes.`, 'Yes, assign')) return;
 
     try {
       await fetch(endpoint + "/service-assignments/" + encodeURIComponent(customerId), {
@@ -3500,6 +3520,646 @@
     } catch (e) {
       alert("Couldn't save that assignment — check your connection and try again.");
     }
+  }
+
+  // =================================================================
+  // Redesign (Dec 2026): navigation, My Day, customer page, Log call
+  // dialog with undo, "Are you sure?" dialog, row actions menu.
+  // Everything below reads and writes the same stores as before:
+  // /service-notes (last touched, next call, next action, notes),
+  // /note-history (dated call notes), /notes (commission date only).
+  // =================================================================
+  let currentTab = 'day';
+  let previousTab = 'day';
+  const TAB_IDS = ['day', 'service', 'leads', 'unassigned', 'overdue', 'customer', 'tools'];
+
+  function switchTab(tab) {
+    if (tab === 'customer' && currentTab !== 'customer') previousTab = currentTab;
+    currentTab = tab;
+    TAB_IDS.forEach(t => {
+      const btn = document.getElementById('tab-btn-' + t);
+      if (btn) btn.classList.toggle('active', t === tab);
+      const panel = document.getElementById('tab-panel-' + t);
+      if (panel) panel.classList.toggle('active', t === tab);
+    });
+    closeActMenus();
+    if (tab === 'overdue') renderOverdueReport();
+    if (tab === 'day') renderMyDay();
+    window.scrollTo(0, 0);
+  }
+
+  function localISO(d) {
+    return d.getFullYear() + '-' + String(d.getMonth() + 1).padStart(2, '0') + '-' + String(d.getDate()).padStart(2, '0');
+  }
+  function todayISO() { return localISO(new Date()); }
+  function jsonHeaders() { return { "Authorization": authHeader, "Content-Type": "application/json" }; }
+  function isoFromToday(days) { const d = new Date(); d.setDate(d.getDate() + days); return localISO(d); }
+  function mondayThisWeek() {
+    const d = new Date(); d.setHours(0, 0, 0, 0);
+    const back = (d.getDay() + 6) % 7; // Monday = 0
+    d.setDate(d.getDate() - back);
+    return d;
+  }
+  function titleName(s) {
+    return String(s || '').toLowerCase().replace(/\b[a-z]/g, ch => ch.toUpperCase());
+  }
+  function autoGrow(el) {
+    if (!el) return;
+    el.style.height = 'auto';
+    el.style.height = Math.max(60, el.scrollHeight + 2) + 'px';
+  }
+  function customerNameOf(cid) {
+    const c = customers.find(x => x.id === cid);
+    return (c && c.name) || cid;
+  }
+  function idCityLine(cid) {
+    const city = cityStateOf(cid);
+    return escapeHtml(cid) + (city ? ' · ' + escapeHtml(city) : '');
+  }
+
+  // ---------- "Are you sure?" dialog (replaces the browser pop-up) ----------
+  let confirmResolver = null;
+  function askConfirm(message, okLabel) {
+    return new Promise(resolve => {
+      if (confirmResolver) confirmResolver(false);
+      document.getElementById('confirm-body').textContent = message;
+      document.getElementById('confirm-ok').textContent = okLabel || 'Yes';
+      document.getElementById('confirm-modal').classList.add('open');
+      confirmResolver = resolve;
+      setTimeout(() => document.getElementById('confirm-cancel').focus(), 0);
+    });
+  }
+  function finishConfirm(answer) {
+    document.getElementById('confirm-modal').classList.remove('open');
+    const r = confirmResolver;
+    confirmResolver = null;
+    if (r) r(!!answer);
+  }
+
+  // ---------- Toast ----------
+  let toastTimer = null;
+  function showToast(text, undoFn) {
+    const t = document.getElementById('toast');
+    document.getElementById('toast-text').textContent = text;
+    const u = document.getElementById('toast-undo');
+    if (undoFn) {
+      u.style.display = '';
+      u.onclick = () => { hideToast(); undoFn(); };
+    } else {
+      u.style.display = 'none';
+      u.onclick = null;
+    }
+    t.classList.add('open');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(hideToast, undoFn ? 12000 : 4000);
+  }
+  function hideToast() { document.getElementById('toast').classList.remove('open'); }
+
+  // ---------- Row actions menu ----------
+  function toggleActMenu(ev, id) {
+    ev.stopPropagation();
+    const el = document.getElementById(id);
+    if (!el) return;
+    const wasOpen = el.classList.contains('open');
+    closeActMenus();
+    if (!wasOpen) el.classList.add('open');
+  }
+  function closeActMenus() {
+    document.querySelectorAll('.act.open').forEach(e => e.classList.remove('open'));
+  }
+  document.addEventListener('click', e => { if (!e.target.closest('.act')) closeActMenus(); });
+  document.addEventListener('keydown', e => {
+    if (e.key !== 'Escape') return;
+    if (document.getElementById('confirm-modal').classList.contains('open')) finishConfirm(false);
+    else if (document.getElementById('log-call-modal').classList.contains('open')) closeLogCall();
+    else closeActMenus();
+  });
+
+  // ---------- Who is working ----------
+  const TEAM_VALUE = '__team__';
+  function populateDaySelect() {
+    const sel = document.getElementById('day-person-select');
+    if (!sel) return;
+    const current = sel.value;
+    const names = getPersonNames();
+    sel.innerHTML = `<option value="${TEAM_VALUE}">Whole team</option>` +
+      names.map(n => `<option value="${escapeAttr(n)}">${escapeHtml(titleName(n))}</option>`).join('');
+    if (current && (current === TEAM_VALUE || names.includes(current))) { sel.value = current; return; }
+    const remembered = storedWhoami();
+    let pick = null;
+    if (remembered) {
+      pick = names.find(n => sameName(n, remembered)) ||
+        names.find(n => n.split(/\s+/)[0].toUpperCase() === String(remembered).trim().split(/\s+/)[0].toUpperCase());
+    }
+    sel.value = pick || TEAM_VALUE;
+  }
+  function onDayPersonChange() {
+    const v = document.getElementById('day-person-select').value;
+    if (v !== TEAM_VALUE) {
+      rememberWhoami(v);
+      const s = document.getElementById('service-whoami-select');
+      if (s && [...s.options].some(o => o.value === v) && s.value !== v) {
+        s.value = v;
+        serviceStatusFilter = 'all';
+        serviceKindFilter = 'all';
+        renderServiceRoster();
+      }
+    }
+    renderMyDay();
+  }
+  // Name stamped on a logged call.
+  function currentPerson() {
+    const d = document.getElementById('day-person-select');
+    const s = document.getElementById('service-whoami-select');
+    if (currentTab === 'day' && d && d.value && d.value !== TEAM_VALUE) return d.value;
+    if (s && s.value) return s.value;
+    if (d && d.value && d.value !== TEAM_VALUE) return d.value;
+    return '';
+  }
+
+  // ---------- My Day ----------
+  const dayExpanded = {};
+  function dayRows(person) {
+    if (person !== TEAM_VALUE) return buildMyCustomerRows(person).map(r => Object.assign({ who: person }, r));
+    const byCid = new Map();
+    getPersonNames().forEach(p => {
+      buildMyCustomerRows(p).forEach(r => {
+        const prev = byCid.get(r.cid);
+        if (!prev || (r.isSales && !prev.isSales)) byCid.set(r.cid, Object.assign({ who: p }, r));
+      });
+    });
+    return [...byCid.values()];
+  }
+
+  function dayItemHtml(r, whyHtml, team, done) {
+    const cid = escapeAttr(r.cid);
+    return `<div class="day-item${team ? ' team' : ''}${done ? ' done' : ''}">
+      <div style="min-width:0">
+        <div class="nm-line"><span class="cust-name cust-name-link" onclick="openCustomerDetail('${cid}')" title="Open customer">${escapeHtml(r.c ? (r.c.name || r.cid) : r.cid)}</span></div>
+        <div class="id-line">${idCityLine(r.cid)}</div>
+      </div>
+      ${team ? `<div class="day-who">${escapeHtml(titleName(r.who || ''))}</div>` : ''}
+      <div class="day-why">${whyHtml}</div>
+      <button class="btn btn-log" onclick="openLogCall('${cid}')">Log call</button>
+    </div>`;
+  }
+
+  function daySectionHtml(key, title, items, renderItem, emptyText, limit) {
+    const show = dayExpanded[key] ? items : items.slice(0, limit);
+    const more = items.length > limit
+      ? `<button class="btn-link" onclick="dayExpanded['${key}']=!dayExpanded['${key}']; renderMyDay()">${dayExpanded[key] ? 'Show fewer' : `View all ${items.length}`}</button>`
+      : '';
+    return `<div class="day-section" id="day-sec-${key}">
+      <div class="day-section-hd"><h2>${title} <span class="count-pill">${items.length}</span></h2>${more}</div>
+      <div class="day-card">${show.length ? show.map(renderItem).join('') : `<div class="day-empty">${emptyText}</div>`}</div>
+    </div>`;
+  }
+
+  function renderMyDay() {
+    const body = document.getElementById('day-body');
+    if (!body || !customers.length) return;
+    const sel = document.getElementById('day-person-select');
+    const person = (sel && sel.value) || TEAM_VALUE;
+    const team = person === TEAM_VALUE;
+    document.getElementById('day-title').textContent = team ? 'Team day' : `${titleName(person).split(' ')[0]}'s day`;
+    const now = new Date();
+    document.getElementById('day-sub').textContent = now.toLocaleDateString('en-US', { weekday: 'long', month: 'long', day: 'numeric' }) +
+      (team ? ' · everyone on the team' : '');
+
+    const rows = dayRows(person);
+    const today = todayISO();
+    const monday = mondayThisWeek();
+
+    const due = rows.filter(r => r.note.next_touch_date && r.note.next_touch_date <= today)
+      .sort((a, b) => String(a.note.next_touch_date).localeCompare(String(b.note.next_touch_date)));
+    const dueSet = new Set(due.map(r => r.cid));
+
+    const overdue = rows.filter(r => !dueSet.has(r.cid) && isOverdueFollowup(r.note.next_touch_date, r.cid, r.note.last_touched))
+      .map(r => Object.assign(r, { quietDays: daysSinceLastContact(r.cid, r.note.last_touched) }))
+      .sort((a, b) => (b.quietDays == null ? 99999 : b.quietDays) - (a.quietDays == null ? 99999 : a.quietDays));
+
+    const shipped = rows.filter(r => {
+      const p = parseLocalDate(loadsByCustomer[r.cid]);
+      return p && p >= monday && p <= now;
+    }).sort((a, b) => String(loadsByCustomer[b.cid]).localeCompare(String(loadsByCustomer[a.cid])));
+
+    const quiet = rows.filter(r => { const n = daysSince(loadsByCustomer[r.cid]); return n !== null && n >= 30; })
+      .sort((a, b) => daysSince(loadsByCustomer[b.cid]) - daysSince(loadsByCustomer[a.cid]));
+
+    const rowByCid = new Map(rows.map(r => [r.cid, r]));
+    const team_people = getPersonNames();
+    const logged = [];
+    Object.keys(noteHistoryByCustomer).forEach(cid => {
+      (noteHistoryByCustomer[cid] || []).forEach(n => {
+        const d = n.created_at ? new Date(n.created_at) : null;
+        if (!d || isNaN(d) || localISO(d) !== today) return;
+        const mine = team
+          ? (rowByCid.has(cid) || team_people.some(p => sameName(p, n.created_by)))
+          : (sameName(n.created_by, person) || rowByCid.has(cid));
+        if (!mine) return;
+        const c = customers.find(x => x.id === cid);
+        logged.push({ cid, c, who: n.created_by, n });
+      });
+    });
+    logged.sort((a, b) => String(b.n.created_at).localeCompare(String(a.n.created_at)));
+
+    const stat = (n, label, target, alert) =>
+      `<button class="day-stat${alert && n ? ' alert' : ''}" onclick="${target}"><div class="n">${n}</div><div class="l">${label}</div></button>`;
+    const overdueTarget = `openOverdueFromDay()`;
+    const statsHtml = `<div class="day-stats">
+      ${stat(due.length, 'Calls due', "document.getElementById('day-sec-due').scrollIntoView({behavior:'smooth'})", true)}
+      ${stat(overdue.length, 'Overdue follow-ups', overdueTarget, true)}
+      ${stat(shipped.length, 'Shipped this week', "document.getElementById('day-sec-shipped').scrollIntoView({behavior:'smooth'})")}
+      ${stat(quiet.length, 'Gone quiet 30+ days', "document.getElementById('day-sec-quiet').scrollIntoView({behavior:'smooth'})")}
+    </div>`;
+
+    const snip = r => {
+      const bits = [r.note.next_action, r.note.notes].filter(Boolean).join(' — ');
+      return bits ? `<span class="snip" title="${escapeAttr(bits)}">${escapeHtml(bits)}</span>` : '';
+    };
+    const dueItem = r => {
+      const late = daysSince(r.note.next_touch_date);
+      const txt = !late ? 'Call due today' : `Call was due ${formatDateMDY(r.note.next_touch_date)} · ${late} day${late === 1 ? '' : 's'} late`;
+      return dayItemHtml(r, `<span class="${late ? 'bad' : 'ok'}">${txt}</span>${snip(r)}`, team);
+    };
+    const overdueItem = r => {
+      const txt = r.quietDays == null ? 'No loads or calls on record' : `${r.quietDays} days since last load or call`;
+      return dayItemHtml(r, `<span class="bad">${txt}</span>${snip(r)}`, team);
+    };
+    const shippedItem = r => {
+      const det = loadDetailsByCustomer[r.cid] || {};
+      return dayItemHtml(r, `<span class="ok">Shipped ${formatDateMDY(loadsByCustomer[r.cid])}${det.pro ? ' · Pro ' + escapeHtml(det.pro) : ''}</span>`, team);
+    };
+    const quietItem = r => dayItemHtml(r, `${daysSince(loadsByCustomer[r.cid])} days since last load · ${formatDateMDY(loadsByCustomer[r.cid])}${snip(r)}`, team);
+    const loggedItem = x => dayItemHtml(
+      { cid: x.cid, c: x.c, who: x.who },
+      `<span class="ok">${escapeHtml(formatNoteStamp(x.n.created_at))}${x.n.created_by ? ' · ' + escapeHtml(titleName(x.n.created_by)) : ''}</span><span class="snip" title="${escapeAttr(x.n.note)}">${escapeHtml(x.n.note)}</span>`,
+      team, true);
+
+    body.innerHTML = statsHtml +
+      daySectionHtml('due', 'Calls due', due, dueItem, 'No calls due. Nice work.', 10) +
+      (logged.length ? daySectionHtml('logged', 'Logged today', logged, loggedItem, '', 5) : '') +
+      daySectionHtml('overdue', 'Overdue follow-ups', overdue, overdueItem, 'Nobody is overdue.', 8) +
+      daySectionHtml('shipped', 'Shipped this week', shipped, shippedItem, 'No loads yet this week.', 8) +
+      daySectionHtml('quiet', 'Gone quiet — 30+ days without a load', quiet, quietItem, 'Nobody has gone quiet.', 8);
+  }
+
+  function openOverdueFromDay() {
+    const sel = document.getElementById('day-person-select');
+    const s = document.getElementById('service-whoami-select');
+    if (sel && sel.value !== TEAM_VALUE && s && [...s.options].some(o => o.value === sel.value)) {
+      // One person: their own list, filtered to overdue (same count as the card).
+      s.value = sel.value;
+      serviceKindFilter = 'all';
+      serviceStatusFilter = 'overdue';
+      renderServiceRoster();
+      switchTab('service');
+      return;
+    }
+    const f = document.getElementById('overdue-rep-filter');
+    if (f && sel) {
+      const v = sel.value === TEAM_VALUE ? 'all' : sel.value;
+      if ([...f.options].some(o => o.value === v)) f.value = v;
+    }
+    switchTab('overdue');
+  }
+
+  // ---------- Customer page ----------
+  let customerPageCid = null;
+  let customerPageOpenAdd = false;
+  const undoableCalls = {}; // entry id -> what to put back
+
+  function openCustomerDetail(cid, opts) {
+    customerPageCid = cid;
+    customerPageOpenAdd = !!(opts && opts.addContact);
+    const gs = document.getElementById('global-search');
+    if (gs) gs.value = '';
+    const gr = document.getElementById('global-search-results');
+    if (gr) gr.innerHTML = '';
+    switchTab('customer');
+    renderCustomerPage();
+  }
+  function closeCustomerDetail() {
+    switchTab(previousTab && previousTab !== 'customer' ? previousTab : 'day');
+  }
+
+  function renderCustomerPage() {
+    const el = document.getElementById('customer-page');
+    const cid = customerPageCid;
+    if (!el || !cid) return;
+    const c = customers.find(x => x.id === cid);
+    const back = `<button class="back-link" onclick="closeCustomerDetail()">← Back</button>`;
+    if (!c) {
+      el.innerHTML = back + `<p class="empty">Customer ${escapeHtml(cid)} isn't in the Aljex customer list.</p>`;
+      return;
+    }
+    const safe = escapeAttr(cid);
+    const salesName = repLabelOf(effectiveRep(c));
+    const svc = serviceAssignments[cid] && serviceAssignments[cid].service_rep;
+    const repNote = notesByCustomer[cid] || {};
+    const working = workingNoteFor(cid);
+    const hidden = hiddenCustomers[cid];
+
+    // Who works it
+    const who = [];
+    if (salesName) {
+      const exp = repNote.commission_expiration;
+      const st = commissionStatusOf(repNote);
+      const expTxt = exp ? ` · commission ${st === 'expired' ? 'expired' : 'expires'} ${formatDateMDY(exp)}` : ' · no commission date set';
+      who.push(`<strong>${escapeHtml(titleName(salesName))}</strong> is the sales rep (commission)${expTxt}`);
+    }
+    if (svc && !sameName(svc, salesName)) who.push(`<strong>${escapeHtml(titleName(svc))}</strong> works it for operations`);
+    else if (svc) who.push(`also on the operations list`);
+    if (!who.length) who.push('Nobody is working this account yet.');
+    if (hidden && hidden.parent_customer_id) {
+      who.push(`rolled up under <span class="cust-name-link" onclick="openCustomerDetail('${escapeAttr(hidden.parent_customer_id)}')">${escapeHtml(hidden.parent_customer_id)}</span>`);
+    }
+
+    // Where it stands (same fields as the My Customers row)
+    const commField = salesName ? `
+        <div><label class="field-label" for="cp-commission">Commission exp.</label>
+          <input type="date" class="dt" required id="cp-commission" value="${escapeAttr(repNote.commission_expiration || '')}" onchange="saveCommissionExp('${safe}', this.value)" />
+          <span class="save-state" id="commission-save-${leadDomId(cid)}"></span></div>` : '';
+    const repNotesTxt = (repNote.notes || '').trim();
+    const earlier = repNotesTxt && repNotesTxt !== String(working.notes || '').trim()
+      ? `<div class="cp-note" style="margin-top:8px"><div class="cp-note-meta">Earlier sales note</div><div class="cp-note-text">${escapeHtml(repNotesTxt)}</div></div>` : '';
+    const standsHtml = `<div class="cp-box">
+      <h2>Where it stands</h2>
+      <div class="cp-fields">
+        <div><label class="field-label" for="cp-last">Last touched</label>
+          <input type="date" class="dt" required id="cp-last" data-cp-field="last_touched" value="${escapeAttr(working.last_touched || '')}" onchange="saveCustomerPageNotes('${safe}')" /></div>
+        <div><label class="field-label" for="cp-next">Next call</label>
+          <input type="date" class="dt" required id="cp-next" data-cp-field="next_touch_date" value="${escapeAttr(working.next_touch_date || '')}" onchange="saveCustomerPageNotes('${safe}')" /></div>
+        ${commField || '<div></div>'}
+      </div>
+      <div style="margin-bottom:12px"><label class="field-label" for="cp-action">Next action</label>
+        <input type="text" id="cp-action" data-cp-field="next_action" value="${escapeAttr(working.next_action || '')}" placeholder="e.g. Send rate on Dallas lane" onchange="saveCustomerPageNotes('${safe}')" /></div>
+      <div><label class="field-label" for="cp-notes">Notes</label>
+        <textarea id="cp-notes" data-cp-field="notes" placeholder="Standing notes about this account" oninput="autoGrow(this)" onchange="saveCustomerPageNotes('${safe}')">${escapeHtml(working.notes || '')}</textarea></div>
+      <span class="save-state" id="cp-save-state"></span>
+      ${earlier}
+    </div>`;
+
+    // Contacts
+    const contacts = contactsByCustomer[cid] || [];
+    let contactsInner;
+    if (contacts.length) {
+      contactsInner = contacts.map(ct => {
+        const id = ct.id;
+        const detailsOpen = ct.last_touched || ct.next_touch_date || ct.next_action || ct.notes;
+        return `<div class="cp-contact" data-contact-row="${id}">
+          <div class="cp-contact-grid">
+            <div class="full"><input type="text" value="${escapeAttr(ct.name || '')}" placeholder="Name" data-contact-id="${id}" data-contact-field="name" onchange="scheduleContactFieldSave('${safe}', ${id}, 'name', this.value)" /></div>
+            <div><input type="text" value="${escapeAttr(formatPhone(ct.phone))}" placeholder="Phone" data-contact-id="${id}" data-contact-field="phone" onchange="saveContactPhone('${safe}', ${id}, this)" /></div>
+            <div><input type="text" value="${escapeAttr(ct.email || '')}" placeholder="Email" data-contact-id="${id}" data-contact-field="email" onchange="scheduleContactFieldSave('${safe}', ${id}, 'email', this.value)" /></div>
+          </div>
+          <div class="cp-contact-actions">
+            ${ct.is_primary ? '<span class="chip also">Main contact</span>' : `<button class="btn-link" onclick="makeContactPrimary('${safe}', ${id})">Make main contact</button>`}
+            
+          </div>
+          <details ${detailsOpen ? 'open' : ''} style="margin-top:6px">
+            <summary class="field-label" style="cursor:pointer;display:list-item">Follow-up for this contact</summary>
+            <div class="cp-contact-grid" style="margin-top:6px">
+              <div><label class="field-label">Last touched</label><input type="date" value="${escapeAttr(ct.last_touched || '')}" data-contact-id="${id}" data-contact-field="last_touched" class="dt" required onchange="scheduleContactFieldSave('${safe}', ${id}, 'last_touched', this.value)" /></div>
+              <div><label class="field-label">Next call</label><input type="date" value="${escapeAttr(ct.next_touch_date || '')}" data-contact-id="${id}" data-contact-field="next_touch_date" class="dt" required onchange="scheduleContactFieldSave('${safe}', ${id}, 'next_touch_date', this.value)" /></div>
+              <div class="full"><input type="text" value="${escapeAttr(ct.next_action || '')}" placeholder="Next action" data-contact-id="${id}" data-contact-field="next_action" onchange="scheduleContactFieldSave('${safe}', ${id}, 'next_action', this.value)" /></div>
+              <div class="full"><input type="text" value="${escapeAttr(ct.notes || '')}" placeholder="Notes" data-contact-id="${id}" data-contact-field="notes" onchange="scheduleContactFieldSave('${safe}', ${id}, 'notes', this.value)" /></div>
+            </div>
+          </details>
+        </div>`;
+      }).join('');
+    } else {
+      const al = [c.contact1, formatPhone(c.phone1), c.email1].filter(Boolean);
+      contactsInner = al.length
+        ? `<div class="cp-contact"><div class="ct-name">${escapeHtml(c.contact1 || '—')}</div><div class="ct-sub">${escapeHtml([formatPhone(c.phone1), c.email1].filter(Boolean).join(' · '))}</div><div class="ct-sub">From Aljex</div></div>`
+        : `<p class="empty" style="padding:6px 0">No contacts yet.</p>`;
+    }
+    const contactsHtml = `<div class="cp-box">
+      <div class="day-section-hd"><h2 style="margin:0">Contacts</h2>
+        <button class="btn-link" onclick="toggleAddContactForm('${safe}')">+ Add contact</button></div>
+      ${contactsInner}
+      <div class="contact-add-form" id="add-contact-form-${safe}" style="display:${customerPageOpenAdd ? 'block' : 'none'}; margin-top:10px">
+        <div class="cp-contact-grid">
+          <div class="full"><input type="text" id="add-contact-name-${safe}" placeholder="Name" /></div>
+          <div><input type="text" id="add-contact-phone-${safe}" placeholder="Phone" /></div>
+          <div><input type="text" id="add-contact-email-${safe}" placeholder="Email" /></div>
+        </div>
+        <div style="display:flex; gap:8px; margin-top:8px">
+          <button class="btn btn-primary" onclick="addServiceContact('${safe}')">Save contact</button>
+          <button class="btn" onclick="toggleAddContactForm('${safe}')">Cancel</button>
+        </div>
+      </div>
+    </div>`;
+
+    // Notes, newest first
+    const history = noteHistoryByCustomer[cid] || [];
+    const nowMs = Date.now();
+    const historyHtml = history.length ? history.map(n => {
+      const u = undoableCalls[n.id];
+      const canUndo = u && (nowMs - u.at) < 14 * 60 * 1000;
+      return `<div class="cp-note"><div class="cp-note-meta"><span>${escapeHtml(formatNoteStamp(n.created_at))}${n.created_by ? ' · ' + escapeHtml(titleName(n.created_by)) : ''}</span>${canUndo ? `<button class="btn-link" onclick="undoLoggedCall(${n.id})">Undo</button>` : ''}</div><div class="cp-note-text">${escapeHtml(n.note)}</div></div>`;
+    }).join('') : `<p class="empty" style="padding:6px 0">No calls logged yet. Use Log call after you talk to them.</p>`;
+
+    // Last 10 loads (no money)
+    const loads = allLoads.filter(l => l.customer_id === cid && (l.delivery_date || l.pickup_date))
+      .map(l => ({ l, d: l.delivery_date || l.pickup_date }))
+      .filter(x => { const p = parseLocalDate(x.d); return p && p <= new Date(); })
+      .sort((a, b) => String(b.d).localeCompare(String(a.d)))
+      .slice(0, 10);
+    const lane = l => [[l.pickup_city, l.pickup_state].filter(Boolean).join(', '), [l.delivery_city, l.delivery_state].filter(Boolean).join(', ')].filter(Boolean).join(' → ');
+    const loadsHtml = loads.length
+      ? `<table class="cp-loads"><thead><tr><th>Date</th><th>Pro</th><th>Lane</th></tr></thead><tbody>${loads.map(x => `<tr><td>${escapeHtml(formatDateMDY(x.d))}</td><td>${escapeHtml(x.l.id || '')}</td><td>${escapeHtml(lane(x.l) || '—')}</td></tr>`).join('')}</tbody></table>`
+      : `<p class="empty" style="padding:6px 0">No loads on record.</p>`;
+
+    // Small account actions
+    const smalls = [];
+    if (svc) smalls.push(`<button class="btn-link" style="color:var(--alert-red)" onclick="removeFromServiceList('${safe}', customerNameOf('${safe}'))">Remove from operations list</button>`);
+    if (customerAssignments[cid] && customerAssignments[cid].assigned_rep) smalls.push(`<button class="btn-link" style="color:var(--alert-red)" onclick="releaseCustomerOverride('${safe}', customerNameOf('${safe}'))">Release assignment</button>`);
+
+    el.innerHTML = `${back}
+      <div class="cust-hero">
+        <div><h1 class="page-title">${escapeHtml(c.name || cid)}</h1>
+          <div class="id-line" style="font-size:11px">${idCityLine(cid)}${fullAddressOf(cid) ? ' · ' + escapeHtml(fullAddressOf(cid)) : ''}</div></div>
+        <button class="btn btn-primary btn-big" onclick="openLogCall('${safe}')">Log call</button>
+      </div>
+      <div class="who-box">${who.join(' · ')}</div>
+      <div class="cp-grid">
+        <div>${standsHtml}${contactsHtml}</div>
+        <div>
+          <div class="cp-box"><h2>Notes &amp; calls — newest first</h2>${historyHtml}</div>
+          <div class="cp-box"><h2>Last 10 loads</h2>${loadsHtml}</div>
+          ${smalls.length ? `<div class="cp-small-actions">${smalls.join('')}</div>` : ''}
+        </div>
+      </div>`;
+    autoGrow(document.getElementById('cp-notes'));
+    customerPageOpenAdd = false;
+  }
+
+  let cpSaveTimer = null;
+  function saveCustomerPageNotes(cid) {
+    clearTimeout(cpSaveTimer);
+    cpSaveTimer = setTimeout(() => doSaveCustomerPageNotes(cid), 250);
+  }
+  async function doSaveCustomerPageNotes(cid) {
+    const payload = {};
+    document.querySelectorAll('#customer-page [data-cp-field]').forEach(inp => { payload[inp.dataset.cpField] = inp.value; });
+    const state = document.getElementById('cp-save-state');
+    if (state) { state.textContent = 'Saving…'; state.className = 'save-state'; }
+    try {
+      const res = await fetch(`${endpoint}/service-notes/${encodeURIComponent(cid)}`, {
+        method: 'POST', headers: jsonHeaders(), body: JSON.stringify(payload),
+      });
+      if (!res.ok) throw new Error('save failed');
+      serviceNotesByCustomer[cid] = Object.assign({}, serviceNotesByCustomer[cid] || {}, payload, { customer_id: cid });
+      if (state) { state.textContent = 'Saved'; state.className = 'save-state saved'; }
+      refreshListsQuietly();
+    } catch (e) {
+      if (state) { state.textContent = "Didn't save — try again"; state.className = 'save-state error'; }
+    }
+  }
+  // Re-draw the lists without redrawing the customer page someone is typing on.
+  function refreshListsQuietly() {
+    const keep = currentTab;
+    currentTab = '__quiet__';
+    try { renderServiceRoster(); } finally { currentTab = keep; }
+    renderMyDay();
+  }
+
+  // ---------- Log call dialog ----------
+  const LOG_RESULTS = ['Talked', 'Left VM', 'No answer', 'Quoting', 'Won load'];
+  const LOG_WHEN = [
+    { k: '1', l: 'Tomorrow', d: 1 }, { k: '7', l: '1 week', d: 7 }, { k: '14', l: '2 weeks', d: 14 },
+    { k: '30', l: '30 days', d: 30 }, { k: 'pick', l: 'Pick a date' }, { k: 'keep', l: 'Leave as is' },
+  ];
+  let logCallState = null;
+
+  function openLogCall(cid) {
+    closeActMenus();
+    const c = customers.find(x => x.id === cid);
+    logCallState = { cid, result: 'Talked', when: '7' };
+    document.getElementById('log-call-title').textContent = `Log a call — ${c ? c.name : cid}`;
+    const who = currentPerson();
+    const cur = workingNoteFor(cid);
+    document.getElementById('log-call-sub').textContent =
+      `Saved as ${who ? titleName(who) : 'no name'} · ${cid}` + (cur.next_touch_date ? ` · next call now ${formatDateMDY(cur.next_touch_date)}` : '');
+    document.getElementById('log-call-note').value = '';
+    document.getElementById('log-call-date').value = '';
+    document.getElementById('log-call-error').style.display = 'none';
+    document.getElementById('log-call-save').disabled = false;
+    renderLogCallChoices();
+    document.getElementById('log-call-modal').classList.add('open');
+    setTimeout(() => document.getElementById('log-call-note').focus(), 0);
+  }
+  function renderLogCallChoices() {
+    document.getElementById('log-call-results').innerHTML = LOG_RESULTS.map(r =>
+      `<button type="button" class="choice ${logCallState.result === r ? 'on' : ''}" onclick="logCallState.result='${r}'; renderLogCallChoices()">${r}</button>`).join('');
+    document.getElementById('log-call-when').innerHTML = LOG_WHEN.map(w =>
+      `<button type="button" class="choice ${logCallState.when === w.k ? 'on' : ''}" onclick="logCallState.when='${w.k}'; renderLogCallChoices()">${w.l}</button>`).join('');
+    document.getElementById('log-call-date').style.display = logCallState.when === 'pick' ? 'block' : 'none';
+  }
+  function closeLogCall() {
+    document.getElementById('log-call-modal').classList.remove('open');
+    logCallState = null;
+  }
+
+  // Saves one call: a dated entry in note history, then the touch dates on
+  // the same /service-notes record the My Customers row shows. The standing
+  // Notes field is left alone.
+  async function saveLogCall() {
+    if (!logCallState) return;
+    const { cid, result, when } = logCallState;
+    const err = document.getElementById('log-call-error');
+    err.style.display = 'none';
+    const noteText = document.getElementById('log-call-note').value.trim();
+    let next = null;
+    if (when === 'pick') {
+      next = document.getElementById('log-call-date').value;
+      if (!next) { err.textContent = 'Pick a date for the next call.'; err.style.display = 'block'; return; }
+    } else if (when !== 'keep') {
+      next = isoFromToday(Number(when));
+    }
+    const btn = document.getElementById('log-call-save');
+    btn.disabled = true;
+
+    const before = Object.assign({}, serviceNotesByCustomer[cid] || {});
+    const hadOwnData = ['last_touched', 'next_touch_date', 'next_action', 'notes'].some(k => (before[k] || '').trim && (before[k] || '').trim());
+    const working = workingNoteFor(cid);
+
+    let entry;
+    try {
+      const res = await fetch(`${endpoint}/note-history/${encodeURIComponent(cid)}`, {
+        method: 'POST', headers: jsonHeaders(),
+        body: JSON.stringify({ note: result + (noteText ? ' — ' + noteText : ''), created_by: currentPerson() }),
+      });
+      if (!res.ok) throw new Error('note failed');
+      entry = await res.json();
+    } catch (e) {
+      err.textContent = "Couldn't save the call. Check your connection and try again.";
+      err.style.display = 'block';
+      btn.disabled = false;
+      return;
+    }
+
+    const payload = { last_touched: todayISO() };
+    if (next) payload.next_touch_date = next;
+    if (!hadOwnData) {
+      // First time this account gets its own working record: carry over what
+      // the row was already showing so nothing appears to vanish.
+      if (!next) payload.next_touch_date = working.next_touch_date || '';
+      payload.next_action = working.next_action || '';
+      payload.notes = working.notes || '';
+    }
+    let touchOk = true;
+    try {
+      const r2 = await fetch(`${endpoint}/service-notes/${encodeURIComponent(cid)}`, {
+        method: 'POST', headers: jsonHeaders(), body: JSON.stringify(payload),
+      });
+      if (!r2.ok) throw new Error('touch failed');
+      serviceNotesByCustomer[cid] = Object.assign({}, before, payload, { customer_id: cid });
+    } catch (e) {
+      touchOk = false;
+    }
+
+    noteHistoryByCustomer[cid] = [entry, ...(noteHistoryByCustomer[cid] || [])];
+    undoableCalls[entry.id] = {
+      cid, at: Date.now(), hadOwnData,
+      prev: {
+        last_touched: before.last_touched || '', next_touch_date: before.next_touch_date || '',
+        next_action: before.next_action || '', notes: before.notes || '',
+      },
+    };
+    closeLogCall();
+    renderServiceRoster();
+    renderMyDay();
+    const c = customers.find(x => x.id === cid);
+    showToast(touchOk ? `Call saved for ${c ? c.name : cid}.` : `Call note saved, but the dates didn't update for ${c ? c.name : cid}.`,
+      () => undoLoggedCall(entry.id));
+  }
+
+  async function undoLoggedCall(entryId) {
+    const u = undoableCalls[entryId];
+    if (!u) return;
+    const restore = { last_touched: u.prev.last_touched, next_touch_date: u.prev.next_touch_date };
+    if (!u.hadOwnData) { restore.next_action = u.prev.next_action; restore.notes = u.prev.notes; }
+    try {
+      const r1 = await fetch(`${endpoint}/note-history/${encodeURIComponent(u.cid)}/${entryId}/undo`, {
+        method: 'POST', headers: jsonHeaders(), body: '{}',
+      });
+      if (!r1.ok && r1.status !== 404) throw new Error('undo failed');
+      const r2 = await fetch(`${endpoint}/service-notes/${encodeURIComponent(u.cid)}`, {
+        method: 'POST', headers: jsonHeaders(), body: JSON.stringify(restore),
+      });
+      if (!r2.ok) throw new Error('restore failed');
+    } catch (e) {
+      showToast("Couldn't undo that call. Refresh and check the customer page.");
+      return;
+    }
+    serviceNotesByCustomer[u.cid] = Object.assign({}, serviceNotesByCustomer[u.cid] || {}, restore);
+    noteHistoryByCustomer[u.cid] = (noteHistoryByCustomer[u.cid] || []).filter(n => n.id !== entryId);
+    delete undoableCalls[entryId];
+    renderServiceRoster();
+    renderMyDay();
+    showToast('Call removed. Dates put back the way they were.');
   }
 
   // Runs once on load: if this tab already signed in, go straight to the
