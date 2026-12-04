@@ -189,22 +189,12 @@
   .filter-btn.active { border-color: var(--brand-blue); color: var(--brand-blue); }
   .filter-btn .count { color: var(--chalk-dim); margin-left: 6px; }
   .filter-btn.active .count { color: var(--brand-blue); }
-  .legend {
-    font-family: 'IBM Plex Mono', monospace; font-size: 10px; color: var(--chalk-dim);
-    margin: 0 0 1.1rem; display: flex; gap: 16px; flex-wrap: wrap;
-  }
-  .legend i {
-    display: inline-block; width: 12px; height: 12px; border-radius: 2px;
-    margin-right: 6px; vertical-align: -2px; border: 1px solid var(--line);
-  }
-  .legend .swatch-comm { background: #0f6b3c; border-color: #3dff8a; }
-  .legend .swatch-warn { background: #3a2f17; }
-  tr.row-commission td { background: #0f6b3c; }
-  tr.row-commission td:first-child { box-shadow: inset 5px 0 0 #3dff8a; }
+  tr.row-commission td { background: #125034; }
+  tr.row-commission td:first-child { box-shadow: inset 5px 0 0 #2bc975; }
   tr.row-commission input[type=date],
   tr.row-commission input[type=text] { background: #0c5a32; border-color: #2ecc71; }
   tr.row-warn td { background: #3a2f17; }
-  tr.row-warn td:first-child { box-shadow: inset 5px 0 0 #3dff8a; }
+  tr.row-warn td:first-child { box-shadow: inset 5px 0 0 #2bc975; }
   tr.row-warn input[type=date],
   tr.row-warn input[type=text] { background: #46391b; border-color: #6a5424; }
   tr.row-commission .cust-id, tr.row-commission .contact-sub, tr.row-commission .days-none { color: #b6e8cc; }
@@ -694,11 +684,6 @@
       </div>
 
       <div class="filter-row" id="kind-filter-row"></div>
-      <div class="legend">
-        <span><i class="swatch-comm"></i>Commission — sales accounts (green)</span>
-        <span><i class="swatch-warn"></i>Commission date within 60 days or expired</span>
-        <span>Service tag — operations only, no commission</span>
-      </div>
 
       <div class="dash-row" id="service-dashboard"></div>
 
@@ -2362,7 +2347,7 @@
 
   // Status cards (Active / Slipping / Cold / Never loaded / Commission
   // expiring / Overdue follow-ups) — same cards both old tabs had, now
-  // counted over whichever of All / Commission / Service is selected.
+  // counted over whichever of All / Commission / Operations is selected.
   function renderServiceDashboard(rows) {
     const counts = { active: 0, slipping: 0, cold: 0, never: 0 };
     let overdueCount = 0;
@@ -2587,7 +2572,7 @@
     const pills = [
       { key: 'all', label: 'All', n: allRows.length },
       { key: 'commission', label: 'Commission', n: nComm },
-      { key: 'service', label: 'Service', n: nSvc },
+      { key: 'service', label: 'Operations', n: nSvc },
     ];
     document.getElementById('kind-filter-row').innerHTML = pills.map(p =>
       `<button class="filter-btn ${serviceKindFilter === p.key ? 'active' : ''}" onclick="setServiceKindFilter('${p.key}')">${p.label}<span class="count">${p.n}</span></button>`
@@ -2686,8 +2671,8 @@
         : `<span class="days-none">—</span>`;
 
       const tagHtml = r.isSales
-        ? (r.isService ? `<span class="dual-tag">Also service</span>` : '')
-        : `<span class="service-tag">Service</span>`;
+        ? (r.isService ? `<span class="dual-tag">Also operations</span>` : '')
+        : `<span class="service-tag">Operations</span>`;
 
       const rowClass = r.isSales
         ? (['soon', 'expired'].includes(r.commissionStatus) ? 'row-warn' : 'row-commission')
