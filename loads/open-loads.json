@@ -734,7 +734,7 @@
   },
   {
     "pro": "51392",
-    "status": "COVERED",
+    "status": "DISPATCHED",
     "pu_date": "2026-12-04",
     "pu_city": "OAKLAND",
     "pu_state": "TN",
@@ -746,7 +746,7 @@
     "equipment": "Van Hazmat",
     "weight_lbs": 44900,
     "carrier_rate": 2100,
-    "updated_at": "2026-12-04T13:51:00.792979+00:00",
+    "updated_at": "2026-12-04T15:03:06.048950+00:00",
     "lane": "OAKLAND TN-MONTICELLO IL"
   },
   {
