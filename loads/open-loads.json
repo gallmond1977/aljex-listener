@@ -70,6 +70,23 @@
     "lane": "COLUMBIA SC-ATLANTA GA"
   },
   {
+    "pro": "51677",
+    "status": "OPEN",
+    "pu_date": "2026-12-04",
+    "pu_city": "NEWNAN",
+    "pu_state": "GA",
+    "pu_hours": "0915-1600",
+    "del_date": "2026-12-07",
+    "del_city": "MCALLEN",
+    "del_state": "TX",
+    "del_hours": "0800-1630",
+    "equipment": "Van",
+    "weight_lbs": 22725,
+    "carrier_rate": 2100,
+    "updated_at": "2026-12-04T14:33:51.933315+00:00",
+    "lane": "NEWNAN GA-MCALLEN TX"
+  },
+  {
     "pro": "51592",
     "status": "OPEN",
     "pu_date": "2026-12-07",
