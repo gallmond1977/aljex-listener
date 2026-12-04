@@ -189,15 +189,16 @@
   .filter-btn.active { border-color: var(--brand-blue); color: var(--brand-blue); }
   .filter-btn .count { color: var(--chalk-dim); margin-left: 6px; }
   .filter-btn.active .count { color: var(--brand-blue); }
-  tr.row-commission td { background: #125034; }
-  tr.row-commission td:first-child { box-shadow: inset 5px 0 0 #2bc975; }
-  tr.row-commission input[type=date],
-  tr.row-commission input[type=text] { background: #0c5a32; border-color: #2ecc71; }
+  /* Commission rows: a very faint green tint on the normal surface, plus a
+     thin muted left edge — just enough to tell them apart from operations
+     rows, without a heavy wash of green. Inputs and text use the same
+     colors as every other row so they stay easy to read. */
+  tr.row-commission td { background: #1c2c28; }
+  tr.row-commission td:first-child { box-shadow: inset 3px 0 0 #4a7a62; }
   tr.row-warn td { background: #3a2f17; }
-  tr.row-warn td:first-child { box-shadow: inset 5px 0 0 #2bc975; }
+  tr.row-warn td:first-child { box-shadow: inset 3px 0 0 #4a7a62; }
   tr.row-warn input[type=date],
   tr.row-warn input[type=text] { background: #46391b; border-color: #6a5424; }
-  tr.row-commission .cust-id, tr.row-commission .contact-sub, tr.row-commission .days-none { color: #b6e8cc; }
   .service-tag, .dual-tag {
     display: inline-block; margin: 5px 6px 0 0; font-family: 'IBM Plex Mono', monospace;
     font-size: 9px; text-transform: uppercase; letter-spacing: 0.04em;
