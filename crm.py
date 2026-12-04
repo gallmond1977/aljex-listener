@@ -22,7 +22,7 @@ so it isn't duplicated here.
 
 import os
 import sqlite3
-from datetime import datetime, timezone
+from datetime import datetime, timedelta, timezone
 from functools import wraps
 
 from flask import Blueprint, request, jsonify, Response
@@ -1436,6 +1436,46 @@ def add_note_history(customer_id):
     ).fetchone()
     conn.close()
     return jsonify(dict(row))
+
+
+# How long after logging a call the "Undo" link can take it back. Past this
+# window the entry is part of the permanent log and stays.
+NOTE_HISTORY_UNDO_WINDOW = timedelta(minutes=15)
+
+
+@crm_bp.route("/note-history/<customer_id>/<int:entry_id>/undo", methods=["POST"])
+@requires_auth
+def undo_note_history(customer_id, entry_id):
+    """
+    Takes back a call that was JUST logged by mistake (the Undo button right
+    after Log call). Only the one entry, only for this customer, and only
+    within NOTE_HISTORY_UNDO_WINDOW of when it was written. Older entries
+    can't be touched — the log stays append-only for anything that has
+    settled.
+    """
+    conn = get_db()
+    _ensure_note_history_table(conn)
+    row = conn.execute(
+        "SELECT * FROM customer_note_history WHERE id = ? AND customer_id = ?",
+        (entry_id, str(customer_id).strip()),
+    ).fetchone()
+    if not row:
+        conn.close()
+        return jsonify({"error": "not found"}), 404
+    try:
+        created = datetime.fromisoformat(str(row["created_at"]))
+        if created.tzinfo is None:
+            created = created.replace(tzinfo=timezone.utc)
+    except ValueError:
+        conn.close()
+        return jsonify({"error": "entry has no usable timestamp"}), 409
+    if datetime.now(timezone.utc) - created > NOTE_HISTORY_UNDO_WINDOW:
+        conn.close()
+        return jsonify({"error": "too old to undo"}), 409
+    conn.execute("DELETE FROM customer_note_history WHERE id = ?", (entry_id,))
+    conn.commit()
+    conn.close()
+    return jsonify({"status": "ok", "undone": dict(row)})
 
 
 @crm_bp.route("/note-history", methods=["OPTIONS"])
