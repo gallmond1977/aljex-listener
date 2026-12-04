@@ -87,23 +87,6 @@
     "lane": "COLUMBIA SC-ATLANTA GA"
   },
   {
-    "pro": "51655",
-    "status": "OPEN",
-    "pu_date": "2026-12-04",
-    "pu_city": "PHENIX CITY",
-    "pu_state": "AL",
-    "pu_hours": "0800-1200",
-    "del_date": "2026-12-07",
-    "del_city": "ROCKLAND",
-    "del_state": "ME",
-    "del_hours": "1200-1400",
-    "equipment": "Van",
-    "weight_lbs": 40000,
-    "carrier_rate": 4200,
-    "updated_at": "2026-12-04T13:34:55.025611+00:00",
-    "lane": "PHENIX CITY AL-ROCKLAND ME"
-  },
-  {
     "pro": "51675",
     "status": "OPEN",
     "pu_date": "2026-12-04",
@@ -442,23 +425,6 @@
     "carrier_rate": 1100,
     "updated_at": "2026-11-30T16:37:23.254510+00:00",
     "lane": "WINCHESTER KY-JOLIET IL"
-  },
-  {
-    "pro": "51501",
-    "status": "RELEASED",
-    "pu_date": "2026-11-20",
-    "pu_city": "PHENIX CITY",
-    "pu_state": "AL",
-    "pu_hours": "0800-1200",
-    "del_date": "2026-11-23",
-    "del_city": "ROCKLAND",
-    "del_state": "ME",
-    "del_hours": "1200-1400",
-    "equipment": "Van",
-    "weight_lbs": 35000,
-    "carrier_rate": 4200,
-    "updated_at": "2026-11-30T16:04:46.916537+00:00",
-    "lane": "PHENIX CITY AL-ROCKLAND ME"
   },
   {
     "pro": "51540",
