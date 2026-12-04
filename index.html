@@ -831,7 +831,7 @@
 
   // Reps that should never appear anywhere in this tool, regardless of
   // what Aljex still has on file for them.
-  const GLOBALLY_EXCLUDED_REPS = ['MITCHEL ANDREWS'];
+  const GLOBALLY_EXCLUDED_REPS = ['MITCHEL ANDREWS', 'ADAM D DOUGLAS'];
   function isExcludedRep(name) {
     return GLOBALLY_EXCLUDED_REPS.includes((name || '').trim().toUpperCase());
   }
@@ -841,9 +841,8 @@
   // data by first name where possible, falling back to the known full
   // name for reps (like Melissa/Cody) who may not be in Aljex's
   // Salesreps table yet.
-  const TEAM_FIRST_NAMES = ['ADAM', 'BUD', 'MELISSA', 'CODY', 'MITCHELL', 'DANIEL'];
+  const TEAM_FIRST_NAMES = ['BUD', 'MELISSA', 'CODY', 'MITCHELL', 'DANIEL'];
   const TEAM_FALLBACK_NAMES = {
-    ADAM: 'ADAM D DOUGLAS',
     BUD: 'BUD MEALOR',
     MELISSA: 'MELISSA HERFENDAL',
     CODY: 'CODY DAVLIN',
@@ -1355,7 +1354,7 @@
   function populateWhoamiSelect() {
     const select = document.getElementById('whoami-select');
     const current = select.value;
-    const allowedFirstNames = ['ADAM', 'DANIEL', 'MITCH'];
+    const allowedFirstNames = ['DANIEL', 'MITCH'];
     const names = salesreps
       .map(r => r.salesrep_name)
       .filter(Boolean)
