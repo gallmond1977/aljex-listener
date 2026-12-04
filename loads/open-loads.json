@@ -121,6 +121,23 @@
     "lane": "WINCHESTER KY-UXBRIDGE MA"
   },
   {
+    "pro": "51678",
+    "status": "OPEN",
+    "pu_date": "2026-12-07",
+    "pu_city": "MIDLAND",
+    "pu_state": "GA",
+    "pu_hours": "",
+    "del_date": "2026-12-07",
+    "del_city": "ATLANTA",
+    "del_state": "GA",
+    "del_hours": "",
+    "equipment": "Flatbed Hot Shot",
+    "weight_lbs": 3700,
+    "carrier_rate": 500,
+    "updated_at": "2026-12-04T17:04:19.265242+00:00",
+    "lane": "MIDLAND GA-ATLANTA GA"
+  },
+  {
     "pro": "50287",
     "status": "OPEN",
     "pu_date": "2026-12-08",
