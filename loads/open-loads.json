@@ -134,25 +134,8 @@
     "equipment": "Flatbed Hot Shot",
     "weight_lbs": 3700,
     "carrier_rate": 500,
-    "updated_at": "2026-12-04T17:18:53.850027+00:00",
+    "updated_at": "2026-12-04T17:23:58.195591+00:00",
     "lane": "MIDLAND GA-ATLANTA GA"
-  },
-  {
-    "pro": "51679",
-    "status": "OPEN",
-    "pu_date": "2026-12-07",
-    "pu_city": "ALPHARETTA",
-    "pu_state": "GA",
-    "pu_hours": "0900-1600",
-    "del_date": "2026-12-08",
-    "del_city": "BELCAMP",
-    "del_state": "MD",
-    "del_hours": "0700-1500",
-    "equipment": "Flatbed w/ Tarps",
-    "weight_lbs": 42000,
-    "carrier_rate": 3000,
-    "updated_at": "2026-12-04T17:17:50.904661+00:00",
-    "lane": "ALPHARETTA GA-BELCAMP MD"
   },
   {
     "pro": "50287",
@@ -678,7 +661,7 @@
     "equipment": "Van Hazmat",
     "weight_lbs": 44900,
     "carrier_rate": 2100,
-    "updated_at": "2026-12-04T15:03:06.048950+00:00",
+    "updated_at": "2026-12-04T17:24:54.468737+00:00",
     "lane": "OAKLAND TN-MONTICELLO IL"
   },
   {
@@ -696,6 +679,23 @@
     "weight_lbs": 42000,
     "carrier_rate": 3000,
     "updated_at": "2026-12-04T13:26:15.900450+00:00",
+    "lane": "ALPHARETTA GA-BELCAMP MD"
+  },
+  {
+    "pro": "51679",
+    "status": "COVERED",
+    "pu_date": "2026-12-07",
+    "pu_city": "ALPHARETTA",
+    "pu_state": "GA",
+    "pu_hours": "0900-1600",
+    "del_date": "2026-12-08",
+    "del_city": "BELCAMP",
+    "del_state": "MD",
+    "del_hours": "0700-1500",
+    "equipment": "Flatbed w/ Tarps",
+    "weight_lbs": 42000,
+    "carrier_rate": 3000,
+    "updated_at": "2026-12-04T17:23:05.921193+00:00",
     "lane": "ALPHARETTA GA-BELCAMP MD"
   }
 ]
