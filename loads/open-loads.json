@@ -104,6 +104,23 @@
     "lane": "WINCHESTER KY-UXBRIDGE MA"
   },
   {
+    "pro": "51680",
+    "status": "OPEN",
+    "pu_date": "2026-12-07",
+    "pu_city": "GREER",
+    "pu_state": "SC",
+    "pu_hours": "0700-1500",
+    "del_date": "2026-12-08",
+    "del_city": "ZEBULON",
+    "del_state": "GA",
+    "del_hours": "0700-1500",
+    "equipment": "Van",
+    "weight_lbs": 16600,
+    "carrier_rate": 750,
+    "updated_at": "2026-12-04T19:48:17.114436+00:00",
+    "lane": "GREER SC-ZEBULON GA"
+  },
+  {
     "pro": "50287",
     "status": "OPEN",
     "pu_date": "2026-12-08",
