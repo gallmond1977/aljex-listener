@@ -53,23 +53,6 @@
     "lane": "MACON GA-AUGUSTA GA"
   },
   {
-    "pro": "51627",
-    "status": "OPEN",
-    "pu_date": "2026-12-04",
-    "pu_city": "COLUMBIA",
-    "pu_state": "SC",
-    "pu_hours": "0730-1530",
-    "del_date": "2026-12-04",
-    "del_city": "ATLANTA",
-    "del_state": "GA",
-    "del_hours": "0800-1600",
-    "equipment": "Van",
-    "weight_lbs": 44000,
-    "carrier_rate": 875,
-    "updated_at": "2026-12-03T19:54:55.636713+00:00",
-    "lane": "COLUMBIA SC-ATLANTA GA"
-  },
-  {
     "pro": "51592",
     "status": "OPEN",
     "pu_date": "2026-12-07",
@@ -697,23 +680,6 @@
     "carrier_rate": 1100,
     "updated_at": "2026-12-03T17:09:21.195704+00:00",
     "lane": "WINCHESTER KY-JOLIET IL"
-  },
-  {
-    "pro": "51626",
-    "status": "DELIVERED",
-    "pu_date": "2026-12-03",
-    "pu_city": "COLUMBIA",
-    "pu_state": "SC",
-    "pu_hours": "0730-1530",
-    "del_date": "2026-12-04",
-    "del_city": "ATLANTA",
-    "del_state": "GA",
-    "del_hours": "0800-1600",
-    "equipment": "Van",
-    "weight_lbs": 44000,
-    "carrier_rate": 875,
-    "updated_at": "2026-12-04T14:54:25.796098+00:00",
-    "lane": "COLUMBIA SC-ATLANTA GA"
   },
   {
     "pro": "51636",
