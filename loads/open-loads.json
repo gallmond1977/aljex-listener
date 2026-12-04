@@ -138,6 +138,23 @@
     "lane": "MARIETTA GA-BEAUFORT SC"
   },
   {
+    "pro": "51682",
+    "status": "OPEN",
+    "pu_date": "2026-12-07",
+    "pu_city": "LITHONIA",
+    "pu_state": "GA",
+    "pu_hours": "0800",
+    "del_date": "",
+    "del_city": "CONYERS",
+    "del_state": "GA",
+    "del_hours": "0800-1430",
+    "equipment": "26' Straight Box Truck",
+    "weight_lbs": 11000,
+    "carrier_rate": 200,
+    "updated_at": "2026-12-04T21:39:22.831984+00:00",
+    "lane": "LITHONIA GA-CONYERS GA"
+  },
+  {
     "pro": "50287",
     "status": "OPEN",
     "pu_date": "2026-12-08",
