@@ -75,7 +75,7 @@
     "pu_date": "2026-12-07",
     "pu_city": "WINCHESTER",
     "pu_state": "KY",
-    "pu_hours": "1300",
+    "pu_hours": "1000-1300",
     "del_date": "2026-12-08",
     "del_city": "JACKSONVILLE",
     "del_state": "FL",
@@ -83,7 +83,7 @@
     "equipment": "Van",
     "weight_lbs": 4800,
     "carrier_rate": 2900,
-    "updated_at": "2026-12-02T20:31:19.147336+00:00",
+    "updated_at": "2026-12-04T16:47:44.743543+00:00",
     "lane": "WINCHESTER KY-JACKSONVILLE FL"
   },
   {
@@ -99,8 +99,8 @@
     "del_hours": "1400",
     "equipment": "Van",
     "weight_lbs": 4000,
-    "carrier_rate": 2400,
-    "updated_at": "2026-12-02T20:40:13.271358+00:00",
+    "carrier_rate": 2500,
+    "updated_at": "2026-12-04T16:47:18.017437+00:00",
     "lane": "WINCHESTER KY-BURLINGTON NJ"
   },
   {
