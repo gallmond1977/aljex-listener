@@ -121,6 +121,23 @@
     "lane": "GREER SC-ZEBULON GA"
   },
   {
+    "pro": "51681",
+    "status": "OPEN",
+    "pu_date": "2026-12-07",
+    "pu_city": "MARIETTA",
+    "pu_state": "GA",
+    "pu_hours": "0900-1400",
+    "del_date": "2026-12-08",
+    "del_city": "BEAUFORT",
+    "del_state": "SC",
+    "del_hours": "0800-1600",
+    "equipment": "Flatbed w/ Tarps",
+    "weight_lbs": 40000,
+    "carrier_rate": 1145,
+    "updated_at": "2026-12-04T21:04:48.443259+00:00",
+    "lane": "MARIETTA GA-BEAUFORT SC"
+  },
+  {
     "pro": "50287",
     "status": "OPEN",
     "pu_date": "2026-12-08",
@@ -164,11 +181,11 @@
     "del_date": "2026-12-09",
     "del_city": "JOLIET",
     "del_state": "IL",
-    "del_hours": "",
+    "del_hours": "2130",
     "equipment": "Van",
     "weight_lbs": 14580,
     "carrier_rate": 1000,
-    "updated_at": "2026-11-23T20:58:57.497525+00:00",
+    "updated_at": "2026-12-04T21:04:30.127464+00:00",
     "lane": "WINCHESTER KY-JOLIET IL"
   },
   {
@@ -644,7 +661,7 @@
     "equipment": "Van Hazmat",
     "weight_lbs": 44900,
     "carrier_rate": 2100,
-    "updated_at": "2026-12-04T20:59:02.394943+00:00",
+    "updated_at": "2026-12-04T21:00:31.753796+00:00",
     "lane": "OAKLAND TN-MONTICELLO IL"
   },
   {
