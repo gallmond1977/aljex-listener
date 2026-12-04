@@ -70,23 +70,6 @@
     "lane": "COLUMBIA SC-LEBANON OH"
   },
   {
-    "pro": "51642",
-    "status": "OPEN",
-    "pu_date": "2026-12-07",
-    "pu_city": "WINCHESTER",
-    "pu_state": "KY",
-    "pu_hours": "1000-1300",
-    "del_date": "2026-12-08",
-    "del_city": "JACKSONVILLE",
-    "del_state": "FL",
-    "del_hours": "1000",
-    "equipment": "Van",
-    "weight_lbs": 10140,
-    "carrier_rate": 3000,
-    "updated_at": "2026-12-04T17:39:12.696444+00:00",
-    "lane": "WINCHESTER KY-JACKSONVILLE FL"
-  },
-  {
     "pro": "51643",
     "status": "OPEN",
     "pu_date": "2026-12-07",
@@ -126,7 +109,7 @@
     "pu_date": "2026-12-07",
     "pu_city": "MIDLAND",
     "pu_state": "GA",
-    "pu_hours": "0730-0830",
+    "pu_hours": "0730-0800",
     "del_date": "2026-12-07",
     "del_city": "ATLANTA",
     "del_state": "GA",
@@ -134,7 +117,7 @@
     "equipment": "Flatbed Hot Shot",
     "weight_lbs": 3700,
     "carrier_rate": 500,
-    "updated_at": "2026-12-04T17:23:58.195591+00:00",
+    "updated_at": "2026-12-04T17:44:51.638246+00:00",
     "lane": "MIDLAND GA-ATLANTA GA"
   },
   {
@@ -191,23 +174,6 @@
   {
     "pro": "51649",
     "status": "OPEN",
-    "pu_date": "2026-12-09",
-    "pu_city": "RICHMOND",
-    "pu_state": "VA",
-    "pu_hours": "0800-1400",
-    "del_date": "2026-12-10",
-    "del_city": "FISHERS ISLAND",
-    "del_state": "NY",
-    "del_hours": "",
-    "equipment": "26' Straight Box Truck",
-    "weight_lbs": 7700,
-    "carrier_rate": 1300,
-    "updated_at": "2026-12-02T21:29:46.219217+00:00",
-    "lane": "RICHMOND VA-FISHERS ISLAND NY"
-  },
-  {
-    "pro": "51650",
-    "status": "OPEN",
     "pu_date": "2026-12-10",
     "pu_city": "RICHMOND",
     "pu_state": "VA",
@@ -215,11 +181,11 @@
     "del_date": "2026-12-11",
     "del_city": "FISHERS ISLAND",
     "del_state": "NY",
-    "del_hours": "CALL!",
+    "del_hours": "",
     "equipment": "26' Straight Box Truck",
-    "weight_lbs": 8100,
+    "weight_lbs": 7700,
     "carrier_rate": 1300,
-    "updated_at": "2026-12-02T21:30:15.903131+00:00",
+    "updated_at": "2026-12-04T17:44:56.116594+00:00",
     "lane": "RICHMOND VA-FISHERS ISLAND NY"
   },
   {
@@ -306,6 +272,23 @@
     "carrier_rate": 1100,
     "updated_at": "2026-12-02T14:15:48.724957+00:00",
     "lane": "ROCHELLE IL-DE PERE WI"
+  },
+  {
+    "pro": "51650",
+    "status": "OPEN",
+    "pu_date": "2026-12-14",
+    "pu_city": "RICHMOND",
+    "pu_state": "VA",
+    "pu_hours": "0800-1400",
+    "del_date": "2026-12-15",
+    "del_city": "FISHERS ISLAND",
+    "del_state": "NY",
+    "del_hours": "CALL!",
+    "equipment": "26' Straight Box Truck",
+    "weight_lbs": 8100,
+    "carrier_rate": 1300,
+    "updated_at": "2026-12-04T17:42:22.064284+00:00",
+    "lane": "RICHMOND VA-FISHERS ISLAND NY"
   },
   {
     "pro": "50288",
@@ -442,23 +425,6 @@
     "carrier_rate": 3800,
     "updated_at": "2026-12-02T21:24:28.577725+00:00",
     "lane": "WINCHESTER KY-UXBRIDGE MA"
-  },
-  {
-    "pro": "51482",
-    "status": "RELEASED",
-    "pu_date": "2026-11-30",
-    "pu_city": "WINCHESTER",
-    "pu_state": "KY",
-    "pu_hours": "1300-1500",
-    "del_date": "2026-12-01",
-    "del_city": "JACKSONVILLE",
-    "del_state": "FL",
-    "del_hours": "0700",
-    "equipment": "Van",
-    "weight_lbs": 15685,
-    "carrier_rate": 3100,
-    "updated_at": "2026-12-01T15:51:23.289395+00:00",
-    "lane": "WINCHESTER KY-JACKSONVILLE FL"
   },
   {
     "pro": "51557",
@@ -661,7 +627,7 @@
     "equipment": "Van Hazmat",
     "weight_lbs": 44900,
     "carrier_rate": 2100,
-    "updated_at": "2026-12-04T17:24:54.468737+00:00",
+    "updated_at": "2026-12-04T17:45:05.269087+00:00",
     "lane": "OAKLAND TN-MONTICELLO IL"
   },
   {
