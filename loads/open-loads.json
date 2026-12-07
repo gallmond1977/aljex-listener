@@ -64,8 +64,8 @@
     "del_hours": "",
     "equipment": "Flatbed w/ Tarps",
     "weight_lbs": 47500,
-    "carrier_rate": 3800,
-    "updated_at": "2026-12-07T15:09:50.372926+00:00",
+    "carrier_rate": 3900,
+    "updated_at": "2026-12-07T16:13:16.189209+00:00",
     "lane": "COOKEVILLE TN-OMAHA NE"
   },
   {
@@ -99,7 +99,7 @@
     "equipment": "Van",
     "weight_lbs": 43365,
     "carrier_rate": 750,
-    "updated_at": "2026-12-07T15:02:20.732352+00:00",
+    "updated_at": "2026-12-07T16:13:29.387508+00:00",
     "lane": "CARTERSVILLE GA-MACON GA"
   },
   {
@@ -114,9 +114,9 @@
     "del_state": "FL",
     "del_hours": "0600-1400",
     "equipment": "Flatbed w/ Tarps",
-    "weight_lbs": 47536,
+    "weight_lbs": 46590,
     "carrier_rate": 1500,
-    "updated_at": "2026-12-07T16:10:14.307239+00:00",
+    "updated_at": "2026-12-07T16:11:28.690277+00:00",
     "lane": "VILLA RICA GA-SANTA ROSA BEACH FL"
   },
   {
