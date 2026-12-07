@@ -74,15 +74,15 @@
     "pu_date": "2026-12-08",
     "pu_city": "CARTERSVILLE",
     "pu_state": "GA",
-    "pu_hours": "0600-1500",
+    "pu_hours": "0630-1500",
     "del_date": "2026-12-08",
     "del_city": "MACON",
     "del_state": "GA",
     "del_hours": "0730-1630",
     "equipment": "Van",
     "weight_lbs": 43365,
-    "carrier_rate": 750,
-    "updated_at": "2026-12-07T18:30:10.484486+00:00",
+    "carrier_rate": 800,
+    "updated_at": "2026-12-07T18:35:07.921198+00:00",
     "lane": "CARTERSVILLE GA-MACON GA"
   },
   {
