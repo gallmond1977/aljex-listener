@@ -51,23 +51,6 @@
     "lane": "WINCHESTER KY-UXBRIDGE MA"
   },
   {
-    "pro": "51680",
-    "status": "OPEN",
-    "pu_date": "2026-12-07",
-    "pu_city": "GREER",
-    "pu_state": "SC",
-    "pu_hours": "0700-1500",
-    "del_date": "2026-12-08",
-    "del_city": "ZEBULON",
-    "del_state": "GA",
-    "del_hours": "0700-1500",
-    "equipment": "Van",
-    "weight_lbs": 16600,
-    "carrier_rate": 750,
-    "updated_at": "2026-12-04T19:48:17.114436+00:00",
-    "lane": "GREER SC-ZEBULON GA"
-  },
-  {
     "pro": "51681",
     "status": "OPEN",
     "pu_date": "2026-12-07",
@@ -117,23 +100,6 @@
     "carrier_rate": null,
     "updated_at": "2026-12-02T17:54:57.444557+00:00",
     "lane": "LA PORTE TX-PIEDMONT SC"
-  },
-  {
-    "pro": "51674",
-    "status": "OPEN",
-    "pu_date": "2026-12-08",
-    "pu_city": "ALPHARETTA",
-    "pu_state": "GA",
-    "pu_hours": "0900-1600",
-    "del_date": "2026-12-09",
-    "del_city": "BELCAMP",
-    "del_state": "MD",
-    "del_hours": "0700-1500",
-    "equipment": "Flatbed w/ Tarps",
-    "weight_lbs": 42000,
-    "carrier_rate": 3000,
-    "updated_at": "2026-12-03T20:16:18.631894+00:00",
-    "lane": "ALPHARETTA GA-BELCAMP MD"
   },
   {
     "pro": "51530",
@@ -576,39 +542,5 @@
     "carrier_rate": 2100,
     "updated_at": "2026-12-07T12:59:41.222023+00:00",
     "lane": "OAKLAND TN-MONTICELLO IL"
-  },
-  {
-    "pro": "51673",
-    "status": "COVERED",
-    "pu_date": "2026-12-07",
-    "pu_city": "ALPHARETTA",
-    "pu_state": "GA",
-    "pu_hours": "0900-1600",
-    "del_date": "2026-12-08",
-    "del_city": "BELCAMP",
-    "del_state": "MD",
-    "del_hours": "0700-1500",
-    "equipment": "Flatbed w/ Tarps",
-    "weight_lbs": 42000,
-    "carrier_rate": 3000,
-    "updated_at": "2026-12-04T13:26:15.900450+00:00",
-    "lane": "ALPHARETTA GA-BELCAMP MD"
-  },
-  {
-    "pro": "51679",
-    "status": "COVERED",
-    "pu_date": "2026-12-07",
-    "pu_city": "ALPHARETTA",
-    "pu_state": "GA",
-    "pu_hours": "0900-1600",
-    "del_date": "2026-12-08",
-    "del_city": "BELCAMP",
-    "del_state": "MD",
-    "del_hours": "0700-1500",
-    "equipment": "Flatbed w/ Tarps",
-    "weight_lbs": 42000,
-    "carrier_rate": 3000,
-    "updated_at": "2026-12-04T17:23:05.921193+00:00",
-    "lane": "ALPHARETTA GA-BELCAMP MD"
   }
 ]
