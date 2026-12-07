@@ -133,24 +133,7 @@
     "equipment": "Flatbed w/ Tarps",
     "weight_lbs": 42500,
     "carrier_rate": 2300,
-    "updated_at": "2026-12-07T19:09:29.429885+00:00",
-    "lane": "MINERVA OH-CONYERS GA"
-  },
-  {
-    "pro": "51696",
-    "status": "OPEN",
-    "pu_date": "2026-12-08",
-    "pu_city": "MINERVA",
-    "pu_state": "OH",
-    "pu_hours": "0800-1400",
-    "del_date": "2026-12-09",
-    "del_city": "CONYERS",
-    "del_state": "GA",
-    "del_hours": "0800-0900",
-    "equipment": "Flatbed w/ Tarps",
-    "weight_lbs": 46000,
-    "carrier_rate": 2200,
-    "updated_at": "2026-12-07T16:41:29.176976+00:00",
+    "updated_at": "2026-12-07T19:11:37.914552+00:00",
     "lane": "MINERVA OH-CONYERS GA"
   },
   {
@@ -272,6 +255,23 @@
     "carrier_rate": 4200,
     "updated_at": "2026-12-04T13:08:04.683769+00:00",
     "lane": "BELCAMP MD-EL PASO TX"
+  },
+  {
+    "pro": "51696",
+    "status": "OPEN",
+    "pu_date": "2026-12-10",
+    "pu_city": "MINERVA",
+    "pu_state": "OH",
+    "pu_hours": "0800-1500",
+    "del_date": "2026-12-11",
+    "del_city": "CONYERS",
+    "del_state": "GA",
+    "del_hours": "0800-1000",
+    "equipment": "Flatbed w/ Tarps",
+    "weight_lbs": 46000,
+    "carrier_rate": 2200,
+    "updated_at": "2026-12-07T19:14:53.222193+00:00",
+    "lane": "MINERVA OH-CONYERS GA"
   },
   {
     "pro": "50924",
