@@ -176,7 +176,7 @@
     "pu_date": "2026-12-10",
     "pu_city": "WINCHESTER",
     "pu_state": "KY",
-    "pu_hours": "",
+    "pu_hours": "1300",
     "del_date": "2026-12-11",
     "del_city": "BURLINGTON",
     "del_state": "NJ",
@@ -184,7 +184,7 @@
     "equipment": "Van",
     "weight_lbs": 15149,
     "carrier_rate": 2400,
-    "updated_at": "2026-12-07T15:38:29.866999+00:00",
+    "updated_at": "2026-12-07T15:49:53.067667+00:00",
     "lane": "WINCHESTER KY-BURLINGTON NJ"
   },
   {
