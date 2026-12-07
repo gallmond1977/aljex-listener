@@ -64,7 +64,7 @@
     "equipment": "Van Hazmat",
     "weight_lbs": 44900,
     "carrier_rate": 2100,
-    "updated_at": "2026-12-07T14:51:58.771168+00:00",
+    "updated_at": "2026-12-07T15:09:45.806902+00:00",
     "lane": "OAKLAND TN-MIDLOTHIAN TX"
   },
   {
@@ -98,8 +98,8 @@
     "del_hours": "",
     "equipment": "Flatbed w/ Tarps",
     "weight_lbs": 47500,
-    "carrier_rate": 3600,
-    "updated_at": "2026-12-07T15:05:06.046416+00:00",
+    "carrier_rate": 3800,
+    "updated_at": "2026-12-07T15:09:50.372926+00:00",
     "lane": "COOKEVILLE TN-OMAHA NE"
   },
   {
