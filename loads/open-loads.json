@@ -132,8 +132,8 @@
     "del_hours": "0800-1000",
     "equipment": "Flatbed w/ Tarps",
     "weight_lbs": 46825,
-    "carrier_rate": 2200,
-    "updated_at": "2026-12-07T19:00:47.733697+00:00",
+    "carrier_rate": 2300,
+    "updated_at": "2026-12-07T19:02:48.366057+00:00",
     "lane": "MINERVA OH-CONYERS GA"
   },
   {
@@ -683,7 +683,7 @@
   },
   {
     "pro": "51643",
-    "status": "PICKUP",
+    "status": "LOADED",
     "pu_date": "2026-12-07",
     "pu_city": "WINCHESTER",
     "pu_state": "KY",
@@ -695,7 +695,7 @@
     "equipment": "Van",
     "weight_lbs": 4000,
     "carrier_rate": 3000,
-    "updated_at": "2026-12-07T17:48:26.727955+00:00",
+    "updated_at": "2026-12-07T19:04:48.711871+00:00",
     "lane": "WINCHESTER KY-BURLINGTON NJ"
   },
   {
