@@ -86,23 +86,6 @@
     "lane": "RICHMOND VA-CHARLOTTESVILLE VA"
   },
   {
-    "pro": "51703",
-    "status": "OPEN",
-    "pu_date": "2026-12-08",
-    "pu_city": "MACON",
-    "pu_state": "GA",
-    "pu_hours": "0800-1000",
-    "del_date": "2026-12-08",
-    "del_city": "FAYETTEVILLE",
-    "del_state": "GA",
-    "del_hours": "0800-1500",
-    "equipment": "Flatbed Hot Shot",
-    "weight_lbs": 350,
-    "carrier_rate": 400,
-    "updated_at": "2026-12-07T20:33:25.563439+00:00",
-    "lane": "MACON GA-FAYETTEVILLE GA"
-  },
-  {
     "pro": "8890479",
     "status": "OPEN",
     "spot": true,
