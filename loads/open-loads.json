@@ -63,8 +63,8 @@
     "del_hours": "0800-1100",
     "equipment": "Van",
     "weight_lbs": 10000,
-    "carrier_rate": null,
-    "updated_at": "2026-12-07T16:40:02.238987+00:00",
+    "carrier_rate": 600,
+    "updated_at": "2026-12-07T16:47:11.513691+00:00",
     "lane": "JACKSONVILLE FL-DULUTH GA"
   },
   {
@@ -167,7 +167,7 @@
     "equipment": "Flatbed w/ Tarps",
     "weight_lbs": 46000,
     "carrier_rate": 2200,
-    "updated_at": "2026-12-07T16:44:37.927534+00:00",
+    "updated_at": "2026-12-07T16:46:25.527776+00:00",
     "lane": "MINERVA OH-CONYERS GA"
   },
   {
