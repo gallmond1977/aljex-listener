@@ -86,6 +86,23 @@
     "lane": "RICHMOND VA-CHARLOTTESVILLE VA"
   },
   {
+    "pro": "51704",
+    "status": "OPEN",
+    "pu_date": "2026-12-08",
+    "pu_city": "BIRMINGHAM",
+    "pu_state": "AL",
+    "pu_hours": "10-1400",
+    "del_date": "",
+    "del_city": "JACKSON",
+    "del_state": "GA",
+    "del_hours": "0800-1000",
+    "equipment": "Flatbed Hot Shot",
+    "weight_lbs": 570,
+    "carrier_rate": null,
+    "updated_at": "2026-12-07T20:59:45.337806+00:00",
+    "lane": "BIRMINGHAM AL-JACKSON GA"
+  },
+  {
     "pro": "8890479",
     "status": "OPEN",
     "spot": true,
