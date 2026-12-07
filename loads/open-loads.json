@@ -81,7 +81,7 @@
     "equipment": "Flatbed w/ Tarps",
     "weight_lbs": 40000,
     "carrier_rate": 1145,
-    "updated_at": "2026-12-04T21:23:11.444676+00:00",
+    "updated_at": "2026-12-07T13:22:16.796214+00:00",
     "lane": "MARIETTA GA-BEAUFORT SC"
   },
   {
@@ -90,7 +90,7 @@
     "pu_date": "2026-12-07",
     "pu_city": "LITHONIA",
     "pu_state": "GA",
-    "pu_hours": "0800",
+    "pu_hours": "",
     "del_date": "2026-12-07",
     "del_city": "CONYERS",
     "del_state": "GA",
@@ -98,7 +98,7 @@
     "equipment": "26' Straight Box Truck",
     "weight_lbs": 11000,
     "carrier_rate": 200,
-    "updated_at": "2026-12-04T21:43:35.490885+00:00",
+    "updated_at": "2026-12-07T13:23:39.393576+00:00",
     "lane": "LITHONIA GA-CONYERS GA"
   },
   {
