@@ -99,25 +99,8 @@
     "equipment": "Van",
     "weight_lbs": 43365,
     "carrier_rate": 750,
-    "updated_at": "2026-12-07T16:13:29.387508+00:00",
+    "updated_at": "2026-12-07T16:17:33.284770+00:00",
     "lane": "CARTERSVILLE GA-MACON GA"
-  },
-  {
-    "pro": "51691",
-    "status": "OPEN",
-    "pu_date": "2026-12-08",
-    "pu_city": "VILLA RICA",
-    "pu_state": "GA",
-    "pu_hours": "1000-1500",
-    "del_date": "2026-12-09",
-    "del_city": "SANTA ROSA BEACH",
-    "del_state": "FL",
-    "del_hours": "0600-1400",
-    "equipment": "Flatbed w/ Tarps",
-    "weight_lbs": 46590,
-    "carrier_rate": 1500,
-    "updated_at": "2026-12-07T16:11:28.690277+00:00",
-    "lane": "VILLA RICA GA-SANTA ROSA BEACH FL"
   },
   {
     "pro": "51530",
@@ -645,23 +628,6 @@
     "carrier_rate": 1800,
     "updated_at": "2026-12-03T14:37:40.505238+00:00",
     "lane": "BUFFALO NY-BELCAMP MD"
-  },
-  {
-    "pro": "51635",
-    "status": "RELEASED",
-    "pu_date": "2026-12-03",
-    "pu_city": "VILLA RICA",
-    "pu_state": "GA",
-    "pu_hours": "1000-1500",
-    "del_date": "2026-12-04",
-    "del_city": "SANTA ROSA BEACH",
-    "del_state": "FL",
-    "del_hours": "0600-1400",
-    "equipment": "Flatbed w/ Tarps",
-    "weight_lbs": 47536,
-    "carrier_rate": 1500,
-    "updated_at": "2026-12-04T14:01:09.003128+00:00",
-    "lane": "VILLA RICA GA-SANTA ROSA BEACH FL"
   },
   {
     "pro": "51636",
