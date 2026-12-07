@@ -171,6 +171,23 @@
     "lane": "MINERVA OH-CONYERS GA"
   },
   {
+    "pro": "51697",
+    "status": "OPEN",
+    "pu_date": "2026-12-08",
+    "pu_city": "RICHMOND",
+    "pu_state": "VA",
+    "pu_hours": "0700-0730",
+    "del_date": "2026-12-08",
+    "del_city": "CHARLOTTESVILLE",
+    "del_state": "VA",
+    "del_hours": "CALL!",
+    "equipment": "26' Straight Box Truck",
+    "weight_lbs": 1000,
+    "carrier_rate": null,
+    "updated_at": "2026-12-07T17:19:51.157000+00:00",
+    "lane": "RICHMOND VA-CHARLOTTESVILLE VA"
+  },
+  {
     "pro": "51530",
     "status": "OPEN",
     "pu_date": "2026-12-09",
