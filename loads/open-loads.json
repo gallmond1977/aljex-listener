@@ -73,7 +73,7 @@
     "pu_date": "2026-12-07",
     "pu_city": "LITHONIA",
     "pu_state": "GA",
-    "pu_hours": "",
+    "pu_hours": "0800-1200",
     "del_date": "2026-12-07",
     "del_city": "CONYERS",
     "del_state": "GA",
@@ -81,7 +81,7 @@
     "equipment": "26' Straight Box Truck",
     "weight_lbs": 11000,
     "carrier_rate": 250,
-    "updated_at": "2026-12-07T13:27:47.960088+00:00",
+    "updated_at": "2026-12-07T13:39:42.699615+00:00",
     "lane": "LITHONIA GA-CONYERS GA"
   },
   {
