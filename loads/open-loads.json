@@ -85,6 +85,24 @@
     "lane": "WADESBORO NC-ATLANTA GA"
   },
   {
+    "pro": "8890478",
+    "status": "OPEN",
+    "spot": true,
+    "pu_date": "2026-12-07",
+    "pu_city": "COOKEVILLE",
+    "pu_state": "TN",
+    "pu_hours": "",
+    "del_date": "2026-12-08",
+    "del_city": "OMAHA",
+    "del_state": "NE",
+    "del_hours": "",
+    "equipment": "Flatbed w/ Tarps",
+    "weight_lbs": 47500,
+    "carrier_rate": 3600,
+    "updated_at": "2026-12-07T15:05:06.046416+00:00",
+    "lane": "COOKEVILLE TN-OMAHA NE"
+  },
+  {
     "pro": "50287",
     "status": "OPEN",
     "pu_date": "2026-12-08",
@@ -134,6 +152,23 @@
     "carrier_rate": 900,
     "updated_at": "2026-12-07T14:05:24.537499+00:00",
     "lane": "MONCURE NC-ATLANTA GA"
+  },
+  {
+    "pro": "51689",
+    "status": "OPEN",
+    "pu_date": "2026-12-08",
+    "pu_city": "CARTERSVILLE",
+    "pu_state": "GA",
+    "pu_hours": "0600-1500",
+    "del_date": "2026-12-08",
+    "del_city": "MACON",
+    "del_state": "GA",
+    "del_hours": "0730-1630",
+    "equipment": "Van",
+    "weight_lbs": 43365,
+    "carrier_rate": 750,
+    "updated_at": "2026-12-07T15:02:20.732352+00:00",
+    "lane": "CARTERSVILLE GA-MACON GA"
   },
   {
     "pro": "51530",
