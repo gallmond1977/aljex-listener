@@ -68,23 +68,6 @@
     "lane": "RICHMOND VA-CHARLOTTESVILLE VA"
   },
   {
-    "pro": "51704",
-    "status": "OPEN",
-    "pu_date": "2026-12-08",
-    "pu_city": "BIRMINGHAM",
-    "pu_state": "AL",
-    "pu_hours": "10-1400",
-    "del_date": "",
-    "del_city": "COLUMBIANA",
-    "del_state": "AL",
-    "del_hours": "0800-1700",
-    "equipment": "Flatbed Hot Shot",
-    "weight_lbs": 6840,
-    "carrier_rate": null,
-    "updated_at": "2026-12-07T21:27:34.482079+00:00",
-    "lane": "BIRMINGHAM AL-COLUMBIANA AL"
-  },
-  {
     "pro": "8890478",
     "status": "OPEN",
     "spot": true,
