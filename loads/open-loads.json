@@ -46,8 +46,8 @@
     "del_hours": "0800-1530",
     "equipment": "Van",
     "weight_lbs": 8000,
-    "carrier_rate": 650,
-    "updated_at": "2026-12-07T15:29:12.752505+00:00",
+    "carrier_rate": 700,
+    "updated_at": "2026-12-07T16:33:47.449183+00:00",
     "lane": "LAGRANGE GA-DULUTH GA"
   },
   {
@@ -115,9 +115,26 @@
     "del_hours": "0700",
     "equipment": "26' Straight Box Truck",
     "weight_lbs": 7000,
-    "carrier_rate": null,
-    "updated_at": "2026-12-07T16:30:10.508256+00:00",
+    "carrier_rate": 2000,
+    "updated_at": "2026-12-07T16:30:22.316374+00:00",
     "lane": "HOUSTON TX-SANFORD FL"
+  },
+  {
+    "pro": "51693",
+    "status": "OPEN",
+    "pu_date": "2026-12-08",
+    "pu_city": "RICHMOND",
+    "pu_state": "VA",
+    "pu_hours": "1200",
+    "del_date": "2026-12-09",
+    "del_city": "NORTH PALM BEACH",
+    "del_state": "FL",
+    "del_hours": "0800-1200",
+    "equipment": "26' Straight Box Truck",
+    "weight_lbs": 1500,
+    "carrier_rate": 2000,
+    "updated_at": "2026-12-07T16:34:32.040278+00:00",
+    "lane": "RICHMOND VA-NORTH PALM BEACH FL"
   },
   {
     "pro": "51530",
