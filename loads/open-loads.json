@@ -125,15 +125,15 @@
     "pu_date": "2026-12-08",
     "pu_city": "MINERVA",
     "pu_state": "OH",
-    "pu_hours": "0800-1400",
+    "pu_hours": "0800-1500",
     "del_date": "2026-12-09",
     "del_city": "CONYERS",
     "del_state": "GA",
     "del_hours": "0800-1000",
     "equipment": "Flatbed w/ Tarps",
-    "weight_lbs": 46825,
+    "weight_lbs": 42500,
     "carrier_rate": 2300,
-    "updated_at": "2026-12-07T19:02:48.366057+00:00",
+    "updated_at": "2026-12-07T19:09:29.429885+00:00",
     "lane": "MINERVA OH-CONYERS GA"
   },
   {
