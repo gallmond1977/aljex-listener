@@ -51,23 +51,6 @@
     "lane": "LAGRANGE GA-DULUTH GA"
   },
   {
-    "pro": "51699",
-    "status": "OPEN",
-    "pu_date": "2026-12-07",
-    "pu_city": "LITHONIA",
-    "pu_state": "GA",
-    "pu_hours": "",
-    "del_date": "",
-    "del_city": "CONYERS",
-    "del_state": "GA",
-    "del_hours": "0800-1430",
-    "equipment": "Flatbed Hot Shot",
-    "weight_lbs": 7500,
-    "carrier_rate": 250,
-    "updated_at": "2026-12-07T17:48:50.237848+00:00",
-    "lane": "LITHONIA GA-CONYERS GA"
-  },
-  {
     "pro": "8890478",
     "status": "OPEN",
     "spot": true,
@@ -169,6 +152,23 @@
     "carrier_rate": 2200,
     "updated_at": "2026-12-07T16:41:29.176976+00:00",
     "lane": "MINERVA OH-CONYERS GA"
+  },
+  {
+    "pro": "51699",
+    "status": "OPEN",
+    "pu_date": "2026-12-08",
+    "pu_city": "LITHONIA",
+    "pu_state": "GA",
+    "pu_hours": "",
+    "del_date": "2026-12-08",
+    "del_city": "CONYERS",
+    "del_state": "GA",
+    "del_hours": "0800-1430",
+    "equipment": "Flatbed Hot Shot",
+    "weight_lbs": 7500,
+    "carrier_rate": 250,
+    "updated_at": "2026-12-07T18:04:55.766923+00:00",
+    "lane": "LITHONIA GA-CONYERS GA"
   },
   {
     "pro": "51530",
