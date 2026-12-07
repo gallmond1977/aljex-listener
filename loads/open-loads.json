@@ -64,7 +64,7 @@
     "equipment": "Van Hazmat",
     "weight_lbs": 44900,
     "carrier_rate": 2000,
-    "updated_at": "2026-12-07T14:14:43.390969+00:00",
+    "updated_at": "2026-12-07T14:43:16.860137+00:00",
     "lane": "OAKLAND TN-MIDLOTHIAN TX"
   },
   {
@@ -81,7 +81,7 @@
     "equipment": "Van",
     "weight_lbs": 44000,
     "carrier_rate": 850,
-    "updated_at": "2026-12-07T14:25:40.409674+00:00",
+    "updated_at": "2026-12-07T14:41:22.926790+00:00",
     "lane": "WADESBORO NC-ATLANTA GA"
   },
   {
@@ -97,8 +97,8 @@
     "del_hours": "0630-1300",
     "equipment": "Van",
     "weight_lbs": 41328,
-    "carrier_rate": null,
-    "updated_at": "2026-12-02T17:54:57.444557+00:00",
+    "carrier_rate": 2700,
+    "updated_at": "2026-12-07T14:44:34.079796+00:00",
     "lane": "LA PORTE TX-PIEDMONT SC"
   },
   {
@@ -141,7 +141,7 @@
     "pu_date": "2026-12-09",
     "pu_city": "WINCHESTER",
     "pu_state": "KY",
-    "pu_hours": "0800-1030",
+    "pu_hours": "0900-1130",
     "del_date": "2026-12-09",
     "del_city": "JOLIET",
     "del_state": "IL",
@@ -149,7 +149,7 @@
     "equipment": "Van",
     "weight_lbs": 14580,
     "carrier_rate": 1000,
-    "updated_at": "2026-12-04T21:08:22.642533+00:00",
+    "updated_at": "2026-12-07T14:42:57.666701+00:00",
     "lane": "WINCHESTER KY-JOLIET IL"
   },
   {
