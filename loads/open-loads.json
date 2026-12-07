@@ -91,14 +91,14 @@
     "pu_city": "LAGRANGE",
     "pu_state": "GA",
     "pu_hours": "0800-1600",
-    "del_date": "",
+    "del_date": "2026-12-07",
     "del_city": "DULUTH",
     "del_state": "GA",
     "del_hours": "0800-1530",
     "equipment": "Van",
     "weight_lbs": 8000,
     "carrier_rate": 650,
-    "updated_at": "2026-12-07T15:22:20.189788+00:00",
+    "updated_at": "2026-12-07T15:29:12.752505+00:00",
     "lane": "LAGRANGE GA-DULUTH GA"
   },
   {
@@ -186,6 +186,23 @@
     "carrier_rate": 1000,
     "updated_at": "2026-12-07T14:42:57.666701+00:00",
     "lane": "WINCHESTER KY-JOLIET IL"
+  },
+  {
+    "pro": "51566",
+    "status": "OPEN",
+    "pu_date": "2026-12-10",
+    "pu_city": "WINCHESTER",
+    "pu_state": "KY",
+    "pu_hours": "",
+    "del_date": "2026-12-11",
+    "del_city": "BURLINGTON",
+    "del_state": "NJ",
+    "del_hours": "0400",
+    "equipment": "Van",
+    "weight_lbs": 15149,
+    "carrier_rate": null,
+    "updated_at": "2026-12-07T15:28:24.036724+00:00",
+    "lane": "WINCHESTER KY-BURLINGTON NJ"
   },
   {
     "pro": "51649",
