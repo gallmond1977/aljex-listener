@@ -51,23 +51,6 @@
     "lane": "LAGRANGE GA-DULUTH GA"
   },
   {
-    "pro": "51695",
-    "status": "OPEN",
-    "pu_date": "2026-12-07",
-    "pu_city": "JACKSONVILLE",
-    "pu_state": "FL",
-    "pu_hours": "1500-1600",
-    "del_date": "2026-12-08",
-    "del_city": "DULUTH",
-    "del_state": "GA",
-    "del_hours": "0800-1100",
-    "equipment": "Van",
-    "weight_lbs": 10000,
-    "carrier_rate": 600,
-    "updated_at": "2026-12-07T16:58:59.465342+00:00",
-    "lane": "JACKSONVILLE FL-DULUTH GA"
-  },
-  {
     "pro": "8890478",
     "status": "OPEN",
     "spot": true,
@@ -218,7 +201,7 @@
     "equipment": "Van",
     "weight_lbs": 15149,
     "carrier_rate": 2400,
-    "updated_at": "2026-12-07T15:49:53.067667+00:00",
+    "updated_at": "2026-12-07T17:05:19.107037+00:00",
     "lane": "WINCHESTER KY-BURLINGTON NJ"
   },
   {
@@ -762,7 +745,7 @@
     "equipment": "Van",
     "weight_lbs": 4000,
     "carrier_rate": 3000,
-    "updated_at": "2026-12-07T16:21:37.806552+00:00",
+    "updated_at": "2026-12-07T17:01:37.607309+00:00",
     "lane": "WINCHESTER KY-BURLINGTON NJ"
   },
   {
