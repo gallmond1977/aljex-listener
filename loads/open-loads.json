@@ -2,18 +2,18 @@
   {
     "pro": "51687",
     "status": "OPEN",
-    "pu_date": "2026-12-07",
+    "pu_date": "2026-12-08",
     "pu_city": "OAKLAND",
     "pu_state": "TN",
     "pu_hours": "0800-1500",
-    "del_date": "2026-12-08",
+    "del_date": "2026-12-09",
     "del_city": "MIDLOTHIAN",
     "del_state": "TX",
     "del_hours": "0800-1500",
     "equipment": "Van Hazmat",
     "weight_lbs": 44900,
     "carrier_rate": 2300,
-    "updated_at": "2026-12-07T18:27:55.706865+00:00",
+    "updated_at": "2026-12-07T21:09:27.956077+00:00",
     "lane": "OAKLAND TN-MIDLOTHIAN TX"
   },
   {
@@ -81,7 +81,7 @@
     "equipment": "Flatbed Hot Shot",
     "weight_lbs": 6840,
     "carrier_rate": null,
-    "updated_at": "2026-12-07T21:02:19.332625+00:00",
+    "updated_at": "2026-12-07T21:08:17.253725+00:00",
     "lane": "BIRMINGHAM AL-COLUMBIANA AL"
   },
   {
