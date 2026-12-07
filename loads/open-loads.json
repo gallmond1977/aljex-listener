@@ -274,6 +274,23 @@
     "lane": "MINERVA OH-CONYERS GA"
   },
   {
+    "pro": "51700",
+    "status": "OPEN",
+    "pu_date": "2026-12-10",
+    "pu_city": "MOUNT PLEASANT",
+    "pu_state": "TN",
+    "pu_hours": "0800-1200",
+    "del_date": "2026-12-10",
+    "del_city": "SHEFFIELD",
+    "del_state": "AL",
+    "del_hours": "",
+    "equipment": "Van",
+    "weight_lbs": 15000,
+    "carrier_rate": 525,
+    "updated_at": "2026-12-07T19:24:49.104526+00:00",
+    "lane": "MOUNT PLEASANT TN-SHEFFIELD AL"
+  },
+  {
     "pro": "50924",
     "status": "OPEN",
     "pu_date": "2026-12-11",
