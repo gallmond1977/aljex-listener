@@ -171,6 +171,24 @@
     "lane": "LITHONIA GA-CONYERS GA"
   },
   {
+    "pro": "8890479",
+    "status": "OPEN",
+    "spot": true,
+    "pu_date": "2026-12-08",
+    "pu_city": "SOUTHAVEN",
+    "pu_state": "MS",
+    "pu_hours": "",
+    "del_date": "2026-12-09",
+    "del_city": "BROWNSVILLE",
+    "del_state": "TX",
+    "del_hours": "",
+    "equipment": "Flatbed w/ Tarps",
+    "weight_lbs": 45000,
+    "carrier_rate": 3800,
+    "updated_at": "2026-12-07T18:45:06.766389+00:00",
+    "lane": "SOUTHAVEN MS-BROWNSVILLE TX"
+  },
+  {
     "pro": "51530",
     "status": "OPEN",
     "pu_date": "2026-12-09",
