@@ -17,23 +17,6 @@
     "lane": "SWEDESBORO NJ-OAKLAND TN"
   },
   {
-    "pro": "51640",
-    "status": "OPEN",
-    "pu_date": "2026-12-07",
-    "pu_city": "MOUNT STERLING",
-    "pu_state": "KY",
-    "pu_hours": "1100",
-    "del_date": "2026-12-10",
-    "del_city": "MIRA LOMA",
-    "del_state": "CA",
-    "del_hours": "0430",
-    "equipment": "Van",
-    "weight_lbs": 9600,
-    "carrier_rate": 4400,
-    "updated_at": "2026-12-07T13:40:49.152125+00:00",
-    "lane": "MOUNT STERLING KY-MIRA LOMA CA"
-  },
-  {
     "pro": "51643",
     "status": "OPEN",
     "pu_date": "2026-12-07",
@@ -81,7 +64,7 @@
     "equipment": "Van",
     "weight_lbs": 44000,
     "carrier_rate": 900,
-    "updated_at": "2026-12-07T13:58:14.395810+00:00",
+    "updated_at": "2026-12-07T14:08:27.286433+00:00",
     "lane": "MONCURE NC-ATLANTA GA"
   },
   {
@@ -100,6 +83,23 @@
     "carrier_rate": 900,
     "updated_at": "2026-12-07T14:02:30.400981+00:00",
     "lane": "MONCURE NC-ATLANTA GA"
+  },
+  {
+    "pro": "51687",
+    "status": "OPEN",
+    "pu_date": "2026-12-07",
+    "pu_city": "OAKLAND",
+    "pu_state": "TN",
+    "pu_hours": "0800-1500",
+    "del_date": "2026-12-08",
+    "del_city": "MIDLOTHIAN",
+    "del_state": "TX",
+    "del_hours": "0800-1500",
+    "equipment": "Van Hazmat",
+    "weight_lbs": 44900,
+    "carrier_rate": 2000,
+    "updated_at": "2026-12-07T14:10:26.829853+00:00",
+    "lane": "OAKLAND TN-MIDLOTHIAN TX"
   },
   {
     "pro": "50287",
@@ -149,7 +149,7 @@
     "equipment": "Van",
     "weight_lbs": 44000,
     "carrier_rate": 900,
-    "updated_at": "2026-12-07T14:04:10.050935+00:00",
+    "updated_at": "2026-12-07T14:05:24.537499+00:00",
     "lane": "MONCURE NC-ATLANTA GA"
   },
   {
