@@ -17,23 +17,6 @@
     "lane": "WINCHESTER KY-BURLINGTON NJ"
   },
   {
-    "pro": "51645",
-    "status": "OPEN",
-    "pu_date": "2026-12-07",
-    "pu_city": "WINCHESTER",
-    "pu_state": "KY",
-    "pu_hours": "1200-1400",
-    "del_date": "2026-12-08",
-    "del_city": "UXBRIDGE",
-    "del_state": "MA",
-    "del_hours": "1900",
-    "equipment": "Van",
-    "weight_lbs": 13078,
-    "carrier_rate": 3900,
-    "updated_at": "2026-12-07T14:21:34.356524+00:00",
-    "lane": "WINCHESTER KY-UXBRIDGE MA"
-  },
-  {
     "pro": "51683",
     "status": "OPEN",
     "pu_date": "2026-12-07",
@@ -457,23 +440,6 @@
     "carrier_rate": 900,
     "updated_at": "2026-12-01T14:57:27.526628+00:00",
     "lane": "WADESBORO NC-ATLANTA GA"
-  },
-  {
-    "pro": "51480",
-    "status": "RELEASED",
-    "pu_date": "2026-11-30",
-    "pu_city": "WINCHESTER",
-    "pu_state": "KY",
-    "pu_hours": "0900-1300",
-    "del_date": "2026-12-01",
-    "del_city": "UXBRIDGE",
-    "del_state": "MA",
-    "del_hours": "2200",
-    "equipment": "Van",
-    "weight_lbs": 14549,
-    "carrier_rate": 3800,
-    "updated_at": "2026-12-02T21:24:28.577725+00:00",
-    "lane": "WINCHESTER KY-UXBRIDGE MA"
   },
   {
     "pro": "51557",
