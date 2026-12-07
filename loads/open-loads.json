@@ -137,23 +137,6 @@
     "lane": "BUFFALO NY-BELCAMP MD"
   },
   {
-    "pro": "51686",
-    "status": "OPEN",
-    "pu_date": "2026-12-08",
-    "pu_city": "MONCURE",
-    "pu_state": "NC",
-    "pu_hours": "0730-1600",
-    "del_date": "2026-12-09",
-    "del_city": "ATLANTA",
-    "del_state": "GA",
-    "del_hours": "0800-1600",
-    "equipment": "Van",
-    "weight_lbs": 44000,
-    "carrier_rate": 900,
-    "updated_at": "2026-12-07T14:05:24.537499+00:00",
-    "lane": "MONCURE NC-ATLANTA GA"
-  },
-  {
     "pro": "51689",
     "status": "OPEN",
     "pu_date": "2026-12-08",
@@ -200,8 +183,8 @@
     "del_hours": "0400",
     "equipment": "Van",
     "weight_lbs": 15149,
-    "carrier_rate": null,
-    "updated_at": "2026-12-07T15:28:24.036724+00:00",
+    "carrier_rate": 2400,
+    "updated_at": "2026-12-07T15:38:29.866999+00:00",
     "lane": "WINCHESTER KY-BURLINGTON NJ"
   },
   {
@@ -866,5 +849,22 @@
     "carrier_rate": 2800,
     "updated_at": "2026-12-07T15:15:08.380133+00:00",
     "lane": "LA PORTE TX-PIEDMONT SC"
+  },
+  {
+    "pro": "51686",
+    "status": "COVERED",
+    "pu_date": "2026-12-08",
+    "pu_city": "MONCURE",
+    "pu_state": "NC",
+    "pu_hours": "0730-1600",
+    "del_date": "2026-12-09",
+    "del_city": "ATLANTA",
+    "del_state": "GA",
+    "del_hours": "0800-1600",
+    "equipment": "Van",
+    "weight_lbs": 44000,
+    "carrier_rate": 900,
+    "updated_at": "2026-12-07T15:39:45.876739+00:00",
+    "lane": "MONCURE NC-ATLANTA GA"
   }
 ]
