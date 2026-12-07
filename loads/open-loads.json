@@ -46,8 +46,8 @@
     "del_hours": "1900",
     "equipment": "Van",
     "weight_lbs": 13078,
-    "carrier_rate": 3800,
-    "updated_at": "2026-12-07T12:28:20.458548+00:00",
+    "carrier_rate": 3900,
+    "updated_at": "2026-12-07T14:14:23.795680+00:00",
     "lane": "WINCHESTER KY-UXBRIDGE MA"
   },
   {
@@ -98,7 +98,7 @@
     "equipment": "Van Hazmat",
     "weight_lbs": 44900,
     "carrier_rate": 2000,
-    "updated_at": "2026-12-07T14:10:26.829853+00:00",
+    "updated_at": "2026-12-07T14:14:43.390969+00:00",
     "lane": "OAKLAND TN-MIDLOTHIAN TX"
   },
   {
