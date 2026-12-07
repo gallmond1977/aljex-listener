@@ -64,8 +64,8 @@
     "del_hours": "",
     "equipment": "Flatbed w/ Tarps",
     "weight_lbs": 47500,
-    "carrier_rate": 3900,
-    "updated_at": "2026-12-07T16:13:16.189209+00:00",
+    "carrier_rate": 4000,
+    "updated_at": "2026-12-07T17:37:31.948180+00:00",
     "lane": "COOKEVILLE TN-OMAHA NE"
   },
   {
@@ -169,23 +169,6 @@
     "carrier_rate": 2200,
     "updated_at": "2026-12-07T16:41:29.176976+00:00",
     "lane": "MINERVA OH-CONYERS GA"
-  },
-  {
-    "pro": "51697",
-    "status": "OPEN",
-    "pu_date": "2026-12-08",
-    "pu_city": "RICHMOND",
-    "pu_state": "VA",
-    "pu_hours": "0700-0730",
-    "del_date": "2026-12-08",
-    "del_city": "CHARLOTTESVILLE",
-    "del_state": "VA",
-    "del_hours": "0700-1200",
-    "equipment": "26' Straight Box Truck",
-    "weight_lbs": 1000,
-    "carrier_rate": 300,
-    "updated_at": "2026-12-07T17:26:34.731471+00:00",
-    "lane": "RICHMOND VA-CHARLOTTESVILLE VA"
   },
   {
     "pro": "51530",
