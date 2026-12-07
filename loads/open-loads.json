@@ -51,6 +51,23 @@
     "lane": "LAGRANGE GA-DULUTH GA"
   },
   {
+    "pro": "51699",
+    "status": "OPEN",
+    "pu_date": "2026-12-07",
+    "pu_city": "LITHONIA",
+    "pu_state": "GA",
+    "pu_hours": "0800-1200",
+    "del_date": "",
+    "del_city": "CONYERS",
+    "del_state": "GA",
+    "del_hours": "0800-1430",
+    "equipment": "Flatbed Hot Shot",
+    "weight_lbs": 7500,
+    "carrier_rate": 250,
+    "updated_at": "2026-12-07T17:44:04.608022+00:00",
+    "lane": "LITHONIA GA-CONYERS GA"
+  },
+  {
     "pro": "8890478",
     "status": "OPEN",
     "spot": true,
@@ -747,6 +764,23 @@
     "carrier_rate": 3000,
     "updated_at": "2026-12-07T17:33:34.377846+00:00",
     "lane": "WINCHESTER KY-BURLINGTON NJ"
+  },
+  {
+    "pro": "51682",
+    "status": "PICKUP",
+    "pu_date": "2026-12-07",
+    "pu_city": "LITHONIA",
+    "pu_state": "GA",
+    "pu_hours": "0800-1200",
+    "del_date": "2026-12-07",
+    "del_city": "CONYERS",
+    "del_state": "GA",
+    "del_hours": "0800-1430",
+    "equipment": "26' Straight Box Truck",
+    "weight_lbs": 11000,
+    "carrier_rate": 300,
+    "updated_at": "2026-12-07T17:40:29.640896+00:00",
+    "lane": "LITHONIA GA-CONYERS GA"
   },
   {
     "pro": "50287",
