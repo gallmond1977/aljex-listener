@@ -1192,6 +1192,18 @@
   .dead-badge { display: inline-block; background: #ecebef; color: #4b4856; border: 1px solid #b9b6c2; border-radius: 4px;
     font-size: .8rem; font-weight: 700; letter-spacing: .03em; padding: .2rem .5rem; text-transform: uppercase; }
   .dead-table td { vertical-align: middle; }
+
+  /* Rarely Ships (mirrors Dead Customers, teal-slate accent) */
+  .btn-rare { background: var(--surface); border-color: #6d8c93; color: #2f5560; height: 2.45rem; padding: 0 .9rem; font-size: .95rem; }
+  .btn-rare:hover { border-color: #2f5560; background: #eef4f5; }
+  html[data-theme="dark"] .btn-rare { background: var(--surface-2); color: var(--chalk); border-color: var(--line); }
+  html[data-theme="dark"] .btn-rare:hover { background: var(--surface); }
+  .btn-rare-solid { background: #2f5560; border-color: #2f5560; color: #fff; }
+  .btn-rare-solid:hover { filter: brightness(1.12); }
+  .rare-badge { display: inline-block; background: #eaf1f2; color: #2f5560; border: 1px solid #a9c2c7; border-radius: 4px;
+    font-size: .8rem; font-weight: 700; letter-spacing: .03em; padding: .2rem .5rem; text-transform: uppercase; }
+  .set-aside-actions { display: flex; gap: 6px; flex-wrap: nowrap; justify-content: flex-end; }
+  .set-aside-actions .refresh-btn { white-space: nowrap; }
 </style>
 </head>
 <body>
@@ -1239,6 +1251,7 @@
       <button class="tab-btn" id="tab-btn-leads" onclick="switchTab('leads')">Lead Pipeline<span class="count-pill" id="leads-count-pill">0</span></button>
       <button class="tab-btn" id="tab-btn-unassigned" onclick="switchTab('unassigned')">Unassigned<span class="count-pill" id="unassigned-count-pill">0</span></button>
       <button class="tab-btn" id="tab-btn-dead" onclick="switchTab('dead')">Dead Customers<span class="count-pill" id="dead-count-pill">0</span></button>
+      <button class="tab-btn" id="tab-btn-rare" onclick="switchTab('rare')">Rarely Ships<span class="count-pill" id="rare-count-pill">0</span></button>
       <span class="tab-spacer"></span>
       <button class="tab-btn tools-tab" id="tab-btn-tools" onclick="switchTab('tools')">Tools</button>
       <span id="overdue-count-pill" style="display:none;">0</span>
@@ -1447,16 +1460,47 @@
         <table class="dead-table">
           <thead>
             <tr>
-              <th style="width:26%">Customer</th>
+              <th style="width:23%">Customer</th>
               <th style="width:15%">City / State</th>
               <th style="width:13%">Last load</th>
               <th style="width:12%">Date moved</th>
               <th style="width:12%">Moved by</th>
               <th style="width:14%">Reason</th>
-              <th style="width:8%"></th>
+              <th style="width:11%"></th>
             </tr>
           </thead>
           <tbody id="dead-body"></tbody>
+        </table>
+      </div>
+    </div>
+
+    <div class="tab-panel" id="tab-panel-rare">
+      <div class="head-row">
+        <div>
+          <h1 class="page-title">Rarely Ships</h1>
+          <p class="page-sub" style="margin:0;">Customers who rarely ship anything, set aside by hand. They're hidden from My Day, Calls Due, Overdue follow-ups, My Customers and the No Loads boxes, but still show up in search. Restore brings a customer back.</p>
+        </div>
+      </div>
+      <div class="leads-row">
+        <input type="text" id="rare-search" placeholder="Search rarely-ships customers by name or number..."
+               oninput="renderRareTab()"
+               style="flex:1; max-width:420px; background:var(--surface-2); border:1px solid var(--line); color:var(--chalk); border-radius:4px; padding:8px 10px; font-family:'Inter',sans-serif; font-size:0.994rem;" />
+        <button class="refresh-btn" onclick="loadAll()">Refresh</button>
+      </div>
+      <div class="roster">
+        <table class="dead-table">
+          <thead>
+            <tr>
+              <th style="width:23%">Customer</th>
+              <th style="width:15%">City / State</th>
+              <th style="width:13%">Last load</th>
+              <th style="width:12%">Date moved</th>
+              <th style="width:12%">Moved by</th>
+              <th style="width:14%">Note</th>
+              <th style="width:11%"></th>
+            </tr>
+          </thead>
+          <tbody id="rare-body"></tbody>
         </table>
       </div>
     </div>
@@ -1577,6 +1621,22 @@
     </div>
   </div>
 
+  <div id="rare-modal" class="modal-overlay" onclick="if(event.target===this) closeMoveToRare()">
+    <div class="modal-box" role="dialog" aria-labelledby="rare-modal-title" style="max-width:520px;">
+      <h2 id="rare-modal-title">Move to Rarely Ships?</h2>
+      <p class="modal-sub" id="rare-modal-sub"></p>
+      <div class="modal-field"><label class="field-label" for="rare-note">Note (optional)</label>
+        <textarea id="rare-note" rows="2" maxlength="500" placeholder="e.g. Ships once or twice a year" style="width:100%; background:var(--surface-2); border:1.5px solid var(--line); color:var(--chalk); border-radius:6px; padding:8px 10px; font-family:'Inter',sans-serif; font-size:1rem; resize:vertical;"></textarea>
+      </div>
+      <p class="dead-note" id="rare-modal-note"></p>
+      <p class="modal-error" id="rare-modal-error"></p>
+      <div class="modal-actions">
+        <button class="btn" onclick="closeMoveToRare()">Cancel</button>
+        <button class="btn btn-rare-solid" id="rare-modal-ok" onclick="confirmMoveToRare()">Move to Rarely Ships</button>
+      </div>
+    </div>
+  </div>
+
   <div id="toast" class="toast" role="status"><span id="toast-text"></span><button class="btn-link" id="toast-undo" style="display:none;">Undo</button></div>
 
   <div id="overdue-reminder-modal" style="display:none;" class="reminder-overlay">
@@ -1621,6 +1681,8 @@
   let hiddenCustomers = {};
   // Customers someone moved to the Dead Customers tab (customer_id -> {moved_by, moved_at, reason}).
   let deadCustomers = {};
+  // Customers someone moved to the Rarely Ships tab (customer_id -> {moved_by, moved_at, note}).
+  let rarelyShips = {};
   // Append-only call log, keyed by customer id, newest entry first. The
   // standing notes field is separate and still lives in serviceNotesByCustomer.
   let noteHistoryByCustomer = {};
@@ -1708,7 +1770,7 @@
   }
 
   async function loadAll() {
-    const [custRes, repRes, loadRes, notesRes, leadsStatusRes, assignRes, serviceAssignRes, serviceNotesRes, contactsRes, deletedLeadsRes, manualLeadsRes, leadQuotesRes, hiddenRes, noteHistRes, deadRes] = await Promise.all([
+    const [custRes, repRes, loadRes, notesRes, leadsStatusRes, assignRes, serviceAssignRes, serviceNotesRes, contactsRes, deletedLeadsRes, manualLeadsRes, leadQuotesRes, hiddenRes, noteHistRes, deadRes, rareRes] = await Promise.all([
       fetchJson("/records/customers?limit=all"),
       fetchJson("/records/salesreps?limit=all"),
       fetchJson("/records/loads?limit=all"),
@@ -1724,6 +1786,7 @@
       fetchJsonOptional("/hidden-customers", []),
       fetchJsonOptional("/note-history", []),
       fetchJsonOptional("/dead-customers", []),
+      fetchJsonOptional("/rarely-ships", []),
     ]);
 
     customers = custRes.map(r => r.data);
@@ -1783,6 +1846,9 @@
     deadCustomers = {};
     (deadRes || []).forEach(d => { deadCustomers[d.customer_id] = d; });
     updateDeadPill();
+    rarelyShips = {};
+    (rareRes || []).forEach(r => { rarelyShips[r.customer_id] = r; });
+    updateRarePill();
 
     // Grouped per customer, newest first, so a row can show its log
     // without filtering the whole list on every render.
@@ -2773,7 +2839,7 @@
     return customers.filter(c =>
       !effectiveRep(c) &&
       !hiddenCustomers[c.id] &&
-      !isDead(c.id) &&
+      !isSetAside(c.id) &&
       !isClaimedAsCustomerLead(c.id) &&
       !deletedLeadKeys.has(CUSTOMER_HIDE_PREFIX + c.id)
     );
@@ -2906,7 +2972,7 @@
         </td>
         <td>
           <button class="refresh-btn" onclick="${actionFn}('${escapeAttr(rawId)}', 'assign-select-${domId}')">Assign</button>
-          ${item.type === 'customer' ? `<button class="refresh-btn btn-dead" style="margin-left:6px" onclick="openMoveToDead('${escapeAttr(rawId)}')">Move to Dead</button>` : ''}
+          ${item.type === 'customer' ? `<button class="refresh-btn btn-dead" style="margin-left:6px" onclick="openMoveToDead('${escapeAttr(rawId)}')">Move to Dead</button><button class="refresh-btn btn-rare" style="margin-left:6px" onclick="openMoveToRare('${escapeAttr(rawId)}')">Move to Rarely Ships</button>` : ''}
           <div class="lead-save-state" id="assign-save-${domId}"></div>
         </td>
       </tr>`;
@@ -3299,7 +3365,7 @@
     const allRows = Object.keys(serviceAssignments)
       .map(cid => {
         if (hiddenCustomers[cid]) return null;
-        if (isDead(cid)) return null;
+        if (isSetAside(cid)) return null;
         const note = serviceNotesByCustomer[cid] || {};
         if (!isOverdueFollowup(note.next_touch_date, cid, note.last_touched)) return null;
         const c = customers.find(cc => cc.id === cid);
@@ -3429,7 +3495,7 @@
     customers.forEach(c => {
       const cid = c.id;
       if (hiddenCustomers[cid]) return;
-      if (isDead(cid)) return;
+      if (isSetAside(cid)) return;
       const repKey = effectiveRep(c);
       const isSales = !!repKey && sameName(repLabelOf(repKey), person);
       const sa = serviceAssignments[cid];
@@ -4216,7 +4282,7 @@
   // =================================================================
   let currentTab = 'day';
   let previousTab = 'day';
-  const TAB_IDS = ['day', 'service', 'leads', 'unassigned', 'dead', 'overdue', 'customer', 'tools'];
+  const TAB_IDS = ['day', 'service', 'leads', 'unassigned', 'dead', 'rare', 'overdue', 'customer', 'tools'];
 
   function switchTab(tab) {
     if (tab === 'customer' && currentTab !== 'customer') previousTab = currentTab;
@@ -4231,6 +4297,7 @@
     if (tab === 'overdue') renderOverdueReport();
     if (tab === 'day') renderMyDay();
     if (tab === 'dead') renderDeadTab();
+    if (tab === 'rare') renderRareTab();
     window.scrollTo(0, 0);
   }
 
@@ -4397,7 +4464,7 @@
       </div>
       ${team ? `<div class="day-who">${escapeHtml(titleName(r.who || ''))}</div>` : ''}
       <div class="day-why">${whyHtml}</div>
-      <div class="day-actions"><button class="btn btn-log" onclick="openLogCall('${cid}')">Log call</button><button class="btn btn-dead" onclick="openMoveToDead('${cid}')" title="Move to Dead Customers">Move to Dead</button></div>
+      <div class="day-actions"><button class="btn btn-log" onclick="openLogCall('${cid}')">Log call</button><button class="btn btn-dead" onclick="openMoveToDead('${cid}')" title="Move to Dead Customers">Move to Dead</button><button class="btn btn-rare" onclick="openMoveToRare('${cid}')" title="Move to Rarely Ships">Move to Rarely Ships</button></div>
     </div>`;
   }
 
@@ -4468,7 +4535,7 @@
           ? (rowByCid.has(cid) || team_people.some(p => sameName(p, n.created_by)))
           : (sameName(n.created_by, person) || rowByCid.has(cid));
         if (!mine) return;
-        if (isDead(cid)) return;
+        if (isSetAside(cid)) return;
         const c = customers.find(x => x.id === cid);
         logged.push({ cid, c, who: n.created_by, n });
       });
@@ -4584,7 +4651,7 @@
         <td>${escapeHtml(formatDateMDY(String(d.moved_at || '').slice(0, 10)))}</td>
         <td>${d.moved_by ? escapeHtml(titleName(d.moved_by)) : '—'}</td>
         <td>${d.reason ? escapeHtml(d.reason) : '<span style="color:var(--chalk-dim)">—</span>'}</td>
-        <td><button class="refresh-btn" onclick="restoreFromDead('${safe}')">Restore</button></td>
+        <td><div class="set-aside-actions"><button class="refresh-btn" onclick="restoreFromDead('${safe}')">Restore</button><button class="refresh-btn btn-rare" onclick="openMoveToRare('${safe}')">Move to Rarely Ships</button></div></td>
       </tr>`;
     }).join('');
   }
@@ -4613,6 +4680,8 @@
     document.getElementById('dead-reason-other').style.display = moveToDeadState.reason === 'Other' ? 'block' : 'none';
   }
   function refreshAfterDeadChange() {
+    updateRarePill();
+    renderRareTab();
     updateDeadPill();
     renderMyDay();
     renderUnassigned();
@@ -4634,6 +4703,7 @@
       if (!res.ok) throw new Error('save failed');
       const d = await res.json();
       deadCustomers[cid] = { customer_id: cid, moved_by: d.moved_by, moved_at: d.moved_at, reason: d.reason };
+      delete rarelyShips[cid];
       closeMoveToDead();
       refreshAfterDeadChange();
       showToast(`${customerNameOf(cid)} moved to Dead Customers.`);
@@ -4649,6 +4719,99 @@
       if (!res.ok) throw new Error('restore failed');
       delete deadCustomers[cid];
       refreshAfterDeadChange();
+      showToast(`${customerNameOf(cid)} restored.`);
+    } catch (e) {
+      alert("Couldn't restore this customer — try again.");
+    }
+  }
+
+  // ===== Rarely Ships (stored server-side in rarely_ships_customers; manual only) =====
+  function isRare(cid) { return Object.prototype.hasOwnProperty.call(rarelyShips, String(cid)); }
+  // Set aside = in Dead Customers or Rarely Ships. These drop off the working lists but stay in search.
+  function isSetAside(cid) { return isDead(cid) || isRare(cid); }
+  function updateRarePill() {
+    const el = document.getElementById('rare-count-pill');
+    if (el) el.textContent = Object.keys(rarelyShips).length;
+  }
+  function renderRareTab() {
+    updateRarePill();
+    const body = document.getElementById('rare-body');
+    if (!body) return;
+    const q = ((document.getElementById('rare-search') || {}).value || '').trim().toUpperCase();
+    let ids = Object.keys(rarelyShips).sort((a, b) => String(rarelyShips[b].moved_at).localeCompare(String(rarelyShips[a].moved_at)));
+    if (q) ids = ids.filter(cid => cid.includes(q) || customerNameOf(cid).toUpperCase().includes(q));
+    if (!ids.length) {
+      body.innerHTML = `<tr><td colspan="7"><div class="empty-note">${q ? 'No rarely-ships customers match.' : 'No rarely-ships customers yet. Use Move to Rarely Ships on a customer to put one here.'}</div></td></tr>`;
+      return;
+    }
+    body.innerHTML = ids.map(cid => {
+      const d = rarelyShips[cid];
+      const safe = escapeAttr(cid);
+      return `<tr>
+        <td><div class="cust-name cust-name-link" onclick="openCustomerDetail('${safe}')">${escapeHtml(customerNameOf(cid))}</div><div class="cust-id">${escapeHtml(cid)}</div></td>
+        <td>${escapeHtml(cityStateOf(cid) || '—')}</td>
+        <td>${loadsByCustomer[cid] ? escapeHtml(formatDateMDY(loadsByCustomer[cid])) : '<span style="color:var(--chalk-dim)">No loads yet</span>'}</td>
+        <td>${escapeHtml(formatDateMDY(String(d.moved_at || '').slice(0, 10)))}</td>
+        <td>${d.moved_by ? escapeHtml(titleName(d.moved_by)) : '—'}</td>
+        <td>${d.note ? escapeHtml(d.note) : '<span style="color:var(--chalk-dim)">—</span>'}</td>
+        <td><div class="set-aside-actions"><button class="refresh-btn" onclick="restoreFromRare('${safe}')">Restore</button><button class="refresh-btn btn-dead" onclick="openMoveToDead('${safe}')">Move to Dead</button></div></td>
+      </tr>`;
+    }).join('');
+  }
+  let moveToRareState = null;
+  function openMoveToRare(cid) {
+    closeActMenus();
+    moveToRareState = { cid };
+    const city = cityStateOf(cid);
+    document.getElementById('rare-modal-sub').textContent = `${customerNameOf(cid)} · ${cid}${city ? ' · ' + city : ''}`;
+    document.getElementById('rare-note').value = '';
+    document.getElementById('rare-modal-error').style.display = 'none';
+    document.getElementById('rare-modal-ok').disabled = false;
+    document.getElementById('rare-modal-note').textContent =
+      (isDead(cid) ? "This customer is in Dead Customers and will move out of that tab. " : '') +
+      "They'll drop off My Day, Calls Due, Overdue follow-ups, My Customers and the No Loads boxes, but can still be found in search. You can bring them back anytime with Restore on the Rarely Ships tab.";
+    document.getElementById('rare-modal').classList.add('open');
+  }
+  function closeMoveToRare() { document.getElementById('rare-modal').classList.remove('open'); }
+  function refreshAfterSetAsideChange() {
+    updateDeadPill();
+    updateRarePill();
+    renderMyDay();
+    renderUnassigned();
+    renderServiceRoster();
+    renderDeadTab();
+    renderRareTab();
+    if (currentTab === 'customer') renderCustomerPage();
+  }
+  async function confirmMoveToRare() {
+    const cid = moveToRareState.cid;
+    const note = document.getElementById('rare-note').value.trim();
+    const ok = document.getElementById('rare-modal-ok');
+    const err = document.getElementById('rare-modal-error');
+    ok.disabled = true;
+    try {
+      const res = await fetch(`${endpoint}/rarely-ships/${encodeURIComponent(cid)}`, {
+        method: 'POST', headers: jsonHeaders(), body: JSON.stringify({ moved_by: deadMover(), note }),
+      });
+      if (!res.ok) throw new Error('save failed');
+      const d = await res.json();
+      rarelyShips[cid] = { customer_id: cid, moved_by: d.moved_by, moved_at: d.moved_at, note: d.note };
+      delete deadCustomers[cid];
+      closeMoveToRare();
+      refreshAfterSetAsideChange();
+      showToast(`${customerNameOf(cid)} moved to Rarely Ships.`);
+    } catch (e) {
+      err.textContent = "Couldn't move this customer — try again.";
+      err.style.display = 'block';
+      ok.disabled = false;
+    }
+  }
+  async function restoreFromRare(cid) {
+    try {
+      const res = await fetch(`${endpoint}/rarely-ships/${encodeURIComponent(cid)}/restore`, { method: 'POST', headers: jsonHeaders() });
+      if (!res.ok) throw new Error('restore failed');
+      delete rarelyShips[cid];
+      refreshAfterSetAsideChange();
       showToast(`${customerNameOf(cid)} restored.`);
     } catch (e) {
       alert("Couldn't restore this customer — try again.");
@@ -4801,8 +4964,10 @@
     const smalls = [];
     if (svc) smalls.push(`<button class="btn-link" style="color:var(--alert-red)" onclick="removeFromServiceList('${safe}', customerNameOf('${safe}'))">Remove from operations list</button>`);
     if (customerAssignments[cid] && customerAssignments[cid].assigned_rep) smalls.push(`<button class="btn-link" style="color:var(--alert-red)" onclick="releaseCustomerOverride('${safe}', customerNameOf('${safe}'))">Release assignment</button>`);
-    if (!isDead(cid)) smalls.push(`<button class="btn btn-dead" onclick="openMoveToDead('${safe}')">Move to Dead</button>`);
-    else smalls.push(`<span class="dead-badge">Dead customer · moved ${escapeHtml(formatDateMDY(String(deadCustomers[cid].moved_at || '').slice(0, 10)))}${deadCustomers[cid].reason ? ' · ' + escapeHtml(deadCustomers[cid].reason) : ''}</span><button class="btn" onclick="restoreFromDead('${safe}')">Restore</button>`);
+    if (isDead(cid)) smalls.push(`<span class="dead-badge">Dead customer · moved ${escapeHtml(formatDateMDY(String(deadCustomers[cid].moved_at || '').slice(0, 10)))}${deadCustomers[cid].reason ? ' · ' + escapeHtml(deadCustomers[cid].reason) : ''}</span><button class="btn" onclick="restoreFromDead('${safe}')">Restore</button>`);
+    else smalls.push(`<button class="btn btn-dead" onclick="openMoveToDead('${safe}')">Move to Dead</button>`);
+    if (isRare(cid)) smalls.push(`<span class="rare-badge">Rarely ships · moved ${escapeHtml(formatDateMDY(String(rarelyShips[cid].moved_at || '').slice(0, 10)))}${rarelyShips[cid].note ? ' · ' + escapeHtml(rarelyShips[cid].note) : ''}</span><button class="btn" onclick="restoreFromRare('${safe}')">Restore</button>`);
+    else smalls.push(`<button class="btn btn-rare" onclick="openMoveToRare('${safe}')">Move to Rarely Ships</button>`);
 
     el.innerHTML = `${back}
       <div class="cust-hero">
