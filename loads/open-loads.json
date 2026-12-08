@@ -256,8 +256,8 @@
     "del_hours": "0800-1000",
     "equipment": "Flatbed w/ Tarps",
     "weight_lbs": 45000,
-    "carrier_rate": 2300,
-    "updated_at": "2026-12-07T19:16:57.660386+00:00",
+    "carrier_rate": 2400,
+    "updated_at": "2026-12-08T15:29:20.816363+00:00",
     "lane": "MINERVA OH-CONYERS GA"
   },
   {
@@ -721,7 +721,7 @@
   },
   {
     "pro": "51709",
-    "status": "COVERED",
+    "status": "DISPATCHED",
     "pu_date": "2026-12-08",
     "pu_city": "COLUMBIA",
     "pu_state": "SC",
@@ -733,7 +733,7 @@
     "equipment": "Van",
     "weight_lbs": 44000,
     "carrier_rate": 850,
-    "updated_at": "2026-12-08T15:19:25.204491+00:00",
+    "updated_at": "2026-12-08T15:26:15.130276+00:00",
     "lane": "COLUMBIA SC-ATLANTA GA"
   }
 ]
