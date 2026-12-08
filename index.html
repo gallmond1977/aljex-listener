@@ -1076,6 +1076,16 @@
   html[data-theme="dark"] .tone-due { --sec: #5ea6c8; } html[data-theme="dark"] .tone-overdue { --sec: #c9a04a; }
   html[data-theme="dark"] .tone-shipped { --sec: #6a9a86; } html[data-theme="dark"] .tone-quiet { --sec: #a597cc; }
   html[data-theme="dark"] .tone-logged { --sec: #7aa8c4; }
+  /* My Day summary boxes carry their section color; the open view's box is highlighted. */
+  .day-stat.tone-due, .day-stat.tone-logged, .day-stat.tone-overdue, .day-stat.tone-shipped, .day-stat.tone-quiet {
+    border-left: 6px solid var(--sec);
+  }
+  .day-stat.selected {
+    border-color: var(--sec); border-left-color: var(--sec);
+    background: color-mix(in srgb, var(--sec) 12%, var(--surface));
+    box-shadow: 0 0 0 2px var(--sec), var(--shadow);
+  }
+  .day-view-back { display: block; margin: 0 0 10px; }
   /* "No Recent Loads" day-range buttons */
   .quiet-buckets { display: flex; gap: 8px; flex-wrap: wrap; margin: 0 0 8px; }
   .quiet-bucket {
@@ -4216,6 +4226,10 @@
     { id: '60+', label: '60+ days', min: 60, max: Infinity },
   ];
   let noRecentBucket = '15-29';
+  // Which My Day box is open below the summary row: due (Calls due + Logged today) | overdue | shipped | quiet, or null for just the boxes.
+  let dayView = 'due';
+  function openDayView(key) { dayView = key; renderMyDay(); }
+  function backToMyDay() { dayView = null; renderMyDay(); }
   function setNoRecentBucket(id) { noRecentBucket = id; renderMyDay(); }
   function dayRows(person) {
     if (person !== TEAM_VALUE) return buildMyCustomerRows(person).map(r => Object.assign({ who: person }, r));
@@ -4253,21 +4267,16 @@
     </div>`;
   }
 
-  function noRecentSectionHtml(total, buckets, renderItem, limit) {
+  function noRecentSectionHtml(total, buckets, renderItem) {
     const bucket = NO_RECENT_BUCKETS.find(b => b.id === noRecentBucket) || NO_RECENT_BUCKETS[0];
     const items = buckets[bucket.id];
-    const expandKey = `quiet-${bucket.id}`;
-    const show = dayExpanded[expandKey] ? items : items.slice(0, limit);
-    const more = items.length > limit
-      ? `<button class="btn-link" onclick="dayExpanded['${expandKey}']=!dayExpanded['${expandKey}']; renderMyDay()">${dayExpanded[expandKey] ? 'Show fewer' : `View all ${items.length}`}</button>`
-      : '';
     const buttons = NO_RECENT_BUCKETS.map(b =>
       `<button type="button" class="quiet-bucket${b.id === bucket.id ? ' active' : ''}" aria-pressed="${b.id === bucket.id}" onclick="setNoRecentBucket('${b.id}')">${b.label} (${buckets[b.id].length})</button>`
     ).join('');
-    return `<div class="day-section" id="day-sec-quiet">
-      <div class="sec-hd tone-quiet"><h2>No Recent Loads<span class="count-pill">${total}</span></h2>${more}</div>
+    return dayViewBackHtml() + `<div class="day-section" id="day-sec-quiet">
+      <div class="sec-hd tone-quiet"><h2>No Recent Loads (${total})</h2></div>
       <div class="quiet-buckets">${buttons}</div>
-      <div class="day-card">${show.length ? show.map(renderItem).join('') : `<div class="day-empty">No customers in this range.</div>`}</div>
+      <div class="day-card">${items.length ? items.map(renderItem).join('') : `<div class="day-empty">No customers in this range.</div>`}</div>
     </div>`;
   }
 
@@ -4323,14 +4332,13 @@
     });
     logged.sort((a, b) => String(b.n.created_at).localeCompare(String(a.n.created_at)));
 
-    const stat = (n, label, target, alert) =>
-      `<button class="day-stat${alert && n ? ' alert' : ''}" onclick="${target}"><div class="n">${n}</div><div class="l">${label}</div></button>`;
-    const overdueTarget = `openOverdueFromDay()`;
+    const stat = (key, n, label, alert) =>
+      `<button class="day-stat tone-${key}${alert && n ? ' alert' : ''}${dayView === key ? ' selected' : ''}" aria-pressed="${dayView === key}" onclick="openDayView('${key}')"><div class="n">${n}</div><div class="l">${label}</div></button>`;
     const statsHtml = `<div class="day-stats">
-      ${stat(due.length, 'Calls due', "document.getElementById('day-sec-due').scrollIntoView({behavior:'smooth'})", true)}
-      ${stat(overdue.length, 'Overdue follow-ups', overdueTarget, true)}
-      ${stat(shipped.length, 'Shipped this week', "document.getElementById('day-sec-shipped').scrollIntoView({behavior:'smooth'})")}
-      ${stat(quiet.length, 'No Recent Loads 15+ days', "document.getElementById('day-sec-quiet').scrollIntoView({behavior:'smooth'})")}
+      ${stat('due', due.length, 'Calls due', true)}
+      ${stat('overdue', overdue.length, 'Overdue follow-ups', true)}
+      ${stat('shipped', shipped.length, 'Shipped this week', false)}
+      ${stat('quiet', quiet.length, 'No Recent Loads 15+ days', false)}
     </div>`;
 
     const snip = r => {
@@ -4356,33 +4364,31 @@
       `<span class="ok">${escapeHtml(formatNoteStamp(x.n.created_at))}${x.n.created_by ? ' · ' + escapeHtml(titleName(x.n.created_by)) : ''}</span><span class="snip" title="${escapeAttr(x.n.note)}">${escapeHtml(x.n.note)}</span>`,
       team, true);
 
-    body.innerHTML = statsHtml +
-      daySectionHtml('due', 'Calls due', due, dueItem, 'No calls due. Nice work.', 10) +
-      (logged.length ? daySectionHtml('logged', 'Logged today', logged, loggedItem, '', 5) : '') +
-      daySectionHtml('overdue', 'Overdue follow-ups', overdue, overdueItem, 'Nobody is overdue.', 8) +
-      daySectionHtml('shipped', 'Shipped this week', shipped, shippedItem, 'No loads yet this week.', 8) +
-      noRecentSectionHtml(quiet.length, noRecentBuckets, quietItem, 8);
+    // One standalone view under the boxes, for whichever box is open.
+    let viewHtml = '';
+    if (dayView === 'due') viewHtml = dayViewBackHtml() +
+      dayViewHtml('due', 'Calls Due', due, dueItem, 'No calls due. Nice work.', false) +
+      dayViewHtml('logged', 'Logged Today', logged, loggedItem, 'Nothing logged yet today.', false);
+    else if (dayView === 'overdue') viewHtml = dayViewHtml('overdue', 'Overdue Follow-ups', overdue, overdueItem, 'Nobody is overdue.');
+    else if (dayView === 'shipped') viewHtml = dayViewHtml('shipped', 'Shipped This Week', shipped, shippedItem, 'No loads yet this week.');
+    else if (dayView === 'quiet') viewHtml = noRecentSectionHtml(quiet.length, noRecentBuckets, quietItem);
+
+    body.innerHTML = statsHtml + viewHtml;
   }
 
-  function openOverdueFromDay() {
-    const sel = document.getElementById('day-person-select');
-    const s = document.getElementById('service-whoami-select');
-    if (sel && sel.value !== TEAM_VALUE && s && [...s.options].some(o => o.value === sel.value)) {
-      // One person: their own list, filtered to overdue (same count as the card).
-      s.value = sel.value;
-      serviceKindFilter = 'all';
-      serviceStatusFilter = 'overdue';
-      renderServiceRoster();
-      switchTab('service');
-      return;
-    }
-    const f = document.getElementById('overdue-rep-filter');
-    if (f && sel) {
-      const v = sel.value === TEAM_VALUE ? 'all' : sel.value;
-      if ([...f.options].some(o => o.value === v)) f.value = v;
-    }
-    switchTab('overdue');
+  // Standalone My Day view: "← Back to My Day" link, colored header "Title (count)", full list.
+  function dayViewBackHtml() {
+    return `<button type="button" class="back-link day-view-back" onclick="backToMyDay()">← Back to My Day</button>`;
   }
+
+  function dayViewHtml(key, title, items, renderItem, emptyText, withBack = true) {
+    return (withBack ? dayViewBackHtml() : '') + `<div class="day-section" id="day-sec-${key}">
+      <div class="sec-hd tone-${key}"><h2>${title} (${items.length})</h2></div>
+      <div class="day-card">${items.length ? items.map(renderItem).join('') : `<div class="day-empty">${emptyText}</div>`}</div>
+    </div>`;
+  }
+
+  function openOverdueFromDay() { openDayView('overdue'); }
 
   // ---------- Customer page ----------
   let customerPageCid = null;
