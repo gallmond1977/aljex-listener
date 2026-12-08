@@ -70,23 +70,6 @@
     "lane": "WINCHESTER KY-JOLIET IL"
   },
   {
-    "pro": "51702",
-    "status": "OPEN",
-    "pu_date": "2026-12-09",
-    "pu_city": "MOUNT STERLING",
-    "pu_state": "KY",
-    "pu_hours": "1000",
-    "del_date": "2026-12-09",
-    "del_city": "JOLIET",
-    "del_state": "IL",
-    "del_hours": "2200",
-    "equipment": "Van",
-    "weight_lbs": 12480,
-    "carrier_rate": 1100,
-    "updated_at": "2026-12-08T20:39:01.735426+00:00",
-    "lane": "MOUNT STERLING KY-JOLIET IL"
-  },
-  {
     "pro": "51710",
     "status": "OPEN",
     "pu_date": "2026-12-09",
@@ -117,7 +100,7 @@
     "equipment": "26' Straight Box Truck",
     "weight_lbs": 5000,
     "carrier_rate": 1100,
-    "updated_at": "2026-12-08T19:22:41.655247+00:00",
+    "updated_at": "2026-12-08T21:27:49.509057+00:00",
     "lane": "BELCAMP MD-KALAMAZOO MI"
   },
   {
@@ -700,22 +683,5 @@
     "carrier_rate": 850,
     "updated_at": "2026-12-08T20:28:20.247535+00:00",
     "lane": "COLUMBIA SC-ATLANTA GA"
-  },
-  {
-    "pro": "51701",
-    "status": "COVERED",
-    "pu_date": "2026-12-09",
-    "pu_city": "MOUNT STERLING",
-    "pu_state": "KY",
-    "pu_hours": "1000",
-    "del_date": "2026-12-09",
-    "del_city": "JOLIET",
-    "del_state": "IL",
-    "del_hours": "2200",
-    "equipment": "Van",
-    "weight_lbs": 12480,
-    "carrier_rate": 1100,
-    "updated_at": "2026-12-08T17:31:13.104826+00:00",
-    "lane": "MOUNT STERLING KY-JOLIET IL"
   }
 ]
