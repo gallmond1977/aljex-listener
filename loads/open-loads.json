@@ -665,7 +665,7 @@
     "equipment": "Van",
     "weight_lbs": 10140,
     "carrier_rate": 3150,
-    "updated_at": "2026-12-08T14:52:05.435572+00:00",
+    "updated_at": "2026-12-08T15:06:08.673326+00:00",
     "lane": "WINCHESTER KY-JACKSONVILLE FL"
   },
   {
@@ -682,7 +682,7 @@
     "equipment": "Van",
     "weight_lbs": 4000,
     "carrier_rate": 3000,
-    "updated_at": "2026-12-07T19:26:47.551174+00:00",
+    "updated_at": "2026-12-08T15:07:09.168187+00:00",
     "lane": "WINCHESTER KY-BURLINGTON NJ"
   },
   {
@@ -699,7 +699,7 @@
     "equipment": "Van",
     "weight_lbs": 13078,
     "carrier_rate": 4000,
-    "updated_at": "2026-12-08T00:22:06.414300+00:00",
+    "updated_at": "2026-12-08T15:07:55.815235+00:00",
     "lane": "WINCHESTER KY-UXBRIDGE MA"
   },
   {
