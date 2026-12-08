@@ -668,7 +668,7 @@
   },
   {
     "pro": "51694",
-    "status": "PICKUP",
+    "status": "LOADED",
     "pu_date": "2026-12-08",
     "pu_city": "MINERVA",
     "pu_state": "OH",
@@ -680,7 +680,7 @@
     "equipment": "Flatbed w/ Tarps",
     "weight_lbs": 42500,
     "carrier_rate": 2600,
-    "updated_at": "2026-12-08T16:19:37.022181+00:00",
+    "updated_at": "2026-12-08T18:10:30.833815+00:00",
     "lane": "MINERVA OH-CONYERS GA"
   },
   {
