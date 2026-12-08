@@ -908,7 +908,7 @@ def fix_customer_id():
     """
     One-time data-repair tool: moves every record tied to a wrong customer
     ID (rep_notes, customer_assignments, service_assignments, service_notes,
-    customer_contacts) over to the correct Aljex customer ID. This happens
+    customer_contacts, customer_note_history) over to the correct Aljex customer ID. This happens
     when a customer got matched to the wrong account during a bulk import
     (e.g. from the original MONSTER CRM.xlsx backfill) — the notes, rep
     assignment, and contacts are still good, they're just filed under the
@@ -972,6 +972,22 @@ def fix_customer_id():
     if contact_rows:
         conn.execute("UPDATE customer_contacts SET customer_id = ? WHERE customer_id = ?", (new_id, old_id))
         moved.append(f"customer_contacts ({len(contact_rows)} row(s))")
+
+    # Call log (customer_note_history): many rows per customer, append-only.
+    # Re-file every entry from old_id under new_id by updating only the
+    # customer_id column, so each entry keeps its own id, text, author
+    # (created_by) and original timestamp (created_at). Entries already at
+    # new_id are left as they are; nothing is merged, overwritten or deleted.
+    _ensure_note_history_table(conn)
+    history_rows = conn.execute(
+        "SELECT id FROM customer_note_history WHERE customer_id = ?", (old_id,)
+    ).fetchall()
+    if history_rows:
+        conn.execute(
+            "UPDATE customer_note_history SET customer_id = ? WHERE customer_id = ?",
+            (new_id, old_id),
+        )
+        moved.append(f"customer_note_history ({len(history_rows)} row(s))")
 
     conn.commit()
     conn.close()
