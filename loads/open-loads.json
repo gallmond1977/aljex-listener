@@ -85,7 +85,7 @@
     "equipment": "Flatbed Hot Shot",
     "weight_lbs": 2530,
     "carrier_rate": 560,
-    "updated_at": "2026-12-08T14:23:40.320499+00:00",
+    "updated_at": "2026-12-08T15:34:26.148969+00:00",
     "lane": "POOLER GA-JACKSONVILLE FL"
   },
   {
@@ -257,7 +257,7 @@
     "equipment": "Flatbed w/ Tarps",
     "weight_lbs": 45000,
     "carrier_rate": 2400,
-    "updated_at": "2026-12-08T15:29:20.816363+00:00",
+    "updated_at": "2026-12-08T15:34:02.709912+00:00",
     "lane": "MINERVA OH-CONYERS GA"
   },
   {
@@ -412,6 +412,23 @@
     "carrier_rate": null,
     "updated_at": "2026-10-22T18:15:37.833153+00:00",
     "lane": "LA PORTE TX-PIEDMONT SC"
+  },
+  {
+    "pro": "51711",
+    "status": "OPEN",
+    "pu_date": "2027-01-04",
+    "pu_city": "BENSENVILLE",
+    "pu_state": "IL",
+    "pu_hours": "1000-1500",
+    "del_date": "2027-01-05",
+    "del_city": "BELCAMP",
+    "del_state": "MD",
+    "del_hours": "0700-1500",
+    "equipment": "Van",
+    "weight_lbs": 25000,
+    "carrier_rate": 2700,
+    "updated_at": "2026-12-08T15:35:08.335816+00:00",
+    "lane": "BENSENVILLE IL-BELCAMP MD"
   },
   {
     "pro": "51479",
