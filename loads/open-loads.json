@@ -17,23 +17,6 @@
     "lane": "OAKLAND TN-MIDLOTHIAN TX"
   },
   {
-    "pro": "51689",
-    "status": "OPEN",
-    "pu_date": "2026-12-08",
-    "pu_city": "CARTERSVILLE",
-    "pu_state": "GA",
-    "pu_hours": "0630-1500",
-    "del_date": "2026-12-08",
-    "del_city": "MACON",
-    "del_state": "GA",
-    "del_hours": "0730-1630",
-    "equipment": "Van",
-    "weight_lbs": 43365,
-    "carrier_rate": 850,
-    "updated_at": "2026-12-08T13:29:31.980662+00:00",
-    "lane": "CARTERSVILLE GA-MACON GA"
-  },
-  {
     "pro": "8890478",
     "status": "OPEN",
     "spot": true,
