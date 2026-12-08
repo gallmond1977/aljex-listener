@@ -315,7 +315,7 @@
     "pu_date": "2026-12-16",
     "pu_city": "WINCHESTER",
     "pu_state": "KY",
-    "pu_hours": "REQ",
+    "pu_hours": "1300-1500",
     "del_date": "2026-12-17",
     "del_city": "BURLINGTON",
     "del_state": "NJ",
@@ -323,7 +323,7 @@
     "equipment": "Van",
     "weight_lbs": 5030,
     "carrier_rate": 2400,
-    "updated_at": "2026-12-08T19:05:17.741580+00:00",
+    "updated_at": "2026-12-08T19:13:31.984521+00:00",
     "lane": "WINCHESTER KY-BURLINGTON NJ"
   },
   {
@@ -646,7 +646,7 @@
     "equipment": "Van",
     "weight_lbs": 41328,
     "carrier_rate": 2800,
-    "updated_at": "2026-12-08T17:07:19.809439+00:00",
+    "updated_at": "2026-12-08T19:11:57.291556+00:00",
     "lane": "LA PORTE TX-PIEDMONT SC"
   },
   {
