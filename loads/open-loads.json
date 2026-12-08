@@ -139,6 +139,23 @@
     "lane": "BELCAMP MD-KALAMAZOO MI"
   },
   {
+    "pro": "51716",
+    "status": "OPEN",
+    "pu_date": "2026-12-09",
+    "pu_city": "ELLAVILLE",
+    "pu_state": "GA",
+    "pu_hours": "0800-1500",
+    "del_date": "2026-12-10",
+    "del_city": "NIXA",
+    "del_state": "MO",
+    "del_hours": "0800-1200",
+    "equipment": "Van",
+    "weight_lbs": 42500,
+    "carrier_rate": 1700,
+    "updated_at": "2026-12-08T20:12:56.860953+00:00",
+    "lane": "ELLAVILLE GA-NIXA MO"
+  },
+  {
     "pro": "8890484",
     "status": "OPEN",
     "spot": true,
