@@ -77,11 +77,11 @@
     "del_date": "2026-12-08",
     "del_city": "CERRITOS",
     "del_state": "CA",
-    "del_hours": "0800-1500",
+    "del_hours": "0800-1200",
     "equipment": "26' Straight Box Truck",
     "weight_lbs": 1000,
     "carrier_rate": 200,
-    "updated_at": "2026-12-08T12:51:43.645783+00:00",
+    "updated_at": "2026-12-08T12:59:22.046473+00:00",
     "lane": "ANAHEIM CA-CERRITOS CA"
   },
   {
@@ -376,6 +376,23 @@
     "lane": "WINCHESTER KY-BURLINGTON NJ"
   },
   {
+    "pro": "51708",
+    "status": "OPEN",
+    "pu_date": "2026-12-17",
+    "pu_city": "WINCHESTER",
+    "pu_state": "KY",
+    "pu_hours": "NEEDED",
+    "del_date": "2026-12-18",
+    "del_city": "JACKSONVILLE",
+    "del_state": "FL",
+    "del_hours": "REQ",
+    "equipment": "Van",
+    "weight_lbs": 4735,
+    "carrier_rate": null,
+    "updated_at": "2026-12-08T12:59:54.698679+00:00",
+    "lane": "WINCHESTER KY-JACKSONVILLE FL"
+  },
+  {
     "pro": "50288",
     "status": "OPEN",
     "pu_date": "2026-12-18",
@@ -425,6 +442,23 @@
     "carrier_rate": 3800,
     "updated_at": "2026-12-02T21:24:28.577725+00:00",
     "lane": "WINCHESTER KY-UXBRIDGE MA"
+  },
+  {
+    "pro": "51482",
+    "status": "RELEASED",
+    "pu_date": "2026-11-30",
+    "pu_city": "WINCHESTER",
+    "pu_state": "KY",
+    "pu_hours": "1300-1500",
+    "del_date": "2026-12-01",
+    "del_city": "JACKSONVILLE",
+    "del_state": "FL",
+    "del_hours": "0700",
+    "equipment": "Van",
+    "weight_lbs": 15685,
+    "carrier_rate": 3100,
+    "updated_at": "2026-12-01T15:51:23.289395+00:00",
+    "lane": "WINCHESTER KY-JACKSONVILLE FL"
   },
   {
     "pro": "51557",
@@ -492,23 +526,6 @@
     "weight_lbs": 11280,
     "carrier_rate": null,
     "updated_at": "2026-12-01T21:09:42.050093+00:00",
-    "lane": "WINCHESTER KY-JOLIET IL"
-  },
-  {
-    "pro": "51596",
-    "status": "RELEASED",
-    "pu_date": "2026-11-30",
-    "pu_city": "WINCHESTER",
-    "pu_state": "KY",
-    "pu_hours": "0900-1130",
-    "del_date": "2026-11-30",
-    "del_city": "JOLIET",
-    "del_state": "IL",
-    "del_hours": "2200",
-    "equipment": "Van",
-    "weight_lbs": 11280,
-    "carrier_rate": 1200,
-    "updated_at": "2026-12-01T12:56:34.806542+00:00",
     "lane": "WINCHESTER KY-JOLIET IL"
   },
   {
@@ -612,6 +629,23 @@
     "carrier_rate": 2100,
     "updated_at": "2026-12-07T16:08:13.331189+00:00",
     "lane": "OAKLAND TN-MONTICELLO IL"
+  },
+  {
+    "pro": "51642",
+    "status": "LOADED",
+    "pu_date": "2026-12-07",
+    "pu_city": "WINCHESTER",
+    "pu_state": "KY",
+    "pu_hours": "1000-1300",
+    "del_date": "2026-12-08",
+    "del_city": "JACKSONVILLE",
+    "del_state": "FL",
+    "del_hours": "1000",
+    "equipment": "Van",
+    "weight_lbs": 10140,
+    "carrier_rate": 3150,
+    "updated_at": "2026-12-07T16:19:10.156649+00:00",
+    "lane": "WINCHESTER KY-JACKSONVILLE FL"
   },
   {
     "pro": "51643",
