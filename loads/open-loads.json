@@ -497,7 +497,7 @@
   },
   {
     "pro": "51565",
-    "status": "DELIVERED",
+    "status": "RELEASED",
     "pu_date": "2026-12-02",
     "pu_city": "WINCHESTER",
     "pu_state": "KY",
@@ -509,7 +509,7 @@
     "equipment": "Van",
     "weight_lbs": 12015,
     "carrier_rate": 3000,
-    "updated_at": "2026-12-03T15:33:25.778446+00:00",
+    "updated_at": "2026-12-08T14:06:41.733623+00:00",
     "lane": "WINCHESTER KY-BURLINGTON NJ"
   },
   {
@@ -633,7 +633,7 @@
   },
   {
     "pro": "51694",
-    "status": "COVERED",
+    "status": "DISPATCHED",
     "pu_date": "2026-12-08",
     "pu_city": "MINERVA",
     "pu_state": "OH",
@@ -645,7 +645,7 @@
     "equipment": "Flatbed w/ Tarps",
     "weight_lbs": 42500,
     "carrier_rate": 2600,
-    "updated_at": "2026-12-08T13:46:50.623361+00:00",
+    "updated_at": "2026-12-08T14:08:36.330018+00:00",
     "lane": "MINERVA OH-CONYERS GA"
   }
 ]
