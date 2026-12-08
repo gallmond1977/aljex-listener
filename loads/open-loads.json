@@ -202,11 +202,11 @@
     "del_date": "2026-12-09",
     "del_city": "TALLAPOOSA",
     "del_state": "GA",
-    "del_hours": "0800-1100",
+    "del_hours": "0700-1500",
     "equipment": "Van",
     "weight_lbs": 11000,
     "carrier_rate": 1000,
-    "updated_at": "2026-12-08T15:54:59.867129+00:00",
+    "updated_at": "2026-12-08T15:59:59.977053+00:00",
     "lane": "MOUNT PLEASANT TN-TALLAPOOSA GA"
   },
   {
@@ -704,7 +704,7 @@
   },
   {
     "pro": "50287",
-    "status": "DISPATCHED",
+    "status": "PICKUP",
     "pu_date": "2026-12-08",
     "pu_city": "LA PORTE",
     "pu_state": "TX",
@@ -716,7 +716,7 @@
     "equipment": "Van",
     "weight_lbs": 41328,
     "carrier_rate": 2800,
-    "updated_at": "2026-12-08T14:52:28.485844+00:00",
+    "updated_at": "2026-12-08T15:56:35.022309+00:00",
     "lane": "LA PORTE TX-PIEDMONT SC"
   },
   {
