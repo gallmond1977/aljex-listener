@@ -283,11 +283,11 @@
     "del_date": "",
     "del_city": "UXBRIDGE",
     "del_state": "MA",
-    "del_hours": "",
+    "del_hours": "REQ",
     "equipment": "Van",
     "weight_lbs": 10742,
     "carrier_rate": null,
-    "updated_at": "2026-12-08T12:35:47.773502+00:00",
+    "updated_at": "2026-12-08T12:40:39.395405+00:00",
     "lane": "WINCHESTER KY-UXBRIDGE MA"
   },
   {
@@ -340,6 +340,23 @@
     "carrier_rate": 1300,
     "updated_at": "2026-12-04T17:54:56.143290+00:00",
     "lane": "RICHMOND VA-FISHERS ISLAND NY"
+  },
+  {
+    "pro": "51706",
+    "status": "OPEN",
+    "pu_date": "2026-12-16",
+    "pu_city": "WINCHESTER",
+    "pu_state": "KY",
+    "pu_hours": "NEEDED",
+    "del_date": "2026-12-17",
+    "del_city": "BURLINGTON",
+    "del_state": "NJ",
+    "del_hours": "REQ",
+    "equipment": "Van",
+    "weight_lbs": 5030,
+    "carrier_rate": null,
+    "updated_at": "2026-12-08T12:44:51.486756+00:00",
+    "lane": "WINCHESTER KY-BURLINGTON NJ"
   },
   {
     "pro": "50288",
