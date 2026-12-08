@@ -208,23 +208,6 @@
     "lane": "BELCAMP MD-EL PASO TX"
   },
   {
-    "pro": "51696",
-    "status": "OPEN",
-    "pu_date": "2026-12-10",
-    "pu_city": "MINERVA",
-    "pu_state": "OH",
-    "pu_hours": "0800-1500",
-    "del_date": "2026-12-11",
-    "del_city": "CONYERS",
-    "del_state": "GA",
-    "del_hours": "0800-1000",
-    "equipment": "Flatbed w/ Tarps",
-    "weight_lbs": 45000,
-    "carrier_rate": 2400,
-    "updated_at": "2026-12-08T15:35:33.101216+00:00",
-    "lane": "MINERVA OH-CONYERS GA"
-  },
-  {
     "pro": "50924",
     "status": "OPEN",
     "pu_date": "2026-12-11",
@@ -648,23 +631,6 @@
     "carrier_rate": 2800,
     "updated_at": "2026-12-08T17:07:19.809439+00:00",
     "lane": "LA PORTE TX-PIEDMONT SC"
-  },
-  {
-    "pro": "51694",
-    "status": "LOADED",
-    "pu_date": "2026-12-08",
-    "pu_city": "MINERVA",
-    "pu_state": "OH",
-    "pu_hours": "0800-1500",
-    "del_date": "2026-12-09",
-    "del_city": "CONYERS",
-    "del_state": "GA",
-    "del_hours": "0800-1000",
-    "equipment": "Flatbed w/ Tarps",
-    "weight_lbs": 42500,
-    "carrier_rate": 2600,
-    "updated_at": "2026-12-08T18:10:30.833815+00:00",
-    "lane": "MINERVA OH-CONYERS GA"
   },
   {
     "pro": "51709",
