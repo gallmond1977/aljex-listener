@@ -100,8 +100,8 @@
     "del_hours": "2130",
     "equipment": "Van",
     "weight_lbs": 14580,
-    "carrier_rate": 1000,
-    "updated_at": "2026-12-08T17:31:26.045006+00:00",
+    "carrier_rate": 1100,
+    "updated_at": "2026-12-08T20:38:51.866312+00:00",
     "lane": "WINCHESTER KY-JOLIET IL"
   },
   {
@@ -117,8 +117,8 @@
     "del_hours": "2200",
     "equipment": "Van",
     "weight_lbs": 12480,
-    "carrier_rate": 1000,
-    "updated_at": "2026-12-08T15:37:10.535485+00:00",
+    "carrier_rate": 1100,
+    "updated_at": "2026-12-08T20:39:01.735426+00:00",
     "lane": "MOUNT STERLING KY-JOLIET IL"
   },
   {
@@ -663,7 +663,7 @@
     "equipment": "Van",
     "weight_lbs": 41328,
     "carrier_rate": 2800,
-    "updated_at": "2026-12-08T19:59:35.334928+00:00",
+    "updated_at": "2026-12-08T20:40:17.755217+00:00",
     "lane": "LA PORTE TX-PIEDMONT SC"
   },
   {
