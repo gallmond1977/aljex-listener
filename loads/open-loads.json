@@ -34,6 +34,23 @@
     "lane": "COLUMBIA SC-ATLANTA GA"
   },
   {
+    "pro": "51712",
+    "status": "OPEN",
+    "pu_date": "2026-12-08",
+    "pu_city": "MOUNT PLEASANT",
+    "pu_state": "TN",
+    "pu_hours": "1430-1530",
+    "del_date": "2026-12-09",
+    "del_city": "TALLAPOOSA",
+    "del_state": "GA",
+    "del_hours": "0700-1500",
+    "equipment": "Van",
+    "weight_lbs": 11000,
+    "carrier_rate": 1000,
+    "updated_at": "2026-12-08T17:45:00.618036+00:00",
+    "lane": "MOUNT PLEASANT TN-TALLAPOOSA GA"
+  },
+  {
     "pro": "8890478",
     "status": "OPEN",
     "spot": true,
@@ -120,23 +137,6 @@
     "carrier_rate": 1000,
     "updated_at": "2026-12-08T15:37:10.535485+00:00",
     "lane": "MOUNT STERLING KY-JOLIET IL"
-  },
-  {
-    "pro": "51712",
-    "status": "OPEN",
-    "pu_date": "2026-12-09",
-    "pu_city": "MOUNT PLEASANT",
-    "pu_state": "TN",
-    "pu_hours": "0800-1600",
-    "del_date": "2026-12-09",
-    "del_city": "TALLAPOOSA",
-    "del_state": "GA",
-    "del_hours": "0700-1500",
-    "equipment": "Van",
-    "weight_lbs": 11000,
-    "carrier_rate": 1000,
-    "updated_at": "2026-12-08T15:59:59.977053+00:00",
-    "lane": "MOUNT PLEASANT TN-TALLAPOOSA GA"
   },
   {
     "pro": "8890484",
