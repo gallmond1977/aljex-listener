@@ -17,6 +17,40 @@
     "lane": "OAKLAND TN-MIDLOTHIAN TX"
   },
   {
+    "pro": "51709",
+    "status": "OPEN",
+    "pu_date": "2026-12-08",
+    "pu_city": "COLUMBIA",
+    "pu_state": "SC",
+    "pu_hours": "0730-1530",
+    "del_date": "2026-12-08",
+    "del_city": "ATLANTA",
+    "del_state": "GA",
+    "del_hours": "0800-1600",
+    "equipment": "Van",
+    "weight_lbs": 44000,
+    "carrier_rate": 850,
+    "updated_at": "2026-12-08T14:28:54.031349+00:00",
+    "lane": "COLUMBIA SC-ATLANTA GA"
+  },
+  {
+    "pro": "51710",
+    "status": "OPEN",
+    "pu_date": "2026-12-08",
+    "pu_city": "COLUMBIA",
+    "pu_state": "SC",
+    "pu_hours": "0730-1530",
+    "del_date": "2026-12-09",
+    "del_city": "ATLANTA",
+    "del_state": "GA",
+    "del_hours": "0800-1600",
+    "equipment": "Van",
+    "weight_lbs": 44000,
+    "carrier_rate": 850,
+    "updated_at": "2026-12-08T14:29:41.085817+00:00",
+    "lane": "COLUMBIA SC-ATLANTA GA"
+  },
+  {
     "pro": "8890478",
     "status": "OPEN",
     "spot": true,
@@ -154,8 +188,8 @@
     "del_hours": "2200",
     "equipment": "Van",
     "weight_lbs": 12480,
-    "carrier_rate": null,
-    "updated_at": "2026-12-07T20:20:40.126006+00:00",
+    "carrier_rate": 1000,
+    "updated_at": "2026-12-08T14:29:21.372243+00:00",
     "lane": "MOUNT STERLING KY-JOLIET IL"
   },
   {
@@ -584,6 +618,23 @@
     "lane": "WINCHESTER KY-JOLIET IL"
   },
   {
+    "pro": "51626",
+    "status": "RELEASED",
+    "pu_date": "2026-12-03",
+    "pu_city": "COLUMBIA",
+    "pu_state": "SC",
+    "pu_hours": "0730-1530",
+    "del_date": "2026-12-04",
+    "del_city": "ATLANTA",
+    "del_state": "GA",
+    "del_hours": "0800-1600",
+    "equipment": "Van",
+    "weight_lbs": 44000,
+    "carrier_rate": 875,
+    "updated_at": "2026-12-04T16:36:20.633206+00:00",
+    "lane": "COLUMBIA SC-ATLANTA GA"
+  },
+  {
     "pro": "51636",
     "status": "DELIVERED",
     "pu_date": "2026-12-03",
@@ -616,6 +667,23 @@
     "carrier_rate": 2100,
     "updated_at": "2026-12-08T14:22:52.942345+00:00",
     "lane": "OAKLAND TN-MONTICELLO IL"
+  },
+  {
+    "pro": "51627",
+    "status": "RELEASED",
+    "pu_date": "2026-12-04",
+    "pu_city": "COLUMBIA",
+    "pu_state": "SC",
+    "pu_hours": "0730-1530",
+    "del_date": "2026-12-07",
+    "del_city": "ATLANTA",
+    "del_state": "GA",
+    "del_hours": "0800-1600",
+    "equipment": "Van",
+    "weight_lbs": 44000,
+    "carrier_rate": 900,
+    "updated_at": "2026-12-07T17:45:07.962060+00:00",
+    "lane": "COLUMBIA SC-ATLANTA GA"
   },
   {
     "pro": "51642",
@@ -699,7 +767,7 @@
     "equipment": "Flatbed w/ Tarps",
     "weight_lbs": 42500,
     "carrier_rate": 2600,
-    "updated_at": "2026-12-08T14:25:03.239051+00:00",
+    "updated_at": "2026-12-08T14:26:59.953025+00:00",
     "lane": "MINERVA OH-CONYERS GA"
   }
 ]
