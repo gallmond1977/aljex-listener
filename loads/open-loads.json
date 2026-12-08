@@ -193,6 +193,23 @@
     "lane": "MOUNT STERLING KY-JOLIET IL"
   },
   {
+    "pro": "51712",
+    "status": "OPEN",
+    "pu_date": "2026-12-09",
+    "pu_city": "MOUNT PLEASANT",
+    "pu_state": "TN",
+    "pu_hours": "0800-1600",
+    "del_date": "2026-12-09",
+    "del_city": "TALLAPOOSA",
+    "del_state": "GA",
+    "del_hours": "0800-1100",
+    "equipment": "Van",
+    "weight_lbs": 11000,
+    "carrier_rate": 1000,
+    "updated_at": "2026-12-08T15:54:59.867129+00:00",
+    "lane": "MOUNT PLEASANT TN-TALLAPOOSA GA"
+  },
+  {
     "pro": "51566",
     "status": "OPEN",
     "pu_date": "2026-12-10",
@@ -463,23 +480,6 @@
     "carrier_rate": 3800,
     "updated_at": "2026-12-02T21:24:28.577725+00:00",
     "lane": "WINCHESTER KY-UXBRIDGE MA"
-  },
-  {
-    "pro": "51482",
-    "status": "RELEASED",
-    "pu_date": "2026-11-30",
-    "pu_city": "WINCHESTER",
-    "pu_state": "KY",
-    "pu_hours": "1300-1500",
-    "del_date": "2026-12-01",
-    "del_city": "JACKSONVILLE",
-    "del_state": "FL",
-    "del_hours": "0700",
-    "equipment": "Van",
-    "weight_lbs": 15685,
-    "carrier_rate": 3100,
-    "updated_at": "2026-12-01T15:51:23.289395+00:00",
-    "lane": "WINCHESTER KY-JACKSONVILLE FL"
   },
   {
     "pro": "51557",
