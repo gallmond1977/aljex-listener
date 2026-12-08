@@ -34,23 +34,6 @@
     "lane": "CARTERSVILLE GA-MACON GA"
   },
   {
-    "pro": "51694",
-    "status": "OPEN",
-    "pu_date": "2026-12-08",
-    "pu_city": "MINERVA",
-    "pu_state": "OH",
-    "pu_hours": "0800-1500",
-    "del_date": "2026-12-09",
-    "del_city": "CONYERS",
-    "del_state": "GA",
-    "del_hours": "0800-1000",
-    "equipment": "Flatbed w/ Tarps",
-    "weight_lbs": 42500,
-    "carrier_rate": 2500,
-    "updated_at": "2026-12-08T13:24:34.511110+00:00",
-    "lane": "MINERVA OH-CONYERS GA"
-  },
-  {
     "pro": "8890478",
     "status": "OPEN",
     "spot": true,
@@ -269,8 +252,8 @@
     "del_hours": "1700",
     "equipment": "Van",
     "weight_lbs": 10742,
-    "carrier_rate": null,
-    "updated_at": "2026-12-08T13:38:52.379812+00:00",
+    "carrier_rate": 3800,
+    "updated_at": "2026-12-08T13:43:33.722651+00:00",
     "lane": "WINCHESTER KY-UXBRIDGE MA"
   },
   {
@@ -663,5 +646,22 @@
     "carrier_rate": 2800,
     "updated_at": "2026-12-08T13:16:32.154078+00:00",
     "lane": "LA PORTE TX-PIEDMONT SC"
+  },
+  {
+    "pro": "51694",
+    "status": "COVERED",
+    "pu_date": "2026-12-08",
+    "pu_city": "MINERVA",
+    "pu_state": "OH",
+    "pu_hours": "0800-1500",
+    "del_date": "2026-12-09",
+    "del_city": "CONYERS",
+    "del_state": "GA",
+    "del_hours": "0800-1000",
+    "equipment": "Flatbed w/ Tarps",
+    "weight_lbs": 42500,
+    "carrier_rate": 2600,
+    "updated_at": "2026-12-08T13:42:25.328857+00:00",
+    "lane": "MINERVA OH-CONYERS GA"
   }
 ]
