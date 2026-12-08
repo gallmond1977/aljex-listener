@@ -1872,7 +1872,12 @@
     renderServiceRoster();
     renderRolledUpList();
     renderOverdueReport();
-    syncLeadsFilterToWhoami();
+    // Re-draw the Lead Pipeline without resetting the "Assigned to" filter.
+    // (syncLeadsFilterToWhoami here forced "Assigned to" = "You are" on every
+    // Refresh, because the filter's options only exist after the first draw,
+    // which made the Lead Pipeline chip drop to 0. Syncing still happens when
+    // the user changes "You are".)
+    renderLeads();
     populateDaySelect();
     renderMyDay();
   }
