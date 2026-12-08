@@ -1,7 +1,6 @@
-"""CRM tweaks (server side): who moved a customer, and the possible-duplicates warning."""
+"""CRM tweaks (server side): who moved a customer is recorded (mover_confirmed)."""
 
 import base64
-import json
 import os
 import sys
 import tempfile
@@ -18,17 +17,6 @@ import app as app_module  # noqa: E402
 import crm  # noqa: E402
 
 AUTH = {"Authorization": "Basic " + base64.b64encode(b"tester:tester-pass").decode()}
-
-
-def put_customer(cid, name, address1="", city="", state=""):
-    conn = app_module.get_db()
-    conn.execute(
-        """INSERT OR REPLACE INTO aljex_records (table_name, record_id, action, data_json, received_at)
-           VALUES ('customers', ?, 'update', ?, '2026-12-01T00:00:00+00:00')""",
-        (cid, json.dumps({"id": cid, "name": name, "address1": address1, "city": city, "state": state})),
-    )
-    conn.commit()
-    conn.close()
 
 
 class MovedByTest(unittest.TestCase):
@@ -73,100 +61,9 @@ class MovedByTest(unittest.TestCase):
         conn.close()
         self.assertEqual(self.row("/dead-customers", "997005")["mover_confirmed"], 0)
 
-
-class DuplicatesTest(unittest.TestCase):
-    def setUp(self):
-        self.client = app_module.app.test_client()
-        conn = app_module.get_db()
-        conn.execute("DELETE FROM aljex_records WHERE table_name = 'customers'")
-        conn.commit()
-        conn.close()
-
-    def groups(self):
-        return self.client.get("/customer-duplicates", headers=AUTH).get_json()
-
-    def test_requires_auth(self):
-        self.assertEqual(self.client.get("/customer-duplicates").status_code, 401)
-        self.assertEqual(self.client.post("/customer-duplicates/check", json={}).status_code, 401)
-
-    def test_name_ignores_inc_llc_and_punctuation(self):
-        self.assertEqual(crm.normalize_customer_name("Acme Foods, Inc."), crm.normalize_customer_name("ACME  FOODS LLC"))
-        self.assertEqual(crm.normalize_customer_name("A&B Co"), crm.normalize_customer_name("A and B"))
-
-    def test_same_name_same_city_is_a_likely_duplicate(self):
-        put_customer("1", "ACME FOODS INC", "1 MAIN ST", "COLUMBUS", "GA")
-        put_customer("2", "Acme Foods", "9 OTHER RD", "Columbus", "GA")
-        put_customer("3", "Totally Different", "5 ELM", "COLUMBUS", "GA")
-        data = self.groups()
-        self.assertEqual(data["count"], 1)
-        g = data["groups"][0]
-        self.assertEqual(g["tier"], "likely")
-        self.assertEqual([c["id"] for c in g["customers"]], ["1", "2"])
-        self.assertIn("name_city", g["reasons"])
-
-    def test_same_street_address_matches_even_with_different_names(self):
-        put_customer("1", "ALPHA CO", "100 North Industrial Boulevard", "MACON", "GA")
-        put_customer("2", "BETA CO", "100 N INDUSTRIAL BLVD.", "macon", "ga")
-        g = self.groups()["groups"]
-        self.assertEqual(len(g), 1)
-        self.assertEqual(g[0]["reasons"], ["address"])
-
-    def test_same_address_in_a_different_city_is_not_a_match(self):
-        put_customer("1", "ALPHA CO", "100 MAIN ST", "MACON", "GA")
-        put_customer("2", "BETA CO", "100 MAIN ST", "ATLANTA", "GA")
-        self.assertEqual(self.groups()["groups"], [])
-
-    def test_po_boxes_are_ignored(self):
-        put_customer("1", "ALPHA CO", "PO BOX 9349", "LOUISVILLE", "KY")
-        put_customer("2", "BETA CO", "P.O. BOX 9349", "LOUISVILLE", "KY")
-        self.assertEqual(self.groups()["groups"], [])
-
-    def test_same_name_in_different_cities_is_listed_apart_as_branches(self):
-        put_customer("1", "JOB SITE", "1 A ST", "COLUMBUS", "GA")
-        put_customer("2", "JOB SITE", "2 B ST", "DOTHAN", "AL")
-        data = self.groups()
-        self.assertEqual(data["count"], 0)
-        self.assertEqual(data["branch_name_count"], 1)
-        self.assertEqual(data["groups"][0]["tier"], "branches")
-
-    def test_unrelated_groups_are_not_chained_together(self):
-        put_customer("1", "ALPHA CO", "1 SHARED WAY", "MACON", "GA")
-        put_customer("2", "BETA CO", "1 SHARED WAY", "MACON", "GA")
-        put_customer("3", "BETA CO", "7 OTHER WAY", "MACON", "GA")
-        put_customer("4", "GAMMA CO", "7 OTHER WAY", "MACON", "GA")
-        ids = sorted(sorted(c["id"] for c in g["customers"]) for g in self.groups()["groups"])
-        self.assertEqual(ids, [["1", "2"], ["2", "3"], ["3", "4"]])
-
-    def test_rolled_up_branches_are_left_out(self):
-        put_customer("1", "ACME", "1 MAIN ST", "MACON", "GA")
-        put_customer("2", "ACME", "1 MAIN ST", "MACON", "GA")
-        conn = app_module.get_db()
-        crm._ensure_hidden_customers_table(conn)
-        conn.execute("INSERT OR REPLACE INTO hidden_customers (customer_id, rolled_into) VALUES ('2', '1')")
-        conn.commit()
-        conn.close()
-        self.assertEqual(self.groups()["groups"], [])
-        conn = app_module.get_db()
-        conn.execute("DELETE FROM hidden_customers WHERE customer_id = '2'")
-        conn.commit()
-        conn.close()
-
-    def test_check_warns_about_a_new_or_edited_record_and_saves_nothing(self):
-        put_customer("1", "ACME FOODS", "1 MAIN ST", "MACON", "GA")
-        r = self.client.post("/customer-duplicates/check", headers=AUTH,
-                             json={"name": "Acme Foods, LLC", "address1": "55 ELSEWHERE", "city": "Macon", "state": "GA"})
-        body = r.get_json()
-        self.assertTrue(body["duplicate"])
-        self.assertEqual(body["matches"][0]["id"], "1")
-        # Editing record 1 itself must not match itself.
-        r = self.client.post("/customer-duplicates/check", headers=AUTH,
-                             json={"id": "1", "name": "ACME FOODS", "address1": "1 MAIN ST", "city": "MACON", "state": "GA"})
-        self.assertFalse(r.get_json()["duplicate"])
-        # Same name in another city is only a "similar" note, not a duplicate.
-        r = self.client.post("/customer-duplicates/check", headers=AUTH,
-                             json={"name": "Acme Foods", "address1": "2 X", "city": "Atlanta", "state": "GA"})
-        self.assertFalse(r.get_json()["duplicate"])
-        self.assertEqual(len(r.get_json()["matches"]), 1)
+    def test_duplicates_endpoint_is_gone(self):
+        self.assertEqual(self.client.get("/customer-duplicates", headers=AUTH).status_code, 404)
+        self.assertFalse(hasattr(crm, "find_duplicate_groups"))
 
 
 if __name__ == "__main__":

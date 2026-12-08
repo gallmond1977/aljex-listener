@@ -33,6 +33,7 @@ def build_fixtures():
         ("7004", "STEADY", "MT"),        # loads 20 and 2 days ago
         ("7005", "RARE ONE", "MT"),      # on Rarely Ships since 5 days ago, loaded 2 days ago
         ("7006", "SHIPPED TODAY", "MT"),  # steady customer with a load today
+        ("7010", "RIVER CITY DOOR", "MV"),   # its Aljex rep code MV is named "GOFORWARD FREIGHT & HAULI"
     ]
     loads = []
     n = [1]
@@ -51,7 +52,10 @@ def build_fixtures():
     now = datetime.now(timezone.utc)
     return {
         "/records/customers": [{"data": {"id": c, "name": nm, "sales_rep": rep, "city": "MACON", "state": "GA"}} for c, nm, rep in customers],
-        "/records/salesreps": [{"data": {"salesrep_id": "MT", "salesrep_name": "MITCHELL TUCKER"}}],
+        "/records/salesreps": [
+            {"data": {"salesrep_id": "MT", "salesrep_name": "MITCHELL TUCKER"}},
+            {"data": {"salesrep_id": "MV", "salesrep_name": "GOFORWARD FREIGHT & HAULI"}},
+        ],
         "/records/loads": loads,
         "/service-notes": [
             {"customer_id": "7001", "next_touch_date": d(100), "last_touched": d(60), "next_action": "", "notes": "x"},
@@ -69,7 +73,6 @@ def build_fixtures():
             {"customer_id": "7008", "moved_by": "CODY DAVLIN", "moved_at": now.isoformat(), "reason": "", "mover_confirmed": 1},
             {"customer_id": "7007", "moved_by": "BUD MEALOR", "moved_at": now.isoformat(), "reason": "", "mover_confirmed": 1},
         ],
-        "/customer-duplicates": {"count": 0, "branch_name_count": 0, "groups": []},
     }
 
 
@@ -233,6 +236,28 @@ class PageTest(unittest.TestCase):
             real: moverLabel({moved_by: 'CODY DAVLIN', mover_confirmed: 1}),
         })""")
         self.assertEqual(out, {"old": "Unknown", "blank": "Unknown", "other": "Cody Davlin", "realBud": "Bud Mealor", "real": "Cody Davlin"})
+
+
+    def test_duplicates_feature_is_gone(self):
+        self.assertEqual(self.ev("() => document.querySelectorAll('#tab-btn-duplicates, #tab-panel-duplicates, .dup-banner').length"), 0)
+        self.assertEqual(self.ev("() => TAB_IDS.includes('duplicates')"), False)
+
+    def test_goforward_is_hidden_from_rep_lists_but_customer_keeps_its_rep(self):
+        out = self.ev("""() => {
+            const opts = id => [...(document.getElementById(id) || { options: [] }).options].map(o => o.value.toUpperCase());
+            return {
+                people: getPersonNames().map(n => n.toUpperCase()),
+                day: opts('day-person-select'), whoami: opts('whoami-select'), service: opts('service-whoami-select'),
+                logWho: opts('log-call-who'), deadMover: opts('dead-mover'), rareMover: opts('rare-mover'),
+                scorecard: scorecardData().map(r => r.person.toUpperCase()),
+                excluded: isExcludedRep('GOFORWARD FREIGHT & HAULI'),
+                storedRep: effectiveRep(customers.find(c => c.id === '7010')),
+            };
+        }""")
+        for key in ("people", "day", "whoami", "service", "logWho", "deadMover", "rareMover", "scorecard"):
+            self.assertFalse(any("GOFORWARD" in v for v in out[key]), key)
+        self.assertTrue(out["excluded"])
+        self.assertEqual(out["storedRep"], "MV")   # nothing on the customer was changed
 
 
 if __name__ == "__main__":
