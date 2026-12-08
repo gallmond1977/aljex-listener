@@ -1038,6 +1038,18 @@ def get_hidden_customers():
     return jsonify([dict(r) for r in rows])
 
 
+def _add_mover_confirmed_column(conn, table):
+    """
+    mover_confirmed = 1 means the person who made the move picked their own
+    name. Older rows (and anything saved by an old page) have 0, because the
+    page used to fill in the first name on the list (Bud Mealor) when nobody
+    was chosen, so those names can't be trusted.
+    """
+    cols = [row["name"] for row in conn.execute(f"PRAGMA table_info({table})").fetchall()]
+    if "mover_confirmed" not in cols:
+        conn.execute(f"ALTER TABLE {table} ADD COLUMN mover_confirmed INTEGER DEFAULT 0")
+
+
 def _ensure_dead_customers_table(conn):
     """
     "Dead customers" are accounts a person has manually dumped because
@@ -1056,6 +1068,7 @@ def _ensure_dead_customers_table(conn):
         )
         """
     )
+    _add_mover_confirmed_column(conn, "dead_customers")
 
 
 @crm_bp.route("/dead-customers", methods=["GET"])
@@ -1083,6 +1096,9 @@ def move_customer_to_dead(customer_id):
     body = request.get_json(force=True, silent=True) or {}
     moved_by = str(body.get("moved_by", "")).strip()
     reason = str(body.get("reason", "")).strip()[:200]
+    confirmed = 1 if body.get("mover_confirmed") is True else 0
+    if confirmed and not moved_by:
+        return jsonify({"error": "moved_by is required"}), 400
     moved_at = datetime.now(timezone.utc).isoformat()
     conn = get_db()
     _ensure_dead_customers_table(conn)
@@ -1091,20 +1107,22 @@ def move_customer_to_dead(customer_id):
     conn.execute("DELETE FROM rarely_ships_customers WHERE customer_id = ?", (customer_id,))
     conn.execute(
         """
-        INSERT INTO dead_customers (customer_id, moved_by, moved_at, reason)
-        VALUES (?, ?, ?, ?)
+        INSERT INTO dead_customers (customer_id, moved_by, moved_at, reason, mover_confirmed)
+        VALUES (?, ?, ?, ?, ?)
         ON CONFLICT(customer_id) DO UPDATE SET
             moved_by = excluded.moved_by,
             moved_at = excluded.moved_at,
-            reason = excluded.reason
+            reason = excluded.reason,
+            mover_confirmed = excluded.mover_confirmed
         """,
-        (customer_id, moved_by, moved_at, reason),
+        (customer_id, moved_by, moved_at, reason, confirmed),
     )
     conn.commit()
     conn.close()
     return jsonify({
         "status": "ok", "customer_id": customer_id,
         "moved_by": moved_by, "moved_at": moved_at, "reason": reason,
+        "mover_confirmed": confirmed,
     })
 
 
@@ -1144,6 +1162,7 @@ def _ensure_rarely_ships_table(conn):
         )
         """
     )
+    _add_mover_confirmed_column(conn, "rarely_ships_customers")
 
 
 @crm_bp.route("/rarely-ships", methods=["GET"])
@@ -1171,6 +1190,9 @@ def move_customer_to_rarely_ships(customer_id):
     body = request.get_json(force=True, silent=True) or {}
     moved_by = str(body.get("moved_by", "")).strip()
     note = str(body.get("note", "")).strip()[:500]
+    confirmed = 1 if body.get("mover_confirmed") is True else 0
+    if confirmed and not moved_by:
+        return jsonify({"error": "moved_by is required"}), 400
     moved_at = datetime.now(timezone.utc).isoformat()
     conn = get_db()
     _ensure_rarely_ships_table(conn)
@@ -1178,20 +1200,22 @@ def move_customer_to_rarely_ships(customer_id):
     conn.execute("DELETE FROM dead_customers WHERE customer_id = ?", (customer_id,))
     conn.execute(
         """
-        INSERT INTO rarely_ships_customers (customer_id, moved_by, moved_at, note)
-        VALUES (?, ?, ?, ?)
+        INSERT INTO rarely_ships_customers (customer_id, moved_by, moved_at, note, mover_confirmed)
+        VALUES (?, ?, ?, ?, ?)
         ON CONFLICT(customer_id) DO UPDATE SET
             moved_by = excluded.moved_by,
             moved_at = excluded.moved_at,
-            note = excluded.note
+            note = excluded.note,
+            mover_confirmed = excluded.mover_confirmed
         """,
-        (customer_id, moved_by, moved_at, note),
+        (customer_id, moved_by, moved_at, note, confirmed),
     )
     conn.commit()
     conn.close()
     return jsonify({
         "status": "ok", "customer_id": customer_id,
         "moved_by": moved_by, "moved_at": moved_at, "note": note,
+        "mover_confirmed": confirmed,
     })
 
 
@@ -1673,3 +1697,187 @@ def undo_note_history(customer_id, entry_id):
 @crm_bp.route("/note-history/<path:_subpath>", methods=["OPTIONS"])
 def cors_preflight_note_history(_subpath=None):
     return "", 204
+
+
+# ---------------------------------------------------------------------
+# Possible duplicate customers (a warning only; nothing is ever merged)
+# ---------------------------------------------------------------------
+import json as _json
+import re as _re
+
+_NAME_NOISE = {
+    "INC", "INCORPORATED", "LLC", "LLP", "LP", "LTD", "LIMITED", "CORP", "CORPORATION",
+    "CO", "COMPANY", "THE", "PLLC", "PC",
+}
+_ADDR_WORDS = {
+    "STREET": "ST", "AVENUE": "AVE", "ROAD": "RD", "DRIVE": "DR", "BOULEVARD": "BLVD",
+    "HIGHWAY": "HWY", "LANE": "LN", "COURT": "CT", "PARKWAY": "PKWY", "SUITE": "STE",
+    "NORTH": "N", "SOUTH": "S", "EAST": "E", "WEST": "W", "PLACE": "PL", "CIRCLE": "CIR",
+}
+
+
+def normalize_customer_name(name):
+    """'Acme Foods, Inc.' and 'ACME FOODS INC' both become 'ACME FOODS'."""
+    s = str(name or "").upper().replace("&", " AND ")
+    words = [w for w in _re.sub(r"[^A-Z0-9]+", " ", s).split() if w not in _NAME_NOISE]
+    return " ".join(words)
+
+
+def normalize_customer_address(address1, city, state):
+    """Street + city + state, with common spellings made the same. '' if no street."""
+    street = str(address1 or "").upper()
+    words = [_ADDR_WORDS.get(w, w) for w in _re.sub(r"[^A-Z0-9]+", " ", street).split()]
+    street = " ".join(words)
+    city = " ".join(_re.sub(r"[^A-Z0-9]+", " ", str(city or "").upper()).split())
+    state = " ".join(_re.sub(r"[^A-Z0-9]+", " ", str(state or "").upper()).split())
+    if not street or not city or not state:
+        return ""
+    # A PO box is often shared by unrelated companies (a payer's mailbox), so it
+    # says nothing about two records being the same customer.
+    if _re.match(r"^(PO|P O|POST OFFICE) BOX\b", street) or street.startswith("BOX "):
+        return ""
+    return f"{street}|{city}|{state}"
+
+
+def _customer_summary(rec, received_at=""):
+    return {
+        "id": str(rec.get("id", "")).strip(),
+        "name": rec.get("name", ""),
+        "address1": rec.get("address1", ""),
+        "city": rec.get("city", ""),
+        "state": rec.get("state", ""),
+        "received_at": received_at,
+    }
+
+
+def _load_visible_customers(conn):
+    """Every Aljex customer record except branches already rolled up under a corporate account."""
+    _ensure_hidden_customers_table(conn)
+    hidden = {r["customer_id"] for r in conn.execute("SELECT customer_id FROM hidden_customers").fetchall()}
+    out = []
+    rows = conn.execute(
+        "SELECT record_id, data_json, received_at FROM aljex_records WHERE table_name = 'customers'"
+    ).fetchall()
+    for r in rows:
+        try:
+            rec = _json.loads(r["data_json"])
+        except ValueError:
+            continue
+        cid = str(rec.get("id") or r["record_id"]).strip()
+        if not cid or cid in hidden:
+            continue
+        rec["id"] = cid
+        out.append(_customer_summary(rec, r["received_at"] or ""))
+    return out
+
+
+def _place_key(c):
+    city = " ".join(_re.sub(r"[^A-Z0-9]+", " ", str(c["city"] or "").upper()).split())
+    state = " ".join(_re.sub(r"[^A-Z0-9]+", " ", str(c["state"] or "").upper()).split())
+    return f"{city}|{state}" if city and state else ""
+
+
+def find_duplicate_groups(customers):
+    """
+    Finds records that look like the same customer entered twice.
+
+    Likely duplicates ("tier": "likely"):
+      - same normalized name in the same city and state ("name_city")
+      - same street address in the same city and state ("address")
+    Records sharing a name but sitting in different places are listed apart
+    ("tier": "branches", reason "name") because those are usually separate
+    branches of one company, not mistakes.
+
+    Each group is one shared key, so an unrelated company that happens to share
+    an address never pulls other groups into it. Groups with exactly the same
+    records are combined and keep every reason. Biggest first, likely ones first.
+    """
+    by_name, by_name_place, by_addr = {}, {}, {}
+    for c in customers:
+        n = normalize_customer_name(c["name"])
+        if n:
+            by_name.setdefault(n, []).append(c)
+            place = _place_key(c)
+            if place:
+                by_name_place.setdefault((n, place), []).append(c)
+        a = normalize_customer_address(c["address1"], c["city"], c["state"])
+        if a:
+            by_addr.setdefault(a, []).append(c)
+
+    merged = {}  # frozenset(ids) -> {"reasons": set, "customers": [...]}
+
+    def add(reason, recs):
+        if len(recs) < 2:
+            return
+        key = frozenset(r["id"] for r in recs)
+        g = merged.setdefault(key, {"reasons": set(), "customers": sorted(recs, key=lambda r: r["id"])})
+        g["reasons"].add(reason)
+
+    for recs in by_name_place.values():
+        add("name_city", recs)
+    for recs in by_addr.values():
+        add("address", recs)
+    for recs in by_name.values():
+        if len({_place_key(r) for r in recs}) > 1:
+            add("name", recs)
+
+    out = []
+    for g in merged.values():
+        reasons = sorted(g["reasons"])
+        out.append({
+            "reasons": reasons,
+            "tier": "likely" if set(reasons) & {"name_city", "address"} else "branches",
+            "customers": g["customers"],
+        })
+    out.sort(key=lambda g: (g["tier"] != "likely", -len(g["customers"]), str(g["customers"][0]["name"]).upper()))
+    return out
+
+
+@crm_bp.route("/customer-duplicates", methods=["GET"])
+@requires_auth
+def get_customer_duplicates():
+    """Possible duplicate customers, in groups. A warning list only; nothing is merged or changed."""
+    conn = get_db()
+    customers = _load_visible_customers(conn)
+    conn.close()
+    groups = find_duplicate_groups(customers)
+    likely = sum(1 for g in groups if g["tier"] == "likely")
+    return jsonify({"count": likely, "branch_name_count": len(groups) - likely, "groups": groups})
+
+
+@crm_bp.route("/customer-duplicates/check", methods=["POST"])
+@requires_auth
+def check_customer_duplicates():
+    """
+    Warns when a customer record being added or edited matches one that already
+    exists ("duplicate" is true for the same name in the same city, or the same
+    street address; a same name in another city is only listed). Body: {"id": "...", "name": "...", "address1": "...", "city": "...", "state": "..."}.
+    The record's own id is left out of the matches. Nothing is saved.
+    """
+    body = request.get_json(force=True, silent=True) or {}
+    own_id = str(body.get("id", "")).strip()
+    name = normalize_customer_name(body.get("name"))
+    addr = normalize_customer_address(body.get("address1"), body.get("city"), body.get("state"))
+    conn = get_db()
+    customers = _load_visible_customers(conn)
+    conn.close()
+    place = _place_key({"city": body.get("city"), "state": body.get("state")})
+    matches = []
+    for c in customers:
+        if own_id and c["id"] == own_id:
+            continue
+        why = []
+        if name and normalize_customer_name(c["name"]) == name:
+            why.append("name_city" if place and _place_key(c) == place else "name")
+        if addr and normalize_customer_address(c["address1"], c["city"], c["state"]) == addr:
+            why.append("address")
+        if why:
+            matches.append(dict(c, reasons=why))
+    likely = [m for m in matches if set(m["reasons"]) & {"name_city", "address"}]
+    return jsonify({"duplicate": bool(likely), "matches": matches})
+
+
+@crm_bp.route("/customer-duplicates", methods=["OPTIONS"])
+@crm_bp.route("/customer-duplicates/<path:_subpath>", methods=["OPTIONS"])
+def cors_preflight_customer_duplicates(_subpath=None):
+    return ("", 204)
