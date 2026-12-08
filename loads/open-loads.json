@@ -39,7 +39,7 @@
     "pu_date": "2026-12-08",
     "pu_city": "MOUNT PLEASANT",
     "pu_state": "TN",
-    "pu_hours": "1430-1530",
+    "pu_hours": "1500",
     "del_date": "2026-12-09",
     "del_city": "TALLAPOOSA",
     "del_state": "GA",
@@ -47,7 +47,7 @@
     "equipment": "Van",
     "weight_lbs": 11000,
     "carrier_rate": 1000,
-    "updated_at": "2026-12-08T17:45:00.618036+00:00",
+    "updated_at": "2026-12-08T17:46:23.029438+00:00",
     "lane": "MOUNT PLEASANT TN-TALLAPOOSA GA"
   },
   {
