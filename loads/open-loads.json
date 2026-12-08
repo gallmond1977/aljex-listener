@@ -99,8 +99,8 @@
     "del_hours": "",
     "equipment": "Flatbed w/ Tarps",
     "weight_lbs": 45000,
-    "carrier_rate": 3800,
-    "updated_at": "2026-12-07T18:52:35.372464+00:00",
+    "carrier_rate": 4200,
+    "updated_at": "2026-12-08T13:12:51.152843+00:00",
     "lane": "SOUTHAVEN MS-BROWNSVILLE TX"
   },
   {
@@ -666,7 +666,7 @@
   },
   {
     "pro": "50287",
-    "status": "COVERED",
+    "status": "DISPATCHED",
     "pu_date": "2026-12-08",
     "pu_city": "LA PORTE",
     "pu_state": "TX",
@@ -678,7 +678,7 @@
     "equipment": "Van",
     "weight_lbs": 41328,
     "carrier_rate": 2800,
-    "updated_at": "2026-12-08T13:10:20.423867+00:00",
+    "updated_at": "2026-12-08T13:14:48.252782+00:00",
     "lane": "LA PORTE TX-PIEDMONT SC"
   }
 ]
