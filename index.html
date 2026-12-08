@@ -1076,6 +1076,17 @@
   html[data-theme="dark"] .tone-due { --sec: #5ea6c8; } html[data-theme="dark"] .tone-overdue { --sec: #c9a04a; }
   html[data-theme="dark"] .tone-shipped { --sec: #6a9a86; } html[data-theme="dark"] .tone-quiet { --sec: #a597cc; }
   html[data-theme="dark"] .tone-logged { --sec: #7aa8c4; }
+  /* "No Recent Loads" day-range buttons */
+  .quiet-buckets { display: flex; gap: 8px; flex-wrap: wrap; margin: 0 0 8px; }
+  .quiet-bucket {
+    background: var(--surface); border: 1.5px solid var(--line); color: var(--chalk);
+    border-radius: 999px; padding: .3rem .85rem; font-family: 'Inter', sans-serif;
+    font-size: .9rem; font-weight: 600; cursor: pointer;
+  }
+  .quiet-bucket:hover { border-color: #6b5a9e; }
+  .quiet-bucket.active { background: #6b5a9e; border-color: #6b5a9e; color: #ffffff; }
+  html[data-theme="dark"] .quiet-bucket:hover { border-color: #a597cc; }
+  html[data-theme="dark"] .quiet-bucket.active { background: #a597cc; border-color: #a597cc; color: #102029; }
   .day-card { background: var(--surface); border: 1.5px solid var(--line); border-radius: var(--radius); box-shadow: var(--shadow); }
   .day-item { padding: .9rem 1.05rem; min-height: 0; }
   .day-item:hover { background: var(--surface-2); }
@@ -1186,7 +1197,7 @@
     </div>
     <button class="go-btn" onclick="connect()">Connect</button>
     <p class="gate-error" id="gate-error">Couldn't connect. Check the username and password.</p>
-    <p class="gate-note">This uses the same login you gave Aljex for Live Sync. It's kept for as long as this tab stays open, so a refresh won't sign you out — closing the tab will.</p>
+    <p class="gate-note">This uses the same login you gave Aljex for Live Sync. It stays signed in on this computer for 12 hours, so a refresh won't sign you out.</p>
   </div>
 
   <div id="app-view">
@@ -1582,11 +1593,11 @@
 
     try {
       await loadAll();
-      // Held in session storage, not local storage: a refresh or a stray
-      // back-navigation no longer throws you back to the login screen, but
-      // closing the tab still logs you out, so a shared machine isn't left
-      // signed in. Wrapped because private windows can refuse storage.
-      try { sessionStorage.setItem('crmAuth', authHeader); } catch (err) {}
+      // Kept in local storage for 12 hours, so a refresh, a hard refresh
+      // (Ctrl+Shift+R) or opening the CRM in a new tab doesn't send you back
+      // to the login screen. The server still checks the login on every
+      // request. Wrapped because private windows can refuse storage.
+      saveAuth(authHeader);
       document.getElementById('gate').style.display = 'none';
       document.getElementById('app-view').style.display = 'block';
     } catch (e) {
@@ -1599,7 +1610,7 @@
 
   async function fetchJson(path) {
     const res = await fetch(endpoint + path, { headers: { "Authorization": authHeader } });
-    if (!res.ok) throw new Error("request failed: " + path);
+    if (!res.ok) { const err = new Error("request failed: " + path); err.status = res.status; throw err; }
     return res.json();
   }
 
@@ -4197,6 +4208,15 @@
 
   // ---------- My Day ----------
   const dayExpanded = {};
+  // "No Recent Loads" day-range buckets: each customer with a load 15+ days ago is in exactly one.
+  const NO_RECENT_BUCKETS = [
+    { id: '15-29', label: '15\u201329 days', min: 15, max: 29 },
+    { id: '30-44', label: '30\u201344 days', min: 30, max: 44 },
+    { id: '45-59', label: '45\u201359 days', min: 45, max: 59 },
+    { id: '60+', label: '60+ days', min: 60, max: Infinity },
+  ];
+  let noRecentBucket = '15-29';
+  function setNoRecentBucket(id) { noRecentBucket = id; renderMyDay(); }
   function dayRows(person) {
     if (person !== TEAM_VALUE) return buildMyCustomerRows(person).map(r => Object.assign({ who: person }, r));
     const byCid = new Map();
@@ -4233,6 +4253,24 @@
     </div>`;
   }
 
+  function noRecentSectionHtml(total, buckets, renderItem, limit) {
+    const bucket = NO_RECENT_BUCKETS.find(b => b.id === noRecentBucket) || NO_RECENT_BUCKETS[0];
+    const items = buckets[bucket.id];
+    const expandKey = `quiet-${bucket.id}`;
+    const show = dayExpanded[expandKey] ? items : items.slice(0, limit);
+    const more = items.length > limit
+      ? `<button class="btn-link" onclick="dayExpanded['${expandKey}']=!dayExpanded['${expandKey}']; renderMyDay()">${dayExpanded[expandKey] ? 'Show fewer' : `View all ${items.length}`}</button>`
+      : '';
+    const buttons = NO_RECENT_BUCKETS.map(b =>
+      `<button type="button" class="quiet-bucket${b.id === bucket.id ? ' active' : ''}" aria-pressed="${b.id === bucket.id}" onclick="setNoRecentBucket('${b.id}')">${b.label} (${buckets[b.id].length})</button>`
+    ).join('');
+    return `<div class="day-section" id="day-sec-quiet">
+      <div class="sec-hd tone-quiet"><h2>No Recent Loads<span class="count-pill">${total}</span></h2>${more}</div>
+      <div class="quiet-buckets">${buttons}</div>
+      <div class="day-card">${show.length ? show.map(renderItem).join('') : `<div class="day-empty">No customers in this range.</div>`}</div>
+    </div>`;
+  }
+
   function renderMyDay() {
     const body = document.getElementById('day-body');
     if (!body || !customers.length) return;
@@ -4261,8 +4299,12 @@
       return p && p >= monday && p <= now;
     }).sort((a, b) => String(loadsByCustomer[b.cid]).localeCompare(String(loadsByCustomer[a.cid])));
 
-    const quiet = rows.filter(r => { const n = daysSince(loadsByCustomer[r.cid]); return n !== null && n >= 30; })
+    const quiet = rows.filter(r => { const n = daysSince(loadsByCustomer[r.cid]); return n !== null && n >= 15; })
       .sort((a, b) => daysSince(loadsByCustomer[b.cid]) - daysSince(loadsByCustomer[a.cid]));
+    const noRecentBuckets = {};
+    NO_RECENT_BUCKETS.forEach(b => {
+      noRecentBuckets[b.id] = quiet.filter(r => { const n = daysSince(loadsByCustomer[r.cid]); return n >= b.min && n <= b.max; });
+    });
 
     const rowByCid = new Map(rows.map(r => [r.cid, r]));
     const team_people = getPersonNames();
@@ -4288,7 +4330,7 @@
       ${stat(due.length, 'Calls due', "document.getElementById('day-sec-due').scrollIntoView({behavior:'smooth'})", true)}
       ${stat(overdue.length, 'Overdue follow-ups', overdueTarget, true)}
       ${stat(shipped.length, 'Shipped this week', "document.getElementById('day-sec-shipped').scrollIntoView({behavior:'smooth'})")}
-      ${stat(quiet.length, 'Gone quiet 30+ days', "document.getElementById('day-sec-quiet').scrollIntoView({behavior:'smooth'})")}
+      ${stat(quiet.length, 'No Recent Loads 15+ days', "document.getElementById('day-sec-quiet').scrollIntoView({behavior:'smooth'})")}
     </div>`;
 
     const snip = r => {
@@ -4319,7 +4361,7 @@
       (logged.length ? daySectionHtml('logged', 'Logged today', logged, loggedItem, '', 5) : '') +
       daySectionHtml('overdue', 'Overdue follow-ups', overdue, overdueItem, 'Nobody is overdue.', 8) +
       daySectionHtml('shipped', 'Shipped this week', shipped, shippedItem, 'No loads yet this week.', 8) +
-      daySectionHtml('quiet', 'Gone quiet', quiet, quietItem, 'Nobody has gone quiet.', 8);
+      noRecentSectionHtml(quiet.length, noRecentBuckets, quietItem, 8);
   }
 
   function openOverdueFromDay() {
@@ -4701,12 +4743,37 @@
 
   applyLook();
 
-  // Runs once on load: if this tab already signed in, go straight to the
-  // app. A stored header that the server now rejects (password changed)
-  // falls through to the login screen rather than leaving a dead page.
+  // Saved login: local storage, good for 12 hours from sign-in.
+  const AUTH_TTL_MS = 12 * 60 * 60 * 1000;
+  function saveAuth(header) {
+    const value = JSON.stringify({ h: header, exp: Date.now() + AUTH_TTL_MS });
+    try { localStorage.setItem('crmAuth', value); } catch (err) {}
+    try { sessionStorage.setItem('crmAuth', header); } catch (err) {}
+  }
+  function clearSavedAuth() {
+    try { localStorage.removeItem('crmAuth'); } catch (err) {}
+    try { sessionStorage.removeItem('crmAuth'); } catch (err) {}
+  }
+  function readSavedAuth() {
+    try {
+      const raw = localStorage.getItem('crmAuth');
+      if (raw) {
+        const saved = JSON.parse(raw);
+        if (saved && saved.h && saved.exp > Date.now()) return saved.h;
+        localStorage.removeItem('crmAuth');
+      }
+    } catch (err) {}
+    // Signed in earlier in this tab under the old session-only login.
+    try { return sessionStorage.getItem('crmAuth') || null; } catch (err) { return null; }
+  }
+
+  // Runs once on load: if this browser signed in within the last 12 hours,
+  // go straight to the app. A stored header that the server now rejects
+  // (password changed) is forgotten and the login screen shows. If the data
+  // just fails to load (server down or redeploying), the saved login is kept
+  // so the next refresh can try again.
   (async function restoreSession() {
-    let saved = null;
-    try { saved = sessionStorage.getItem('crmAuth'); } catch (err) {}
+    const saved = readSavedAuth();
     if (!saved) return;
     authHeader = saved;
     try {
@@ -4715,7 +4782,7 @@
       document.getElementById('app-view').style.display = 'block';
     } catch (e) {
       authHeader = "";
-      try { sessionStorage.removeItem('crmAuth'); } catch (err) {}
+      if (e && e.status === 401) clearSavedAuth();
     }
   })();
 </script>
