@@ -121,23 +121,6 @@
     "lane": "ELLAVILLE GA-NIXA MO"
   },
   {
-    "pro": "51717",
-    "status": "OPEN",
-    "pu_date": "2026-12-09",
-    "pu_city": "DREW",
-    "pu_state": "MS",
-    "pu_hours": "0700-1500",
-    "del_date": "2026-12-10",
-    "del_city": "CARTERSVILLE",
-    "del_state": "GA",
-    "del_hours": "0700-1400",
-    "equipment": "Van",
-    "weight_lbs": 40000,
-    "carrier_rate": 1550,
-    "updated_at": "2026-12-08T21:44:36.234514+00:00",
-    "lane": "DREW MS-CARTERSVILLE GA"
-  },
-  {
     "pro": "51718",
     "status": "OPEN",
     "pu_date": "2026-12-09",
