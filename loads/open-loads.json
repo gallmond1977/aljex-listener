@@ -122,6 +122,23 @@
     "lane": "MOUNT STERLING KY-JOLIET IL"
   },
   {
+    "pro": "51715",
+    "status": "OPEN",
+    "pu_date": "2026-12-09",
+    "pu_city": "BELCAMP",
+    "pu_state": "MD",
+    "pu_hours": "0800-1500",
+    "del_date": "2026-12-10",
+    "del_city": "KALAMAZOO",
+    "del_state": "MI",
+    "del_hours": "CALL!",
+    "equipment": "26' Straight Box Truck",
+    "weight_lbs": 5000,
+    "carrier_rate": 1100,
+    "updated_at": "2026-12-08T18:54:20.634216+00:00",
+    "lane": "BELCAMP MD-KALAMAZOO MI"
+  },
+  {
     "pro": "8890484",
     "status": "OPEN",
     "spot": true,
