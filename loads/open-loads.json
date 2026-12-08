@@ -70,6 +70,24 @@
     "lane": "SOUTHAVEN MS-BROWNSVILLE TX"
   },
   {
+    "pro": "8890480",
+    "status": "OPEN",
+    "spot": true,
+    "pu_date": "2026-12-08",
+    "pu_city": "COOKEVILLE",
+    "pu_state": "TN",
+    "pu_hours": "",
+    "del_date": "2026-12-09",
+    "del_city": "OMAHA",
+    "del_state": "NE",
+    "del_hours": "",
+    "equipment": "Flatbed w/ Tarps",
+    "weight_lbs": 47500,
+    "carrier_rate": 3200,
+    "updated_at": "2026-12-08T13:54:29.139693+00:00",
+    "lane": "COOKEVILLE TN-OMAHA NE"
+  },
+  {
     "pro": "51530",
     "status": "OPEN",
     "pu_date": "2026-12-09",
