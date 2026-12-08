@@ -4226,7 +4226,7 @@
     { id: '60+', label: '60+ days', min: 60, max: Infinity },
   ];
   let noRecentBucket = '15-29';
-  // Which My Day box is open below the summary row: due | logged | overdue | shipped | quiet, or null for just the boxes.
+  // Which My Day box is open below the summary row: due (Calls due + Logged today) | overdue | shipped | quiet, or null for just the boxes.
   let dayView = 'due';
   function openDayView(key) { dayView = key; renderMyDay(); }
   function backToMyDay() { dayView = null; renderMyDay(); }
@@ -4273,8 +4273,7 @@
     const buttons = NO_RECENT_BUCKETS.map(b =>
       `<button type="button" class="quiet-bucket${b.id === bucket.id ? ' active' : ''}" aria-pressed="${b.id === bucket.id}" onclick="setNoRecentBucket('${b.id}')">${b.label} (${buckets[b.id].length})</button>`
     ).join('');
-    return `<button type="button" class="back-link day-view-back" onclick="backToMyDay()">← Back to My Day</button>
-    <div class="day-section" id="day-sec-quiet">
+    return dayViewBackHtml() + `<div class="day-section" id="day-sec-quiet">
       <div class="sec-hd tone-quiet"><h2>No Recent Loads (${total})</h2></div>
       <div class="quiet-buckets">${buttons}</div>
       <div class="day-card">${items.length ? items.map(renderItem).join('') : `<div class="day-empty">No customers in this range.</div>`}</div>
@@ -4337,7 +4336,6 @@
       `<button class="day-stat tone-${key}${alert && n ? ' alert' : ''}${dayView === key ? ' selected' : ''}" aria-pressed="${dayView === key}" onclick="openDayView('${key}')"><div class="n">${n}</div><div class="l">${label}</div></button>`;
     const statsHtml = `<div class="day-stats">
       ${stat('due', due.length, 'Calls due', true)}
-      ${stat('logged', logged.length, 'Logged today', false)}
       ${stat('overdue', overdue.length, 'Overdue follow-ups', true)}
       ${stat('shipped', shipped.length, 'Shipped this week', false)}
       ${stat('quiet', quiet.length, 'No Recent Loads 15+ days', false)}
@@ -4368,8 +4366,9 @@
 
     // One standalone view under the boxes, for whichever box is open.
     let viewHtml = '';
-    if (dayView === 'due') viewHtml = dayViewHtml('due', 'Calls Due', due, dueItem, 'No calls due. Nice work.');
-    else if (dayView === 'logged') viewHtml = dayViewHtml('logged', 'Logged Today', logged, loggedItem, 'Nothing logged yet today.');
+    if (dayView === 'due') viewHtml = dayViewBackHtml() +
+      dayViewHtml('due', 'Calls Due', due, dueItem, 'No calls due. Nice work.', false) +
+      dayViewHtml('logged', 'Logged Today', logged, loggedItem, 'Nothing logged yet today.', false);
     else if (dayView === 'overdue') viewHtml = dayViewHtml('overdue', 'Overdue Follow-ups', overdue, overdueItem, 'Nobody is overdue.');
     else if (dayView === 'shipped') viewHtml = dayViewHtml('shipped', 'Shipped This Week', shipped, shippedItem, 'No loads yet this week.');
     else if (dayView === 'quiet') viewHtml = noRecentSectionHtml(quiet.length, noRecentBuckets, quietItem);
@@ -4378,9 +4377,12 @@
   }
 
   // Standalone My Day view: "← Back to My Day" link, colored header "Title (count)", full list.
-  function dayViewHtml(key, title, items, renderItem, emptyText) {
-    return `<button type="button" class="back-link day-view-back" onclick="backToMyDay()">← Back to My Day</button>
-    <div class="day-section" id="day-sec-${key}">
+  function dayViewBackHtml() {
+    return `<button type="button" class="back-link day-view-back" onclick="backToMyDay()">← Back to My Day</button>`;
+  }
+
+  function dayViewHtml(key, title, items, renderItem, emptyText, withBack = true) {
+    return (withBack ? dayViewBackHtml() : '') + `<div class="day-section" id="day-sec-${key}">
       <div class="sec-hd tone-${key}"><h2>${title} (${items.length})</h2></div>
       <div class="day-card">${items.length ? items.map(renderItem).join('') : `<div class="day-empty">${emptyText}</div>`}</div>
     </div>`;
