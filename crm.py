@@ -1038,6 +1038,91 @@ def get_hidden_customers():
     return jsonify([dict(r) for r in rows])
 
 
+def _ensure_dead_customers_table(conn):
+    """
+    "Dead customers" are accounts a person has manually dumped because
+    they are no longer worth calling (out of business, went elsewhere,
+    bad payer). Nothing is ever added here automatically. The row carries
+    when it was moved, who moved it and an optional reason. Removing the
+    row (Restore) puts the customer back everywhere.
+    """
+    conn.execute(
+        """
+        CREATE TABLE IF NOT EXISTS dead_customers (
+            customer_id TEXT PRIMARY KEY,
+            moved_by TEXT,
+            moved_at TEXT,
+            reason TEXT
+        )
+        """
+    )
+
+
+@crm_bp.route("/dead-customers", methods=["GET"])
+@requires_auth
+def get_dead_customers():
+    """Returns every customer that has been moved to the Dead Customers tab."""
+    conn = get_db()
+    _ensure_dead_customers_table(conn)
+    rows = conn.execute("SELECT * FROM dead_customers ORDER BY moved_at DESC").fetchall()
+    conn.close()
+    return jsonify([dict(r) for r in rows])
+
+
+@crm_bp.route("/dead-customers/<customer_id>", methods=["POST"])
+@requires_auth
+def move_customer_to_dead(customer_id):
+    """
+    Moves one customer to Dead Customers. CRM-side only; nothing in Aljex
+    changes. Expects JSON body: {"moved_by": "Mitchell Tucker", "reason": "Out of business"}.
+    reason is optional.
+    """
+    customer_id = str(customer_id).strip()
+    if not customer_id:
+        return jsonify({"error": "customer_id is required"}), 400
+    body = request.get_json(force=True, silent=True) or {}
+    moved_by = str(body.get("moved_by", "")).strip()
+    reason = str(body.get("reason", "")).strip()[:200]
+    moved_at = datetime.now(timezone.utc).isoformat()
+    conn = get_db()
+    _ensure_dead_customers_table(conn)
+    conn.execute(
+        """
+        INSERT INTO dead_customers (customer_id, moved_by, moved_at, reason)
+        VALUES (?, ?, ?, ?)
+        ON CONFLICT(customer_id) DO UPDATE SET
+            moved_by = excluded.moved_by,
+            moved_at = excluded.moved_at,
+            reason = excluded.reason
+        """,
+        (customer_id, moved_by, moved_at, reason),
+    )
+    conn.commit()
+    conn.close()
+    return jsonify({
+        "status": "ok", "customer_id": customer_id,
+        "moved_by": moved_by, "moved_at": moved_at, "reason": reason,
+    })
+
+
+@crm_bp.route("/dead-customers/<customer_id>/restore", methods=["POST"])
+@requires_auth
+def restore_dead_customer(customer_id):
+    """Takes a customer back out of Dead Customers."""
+    conn = get_db()
+    _ensure_dead_customers_table(conn)
+    conn.execute("DELETE FROM dead_customers WHERE customer_id = ?", (str(customer_id).strip(),))
+    conn.commit()
+    conn.close()
+    return jsonify({"status": "ok", "customer_id": customer_id})
+
+
+@crm_bp.route("/dead-customers", methods=["OPTIONS"])
+@crm_bp.route("/dead-customers/<path:_subpath>", methods=["OPTIONS"])
+def cors_preflight_dead_customers(_subpath=None):
+    return "", 204
+
+
 @crm_bp.route("/roll-up-branch", methods=["POST"])
 @requires_auth
 def roll_up_branch():
