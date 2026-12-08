@@ -149,11 +149,28 @@
     "del_city": "NIXA",
     "del_state": "MO",
     "del_hours": "0800-1200",
-    "equipment": "Van",
+    "equipment": "Reefer",
     "weight_lbs": 42500,
-    "carrier_rate": 1700,
-    "updated_at": "2026-12-08T20:12:56.860953+00:00",
+    "carrier_rate": 1550,
+    "updated_at": "2026-12-08T20:45:11.923090+00:00",
     "lane": "ELLAVILLE GA-NIXA MO"
+  },
+  {
+    "pro": "51717",
+    "status": "OPEN",
+    "pu_date": "2026-12-09",
+    "pu_city": "DREW",
+    "pu_state": "MS",
+    "pu_hours": "0700-1500",
+    "del_date": "2026-12-10",
+    "del_city": "CARTERSVILLE",
+    "del_state": "GA",
+    "del_hours": "0700-1400",
+    "equipment": "Van",
+    "weight_lbs": 40000,
+    "carrier_rate": 1550,
+    "updated_at": "2026-12-08T20:44:04.299726+00:00",
+    "lane": "DREW MS-CARTERSVILLE GA"
   },
   {
     "pro": "8890484",
@@ -663,7 +680,7 @@
     "equipment": "Van",
     "weight_lbs": 41328,
     "carrier_rate": 2800,
-    "updated_at": "2026-12-08T20:40:17.755217+00:00",
+    "updated_at": "2026-12-08T20:40:49.421352+00:00",
     "lane": "LA PORTE TX-PIEDMONT SC"
   },
   {
