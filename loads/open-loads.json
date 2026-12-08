@@ -634,7 +634,7 @@
   },
   {
     "pro": "50287",
-    "status": "PICKUP",
+    "status": "LOADED",
     "pu_date": "2026-12-08",
     "pu_city": "LA PORTE",
     "pu_state": "TX",
@@ -646,7 +646,7 @@
     "equipment": "Van",
     "weight_lbs": 41328,
     "carrier_rate": 2800,
-    "updated_at": "2026-12-08T19:54:37.375261+00:00",
+    "updated_at": "2026-12-08T19:59:35.334928+00:00",
     "lane": "LA PORTE TX-PIEDMONT SC"
   },
   {
