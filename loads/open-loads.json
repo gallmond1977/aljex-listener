@@ -46,8 +46,8 @@
     "del_hours": "0800-1000",
     "equipment": "Flatbed w/ Tarps",
     "weight_lbs": 42500,
-    "carrier_rate": 2400,
-    "updated_at": "2026-12-07T21:41:12.904447+00:00",
+    "carrier_rate": 2500,
+    "updated_at": "2026-12-08T13:19:47.766577+00:00",
     "lane": "MINERVA OH-CONYERS GA"
   },
   {
@@ -100,7 +100,7 @@
     "equipment": "Flatbed w/ Tarps",
     "weight_lbs": 45000,
     "carrier_rate": 4200,
-    "updated_at": "2026-12-08T13:12:51.152843+00:00",
+    "updated_at": "2026-12-08T13:18:41.989607+00:00",
     "lane": "SOUTHAVEN MS-BROWNSVILLE TX"
   },
   {
@@ -678,7 +678,7 @@
     "equipment": "Van",
     "weight_lbs": 41328,
     "carrier_rate": 2800,
-    "updated_at": "2026-12-08T13:14:48.252782+00:00",
+    "updated_at": "2026-12-08T13:16:32.154078+00:00",
     "lane": "LA PORTE TX-PIEDMONT SC"
   }
 ]
