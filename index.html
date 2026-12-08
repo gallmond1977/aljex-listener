@@ -1087,17 +1087,6 @@
     box-shadow: 0 0 0 2px var(--sec), var(--shadow);
   }
   .day-view-back { display: block; margin: 0 0 10px; }
-  /* "No Recent Loads" day-range buttons */
-  .quiet-buckets { display: flex; gap: 8px; flex-wrap: wrap; margin: 0 0 8px; }
-  .quiet-bucket {
-    background: var(--surface); border: 1.5px solid var(--line); color: var(--chalk);
-    border-radius: 999px; padding: .3rem .85rem; font-family: 'Inter', sans-serif;
-    font-size: .9rem; font-weight: 600; cursor: pointer;
-  }
-  .quiet-bucket:hover { border-color: #6b5a9e; }
-  .quiet-bucket.active { background: #6b5a9e; border-color: #6b5a9e; color: #ffffff; }
-  html[data-theme="dark"] .quiet-bucket:hover { border-color: #a597cc; }
-  html[data-theme="dark"] .quiet-bucket.active { background: #a597cc; border-color: #a597cc; color: #102029; }
   .day-card { background: var(--surface); border: 1.5px solid var(--line); border-radius: var(--radius); box-shadow: var(--shadow); }
   .day-item { padding: .9rem 1.05rem; min-height: 0; }
   .day-item:hover { background: var(--surface-2); }
@@ -1177,6 +1166,32 @@
   #unassigned-body .cust-name { font-size: 1.06rem; }
   #unassigned-body select { min-width: 10rem; }
   .email-link { text-transform: lowercase; }
+
+  /* No Loads boxes (7 My Day boxes fit in one row) and Dead Customers */
+  .day-stats { flex-wrap: nowrap; }
+  .day-stats .day-stat { flex: 1 1 0; min-width: 0; padding: .8rem .9rem; }
+  .day-stats .day-stat .l { white-space: nowrap; }
+  @media (max-width: 1100px) { .day-stats { flex-wrap: wrap; } .day-stats .day-stat { flex: 1 1 9rem; } .day-stats .day-stat .l { white-space: normal; } }
+  .day-stat.tone-nl-15-29, .day-stat.tone-nl-30-44, .day-stat.tone-nl-45-59, .day-stat.tone-nl-60p { border-left: 6px solid var(--sec); }
+  .tone-nl-15-29 { --sec: #a99bd1; }
+  .tone-nl-30-44 { --sec: #8877bb; }
+  .tone-nl-45-59 { --sec: #6653a0; }
+  .tone-nl-60p   { --sec: #45357a; }
+  html[data-theme="dark"] .tone-nl-15-29 { --sec: #c4b9e3; }
+  html[data-theme="dark"] .tone-nl-30-44 { --sec: #a99bd1; }
+  html[data-theme="dark"] .tone-nl-45-59 { --sec: #8877bb; }
+  html[data-theme="dark"] .tone-nl-60p   { --sec: #6e5bb0; }
+  .day-actions { display: flex; gap: 8px; align-items: center; justify-content: flex-end; }
+  .btn-dead { background: var(--surface); border-color: #8a8794; color: #4b4856; height: 2.45rem; padding: 0 .9rem; font-size: .95rem; }
+  .btn-dead:hover { border-color: #4b4856; background: #f1f0f4; }
+  html[data-theme="dark"] .btn-dead { background: var(--surface-2); color: var(--chalk); border-color: var(--line); }
+  html[data-theme="dark"] .btn-dead:hover { background: var(--surface); }
+  .btn-dead-solid { background: #4b4856; border-color: #4b4856; color: #fff; }
+  .btn-dead-solid:hover { filter: brightness(1.12); }
+  .dead-note { font-size: .95rem; color: var(--chalk-dim); margin: 0 0 .4rem; }
+  .dead-badge { display: inline-block; background: #ecebef; color: #4b4856; border: 1px solid #b9b6c2; border-radius: 4px;
+    font-size: .8rem; font-weight: 700; letter-spacing: .03em; padding: .2rem .5rem; text-transform: uppercase; }
+  .dead-table td { vertical-align: middle; }
 </style>
 </head>
 <body>
@@ -1223,6 +1238,7 @@
       <button class="tab-btn" id="tab-btn-service" onclick="switchTab('service')">My Customers<span class="count-pill" id="service-count-pill">0</span></button>
       <button class="tab-btn" id="tab-btn-leads" onclick="switchTab('leads')">Lead Pipeline<span class="count-pill" id="leads-count-pill">0</span></button>
       <button class="tab-btn" id="tab-btn-unassigned" onclick="switchTab('unassigned')">Unassigned<span class="count-pill" id="unassigned-count-pill">0</span></button>
+      <button class="tab-btn" id="tab-btn-dead" onclick="switchTab('dead')">Dead Customers<span class="count-pill" id="dead-count-pill">0</span></button>
       <span class="tab-spacer"></span>
       <button class="tab-btn tools-tab" id="tab-btn-tools" onclick="switchTab('tools')">Tools</button>
       <span id="overdue-count-pill" style="display:none;">0</span>
@@ -1414,6 +1430,37 @@
       </div>
     </div>
 
+    <div class="tab-panel" id="tab-panel-dead">
+      <div class="head-row">
+        <div>
+          <h1 class="page-title">Dead Customers</h1>
+          <p class="page-sub" style="margin:0;">Customers moved here are hidden from My Day, Calls Due, Overdue follow-ups, My Customers and the No Loads boxes. Restore brings a customer back.</p>
+        </div>
+      </div>
+      <div class="leads-row">
+        <input type="text" id="dead-search" placeholder="Search dead customers by name or number..."
+               oninput="renderDeadTab()"
+               style="flex:1; max-width:420px; background:var(--surface-2); border:1px solid var(--line); color:var(--chalk); border-radius:4px; padding:8px 10px; font-family:'Inter',sans-serif; font-size:0.994rem;" />
+        <button class="refresh-btn" onclick="loadAll()">Refresh</button>
+      </div>
+      <div class="roster">
+        <table class="dead-table">
+          <thead>
+            <tr>
+              <th style="width:26%">Customer</th>
+              <th style="width:15%">City / State</th>
+              <th style="width:13%">Last load</th>
+              <th style="width:12%">Date moved</th>
+              <th style="width:12%">Moved by</th>
+              <th style="width:14%">Reason</th>
+              <th style="width:8%"></th>
+            </tr>
+          </thead>
+          <tbody id="dead-body"></tbody>
+        </table>
+      </div>
+    </div>
+
     <div class="tab-panel" id="tab-panel-tools">
       <h1 class="page-title">Tools</h1>
       <p class="page-sub">Admin jobs you only need now and then. Every change asks "Are you sure?" first.</p>
@@ -1513,6 +1560,23 @@
     </div>
   </div>
 
+  <div id="dead-modal" class="modal-overlay" onclick="if(event.target===this) closeMoveToDead()">
+    <div class="modal-box" role="dialog" aria-labelledby="dead-modal-title" style="max-width:560px;">
+      <h2 id="dead-modal-title">Move to Dead Customers?</h2>
+      <p class="modal-sub" id="dead-modal-sub"></p>
+      <div class="modal-field"><span class="field-label">Reason (optional)</span>
+        <div class="choice-row" id="dead-reason-choices"></div>
+        <input type="text" id="dead-reason-other" placeholder="Type a reason…" maxlength="200" style="display:none; width:100%; margin-top:8px; background:var(--surface-2); border:1.5px solid var(--line); color:var(--chalk); border-radius:6px; padding:8px 10px; font-family:'Inter',sans-serif; font-size:1rem;" />
+      </div>
+      <p class="dead-note">They'll drop off My Day, Calls Due, Overdue follow-ups, My Customers and the No Loads boxes. You can bring them back anytime with Restore on the Dead Customers tab.</p>
+      <p class="modal-error" id="dead-modal-error"></p>
+      <div class="modal-actions">
+        <button class="btn" onclick="closeMoveToDead()">Cancel</button>
+        <button class="btn btn-dead-solid" id="dead-modal-ok" onclick="confirmMoveToDead()">Move to Dead</button>
+      </div>
+    </div>
+  </div>
+
   <div id="toast" class="toast" role="status"><span id="toast-text"></span><button class="btn-link" id="toast-undo" style="display:none;">Undo</button></div>
 
   <div id="overdue-reminder-modal" style="display:none;" class="reminder-overlay">
@@ -1555,6 +1619,8 @@
   // These stay out of the Operations CRM list even though Aljex keeps
   // syncing them.
   let hiddenCustomers = {};
+  // Customers someone moved to the Dead Customers tab (customer_id -> {moved_by, moved_at, reason}).
+  let deadCustomers = {};
   // Append-only call log, keyed by customer id, newest entry first. The
   // standing notes field is separate and still lives in serviceNotesByCustomer.
   let noteHistoryByCustomer = {};
@@ -1642,7 +1708,7 @@
   }
 
   async function loadAll() {
-    const [custRes, repRes, loadRes, notesRes, leadsStatusRes, assignRes, serviceAssignRes, serviceNotesRes, contactsRes, deletedLeadsRes, manualLeadsRes, leadQuotesRes, hiddenRes, noteHistRes] = await Promise.all([
+    const [custRes, repRes, loadRes, notesRes, leadsStatusRes, assignRes, serviceAssignRes, serviceNotesRes, contactsRes, deletedLeadsRes, manualLeadsRes, leadQuotesRes, hiddenRes, noteHistRes, deadRes] = await Promise.all([
       fetchJson("/records/customers?limit=all"),
       fetchJson("/records/salesreps?limit=all"),
       fetchJson("/records/loads?limit=all"),
@@ -1657,6 +1723,7 @@
       fetchJson("/lead-quotes"),
       fetchJsonOptional("/hidden-customers", []),
       fetchJsonOptional("/note-history", []),
+      fetchJsonOptional("/dead-customers", []),
     ]);
 
     customers = custRes.map(r => r.data);
@@ -1712,6 +1779,10 @@
 
     hiddenCustomers = {};
     (hiddenRes || []).forEach(h => { hiddenCustomers[h.customer_id] = h; });
+
+    deadCustomers = {};
+    (deadRes || []).forEach(d => { deadCustomers[d.customer_id] = d; });
+    updateDeadPill();
 
     // Grouped per customer, newest first, so a row can show its log
     // without filtering the whole list on every render.
@@ -2702,6 +2773,7 @@
     return customers.filter(c =>
       !effectiveRep(c) &&
       !hiddenCustomers[c.id] &&
+      !isDead(c.id) &&
       !isClaimedAsCustomerLead(c.id) &&
       !deletedLeadKeys.has(CUSTOMER_HIDE_PREFIX + c.id)
     );
@@ -2834,6 +2906,7 @@
         </td>
         <td>
           <button class="refresh-btn" onclick="${actionFn}('${escapeAttr(rawId)}', 'assign-select-${domId}')">Assign</button>
+          ${item.type === 'customer' ? `<button class="refresh-btn btn-dead" style="margin-left:6px" onclick="openMoveToDead('${escapeAttr(rawId)}')">Move to Dead</button>` : ''}
           <div class="lead-save-state" id="assign-save-${domId}"></div>
         </td>
       </tr>`;
@@ -3226,6 +3299,7 @@
     const allRows = Object.keys(serviceAssignments)
       .map(cid => {
         if (hiddenCustomers[cid]) return null;
+        if (isDead(cid)) return null;
         const note = serviceNotesByCustomer[cid] || {};
         if (!isOverdueFollowup(note.next_touch_date, cid, note.last_touched)) return null;
         const c = customers.find(cc => cc.id === cid);
@@ -3355,6 +3429,7 @@
     customers.forEach(c => {
       const cid = c.id;
       if (hiddenCustomers[cid]) return;
+      if (isDead(cid)) return;
       const repKey = effectiveRep(c);
       const isSales = !!repKey && sameName(repLabelOf(repKey), person);
       const sa = serviceAssignments[cid];
@@ -4141,7 +4216,7 @@
   // =================================================================
   let currentTab = 'day';
   let previousTab = 'day';
-  const TAB_IDS = ['day', 'service', 'leads', 'unassigned', 'overdue', 'customer', 'tools'];
+  const TAB_IDS = ['day', 'service', 'leads', 'unassigned', 'dead', 'overdue', 'customer', 'tools'];
 
   function switchTab(tab) {
     if (tab === 'customer' && currentTab !== 'customer') previousTab = currentTab;
@@ -4155,6 +4230,7 @@
     closeActMenus();
     if (tab === 'overdue') renderOverdueReport();
     if (tab === 'day') renderMyDay();
+    if (tab === 'dead') renderDeadTab();
     window.scrollTo(0, 0);
   }
 
@@ -4291,17 +4367,15 @@
   const dayExpanded = {};
   // "No Recent Loads" day-range buckets: each customer with a load 15+ days ago is in exactly one.
   const NO_RECENT_BUCKETS = [
-    { id: '15-29', label: '15\u201329 days', min: 15, max: 29 },
-    { id: '30-44', label: '30\u201344 days', min: 30, max: 44 },
-    { id: '45-59', label: '45\u201359 days', min: 45, max: 59 },
-    { id: '60+', label: '60+ days', min: 60, max: Infinity },
+    { id: '15-29', key: '15-29', label: '15\u201329 days', min: 15, max: 29 },
+    { id: '30-44', key: '30-44', label: '30\u201344 days', min: 30, max: 44 },
+    { id: '45-59', key: '45-59', label: '45\u201359 days', min: 45, max: 59 },
+    { id: '60+', key: '60p', label: '60+ days', min: 60, max: Infinity },
   ];
-  let noRecentBucket = '15-29';
   // Which My Day box is open below the summary row: due (Calls due + Logged today) | overdue | shipped | quiet, or null for just the boxes.
   let dayView = 'due';
   function openDayView(key) { dayView = key; renderMyDay(); }
   function backToMyDay() { dayView = null; renderMyDay(); }
-  function setNoRecentBucket(id) { noRecentBucket = id; renderMyDay(); }
   function dayRows(person) {
     if (person !== TEAM_VALUE) return buildMyCustomerRows(person).map(r => Object.assign({ who: person }, r));
     const byCid = new Map();
@@ -4323,7 +4397,7 @@
       </div>
       ${team ? `<div class="day-who">${escapeHtml(titleName(r.who || ''))}</div>` : ''}
       <div class="day-why">${whyHtml}</div>
-      <button class="btn btn-log" onclick="openLogCall('${cid}')">Log call</button>
+      <div class="day-actions"><button class="btn btn-log" onclick="openLogCall('${cid}')">Log call</button><button class="btn btn-dead" onclick="openMoveToDead('${cid}')" title="Move to Dead Customers">Move to Dead</button></div>
     </div>`;
   }
 
@@ -4338,15 +4412,11 @@
     </div>`;
   }
 
-  function noRecentSectionHtml(total, buckets, renderItem) {
-    const bucket = NO_RECENT_BUCKETS.find(b => b.id === noRecentBucket) || NO_RECENT_BUCKETS[0];
+  function noRecentSectionHtml(buckets, renderItem) {
+    const bucket = NO_RECENT_BUCKETS.find(b => 'nl-' + b.key === dayView) || NO_RECENT_BUCKETS[0];
     const items = buckets[bucket.id];
-    const buttons = NO_RECENT_BUCKETS.map(b =>
-      `<button type="button" class="quiet-bucket${b.id === bucket.id ? ' active' : ''}" aria-pressed="${b.id === bucket.id}" onclick="setNoRecentBucket('${b.id}')">${b.label} (${buckets[b.id].length})</button>`
-    ).join('');
     return dayViewBackHtml() + `<div class="day-section" id="day-sec-quiet">
-      <div class="sec-hd tone-quiet"><h2>No Recent Loads (${total})</h2></div>
-      <div class="quiet-buckets">${buttons}</div>
+      <div class="sec-hd tone-nl-${bucket.key}"><h2>No Loads ${bucket.label.replace('days', 'Days')} (${items.length})</h2></div>
       <div class="day-card">${items.length ? items.map(renderItem).join('') : `<div class="day-empty">No customers in this range.</div>`}</div>
     </div>`;
   }
@@ -4398,6 +4468,7 @@
           ? (rowByCid.has(cid) || team_people.some(p => sameName(p, n.created_by)))
           : (sameName(n.created_by, person) || rowByCid.has(cid));
         if (!mine) return;
+        if (isDead(cid)) return;
         const c = customers.find(x => x.id === cid);
         logged.push({ cid, c, who: n.created_by, n });
       });
@@ -4410,7 +4481,7 @@
       ${stat('due', due.length, 'Calls due', true)}
       ${stat('overdue', overdue.length, 'Overdue follow-ups', true)}
       ${stat('shipped', shipped.length, 'Shipped this week', false)}
-      ${stat('quiet', quiet.length, 'No Recent Loads 15+ days', false)}
+      ${NO_RECENT_BUCKETS.map(b => stat('nl-' + b.key, noRecentBuckets[b.id].length, 'No loads ' + b.label, false)).join('')}
     </div>`;
 
     const snip = r => {
@@ -4443,7 +4514,7 @@
       dayViewHtml('logged', 'Logged Today', logged, loggedItem, 'Nothing logged yet today.', false);
     else if (dayView === 'overdue') viewHtml = dayViewHtml('overdue', 'Overdue Follow-ups', overdue, overdueItem, 'Nobody is overdue.');
     else if (dayView === 'shipped') viewHtml = dayViewHtml('shipped', 'Shipped This Week', shipped, shippedItem, 'No loads yet this week.');
-    else if (dayView === 'quiet') viewHtml = noRecentSectionHtml(quiet.length, noRecentBuckets, quietItem);
+    else if (String(dayView).startsWith('nl-')) viewHtml = noRecentSectionHtml(noRecentBuckets, quietItem);
 
     body.innerHTML = statsHtml + viewHtml;
   }
@@ -4486,6 +4557,104 @@
     switchTab('customer');
     renderCustomerPage();
   }
+  // ===== Dead Customers (stored server-side in dead_customers; manual only) =====
+  function isDead(cid) { return Object.prototype.hasOwnProperty.call(deadCustomers, String(cid)); }
+  function updateDeadPill() {
+    const el = document.getElementById('dead-count-pill');
+    if (el) el.textContent = Object.keys(deadCustomers).length;
+  }
+  function renderDeadTab() {
+    updateDeadPill();
+    const body = document.getElementById('dead-body');
+    if (!body) return;
+    const q = ((document.getElementById('dead-search') || {}).value || '').trim().toUpperCase();
+    let ids = Object.keys(deadCustomers).sort((a, b) => String(deadCustomers[b].moved_at).localeCompare(String(deadCustomers[a].moved_at)));
+    if (q) ids = ids.filter(cid => cid.includes(q) || customerNameOf(cid).toUpperCase().includes(q));
+    if (!ids.length) {
+      body.innerHTML = `<tr><td colspan="7"><div class="empty-note">${q ? 'No dead customers match.' : 'No dead customers yet. Use Move to Dead on a customer to put one here.'}</div></td></tr>`;
+      return;
+    }
+    body.innerHTML = ids.map(cid => {
+      const d = deadCustomers[cid];
+      const safe = escapeAttr(cid);
+      return `<tr>
+        <td><div class="cust-name cust-name-link" onclick="openCustomerDetail('${safe}')">${escapeHtml(customerNameOf(cid))}</div><div class="cust-id">${escapeHtml(cid)}</div></td>
+        <td>${escapeHtml(cityStateOf(cid) || '—')}</td>
+        <td>${loadsByCustomer[cid] ? escapeHtml(formatDateMDY(loadsByCustomer[cid])) : '<span style="color:var(--chalk-dim)">No loads yet</span>'}</td>
+        <td>${escapeHtml(formatDateMDY(String(d.moved_at || '').slice(0, 10)))}</td>
+        <td>${d.moved_by ? escapeHtml(titleName(d.moved_by)) : '—'}</td>
+        <td>${d.reason ? escapeHtml(d.reason) : '<span style="color:var(--chalk-dim)">—</span>'}</td>
+        <td><button class="refresh-btn" onclick="restoreFromDead('${safe}')">Restore</button></td>
+      </tr>`;
+    }).join('');
+  }
+  const DEAD_REASONS = ['Out of business', 'Went with another broker', 'Bad payer', 'Other'];
+  let moveToDeadState = null;
+  function deadMover() {
+    const s = document.getElementById('service-whoami-select');
+    return currentPerson() || (s && s.value) || 'Gene';
+  }
+  function openMoveToDead(cid) {
+    closeActMenus();
+    moveToDeadState = { cid, reason: '' };
+    const city = cityStateOf(cid);
+    document.getElementById('dead-modal-sub').textContent = `${customerNameOf(cid)} · ${cid}${city ? ' · ' + city : ''}`;
+    document.getElementById('dead-reason-other').value = '';
+    document.getElementById('dead-modal-error').style.display = 'none';
+    document.getElementById('dead-modal-ok').disabled = false;
+    renderDeadReasonChoices();
+    document.getElementById('dead-modal').classList.add('open');
+  }
+  function closeMoveToDead() { document.getElementById('dead-modal').classList.remove('open'); }
+  function pickDeadReason(r) { moveToDeadState.reason = moveToDeadState.reason === r ? '' : r; renderDeadReasonChoices(); }
+  function renderDeadReasonChoices() {
+    document.getElementById('dead-reason-choices').innerHTML = DEAD_REASONS.map(r =>
+      `<button type="button" class="choice ${moveToDeadState.reason === r ? 'on' : ''}" onclick="pickDeadReason('${escapeAttr(r)}')">${r}</button>`).join('');
+    document.getElementById('dead-reason-other').style.display = moveToDeadState.reason === 'Other' ? 'block' : 'none';
+  }
+  function refreshAfterDeadChange() {
+    updateDeadPill();
+    renderMyDay();
+    renderUnassigned();
+    renderServiceRoster();
+    renderDeadTab();
+    if (currentTab === 'customer') renderCustomerPage();
+  }
+  async function confirmMoveToDead() {
+    const cid = moveToDeadState.cid;
+    let reason = moveToDeadState.reason;
+    if (reason === 'Other') reason = document.getElementById('dead-reason-other').value.trim() || 'Other';
+    const ok = document.getElementById('dead-modal-ok');
+    const err = document.getElementById('dead-modal-error');
+    ok.disabled = true;
+    try {
+      const res = await fetch(`${endpoint}/dead-customers/${encodeURIComponent(cid)}`, {
+        method: 'POST', headers: jsonHeaders(), body: JSON.stringify({ moved_by: deadMover(), reason }),
+      });
+      if (!res.ok) throw new Error('save failed');
+      const d = await res.json();
+      deadCustomers[cid] = { customer_id: cid, moved_by: d.moved_by, moved_at: d.moved_at, reason: d.reason };
+      closeMoveToDead();
+      refreshAfterDeadChange();
+      showToast(`${customerNameOf(cid)} moved to Dead Customers.`);
+    } catch (e) {
+      err.textContent = "Couldn't move this customer — try again.";
+      err.style.display = 'block';
+      ok.disabled = false;
+    }
+  }
+  async function restoreFromDead(cid) {
+    try {
+      const res = await fetch(`${endpoint}/dead-customers/${encodeURIComponent(cid)}/restore`, { method: 'POST', headers: jsonHeaders() });
+      if (!res.ok) throw new Error('restore failed');
+      delete deadCustomers[cid];
+      refreshAfterDeadChange();
+      showToast(`${customerNameOf(cid)} restored.`);
+    } catch (e) {
+      alert("Couldn't restore this customer — try again.");
+    }
+  }
+
   function closeCustomerDetail() {
     switchTab(previousTab && previousTab !== 'customer' ? previousTab : 'day');
   }
@@ -4632,6 +4801,8 @@
     const smalls = [];
     if (svc) smalls.push(`<button class="btn-link" style="color:var(--alert-red)" onclick="removeFromServiceList('${safe}', customerNameOf('${safe}'))">Remove from operations list</button>`);
     if (customerAssignments[cid] && customerAssignments[cid].assigned_rep) smalls.push(`<button class="btn-link" style="color:var(--alert-red)" onclick="releaseCustomerOverride('${safe}', customerNameOf('${safe}'))">Release assignment</button>`);
+    if (!isDead(cid)) smalls.push(`<button class="btn btn-dead" onclick="openMoveToDead('${safe}')">Move to Dead</button>`);
+    else smalls.push(`<span class="dead-badge">Dead customer · moved ${escapeHtml(formatDateMDY(String(deadCustomers[cid].moved_at || '').slice(0, 10)))}${deadCustomers[cid].reason ? ' · ' + escapeHtml(deadCustomers[cid].reason) : ''}</span><button class="btn" onclick="restoreFromDead('${safe}')">Restore</button>`);
 
     el.innerHTML = `${back}
       <div class="cust-hero">
