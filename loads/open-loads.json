@@ -651,7 +651,7 @@
   },
   {
     "pro": "51709",
-    "status": "PICKUP",
+    "status": "LOADED",
     "pu_date": "2026-12-08",
     "pu_city": "COLUMBIA",
     "pu_state": "SC",
@@ -663,7 +663,7 @@
     "equipment": "Van",
     "weight_lbs": 44000,
     "carrier_rate": 850,
-    "updated_at": "2026-12-08T18:32:54.725977+00:00",
+    "updated_at": "2026-12-08T19:37:17.837210+00:00",
     "lane": "COLUMBIA SC-ATLANTA GA"
   },
   {
