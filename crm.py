@@ -1086,6 +1086,9 @@ def move_customer_to_dead(customer_id):
     moved_at = datetime.now(timezone.utc).isoformat()
     conn = get_db()
     _ensure_dead_customers_table(conn)
+    _ensure_rarely_ships_table(conn)
+    # A customer is in only one of Dead or Rarely Ships at a time.
+    conn.execute("DELETE FROM rarely_ships_customers WHERE customer_id = ?", (customer_id,))
     conn.execute(
         """
         INSERT INTO dead_customers (customer_id, moved_by, moved_at, reason)
@@ -1120,6 +1123,93 @@ def restore_dead_customer(customer_id):
 @crm_bp.route("/dead-customers", methods=["OPTIONS"])
 @crm_bp.route("/dead-customers/<path:_subpath>", methods=["OPTIONS"])
 def cors_preflight_dead_customers(_subpath=None):
+    return "", 204
+
+
+def _ensure_rarely_ships_table(conn):
+    """
+    "Rarely ships" customers are accounts a person has manually set aside
+    because they rarely ship anything. Same idea as Dead Customers: nothing
+    is ever added automatically, and the row records when it was moved, who
+    moved it and an optional note. A customer is in only one of the two
+    lists at a time.
+    """
+    conn.execute(
+        """
+        CREATE TABLE IF NOT EXISTS rarely_ships_customers (
+            customer_id TEXT PRIMARY KEY,
+            moved_by TEXT,
+            moved_at TEXT,
+            note TEXT
+        )
+        """
+    )
+
+
+@crm_bp.route("/rarely-ships", methods=["GET"])
+@requires_auth
+def get_rarely_ships_customers():
+    """Returns every customer that has been moved to the Rarely Ships tab."""
+    conn = get_db()
+    _ensure_rarely_ships_table(conn)
+    rows = conn.execute("SELECT * FROM rarely_ships_customers ORDER BY moved_at DESC").fetchall()
+    conn.close()
+    return jsonify([dict(r) for r in rows])
+
+
+@crm_bp.route("/rarely-ships/<customer_id>", methods=["POST"])
+@requires_auth
+def move_customer_to_rarely_ships(customer_id):
+    """
+    Moves one customer to Rarely Ships. CRM-side only; nothing in Aljex
+    changes. Expects JSON body: {"moved_by": "Mitchell Tucker", "note": "..."}.
+    note is optional. If the customer was in Dead Customers, it leaves that list.
+    """
+    customer_id = str(customer_id).strip()
+    if not customer_id:
+        return jsonify({"error": "customer_id is required"}), 400
+    body = request.get_json(force=True, silent=True) or {}
+    moved_by = str(body.get("moved_by", "")).strip()
+    note = str(body.get("note", "")).strip()[:500]
+    moved_at = datetime.now(timezone.utc).isoformat()
+    conn = get_db()
+    _ensure_rarely_ships_table(conn)
+    _ensure_dead_customers_table(conn)
+    conn.execute("DELETE FROM dead_customers WHERE customer_id = ?", (customer_id,))
+    conn.execute(
+        """
+        INSERT INTO rarely_ships_customers (customer_id, moved_by, moved_at, note)
+        VALUES (?, ?, ?, ?)
+        ON CONFLICT(customer_id) DO UPDATE SET
+            moved_by = excluded.moved_by,
+            moved_at = excluded.moved_at,
+            note = excluded.note
+        """,
+        (customer_id, moved_by, moved_at, note),
+    )
+    conn.commit()
+    conn.close()
+    return jsonify({
+        "status": "ok", "customer_id": customer_id,
+        "moved_by": moved_by, "moved_at": moved_at, "note": note,
+    })
+
+
+@crm_bp.route("/rarely-ships/<customer_id>/restore", methods=["POST"])
+@requires_auth
+def restore_rarely_ships_customer(customer_id):
+    """Takes a customer back out of Rarely Ships."""
+    conn = get_db()
+    _ensure_rarely_ships_table(conn)
+    conn.execute("DELETE FROM rarely_ships_customers WHERE customer_id = ?", (str(customer_id).strip(),))
+    conn.commit()
+    conn.close()
+    return jsonify({"status": "ok", "customer_id": customer_id})
+
+
+@crm_bp.route("/rarely-ships", methods=["OPTIONS"])
+@crm_bp.route("/rarely-ships/<path:_subpath>", methods=["OPTIONS"])
+def cors_preflight_rarely_ships(_subpath=None):
     return "", 204
 
 
