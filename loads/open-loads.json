@@ -40,14 +40,14 @@
     "pu_city": "POOLER",
     "pu_state": "GA",
     "pu_hours": "0700-1500",
-    "del_date": "",
+    "del_date": "2026-12-09",
     "del_city": "JACKSONVILLE",
     "del_state": "FL",
-    "del_hours": "0700-1500",
+    "del_hours": "0700-1600",
     "equipment": "Flatbed Hot Shot",
     "weight_lbs": 2600,
-    "carrier_rate": null,
-    "updated_at": "2026-12-08T16:10:26.415012+00:00",
+    "carrier_rate": 560,
+    "updated_at": "2026-12-08T16:14:26.783497+00:00",
     "lane": "POOLER GA-JACKSONVILLE FL"
   },
   {
