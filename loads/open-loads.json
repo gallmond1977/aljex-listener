@@ -71,6 +71,60 @@
     "lane": "COOKEVILLE TN-OMAHA NE"
   },
   {
+    "pro": "8890481",
+    "status": "OPEN",
+    "spot": true,
+    "pu_date": "2026-12-08",
+    "pu_city": "POOLER",
+    "pu_state": "GA",
+    "pu_hours": "",
+    "del_date": "2026-12-09",
+    "del_city": "JACKSONVILLE",
+    "del_state": "FL",
+    "del_hours": "",
+    "equipment": "Flatbed Hot Shot",
+    "weight_lbs": 2530,
+    "carrier_rate": 560,
+    "updated_at": "2026-12-08T14:23:40.320499+00:00",
+    "lane": "POOLER GA-JACKSONVILLE FL"
+  },
+  {
+    "pro": "8890482",
+    "status": "OPEN",
+    "spot": true,
+    "pu_date": "2026-12-08",
+    "pu_city": "POOLER",
+    "pu_state": "GA",
+    "pu_hours": "",
+    "del_date": "2026-12-09",
+    "del_city": "JACKSONVILLE",
+    "del_state": "FL",
+    "del_hours": "",
+    "equipment": "Flatbed Hot Shot",
+    "weight_lbs": 2530,
+    "carrier_rate": 560,
+    "updated_at": "2026-12-08T14:21:45.961693+00:00",
+    "lane": "POOLER GA-JACKSONVILLE FL"
+  },
+  {
+    "pro": "8890483",
+    "status": "OPEN",
+    "spot": true,
+    "pu_date": "2026-12-08",
+    "pu_city": "POOLER",
+    "pu_state": "GA",
+    "pu_hours": "",
+    "del_date": "2026-12-09",
+    "del_city": "JACKSONVILLE",
+    "del_state": "FL",
+    "del_hours": "",
+    "equipment": "Flatbed Hot Shot",
+    "weight_lbs": 2530,
+    "carrier_rate": 560,
+    "updated_at": "2026-12-08T14:21:53.347817+00:00",
+    "lane": "POOLER GA-JACKSONVILLE FL"
+  },
+  {
     "pro": "51530",
     "status": "OPEN",
     "pu_date": "2026-12-09",
@@ -560,7 +614,7 @@
     "equipment": "Van Hazmat",
     "weight_lbs": 44900,
     "carrier_rate": 2100,
-    "updated_at": "2026-12-07T16:08:13.331189+00:00",
+    "updated_at": "2026-12-08T14:22:52.942345+00:00",
     "lane": "OAKLAND TN-MONTICELLO IL"
   },
   {
@@ -645,7 +699,7 @@
     "equipment": "Flatbed w/ Tarps",
     "weight_lbs": 42500,
     "carrier_rate": 2600,
-    "updated_at": "2026-12-08T14:08:36.330018+00:00",
+    "updated_at": "2026-12-08T14:25:03.239051+00:00",
     "lane": "MINERVA OH-CONYERS GA"
   }
 ]
