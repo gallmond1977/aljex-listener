@@ -30,25 +30,8 @@
     "equipment": "Van",
     "weight_lbs": 44000,
     "carrier_rate": 850,
-    "updated_at": "2026-12-08T14:38:31.687843+00:00",
+    "updated_at": "2026-12-08T16:44:09.120651+00:00",
     "lane": "COLUMBIA SC-ATLANTA GA"
-  },
-  {
-    "pro": "51713",
-    "status": "OPEN",
-    "pu_date": "2026-12-08",
-    "pu_city": "POOLER",
-    "pu_state": "GA",
-    "pu_hours": "0700-1500",
-    "del_date": "2026-12-09",
-    "del_city": "JACKSONVILLE",
-    "del_state": "FL",
-    "del_hours": "0700-1600",
-    "equipment": "Flatbed Hot Shot",
-    "weight_lbs": 2600,
-    "carrier_rate": 600,
-    "updated_at": "2026-12-08T16:21:15.321380+00:00",
-    "lane": "POOLER GA-JACKSONVILLE FL"
   },
   {
     "pro": "8890478",
