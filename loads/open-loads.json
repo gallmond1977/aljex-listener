@@ -47,7 +47,7 @@
     "equipment": "Van",
     "weight_lbs": 44000,
     "carrier_rate": 850,
-    "updated_at": "2026-12-08T14:35:02.813689+00:00",
+    "updated_at": "2026-12-08T14:38:31.687843+00:00",
     "lane": "COLUMBIA SC-ATLANTA GA"
   },
   {
@@ -636,7 +636,7 @@
   },
   {
     "pro": "51636",
-    "status": "DELIVERED",
+    "status": "RELEASED",
     "pu_date": "2026-12-03",
     "pu_city": "WINCHESTER",
     "pu_state": "KY",
@@ -648,7 +648,7 @@
     "equipment": "Van",
     "weight_lbs": 11280,
     "carrier_rate": 1100,
-    "updated_at": "2026-12-04T14:44:29.203444+00:00",
+    "updated_at": "2026-12-08T14:39:54.453456+00:00",
     "lane": "WINCHESTER KY-JOLIET IL"
   },
   {
