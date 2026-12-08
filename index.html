@@ -669,6 +669,7 @@
   .tone-shipped { --sec: #4cbe96; --sec-bg: #15241f; }      /* green */
   .tone-quiet { --sec: #9b8ec4; --sec-bg: #1e1c28; }        /* purple */
   .tone-logged { --sec: #7aa8c4; --sec-bg: #18242c; }       /* steel */
+  .tone-back { --sec: #3fb8c4; --sec-bg: #12282b; }         /* teal */
 
   /* Same header treatment on the other tabs, so every section starts the same way. */
   .cp-box > h2, .tool-box > h2 {
@@ -1073,12 +1074,12 @@
     font-size: .85rem; font-weight: 600; padding: .1rem .55rem; }
   .sec-hd .btn-link, .day-section-hd .btn-link { color: var(--brand-blue); }
   .tone-due { --sec: #0a6e97; } .tone-overdue { --sec: #8a5b00; } .tone-shipped { --sec: #2d6a52; }
-  .tone-quiet { --sec: #6b5a9e; } .tone-logged { --sec: #4a7a96; }
+  .tone-quiet { --sec: #6b5a9e; } .tone-logged { --sec: #4a7a96; } .tone-back { --sec: #1d7f86; }
   html[data-theme="dark"] .tone-due { --sec: #5ea6c8; } html[data-theme="dark"] .tone-overdue { --sec: #c9a04a; }
   html[data-theme="dark"] .tone-shipped { --sec: #6a9a86; } html[data-theme="dark"] .tone-quiet { --sec: #a597cc; }
-  html[data-theme="dark"] .tone-logged { --sec: #7aa8c4; }
+  html[data-theme="dark"] .tone-logged { --sec: #7aa8c4; } html[data-theme="dark"] .tone-back { --sec: #5fb8bd; }
   /* My Day summary boxes carry their section color; the open view's box is highlighted. */
-  .day-stat.tone-due, .day-stat.tone-logged, .day-stat.tone-overdue, .day-stat.tone-shipped, .day-stat.tone-quiet {
+  .day-stat.tone-due, .day-stat.tone-logged, .day-stat.tone-overdue, .day-stat.tone-shipped, .day-stat.tone-quiet, .day-stat.tone-back {
     border-left: 6px solid var(--sec);
   }
   .day-stat.selected {
@@ -1169,8 +1170,8 @@
 
   /* No Loads boxes (7 My Day boxes fit in one row) and Dead Customers */
   .day-stats { flex-wrap: nowrap; }
-  .day-stats .day-stat { flex: 1 1 0; min-width: 0; padding: .8rem .9rem; }
-  .day-stats .day-stat .l { white-space: nowrap; }
+  .day-stats .day-stat { flex: 1 1 0; min-width: 0; padding: .8rem .75rem; }
+  .day-stats .day-stat .l { white-space: normal; line-height: 1.25; }
   @media (max-width: 1100px) { .day-stats { flex-wrap: wrap; } .day-stats .day-stat { flex: 1 1 9rem; } .day-stats .day-stat .l { white-space: normal; } }
   .day-stat.tone-nl-15-29, .day-stat.tone-nl-30-44, .day-stat.tone-nl-45-59, .day-stat.tone-nl-60p { border-left: 6px solid var(--sec); }
   .tone-nl-15-29 { --sec: #a99bd1; }
@@ -1202,6 +1203,22 @@
   .btn-rare-solid:hover { filter: brightness(1.12); }
   .rare-badge { display: inline-block; background: #eaf1f2; color: #2f5560; border: 1px solid #a9c2c7; border-radius: 4px;
     font-size: .8rem; font-weight: 700; letter-spacing: .03em; padding: .2rem .5rem; text-transform: uppercase; }
+  .req-mark { color: var(--alert-red); font-weight: 700; }
+  .quick-when { margin-bottom: 8px; }
+  .dup-banner { background: #2a2214; border: 1px solid var(--warn-amber); border-left: 6px solid var(--warn-amber); border-radius: 8px;
+    padding: 10px 14px; margin: 0 0 14px; font-size: 1rem; color: var(--chalk); }
+  .dup-banner a, .dup-banner .btn-link { font-weight: 700; }
+  html:not([data-theme="dark"]) .dup-banner { background: #fff6e0; }
+  .dup-group { margin-bottom: 16px; }
+  .dup-chip { display: inline-block; font-size: .8rem; font-weight: 700; padding: 2px 9px; border-radius: 999px; margin-left: 8px;
+    background: var(--warn-amber); color: #10151b; text-transform: none; letter-spacing: 0; }
+  .score-table { width: 100%; border-collapse: collapse; }
+  .score-table th, .score-table td { padding: .75rem 1rem; text-align: right; border-bottom: 1px solid var(--line); }
+  .score-table th:first-child, .score-table td:first-child { text-align: left; }
+  .score-table th { font-size: .85rem; color: var(--chalk-dim); font-weight: 600; text-transform: uppercase; letter-spacing: .04em; }
+  .score-table td { font-size: 1.1rem; font-weight: 600; }
+  .score-table tr.score-total td { border-top: 2px solid var(--line); font-weight: 800; background: var(--surface-2); }
+  .score-zero { color: var(--chalk-dim); font-weight: 400 !important; }
   .set-aside-actions { display: flex; gap: 6px; flex-wrap: nowrap; justify-content: flex-end; }
   .set-aside-actions .refresh-btn { white-space: nowrap; }
 </style>
@@ -1252,6 +1269,8 @@
       <button class="tab-btn" id="tab-btn-unassigned" onclick="switchTab('unassigned')">Unassigned<span class="count-pill" id="unassigned-count-pill">0</span></button>
       <button class="tab-btn" id="tab-btn-dead" onclick="switchTab('dead')">Dead Customers<span class="count-pill" id="dead-count-pill">0</span></button>
       <button class="tab-btn" id="tab-btn-rare" onclick="switchTab('rare')">Rarely Ships<span class="count-pill" id="rare-count-pill">0</span></button>
+      <button class="tab-btn" id="tab-btn-duplicates" onclick="switchTab('duplicates')">Duplicates<span class="count-pill" id="dup-count-pill">0</span></button>
+      <button class="tab-btn" id="tab-btn-scorecard" onclick="switchTab('scorecard')">Scorecard</button>
       <span class="tab-spacer"></span>
       <button class="tab-btn tools-tab" id="tab-btn-tools" onclick="switchTab('tools')">Tools</button>
       <span id="overdue-count-pill" style="display:none;">0</span>
@@ -1474,6 +1493,46 @@
       </div>
     </div>
 
+    <div class="tab-panel" id="tab-panel-duplicates">
+      <div class="head-row">
+        <div>
+          <h1 class="page-title">Possible Duplicates</h1>
+          <p class="page-sub" style="margin:0;">Customer records that share a name (ignoring Inc, LLC and punctuation) or the same street address in the same city and state. This is a warning only. Nothing is merged or changed. Open each customer to check, then fix it in Aljex or use Tools → Fix a wrong customer number.</p>
+        </div>
+      </div>
+      <div class="leads-row">
+        <input type="text" id="dup-search" placeholder="Search duplicates by name or number..."
+               oninput="renderDuplicatesTab()"
+               style="flex:1; max-width:420px; background:var(--surface-2); border:1px solid var(--line); color:var(--chalk); border-radius:4px; padding:8px 10px; font-family:'Inter',sans-serif; font-size:0.994rem;" />
+        <button class="refresh-btn" onclick="loadAll()">Refresh</button>
+      </div>
+      <div id="dup-body"></div>
+    </div>
+
+    <div class="tab-panel" id="tab-panel-scorecard">
+      <div class="head-row">
+        <div>
+          <h1 class="page-title">Weekly Scorecard</h1>
+          <p class="page-sub" style="margin:0;" id="score-sub"></p>
+        </div>
+      </div>
+      <div class="leads-row"><button class="refresh-btn" onclick="loadAll()">Refresh</button></div>
+      <div class="roster">
+        <table class="score-table">
+          <thead>
+            <tr>
+              <th>Rep</th>
+              <th title="Calls logged with Log call this week">Calls logged</th>
+              <th title="Customers with no load or call for 15+ days, not already in Calls due">Overdue now</th>
+              <th title="Customers with a load this week">Shipped this week</th>
+              <th title="Customers that were quiet 30+ days or on Rarely Ships and have shipped again in the last 7 days">Back shipping</th>
+            </tr>
+          </thead>
+          <tbody id="score-body"></tbody>
+        </table>
+      </div>
+    </div>
+
     <div class="tab-panel" id="tab-panel-rare">
       <div class="head-row">
         <div>
@@ -1580,11 +1639,14 @@
     <div class="modal-box" role="dialog" aria-labelledby="log-call-title">
       <h2 id="log-call-title">Log a call</h2>
       <p class="modal-sub" id="log-call-sub"></p>
+      <div class="modal-field" id="log-call-who-field" style="display:none;"><label class="field-label" for="log-call-who">Who is logging this call? <span class="req-mark">(required)</span></label>
+        <select id="log-call-who" class="pick"></select></div>
       <div class="modal-field"><span class="field-label">How did it go?</span><div class="choice-row" id="log-call-results"></div></div>
       <div class="modal-field"><label class="field-label" for="log-call-note">Note</label>
         <textarea id="log-call-note" rows="2" placeholder="A short note about the call (optional)" oninput="autoGrow(this)"></textarea></div>
-      <div class="modal-field"><span class="field-label">Call them again</span><div class="choice-row" id="log-call-when"></div>
-        <input type="date" id="log-call-date" style="display:none; margin-top:8px; max-width:180px;" /></div>
+      <div class="modal-field"><label class="field-label" for="log-call-date">Next call date <span class="req-mark">(required)</span></label>
+        <div class="choice-row quick-when" id="log-call-when"></div>
+        <input type="date" id="log-call-date" required style="max-width:180px;" oninput="renderLogCallChoices()" onchange="renderLogCallChoices()" /></div>
       <p class="modal-error" id="log-call-error"></p>
       <div class="modal-actions">
         <button class="btn" onclick="closeLogCall()">Cancel</button>
@@ -1608,6 +1670,8 @@
     <div class="modal-box" role="dialog" aria-labelledby="dead-modal-title" style="max-width:560px;">
       <h2 id="dead-modal-title">Move to Dead Customers?</h2>
       <p class="modal-sub" id="dead-modal-sub"></p>
+      <div class="modal-field"><label class="field-label" for="dead-mover">Moved by <span class="req-mark">(required)</span></label>
+        <select id="dead-mover" class="pick"></select></div>
       <div class="modal-field"><span class="field-label">Reason (optional)</span>
         <div class="choice-row" id="dead-reason-choices"></div>
         <input type="text" id="dead-reason-other" placeholder="Type a reason…" maxlength="200" style="display:none; width:100%; margin-top:8px; background:var(--surface-2); border:1.5px solid var(--line); color:var(--chalk); border-radius:6px; padding:8px 10px; font-family:'Inter',sans-serif; font-size:1rem;" />
@@ -1625,6 +1689,8 @@
     <div class="modal-box" role="dialog" aria-labelledby="rare-modal-title" style="max-width:520px;">
       <h2 id="rare-modal-title">Move to Rarely Ships?</h2>
       <p class="modal-sub" id="rare-modal-sub"></p>
+      <div class="modal-field"><label class="field-label" for="rare-mover">Moved by <span class="req-mark">(required)</span></label>
+        <select id="rare-mover" class="pick"></select></div>
       <div class="modal-field"><label class="field-label" for="rare-note">Note (optional)</label>
         <textarea id="rare-note" rows="2" maxlength="500" placeholder="e.g. Ships once or twice a year" style="width:100%; background:var(--surface-2); border:1.5px solid var(--line); color:var(--chalk); border-radius:6px; padding:8px 10px; font-family:'Inter',sans-serif; font-size:1rem; resize:vertical;"></textarea>
       </div>
@@ -1681,6 +1747,10 @@
   let hiddenCustomers = {};
   // Customers someone moved to the Dead Customers tab (customer_id -> {moved_by, moved_at, reason}).
   let deadCustomers = {};
+  // Possible duplicate customers from /customer-duplicates (a warning only).
+  let duplicateGroups = [];      // likely duplicates: same name in one city, or same street address
+  let branchNameGroups = [];     // same name in different places (usually branches)
+  let duplicateByCid = {};
   // Customers someone moved to the Rarely Ships tab (customer_id -> {moved_by, moved_at, note}).
   let rarelyShips = {};
   // Append-only call log, keyed by customer id, newest entry first. The
@@ -1770,7 +1840,7 @@
   }
 
   async function loadAll() {
-    const [custRes, repRes, loadRes, notesRes, leadsStatusRes, assignRes, serviceAssignRes, serviceNotesRes, contactsRes, deletedLeadsRes, manualLeadsRes, leadQuotesRes, hiddenRes, noteHistRes, deadRes, rareRes] = await Promise.all([
+    const [custRes, repRes, loadRes, notesRes, leadsStatusRes, assignRes, serviceAssignRes, serviceNotesRes, contactsRes, deletedLeadsRes, manualLeadsRes, leadQuotesRes, hiddenRes, noteHistRes, deadRes, rareRes, dupRes] = await Promise.all([
       fetchJson("/records/customers?limit=all"),
       fetchJson("/records/salesreps?limit=all"),
       fetchJson("/records/loads?limit=all"),
@@ -1787,6 +1857,7 @@
       fetchJsonOptional("/note-history", []),
       fetchJsonOptional("/dead-customers", []),
       fetchJsonOptional("/rarely-ships", []),
+      fetchJsonOptional("/customer-duplicates", { groups: [] }),
     ]);
 
     customers = custRes.map(r => r.data);
@@ -1849,6 +1920,12 @@
     rarelyShips = {};
     (rareRes || []).forEach(r => { rarelyShips[r.customer_id] = r; });
     updateRarePill();
+    const allDupGroups = (dupRes && dupRes.groups) || [];
+    duplicateGroups = allDupGroups.filter(g => g.tier !== 'branches');
+    branchNameGroups = allDupGroups.filter(g => g.tier === 'branches');
+    duplicateByCid = {};
+    duplicateGroups.forEach(g => g.customers.forEach(c => { duplicateByCid[c.id] = g; }));
+    updateDupPill();
 
     // Grouped per customer, newest first, so a row can show its log
     // without filtering the whole list on every render.
@@ -3284,7 +3361,23 @@
     const recent = loadDaysAgo !== null && loadDaysAgo >= 0 && loadDaysAgo <= RECENT_LOAD_DAYS;
     const onOrAfterNext = !!next && loadDate >= next;
     if (!recent && !onOrAfterNext) return null;
-    return { loadDate, pushedNext: addDaysISO(loadDate, customerCadenceDays(cid)) };
+    const pushedNext = addDaysISO(loadDate, customerCadenceDays(cid));
+    // A load on or after the planned date only holds the call off until the
+    // pushed date (load date + the customer's usual gap). Once that day has
+    // passed, the call is due again. (Before, such a customer stayed
+    // "handled" forever and never came back to Calls due.)
+    if (!recent && pushedNext <= todayISO()) return null;
+    return { loadDate, pushedNext };
+  }
+
+  // The date a call really became due: the planned next-call date, or the
+  // pushed date when a load on or after the planned date moved it.
+  function effectiveDueDate(cid, nextTouchDate) {
+    const next = String(nextTouchDate || '').slice(0, 10);
+    const loadDate = cid && loadsByCustomer[cid] ? String(loadsByCustomer[cid]).slice(0, 10) : '';
+    if (!next || !loadDate || loadDate < next) return next;
+    const pushed = addDaysISO(loadDate, customerCadenceDays(cid));
+    return pushed > next ? pushed : next;
   }
 
   function pushedNextCallHintHtml(cid, nextTouchDate) {
@@ -3495,12 +3588,13 @@
   }
 
   // Everything this person sells (sales rep) or services (service rep).
-  function buildMyCustomerRows(person) {
+  function buildMyCustomerRows(person, opts) {
     const rows = [];
+    const includeRare = !!(opts && opts.includeRare);
     customers.forEach(c => {
       const cid = c.id;
       if (hiddenCustomers[cid]) return;
-      if (isSetAside(cid)) return;
+      if (isSetAside(cid) && !(includeRare && isRare(cid) && !isDead(cid))) return;
       const repKey = effectiveRep(c);
       const isSales = !!repKey && sameName(repLabelOf(repKey), person);
       const sa = serviceAssignments[cid];
@@ -4239,6 +4333,7 @@
           <strong>${escapeHtml(displayName(c.name) || '—')}</strong>
           <span class="cust-id">${c.id}</span>
           ${current ? `<span style="color:var(--chalk-dim)"> · currently ${escapeHtml(current.service_rep)}</span>` : ''}
+          ${duplicateByCid[c.id] ? `<div class="dup-banner" style="margin:6px 0 0;">⚠ Possible duplicate of ${escapeHtml(duplicateByCid[c.id].customers.filter(x => x.id !== c.id).slice(0, 3).map(x => displayName(x.name) + ' ' + x.id).join(', '))}. Check before assigning.</div>` : ''}
         </div>
         <div style="display:flex; gap:6px; align-items:center;">
           <select id="assign-service-${domId}">
@@ -4287,7 +4382,7 @@
   // =================================================================
   let currentTab = 'day';
   let previousTab = 'day';
-  const TAB_IDS = ['day', 'service', 'leads', 'unassigned', 'dead', 'rare', 'overdue', 'customer', 'tools'];
+  const TAB_IDS = ['day', 'service', 'leads', 'unassigned', 'dead', 'rare', 'duplicates', 'scorecard', 'overdue', 'customer', 'tools'];
 
   function switchTab(tab) {
     if (tab === 'customer' && currentTab !== 'customer') previousTab = currentTab;
@@ -4303,6 +4398,8 @@
     if (tab === 'day') renderMyDay();
     if (tab === 'dead') renderDeadTab();
     if (tab === 'rare') renderRareTab();
+    if (tab === 'duplicates') renderDuplicatesTab();
+    if (tab === 'scorecard') renderScorecard();
     window.scrollTo(0, 0);
   }
 
@@ -4448,16 +4545,48 @@
   let dayView = 'due';
   function openDayView(key) { dayView = key; renderMyDay(); }
   function backToMyDay() { dayView = null; renderMyDay(); }
-  function dayRows(person) {
-    if (person !== TEAM_VALUE) return buildMyCustomerRows(person).map(r => Object.assign({ who: person }, r));
+  function dayRows(person, opts) {
+    if (person !== TEAM_VALUE) return buildMyCustomerRows(person, opts).map(r => Object.assign({ who: person }, r));
     const byCid = new Map();
     getPersonNames().forEach(p => {
-      buildMyCustomerRows(p).forEach(r => {
+      buildMyCustomerRows(p, opts).forEach(r => {
         const prev = byCid.get(r.cid);
         if (!prev || (r.isSales && !prev.isSales)) byCid.set(r.cid, Object.assign({ who: p }, r));
       });
     });
     return [...byCid.values()];
+  }
+
+  // ---- Back shipping: a customer that was quiet and just shipped again ----
+  // A customer is "back shipping" for 7 days after a load when, going into that
+  // load, it had gone 30+ days with no load (No Loads 30-44, 45-59 or 60+), or
+  // it sits on Rarely Ships and the load is dated on or after the day it was
+  // moved there. The rep calls to say thanks. Worked out fresh from the loads,
+  // so nothing needs saving.
+  const BACK_SHIPPING_DAYS = 7;
+  function backShippingInfo(cid) {
+    if (isDead(cid)) return null;
+    const dates = [...(loadDatesByCustomer[cid] || [])].sort();
+    if (!dates.length) return null;
+    const last = dates[dates.length - 1];
+    const ago = daysSince(last);
+    if (ago === null || ago < 0 || ago > BACK_SHIPPING_DAYS) return null;
+    if (isRare(cid)) {
+      const moved = rarelyShips[cid] && rarelyShips[cid].moved_at ? localISO(new Date(rarelyShips[cid].moved_at)) : '';
+      return moved && last >= moved ? { loadDate: last, gap: null, bucket: 'Rarely Ships' } : null;
+    }
+    if (dates.length < 2) return null;
+    const prev = dates[dates.length - 2];
+    const gap = Math.round((parseLocalDate(last) - parseLocalDate(prev)) / 86400000);
+    if (gap < 30) return null;
+    const bucket = gap >= 60 ? 'No Loads 60+' : gap >= 45 ? 'No Loads 45\u201359' : 'No Loads 30\u201344';
+    return { loadDate: last, gap, bucket };
+  }
+  function backShippingRows(person) {
+    return dayRows(person, { includeRare: true })
+      .map(r => Object.assign({ back: backShippingInfo(r.cid) }, r))
+      .filter(r => r.back)
+      .sort((a, b) => String(b.back.loadDate).localeCompare(String(a.back.loadDate)));
   }
 
   function dayItemHtml(r, whyHtml, team, done) {
@@ -4510,7 +4639,7 @@
 
     const due = rows.filter(r => r.note.next_touch_date && r.note.next_touch_date <= today &&
         !loadHandledNextCall(r.cid, r.note.next_touch_date))
-      .sort((a, b) => String(a.note.next_touch_date).localeCompare(String(b.note.next_touch_date)));
+      .sort((a, b) => effectiveDueDate(a.cid, a.note.next_touch_date).localeCompare(effectiveDueDate(b.cid, b.note.next_touch_date)));
     const dueSet = new Set(due.map(r => r.cid));
 
     const overdue = rows.filter(r => !dueSet.has(r.cid) && isOverdueFollowup(r.note.next_touch_date, r.cid, r.note.last_touched))
@@ -4522,6 +4651,7 @@
       return p && p >= monday && p <= now;
     }).sort((a, b) => String(loadsByCustomer[b.cid]).localeCompare(String(loadsByCustomer[a.cid])));
 
+    const backRows = backShippingRows(person);
     const quiet = rows.filter(r => { const n = daysSince(loadsByCustomer[r.cid]); return n !== null && n >= 15; })
       .sort((a, b) => daysSince(loadsByCustomer[b.cid]) - daysSince(loadsByCustomer[a.cid]));
     const noRecentBuckets = {};
@@ -4554,6 +4684,7 @@
       ${stat('overdue', overdue.length, 'Overdue follow-ups', true)}
       ${stat('shipped', shipped.length, 'Shipped this week', false)}
       ${NO_RECENT_BUCKETS.map(b => stat('nl-' + b.key, noRecentBuckets[b.id].length, 'No loads ' + b.label, false)).join('')}
+      ${stat('back', backRows.length, 'Back shipping', false)}
     </div>`;
 
     const snip = r => {
@@ -4561,8 +4692,10 @@
       return bits ? `<span class="snip" title="${escapeAttr(bits)}">${escapeHtml(bits)}</span>` : '';
     };
     const dueItem = r => {
-      const late = daysSince(r.note.next_touch_date);
-      const txt = !late ? 'Call due today' : `Call was due ${formatDateMDY(r.note.next_touch_date)} · ${late} day${late === 1 ? '' : 's'} late`;
+      const dueOn = effectiveDueDate(r.cid, r.note.next_touch_date);
+      const late = daysSince(dueOn);
+      const pushedNote = dueOn !== String(r.note.next_touch_date).slice(0, 10) ? ' (moved after the ' + formatDateMDY(loadsByCustomer[r.cid]) + ' load)' : '';
+      const txt = !late ? 'Call due today' : `Call was due ${formatDateMDY(dueOn)}${pushedNote} · ${late} day${late === 1 ? '' : 's'} late`;
       return dayItemHtml(r, `<span class="${late ? 'bad' : 'ok'}">${txt}</span>${snip(r)}`, team);
     };
     const overdueItem = r => {
@@ -4573,6 +4706,8 @@
       const det = loadDetailsByCustomer[r.cid] || {};
       return dayItemHtml(r, `<span class="ok">Shipped ${formatDateMDY(loadsByCustomer[r.cid])}${det.pro ? ' · Pro ' + escapeHtml(det.pro) : ''}</span>`, team);
     };
+    const backItem = r => dayItemHtml(r,
+      `<span class="ok">Back shipping · load ${formatDateMDY(r.back.loadDate)}</span><span class="snip">${r.back.gap == null ? 'On Rarely Ships and just shipped' : `Was quiet ${r.back.gap} days (${r.back.bucket})`}. Call to say thanks. Stays here until ${formatDateMDY(addDaysISO(r.back.loadDate, BACK_SHIPPING_DAYS))}.</span>`, team);
     const quietItem = r => dayItemHtml(r, `${daysSince(loadsByCustomer[r.cid])} days since last load · ${formatDateMDY(loadsByCustomer[r.cid])}${snip(r)}`, team);
     const loggedItem = x => dayItemHtml(
       { cid: x.cid, c: x.c, who: x.who },
@@ -4586,6 +4721,7 @@
       dayViewHtml('logged', 'Logged Today', logged, loggedItem, 'Nothing logged yet today.', false);
     else if (dayView === 'overdue') viewHtml = dayViewHtml('overdue', 'Overdue Follow-ups', overdue, overdueItem, 'Nobody is overdue.');
     else if (dayView === 'shipped') viewHtml = dayViewHtml('shipped', 'Shipped This Week', shipped, shippedItem, 'No loads yet this week.');
+    else if (dayView === 'back') viewHtml = dayViewHtml('back', 'Back Shipping', backRows, backItem, 'Nobody has come back in the last 7 days.');
     else if (String(dayView).startsWith('nl-')) viewHtml = noRecentSectionHtml(noRecentBuckets, quietItem);
 
     body.innerHTML = statsHtml + viewHtml;
@@ -4629,6 +4765,117 @@
     switchTab('customer');
     renderCustomerPage();
   }
+  // ===== Possible duplicate customers (warning only; nothing is merged) =====
+  function updateDupPill() {
+    const el = document.getElementById('dup-count-pill');
+    if (el) el.textContent = duplicateGroups.length;
+  }
+  function dupReasonText(g) {
+    const t = { name_city: 'Same name, same city', address: 'Same address', name: 'Same name, different places' };
+    return g.reasons.map(r => t[r] || r).join(' + ');
+  }
+  function dupGroupHtml(g) {
+    const rows = g.customers.map(c => {
+      const safe = escapeAttr(c.id);
+      const tag = isDead(c.id) ? ' <span class="cust-id">· Dead</span>' : isRare(c.id) ? ' <span class="cust-id">· Rarely Ships</span>' : '';
+      const rep = repLabelOf(effectiveRep(customers.find(x => x.id === c.id) || {})) || '—';
+      return `<tr>
+        <td><div class="cust-name cust-name-link" onclick="openCustomerDetail('${safe}')">${escapeHtml(displayName(c.name) || c.id)}</div><div class="cust-id">${escapeHtml(c.id)}${tag}</div></td>
+        <td>${escapeHtml(c.address1 || '')}</td>
+        <td>${escapeHtml(cityStateOf(c.id) || '—')}</td>
+        <td>${loadsByCustomer[c.id] ? escapeHtml(formatDateMDY(loadsByCustomer[c.id])) : '<span style="color:var(--chalk-dim)">No loads yet</span>'}</td>
+        <td>${escapeHtml(titleName(rep))}</td>
+      </tr>`;
+    }).join('');
+    return `<div class="dup-group">
+      <div class="sec-hd tone-overdue"><h2>${escapeHtml(displayName(g.customers[0].name) || g.customers[0].id)}<span class="dup-chip">${escapeHtml(dupReasonText(g))}</span></h2><span class="count-pill">${g.customers.length}</span></div>
+      <div class="roster"><table class="dead-table"><thead><tr><th style="width:28%">Customer</th><th style="width:28%">Address</th><th style="width:16%">City / State</th><th style="width:14%">Last load</th><th style="width:14%">Rep</th></tr></thead><tbody>${rows}</tbody></table></div>
+    </div>`;
+  }
+  function renderDuplicatesTab() {
+    updateDupPill();
+    const body = document.getElementById('dup-body');
+    if (!body) return;
+    const q = ((document.getElementById('dup-search') || {}).value || '').trim().toUpperCase();
+    const pick = list => q ? list.filter(g => g.customers.some(c => String(c.id).includes(q) || String(c.name || '').toUpperCase().includes(q))) : list;
+    const likely = pick(duplicateGroups), branches = pick(branchNameGroups);
+    let html = `<div class="dup-banner">⚠ <strong>${duplicateGroups.length}</strong> groups of customer records look like the same customer entered more than once (same name in the same city, or the same street address). Check them in Aljex. Nothing here is merged or changed.</div>`;
+    html += likely.length ? likely.map(dupGroupHtml).join('') : `<div class="empty-note">${q ? 'No duplicate groups match.' : 'No possible duplicates found.'}</div>`;
+    if (branchNameGroups.length) {
+      html += `<details class="dup-branches" ${q && branches.length ? 'open' : ''}><summary class="btn-link" style="margin:12px 0; cursor:pointer;">Same name in different places: ${branches.length} group${branches.length === 1 ? '' : 's'} (usually separate branches, shown for reference)</summary>${branches.map(dupGroupHtml).join('')}</details>`;
+    }
+    body.innerHTML = html;
+  }
+  // On a customer page: warn when this record shares a name or address with another.
+  function dupBannerHtml(cid) {
+    const g = duplicateByCid[cid];
+    if (!g) return '';
+    const others = g.customers.filter(c => c.id !== cid);
+    return `<div class="dup-banner" id="dup-banner">⚠ Possible duplicate (${escapeHtml(dupReasonText(g).toLowerCase())}): ` +
+      others.slice(0, 4).map(c => `<button class="btn-link" onclick="openCustomerDetail('${escapeAttr(c.id)}')">${escapeHtml(displayName(c.name) || c.id)} · ${escapeHtml(c.id)}</button>`).join(', ') +
+      (others.length > 4 ? ` and ${others.length - 4} more` : '') +
+      `. Nothing has been changed. <button class="btn-link" onclick="switchTab('duplicates')">See all possible duplicates</button></div>`;
+  }
+
+  // ===== Weekly scorecard (current week, Monday to Sunday, Eastern Time) =====
+  const ET_ZONE = 'America/New_York';
+  function etISO(d) {
+    return new Intl.DateTimeFormat('en-CA', { timeZone: ET_ZONE, year: 'numeric', month: '2-digit', day: '2-digit' }).format(d);
+  }
+  function etWeek() {
+    const today = etISO(new Date());
+    const dow = parseLocalDate(today).getDay();      // 0 = Sunday
+    const monday = addDaysISO(today, -((dow + 6) % 7));
+    return { today, monday, sunday: addDaysISO(monday, 6) };
+  }
+  // Same rules as the My Day boxes, for one person's rows.
+  function dueAndOverdue(rows) {
+    const today = todayISO();
+    const due = rows.filter(r => r.note.next_touch_date && r.note.next_touch_date <= today &&
+      !loadHandledNextCall(r.cid, r.note.next_touch_date));
+    const dueSet = new Set(due.map(r => r.cid));
+    const overdue = rows.filter(r => !dueSet.has(r.cid) && isOverdueFollowup(r.note.next_touch_date, r.cid, r.note.last_touched));
+    return { due, overdue };
+  }
+  function scorecardData() {
+    const wk = etWeek();
+    return getPersonNames().map(person => {
+      const rows = buildMyCustomerRows(person);
+      let calls = 0;
+      Object.keys(noteHistoryByCustomer).forEach(cid => {
+        (noteHistoryByCustomer[cid] || []).forEach(n => {
+          if (!sameName(n.created_by, person)) return;
+          const d = n.created_at ? new Date(n.created_at) : null;
+          if (!d || isNaN(d)) return;
+          const day = etISO(d);
+          if (day >= wk.monday && day <= wk.sunday) calls++;
+        });
+      });
+      const shipped = rows.filter(r => {
+        const l = String(loadsByCustomer[r.cid] || '').slice(0, 10);
+        return l && l >= wk.monday && l <= wk.today;
+      }).length;
+      return {
+        person, calls, shipped,
+        overdue: dueAndOverdue(rows).overdue.length,
+        back: backShippingRows(person).length,
+      };
+    });
+  }
+  function renderScorecard() {
+    const body = document.getElementById('score-body');
+    if (!body) return;
+    const wk = etWeek();
+    document.getElementById('score-sub').textContent =
+      `Week of ${formatDateMDY(wk.monday)} to ${formatDateMDY(wk.sunday)} (Monday to Sunday, Eastern Time). Built from this CRM's calls, loads and customer lists.`;
+    const data = scorecardData();
+    if (!data.length) { body.innerHTML = `<tr><td colspan="5"><div class="empty-note">No reps yet.</div></td></tr>`; return; }
+    const cell = n => `<td class="${n ? '' : 'score-zero'}">${n}</td>`;
+    const tot = data.reduce((a, d) => ({ calls: a.calls + d.calls, overdue: a.overdue + d.overdue, shipped: a.shipped + d.shipped, back: a.back + d.back }), { calls: 0, overdue: 0, shipped: 0, back: 0 });
+    body.innerHTML = data.map(d => `<tr><td>${escapeHtml(titleName(d.person))}</td>${cell(d.calls)}${cell(d.overdue)}${cell(d.shipped)}${cell(d.back)}</tr>`).join('') +
+      `<tr class="score-total"><td>Team total</td><td>${tot.calls}</td><td>${tot.overdue}</td><td>${tot.shipped}</td><td>${tot.back}</td></tr>`;
+  }
+
   // ===== Dead Customers (stored server-side in dead_customers; manual only) =====
   function isDead(cid) { return Object.prototype.hasOwnProperty.call(deadCustomers, String(cid)); }
   function updateDeadPill() {
@@ -4654,7 +4901,7 @@
         <td>${escapeHtml(cityStateOf(cid) || '—')}</td>
         <td>${loadsByCustomer[cid] ? escapeHtml(formatDateMDY(loadsByCustomer[cid])) : '<span style="color:var(--chalk-dim)">No loads yet</span>'}</td>
         <td>${escapeHtml(formatDateMDY(String(d.moved_at || '').slice(0, 10)))}</td>
-        <td>${d.moved_by ? escapeHtml(titleName(d.moved_by)) : '—'}</td>
+        <td>${escapeHtml(moverLabel(d))}</td>
         <td>${d.reason ? escapeHtml(d.reason) : '<span style="color:var(--chalk-dim)">—</span>'}</td>
         <td><div class="set-aside-actions"><button class="refresh-btn" onclick="restoreFromDead('${safe}')">Restore</button><button class="refresh-btn btn-rare" onclick="openMoveToRare('${safe}')">Move to Rarely Ships</button></div></td>
       </tr>`;
@@ -4662,13 +4909,54 @@
   }
   const DEAD_REASONS = ['Out of business', 'Went with another broker', 'Bad payer', 'Other'];
   let moveToDeadState = null;
-  function deadMover() {
-    const s = document.getElementById('service-whoami-select');
-    return currentPerson() || (s && s.value) || 'Gene';
+  // The person we can honestly say is using the CRM right now: the My Day
+  // "Working as" pick, else the name remembered from an earlier pick. Never the
+  // first name on a list that nobody chose (that is how "Bud Mealor" got stamped
+  // on moves made by other people).
+  function realPerson() {
+    const names = getPersonNames();
+    const d = document.getElementById('day-person-select');
+    const dayPick = d && d.value && d.value !== TEAM_VALUE ? d.value : '';
+    if (currentTab === 'day' && dayPick) return dayPick;
+    const remembered = storedWhoami();
+    if (remembered) {
+      const hit = names.find(n => sameName(n, remembered));
+      if (hit) return hit;
+    }
+    return dayPick;
+  }
+  function fillWhoSelect(selectId) {
+    const sel = document.getElementById(selectId);
+    if (!sel) return;
+    const names = getPersonNames();
+    sel.innerHTML = `<option value="">Choose your name…</option>` +
+      names.map(n => `<option value="${escapeAttr(n)}">${escapeHtml(titleName(n))}</option>`).join('');
+    sel.value = realPerson();
+    if (sel.value !== realPerson()) sel.value = '';
+  }
+  // Who made a move, for display. Rows saved before the fix can't be trusted
+  // when they say Bud Mealor or nothing, so they read "Unknown".
+  function moverLabel(d) {
+    if (!d) return 'Unknown';
+    if (Number(d.mover_confirmed) === 1) return titleName(d.moved_by) || 'Unknown';
+    if (!d.moved_by || sameName(d.moved_by, 'Bud Mealor')) return 'Unknown';
+    return titleName(d.moved_by);
+  }
+  function readMover(selectId, errId) {
+    const v = (document.getElementById(selectId) || {}).value || '';
+    if (!v) {
+      const err = document.getElementById(errId);
+      err.textContent = 'Pick your name so the move shows who made it.';
+      err.style.display = 'block';
+      return '';
+    }
+    rememberWhoami(v);
+    return v;
   }
   function openMoveToDead(cid) {
     closeActMenus();
     moveToDeadState = { cid, reason: '' };
+    fillWhoSelect('dead-mover');
     const city = cityStateOf(cid);
     document.getElementById('dead-modal-sub').textContent = `${customerNameOf(cid)} · ${cid}${city ? ' · ' + city : ''}`;
     document.getElementById('dead-reason-other').value = '';
@@ -4700,14 +4988,17 @@
     if (reason === 'Other') reason = document.getElementById('dead-reason-other').value.trim() || 'Other';
     const ok = document.getElementById('dead-modal-ok');
     const err = document.getElementById('dead-modal-error');
+    err.style.display = 'none';
+    const mover = readMover('dead-mover', 'dead-modal-error');
+    if (!mover) return;
     ok.disabled = true;
     try {
       const res = await fetch(`${endpoint}/dead-customers/${encodeURIComponent(cid)}`, {
-        method: 'POST', headers: jsonHeaders(), body: JSON.stringify({ moved_by: deadMover(), reason }),
+        method: 'POST', headers: jsonHeaders(), body: JSON.stringify({ moved_by: mover, mover_confirmed: true, reason }),
       });
       if (!res.ok) throw new Error('save failed');
       const d = await res.json();
-      deadCustomers[cid] = { customer_id: cid, moved_by: d.moved_by, moved_at: d.moved_at, reason: d.reason };
+      deadCustomers[cid] = { customer_id: cid, moved_by: d.moved_by, moved_at: d.moved_at, reason: d.reason, mover_confirmed: d.mover_confirmed };
       delete rarelyShips[cid];
       closeMoveToDead();
       refreshAfterDeadChange();
@@ -4757,7 +5048,7 @@
         <td>${escapeHtml(cityStateOf(cid) || '—')}</td>
         <td>${loadsByCustomer[cid] ? escapeHtml(formatDateMDY(loadsByCustomer[cid])) : '<span style="color:var(--chalk-dim)">No loads yet</span>'}</td>
         <td>${escapeHtml(formatDateMDY(String(d.moved_at || '').slice(0, 10)))}</td>
-        <td>${d.moved_by ? escapeHtml(titleName(d.moved_by)) : '—'}</td>
+        <td>${escapeHtml(moverLabel(d))}</td>
         <td>${d.note ? escapeHtml(d.note) : '<span style="color:var(--chalk-dim)">—</span>'}</td>
         <td><div class="set-aside-actions"><button class="refresh-btn" onclick="restoreFromRare('${safe}')">Restore</button><button class="refresh-btn btn-dead" onclick="openMoveToDead('${safe}')">Move to Dead</button></div></td>
       </tr>`;
@@ -4770,6 +5061,7 @@
     const city = cityStateOf(cid);
     document.getElementById('rare-modal-sub').textContent = `${customerNameOf(cid)} · ${cid}${city ? ' · ' + city : ''}`;
     document.getElementById('rare-note').value = '';
+    fillWhoSelect('rare-mover');
     document.getElementById('rare-modal-error').style.display = 'none';
     document.getElementById('rare-modal-ok').disabled = false;
     document.getElementById('rare-modal-note').textContent =
@@ -4793,14 +5085,17 @@
     const note = document.getElementById('rare-note').value.trim();
     const ok = document.getElementById('rare-modal-ok');
     const err = document.getElementById('rare-modal-error');
+    err.style.display = 'none';
+    const mover = readMover('rare-mover', 'rare-modal-error');
+    if (!mover) return;
     ok.disabled = true;
     try {
       const res = await fetch(`${endpoint}/rarely-ships/${encodeURIComponent(cid)}`, {
-        method: 'POST', headers: jsonHeaders(), body: JSON.stringify({ moved_by: deadMover(), note }),
+        method: 'POST', headers: jsonHeaders(), body: JSON.stringify({ moved_by: mover, mover_confirmed: true, note }),
       });
       if (!res.ok) throw new Error('save failed');
       const d = await res.json();
-      rarelyShips[cid] = { customer_id: cid, moved_by: d.moved_by, moved_at: d.moved_at, note: d.note };
+      rarelyShips[cid] = { customer_id: cid, moved_by: d.moved_by, moved_at: d.moved_at, note: d.note, mover_confirmed: d.mover_confirmed };
       delete deadCustomers[cid];
       closeMoveToRare();
       refreshAfterSetAsideChange();
@@ -4980,6 +5275,7 @@
           <div class="id-line" style="font-size:0.841rem">${idCityLine(cid)}${fullAddressOf(cid) ? ' · ' + escapeHtml(fullAddressOf(cid)) : ''}</div></div>
         <button class="btn btn-primary btn-big" onclick="openLogCall('${safe}')">Log call</button>
       </div>
+      ${dupBannerHtml(cid)}
       <div class="who-box">${who.join(' · ')}</div>
       <div class="cp-grid">
         <div>${standsHtml}${contactsHtml}</div>
@@ -5025,35 +5321,43 @@
 
   // ---------- Log call dialog ----------
   const LOG_RESULTS = ['Talked', 'Left VM', 'No answer', 'Quoting', 'Won load'];
+  // Quick buttons that fill in the next call date, counted from today.
   const LOG_WHEN = [
-    { k: '1', l: 'Tomorrow', d: 1 }, { k: '7', l: '1 week', d: 7 }, { k: '14', l: '2 weeks', d: 14 },
-    { k: '30', l: '30 days', d: 30 }, { k: 'pick', l: 'Pick a date' }, { k: 'keep', l: 'Leave as is' },
+    { k: '7', l: '1 week', d: 7 }, { k: '14', l: '2 weeks', d: 14 }, { k: '30', l: '30 days', d: 30 },
   ];
   let logCallState = null;
 
   function openLogCall(cid) {
     closeActMenus();
     const c = customers.find(x => x.id === cid);
-    logCallState = { cid, result: 'Talked', when: '7' };
+    logCallState = { cid, result: 'Talked' };
     document.getElementById('log-call-title').textContent = `Log a call — ${c ? displayName(c.name) : cid}`;
-    const who = currentPerson();
+    const who = realPerson();
     const cur = workingNoteFor(cid);
     document.getElementById('log-call-sub').textContent =
-      `Saved as ${who ? titleName(who) : 'no name'} · ${cid}` + (cur.next_touch_date ? ` · next call now ${formatDateMDY(cur.next_touch_date)}` : '');
+      (who ? `Saved as ${titleName(who)} · ` : '') + cid + (cur.next_touch_date ? ` · next call now ${formatDateMDY(cur.next_touch_date)}` : '');
+    // Only ask who is calling when we can't tell.
+    document.getElementById('log-call-who-field').style.display = who ? 'none' : 'block';
+    if (!who) fillWhoSelect('log-call-who');
     document.getElementById('log-call-note').value = '';
     document.getElementById('log-call-date').value = '';
+    document.getElementById('log-call-date').min = todayISO();
     document.getElementById('log-call-error').style.display = 'none';
     document.getElementById('log-call-save').disabled = false;
     renderLogCallChoices();
     document.getElementById('log-call-modal').classList.add('open');
     setTimeout(() => document.getElementById('log-call-note').focus(), 0);
   }
+  function setLogCallWhen(days) {
+    document.getElementById('log-call-date').value = isoFromToday(days);
+    renderLogCallChoices();
+  }
   function renderLogCallChoices() {
     document.getElementById('log-call-results').innerHTML = LOG_RESULTS.map(r =>
       `<button type="button" class="choice ${logCallState.result === r ? 'on' : ''}" onclick="logCallState.result='${r}'; renderLogCallChoices()">${r}</button>`).join('');
+    const cur = document.getElementById('log-call-date').value;
     document.getElementById('log-call-when').innerHTML = LOG_WHEN.map(w =>
-      `<button type="button" class="choice ${logCallState.when === w.k ? 'on' : ''}" onclick="logCallState.when='${w.k}'; renderLogCallChoices()">${w.l}</button>`).join('');
-    document.getElementById('log-call-date').style.display = logCallState.when === 'pick' ? 'block' : 'none';
+      `<button type="button" class="choice quick-btn ${cur && cur === isoFromToday(w.d) ? 'on' : ''}" data-days="${w.d}" onclick="setLogCallWhen(${w.d})">${w.l}</button>`).join('');
   }
   function closeLogCall() {
     document.getElementById('log-call-modal').classList.remove('open');
@@ -5065,16 +5369,27 @@
   // Notes field is left alone.
   async function saveLogCall() {
     if (!logCallState) return;
-    const { cid, result, when } = logCallState;
+    const { cid, result } = logCallState;
     const err = document.getElementById('log-call-error');
     err.style.display = 'none';
     const noteText = document.getElementById('log-call-note').value.trim();
-    let next = null;
-    if (when === 'pick') {
-      next = document.getElementById('log-call-date').value;
-      if (!next) { err.textContent = 'Pick a date for the next call.'; err.style.display = 'block'; return; }
-    } else if (when !== 'keep') {
-      next = isoFromToday(Number(when));
+    // A call can't be saved without a next call date.
+    const next = document.getElementById('log-call-date').value;
+    if (!/^\d{4}-\d{2}-\d{2}$/.test(next) || !parseLocalDate(next)) {
+      err.textContent = 'Pick the date for the next call. A call can\u2019t be saved without one.';
+      err.style.display = 'block';
+      return;
+    }
+    if (next < todayISO()) {
+      err.textContent = 'The next call date can\u2019t be in the past.';
+      err.style.display = 'block';
+      return;
+    }
+    let loggedBy = realPerson();
+    if (!loggedBy) {
+      loggedBy = (document.getElementById('log-call-who') || {}).value || '';
+      if (!loggedBy) { err.textContent = 'Pick your name so the call shows who made it.'; err.style.display = 'block'; return; }
+      rememberWhoami(loggedBy);
     }
     const btn = document.getElementById('log-call-save');
     btn.disabled = true;
@@ -5087,7 +5402,7 @@
     try {
       const res = await fetch(`${endpoint}/note-history/${encodeURIComponent(cid)}`, {
         method: 'POST', headers: jsonHeaders(),
-        body: JSON.stringify({ note: result + (noteText ? ' — ' + noteText : ''), created_by: currentPerson() }),
+        body: JSON.stringify({ note: result + (noteText ? ' — ' + noteText : ''), created_by: loggedBy }),
       });
       if (!res.ok) throw new Error('note failed');
       entry = await res.json();
@@ -5098,12 +5413,10 @@
       return;
     }
 
-    const payload = { last_touched: todayISO() };
-    if (next) payload.next_touch_date = next;
+    const payload = { last_touched: todayISO(), next_touch_date: next };
     if (!hadOwnData) {
       // First time this account gets its own working record: carry over what
       // the row was already showing so nothing appears to vanish.
-      if (!next) payload.next_touch_date = working.next_touch_date || '';
       payload.next_action = working.next_action || '';
       payload.notes = working.notes || '';
     }
