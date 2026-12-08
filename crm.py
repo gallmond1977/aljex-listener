@@ -20,7 +20,9 @@ that applies to every response regardless of which blueprint produced it,
 so it isn't duplicated here.
 """
 
+import json
 import os
+import re
 import sqlite3
 from datetime import datetime, timedelta, timezone
 from functools import wraps
@@ -1493,6 +1495,383 @@ def backfill_branch_links():
 
 @crm_bp.route("/backfill-branch-links", methods=["OPTIONS"])
 def cors_preflight_backfill_branch_links():
+    return "", 204
+
+
+# ---------------------------------------------------------------------------
+# Parent accounts and their locations
+#
+# A parent account (e.g. CINELEASE HEADQUARTERS) is the header for a group of
+# customer records that are really one company with several shipping
+# locations. Unlike the older roll-up (hidden_customers), a linked location
+# stays a full customer of its own: it keeps its own contacts, rep, next call,
+# call log and load history, and shows in every list. The parent is still a
+# shipping customer in its own right too. Linking is manual only (Link to
+# parent account / Unlink); nothing is grouped automatically, except the
+# one-time conversion of existing roll-ups below.
+#
+# Rules: a location has at most one parent; a parent can't itself be a
+# location; a customer that already has locations can't become a location
+# (no nesting). Linking never touches rep assignments.
+# ---------------------------------------------------------------------------
+
+def _ensure_parent_links_table(conn):
+    conn.execute(
+        """
+        CREATE TABLE IF NOT EXISTS parent_links (
+            customer_id TEXT PRIMARY KEY,
+            parent_id TEXT NOT NULL,
+            location_label TEXT,
+            linked_by TEXT,
+            linked_at TEXT,
+            source TEXT
+        )
+        """
+    )
+    conn.execute("CREATE INDEX IF NOT EXISTS idx_parent_links_parent ON parent_links (parent_id)")
+
+
+@crm_bp.route("/parent-links", methods=["GET"])
+@requires_auth
+def get_parent_links():
+    """Every location -> parent link."""
+    conn = get_db()
+    _ensure_parent_links_table(conn)
+    rows = conn.execute("SELECT * FROM parent_links ORDER BY parent_id, customer_id").fetchall()
+    conn.close()
+    return jsonify([dict(r) for r in rows])
+
+
+def _parent_link_problem(conn, customer_id, parent_id):
+    """Why this link isn't allowed, or None if it is."""
+    if not customer_id or not parent_id:
+        return "customer_id and parent_id are both required", 400
+    if customer_id == parent_id:
+        return "A customer can't be its own parent", 400
+    parent_is_location = conn.execute(
+        "SELECT parent_id FROM parent_links WHERE customer_id = ?", (parent_id,)
+    ).fetchone()
+    if parent_is_location:
+        return "That customer is itself a location, so it can't be a parent", 409
+    existing = conn.execute(
+        "SELECT parent_id FROM parent_links WHERE customer_id = ?", (customer_id,)
+    ).fetchone()
+    if existing:
+        if existing["parent_id"] == parent_id:
+            return None
+        return "This customer is already a location of another parent. Unlink it first", 409
+    has_locations = conn.execute(
+        "SELECT 1 FROM parent_links WHERE parent_id = ? LIMIT 1", (customer_id,)
+    ).fetchone()
+    if has_locations:
+        return "This customer has locations of its own, so it can't become a location", 409
+    _ensure_hidden_customers_table(conn)
+    for cid in (customer_id, parent_id):
+        if conn.execute("SELECT 1 FROM hidden_customers WHERE customer_id = ?", (cid,)).fetchone():
+            return f"{cid} is still rolled up (hidden). Turn roll-ups into locations first", 409
+    return None
+
+
+@crm_bp.route("/parent-links", methods=["POST"])
+@requires_auth
+def link_to_parent():
+    """
+    Links one customer to a parent account as a location.
+    Body: {"customer_id": "101759", "parent_id": "101537",
+           "location_label": "Los Angeles", "linked_by": "Bud Mealor"}
+    """
+    body = request.get_json(force=True, silent=True) or {}
+    customer_id = str(body.get("customer_id", "")).strip()
+    parent_id = str(body.get("parent_id", "")).strip()
+    label = str(body.get("location_label", "")).strip()[:80]
+    linked_by = str(body.get("linked_by", "")).strip()[:80]
+    conn = get_db()
+    _ensure_parent_links_table(conn)
+    problem = _parent_link_problem(conn, customer_id, parent_id)
+    if problem:
+        conn.close()
+        return jsonify({"error": problem[0]}), problem[1]
+    now = datetime.now(timezone.utc).isoformat()
+    conn.execute(
+        """
+        INSERT INTO parent_links (customer_id, parent_id, location_label, linked_by, linked_at, source)
+        VALUES (?, ?, ?, ?, ?, 'manual')
+        ON CONFLICT(customer_id) DO UPDATE SET location_label = excluded.location_label
+        """,
+        (customer_id, parent_id, label, linked_by, now),
+    )
+    conn.commit()
+    row = conn.execute("SELECT * FROM parent_links WHERE customer_id = ?", (customer_id,)).fetchone()
+    conn.close()
+    return jsonify(dict(row))
+
+
+@crm_bp.route("/parent-links/<customer_id>/unlink", methods=["POST"])
+@requires_auth
+def unlink_from_parent(customer_id):
+    """Removes a location's link. The customer itself, its contacts and its rep are untouched."""
+    conn = get_db()
+    _ensure_parent_links_table(conn)
+    cur = conn.execute("DELETE FROM parent_links WHERE customer_id = ?", (str(customer_id).strip(),))
+    conn.commit()
+    conn.close()
+    return jsonify({"status": "ok", "customer_id": str(customer_id).strip(), "removed": cur.rowcount})
+
+
+_LABEL_SEP = " \u2014 "  # " — ", what the roll-up tool appended to moved contact names
+
+
+def _contact_label(name):
+    name = name or ""
+    if _LABEL_SEP in name:
+        base, label = name.rsplit(_LABEL_SEP, 1)
+        return base.strip(), label.strip()
+    return name.strip(), ""
+
+
+def _branch_label_candidates(row):
+    out = set()
+    if not row:
+        return out
+    nm = (row["name"] or "").upper()
+    for sep in (" - ", "- ", " -", "-"):
+        if sep in nm:
+            out.add(nm.split(sep, 1)[1].strip())
+            break
+    city = (row["city"] or "").strip().upper()
+    if city:
+        out.add(city)
+    return {x for x in out if x}
+
+
+def _label_matches(label, candidates):
+    lab = (label or "").strip().upper()
+    if not lab:
+        return False
+    for cand in candidates:
+        if lab == cand or lab.startswith(cand + " ") or lab.startswith(cand + ",") or cand.startswith(lab + " "):
+            return True
+    return False
+
+
+def _clean_place(text):
+    """'CARLSTADT  NJ' -> 'Carlstadt', 'ATLANTA, GA' -> 'Atlanta'."""
+    t = re.sub(r"\s+", " ", (text or "").strip())
+    t = re.sub(r"(,\s*|\s+)[A-Za-z]{2}$", "", t).strip(" ,")
+    return t.title() if t.isupper() or t.islower() else t
+
+
+def _location_label(contact_label, brow, candidates):
+    """
+    Name a converted branch. The label the roll-up put on its contact wins
+    when it agrees with the branch's own Aljex record (Atlanta vs CINELEASE -
+    ATL); otherwise the branch's name suffix, then its city.
+    """
+    city = _clean_place((brow or {}).get("city", "") if brow else "")
+    lab = _clean_place(contact_label)
+    if lab:
+        up = lab.upper()
+        if any(up.startswith(c) or c.startswith(up) for c in candidates if len(c) >= 3):
+            return lab
+    if brow:
+        nm = (brow.get("name") or "").upper()
+        m = re.search(r"-\s*(.+)$", nm)
+        if m:
+            suffix = _clean_place(m.group(1))
+            if len(suffix) > 3:
+                return suffix
+    return city or lab
+
+
+def _customer_row(conn, cid):
+    """The customer's Aljex record (name/city/state), from the stored webhook data."""
+    try:
+        row = conn.execute(
+            "SELECT data_json FROM aljex_records WHERE table_name = 'customers' AND record_id = ?", (cid,)
+        ).fetchone()
+    except Exception:
+        return None
+    if not row:
+        return None
+    try:
+        data = json.loads(row["data_json"]) or {}
+    except (TypeError, ValueError):
+        return None
+    return {"id": cid, "name": data.get("name") or "", "city": data.get("city") or "", "state": data.get("state") or ""}
+
+
+def _migrate_rollups(conn, commit):
+    """
+    Turns every hidden roll-up branch back into its own customer, linked to
+    the account it was rolled into. Safe to run again: a branch that has
+    already been converted has no hidden_customers row left, its contacts
+    already sit on the branch, and the link already exists, so nothing is
+    added twice.
+
+    For each branch:
+      * contacts the roll-up copied onto the parent come back to the branch.
+        Matched by source_branch_id, or for older roll-ups by the " — Label"
+        the roll-up put on the name (only when it matches exactly one branch).
+        Moved the same way /fix-customer-id moves rows: only customer_id
+        changes, so each contact keeps its id, dates and updated_at. The
+        " — Label" suffix is taken back off the name. The parent's own main
+        contact is never moved; it's reported instead.
+      * the branch gets its own touch tracking back (service_notes) from its
+        freshest contact, so it can show up in Calls Due / Overdue / My Day.
+      * a parent_links row is written (linked_by / linked_at = who rolled it
+        up and when), then the hidden_customers row is removed.
+    Rep assignments are never touched.
+    """
+    _ensure_hidden_customers_table(conn)
+    _ensure_parent_links_table(conn)
+    hidden = conn.execute(
+        "SELECT * FROM hidden_customers ORDER BY rolled_into, customer_id"
+    ).fetchall()
+    by_parent = {}
+    for h in hidden:
+        by_parent.setdefault(str(h["rolled_into"]), []).append(h)
+
+    report = {"committed": bool(commit), "parents": [], "kept_on_parent": [], "unmatched_labelled": []}
+    for parent_id, rows in by_parent.items():
+        branch_ids = [str(h["customer_id"]) for h in rows]
+        branch_rows = {bid: _customer_row(conn, bid) for bid in branch_ids}
+        cands = {bid: _branch_label_candidates(branch_rows[bid]) for bid in branch_ids}
+        parent_contacts = conn.execute(
+            "SELECT * FROM customer_contacts WHERE customer_id = ? ORDER BY id", (parent_id,)
+        ).fetchall()
+
+        moves = {bid: [] for bid in branch_ids}
+        labels = {bid: "" for bid in branch_ids}
+        for ct in parent_contacts:
+            base, label = _contact_label(ct["name"])
+            target = None
+            src = str(ct["source_branch_id"] or "").strip()
+            if src in moves:
+                target = src
+            elif label:
+                hits = [bid for bid in branch_ids if _label_matches(label, cands[bid])]
+                if len(hits) == 1:
+                    target = hits[0]
+                else:
+                    report["unmatched_labelled"].append(
+                        {"parent_id": parent_id, "contact_id": ct["id"], "name": ct["name"], "candidates": hits}
+                    )
+            if not target:
+                continue
+            if ct["is_primary"]:
+                report["kept_on_parent"].append(
+                    {"parent_id": parent_id, "branch_id": target, "contact_id": ct["id"], "name": ct["name"],
+                     "why": "it is the parent's main contact"}
+                )
+                continue
+            moves[target].append((ct, base if label else (ct["name"] or "").strip()))
+            if label and not labels[target]:
+                labels[target] = label
+
+        parent_report = {"parent_id": parent_id, "locations": []}
+        for h in rows:
+            bid = str(h["customer_id"])
+            brow = branch_rows[bid]
+            label = _location_label(labels[bid], brow, cands[bid])
+            existing_names = {
+                (r["name"] or "").strip().upper()
+                for r in conn.execute("SELECT name FROM customer_contacts WHERE customer_id = ?", (bid,)).fetchall()
+            }
+            has_primary = conn.execute(
+                "SELECT 1 FROM customer_contacts WHERE customer_id = ? AND is_primary = 1", (bid,)
+            ).fetchone() is not None
+            moved, dropped_dupes = [], []
+            for ct, clean in moves[bid]:
+                if clean.upper() in existing_names and clean:
+                    # Same person is already on the branch: don't make a second copy.
+                    dropped_dupes.append(ct["id"])
+                    if commit:
+                        conn.execute("DELETE FROM customer_contacts WHERE id = ?", (ct["id"],))
+                    continue
+                make_primary = 0 if has_primary else 1
+                has_primary = True
+                if commit:
+                    conn.execute(
+                        "UPDATE customer_contacts SET customer_id = ?, name = ?, is_primary = ?, source_branch_id = NULL WHERE id = ?",
+                        (bid, clean, make_primary, ct["id"]),
+                    )
+                existing_names.add(clean.upper())
+                moved.append({"contact_id": ct["id"], "name": clean})
+
+            # Branch touch tracking: fill from the freshest moved contact.
+            fresh = None
+            for ct, _clean in moves[bid]:
+                if ct["last_touched"] and (fresh is None or str(ct["last_touched"]) > str(fresh["last_touched"])):
+                    fresh = ct
+            note_action = None
+            if fresh is not None:
+                note = conn.execute("SELECT * FROM service_notes WHERE customer_id = ?", (bid,)).fetchone()
+                if note is None:
+                    note_action = "created"
+                    if commit:
+                        conn.execute(
+                            """
+                            INSERT INTO service_notes (customer_id, last_touched, next_touch_date, next_action, notes, updated_at)
+                            VALUES (?, ?, ?, ?, '', ?)
+                            """,
+                            (bid, fresh["last_touched"], fresh["next_touch_date"] or "", fresh["next_action"] or "",
+                             fresh["updated_at"] or h["hidden_at"]),
+                        )
+                elif str(fresh["last_touched"]) > str(note["last_touched"] or ""):
+                    note_action = "updated"
+                    if commit:
+                        conn.execute(
+                            """
+                            UPDATE service_notes SET last_touched = ?,
+                                next_touch_date = COALESCE(NULLIF(?, ''), next_touch_date),
+                                next_action = COALESCE(NULLIF(?, ''), next_action),
+                                updated_at = ?
+                            WHERE customer_id = ?
+                            """,
+                            (fresh["last_touched"], fresh["next_touch_date"] or "", fresh["next_action"] or "",
+                             fresh["updated_at"] or note["updated_at"], bid),
+                        )
+
+            if commit:
+                conn.execute(
+                    """
+                    INSERT OR IGNORE INTO parent_links (customer_id, parent_id, location_label, linked_by, linked_at, source)
+                    VALUES (?, ?, ?, ?, ?, 'rollup')
+                    """,
+                    (bid, parent_id, label, h["hidden_by"] or "", h["hidden_at"] or ""),
+                )
+                conn.execute("DELETE FROM hidden_customers WHERE customer_id = ?", (bid,))
+            parent_report["locations"].append({
+                "branch_id": bid, "label": label, "moved_contacts": moved,
+                "duplicates_removed": dropped_dupes, "touch_tracking": note_action,
+            })
+        report["parents"].append(parent_report)
+    if commit:
+        conn.commit()
+    report["branches"] = sum(len(p["locations"]) for p in report["parents"])
+    return report
+
+
+@crm_bp.route("/parent-links/migrate-rollups", methods=["POST"])
+@requires_auth
+def migrate_rollups_to_locations():
+    """
+    One-time (but repeatable) conversion of roll-ups into linked locations.
+    {"commit": false} or no body = dry run that changes nothing.
+    {"commit": true} = apply.
+    """
+    body = request.get_json(force=True, silent=True) or {}
+    conn = get_db()
+    try:
+        report = _migrate_rollups(conn, bool(body.get("commit")))
+    finally:
+        conn.close()
+    return jsonify(report)
+
+
+@crm_bp.route("/parent-links", methods=["OPTIONS"])
+@crm_bp.route("/parent-links/<path:_subpath>", methods=["OPTIONS"])
+def cors_preflight_parent_links(_subpath=None):
     return "", 204
 
 
