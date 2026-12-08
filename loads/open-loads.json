@@ -46,8 +46,8 @@
     "del_hours": "0700-1600",
     "equipment": "Flatbed Hot Shot",
     "weight_lbs": 2600,
-    "carrier_rate": 560,
-    "updated_at": "2026-12-08T16:14:26.783497+00:00",
+    "carrier_rate": 600,
+    "updated_at": "2026-12-08T16:18:49.916699+00:00",
     "lane": "POOLER GA-JACKSONVILLE FL"
   },
   {
@@ -684,7 +684,7 @@
   },
   {
     "pro": "51694",
-    "status": "DISPATCHED",
+    "status": "PICKUP",
     "pu_date": "2026-12-08",
     "pu_city": "MINERVA",
     "pu_state": "OH",
@@ -696,7 +696,7 @@
     "equipment": "Flatbed w/ Tarps",
     "weight_lbs": 42500,
     "carrier_rate": 2600,
-    "updated_at": "2026-12-08T14:46:28.184054+00:00",
+    "updated_at": "2026-12-08T16:19:37.022181+00:00",
     "lane": "MINERVA OH-CONYERS GA"
   },
   {
