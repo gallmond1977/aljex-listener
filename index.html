@@ -715,6 +715,7 @@
   .nm-line .cust-name { white-space: nowrap; overflow: hidden; text-overflow: ellipsis; min-width: 0; }
   .id-line { font-family: 'Inter', sans-serif; font-size: 0.824rem; color: var(--chalk-dim);
     margin-top: 2px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  .pushed-next { font-size: 0.78rem; color: var(--chalk-dim); margin-top: 3px; line-height: 1.25; }
   .chip { display: inline-block; flex: none; font-family: 'Inter', sans-serif; font-size: 0.824rem;
     line-height: 1; text-transform: uppercase; letter-spacing: .04em; padding: 3px 5px; border-radius: 3px;
     border: 1px solid var(--line); color: var(--chalk-dim); background: var(--surface-2); }
@@ -1539,6 +1540,9 @@
   let allLoads = [];
   let loadsByCustomer = {};
   let loadDetailsByCustomer = {};
+  // Every past (today or earlier) load date per customer, used to work out
+  // how often an account usually ships (its call cadence).
+  let loadDatesByCustomer = {};
   let notesByCustomer = {};
   let leadsStatusByKey = {};
   let saveTimers = {};
@@ -1661,6 +1665,7 @@
 
     loadsByCustomer = {};
     loadDetailsByCustomer = {};
+    loadDatesByCustomer = {};
     // Aljex carries loads that are booked but haven't delivered yet. Taking
     // the plain maximum delivery date picked those up, which made "days
     // since load" negative and let a customer with a future booking look
@@ -1678,6 +1683,7 @@
         loadsByCustomer[cid] = d;
         loadDetailsByCustomer[cid] = { date: d, pro: l.id || '' };
       }
+      (loadDatesByCustomer[cid] = loadDatesByCustomer[cid] || new Set()).add(String(d).slice(0, 10));
     });
 
     notesByCustomer = {};
@@ -3090,9 +3096,74 @@
   // (14-30 days), so this becomes the "slipping has gone unaddressed"
   // signal rather than tracking whatever date happened to get typed into
   // "Next touch".
+  // A recent Aljex load counts as a touch with the customer. A planned
+  // next call is treated as handled when the account had a load picked up
+  // or delivered on/after the planned next-call date, or within the last
+  // 7 days. Display/logic only — the stored next-call date is never
+  // rewritten. The next call is "pushed out" to load date + the account's
+  // usual shipping cadence (median gap between its loads over the last
+  // year), or 30 days when there isn't enough history.
+  const RECENT_LOAD_DAYS = 7;
+  const DEFAULT_CALL_CADENCE_DAYS = 30;
+
+  function addDaysISO(dateStr, days) {
+    const d = parseLocalDate(String(dateStr || '').slice(0, 10));
+    if (!d) return '';
+    d.setDate(d.getDate() + days);
+    return localISO(d);
+  }
+
+  function customerCadenceDays(cid) {
+    const cutoff = addDaysISO(todayISO(), -365);
+    const dates = [...(loadDatesByCustomer[cid] || [])].filter(d => d >= cutoff).sort();
+    if (dates.length < 3) return DEFAULT_CALL_CADENCE_DAYS;
+    const gaps = [];
+    for (let i = 1; i < dates.length; i++) {
+      const a = parseLocalDate(dates[i - 1]), b = parseLocalDate(dates[i]);
+      const g = Math.round((b - a) / 86400000);
+      if (g > 0) gaps.push(g);
+    }
+    if (!gaps.length) return DEFAULT_CALL_CADENCE_DAYS;
+    gaps.sort((a, b) => a - b);
+    const mid = Math.floor(gaps.length / 2);
+    const median = gaps.length % 2 ? gaps[mid] : Math.round((gaps[mid - 1] + gaps[mid]) / 2);
+    return Math.max(7, Math.min(60, median));
+  }
+
+  // Returns { loadDate, pushedNext } when a recent load handles the
+  // planned next call, otherwise null.
+  function loadHandledNextCall(cid, nextTouchDate) {
+    const loadDate = cid && loadsByCustomer[cid] ? String(loadsByCustomer[cid]).slice(0, 10) : '';
+    if (!loadDate) return null;
+    const loadDaysAgo = daysSince(loadDate);
+    const next = String(nextTouchDate || '').slice(0, 10);
+    const recent = loadDaysAgo !== null && loadDaysAgo >= 0 && loadDaysAgo <= RECENT_LOAD_DAYS;
+    const onOrAfterNext = !!next && loadDate >= next;
+    if (!recent && !onOrAfterNext) return null;
+    return { loadDate, pushedNext: addDaysISO(loadDate, customerCadenceDays(cid)) };
+  }
+
+  function pushedNextCallHintHtml(cid, nextTouchDate) {
+    const next = String(nextTouchDate || '').slice(0, 10);
+    // Only explain when the planned next call has come due (today or earlier);
+    // a future planned call doesn't need a note.
+    if (!next || next > todayISO()) return '';
+    const h = loadHandledNextCall(cid, next);
+    if (!h || !h.pushedNext) return '';
+    // The pushed date is load + cadence, and never earlier than the planned date.
+    const shown = h.pushedNext > next ? h.pushedNext : next;
+    const txt = shown > todayISO()
+      ? `Load ${formatDateMDY(h.loadDate)} · next call pushed to ${formatDateMDY(shown)}`
+      : `Load ${formatDateMDY(h.loadDate)} counts as a touch`;
+    return `<div class="pushed-next" title="A recent Aljex load counts as a touch, so this account isn't listed under Calls due or Overdue">${escapeHtml(txt)}</div>`;
+  }
+
   const OVERDUE_NEGLECT_DAYS = 15;
 
   function isOverdueFollowup(nextTouchDate, cid, lastTouchedDate) {
+    // Use the same next-call date My Day uses (service note, else sales note).
+    const effectiveNext = cid ? (workingNoteFor(cid).next_touch_date || nextTouchDate) : nextTouchDate;
+    if (loadHandledNextCall(cid, effectiveNext)) return false;
     const loadDate = cid && loadDetailsByCustomer[cid] ? parseLocalDate(loadDetailsByCustomer[cid].date) : null;
     const touchDate = lastTouchedDate ? parseLocalDate(lastTouchedDate) : null;
     const candidates = [loadDate, touchDate].filter(Boolean);
@@ -3441,7 +3512,7 @@
         </td>
         <td>${contactHtml}</td>
         <td>${daysHtml}</td>
-        <td><input type="date" value="${escapeAttr(note.next_touch_date || '')}" onchange="scheduleServiceSave('${safe}')" data-service-field="next_touch_date" title="Next call" class="dt" required /></td>
+        <td><input type="date" value="${escapeAttr(note.next_touch_date || '')}" onchange="scheduleServiceSave('${safe}')" data-service-field="next_touch_date" title="Next call" class="dt" required />${pushedNextCallHintHtml(cid, note.next_touch_date)}</td>
         <td><input type="text" value="${escapeAttr(note.next_action || '')}" placeholder="—" title="${escapeAttr(note.next_action || '')}" onchange="scheduleServiceSave('${safe}')" data-service-field="next_action" /></td>
         <td>${commissionHtml}</td>
         <td>
@@ -4295,7 +4366,8 @@
     const today = todayISO();
     const monday = mondayThisWeek();
 
-    const due = rows.filter(r => r.note.next_touch_date && r.note.next_touch_date <= today)
+    const due = rows.filter(r => r.note.next_touch_date && r.note.next_touch_date <= today &&
+        !loadHandledNextCall(r.cid, r.note.next_touch_date))
       .sort((a, b) => String(a.note.next_touch_date).localeCompare(String(b.note.next_touch_date)));
     const dueSet = new Set(due.map(r => r.cid));
 
@@ -4464,7 +4536,7 @@
         <div><label class="field-label" for="cp-last">Last touched</label>
           <input type="date" class="dt" required id="cp-last" data-cp-field="last_touched" value="${escapeAttr(working.last_touched || '')}" onchange="saveCustomerPageNotes('${safe}')" /></div>
         <div><label class="field-label" for="cp-next">Next call</label>
-          <input type="date" class="dt" required id="cp-next" data-cp-field="next_touch_date" value="${escapeAttr(working.next_touch_date || '')}" onchange="saveCustomerPageNotes('${safe}')" /></div>
+          <input type="date" class="dt" required id="cp-next" data-cp-field="next_touch_date" value="${escapeAttr(working.next_touch_date || '')}" onchange="saveCustomerPageNotes('${safe}')" />${pushedNextCallHintHtml(customerPageCid, working.next_touch_date)}</div>
         ${commField || '<div></div>'}
       </div>
       <div style="margin-bottom:12px"><label class="field-label" for="cp-action">Next action</label>
