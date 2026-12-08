@@ -1221,6 +1221,54 @@
   .score-zero { color: var(--chalk-dim); font-weight: 400 !important; }
   .set-aside-actions { display: flex; gap: 6px; flex-wrap: nowrap; justify-content: flex-end; }
   .set-aside-actions .refresh-btn { white-space: nowrap; }
+
+  /* ===== Parent accounts and their locations ===== */
+  .pa-badge { white-space: nowrap; display: inline-block; background: var(--surface-2); color: var(--brand-blue); border: 1px solid var(--brand-blue);
+    border-radius: 4px; font-family: 'Inter', sans-serif; font-size: .72rem; font-weight: 700; letter-spacing: .04em; padding: .12rem .45rem;
+    text-transform: uppercase; vertical-align: middle; }
+  .pa-badge.loc { color: var(--chalk-dim); border-color: var(--line); white-space: normal; }
+  .pa-badgeline { margin-top: 3px; }
+  .pa-badge-link { cursor: pointer; }
+  .pa-section { margin: 0 0 16px; }
+  .pa-stats { display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); gap: 10px; margin: 0 0 10px; }
+  @media (max-width: 900px) { .pa-stats { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+  .pa-stat { background: var(--surface); border: 1.5px solid var(--line); border-left: 6px solid var(--sec, var(--brand-blue)); border-radius: 10px;
+    padding: .7rem .9rem; box-shadow: var(--shadow); }
+  .pa-stat .n { font-size: 1.45rem; font-weight: 700; line-height: 1.1; }
+  .pa-stat .l { font-size: .86rem; color: var(--chalk-dim); font-weight: 500; margin-top: .3rem; }
+  .pa-stat .s { font-size: .8rem; color: var(--chalk-dim); margin-top: .15rem; }
+  .pa-table { width: 100%; border-collapse: collapse; }
+  .pa-table th { text-align: left; font-family: 'Inter', sans-serif; font-size: .75rem; font-weight: 700; letter-spacing: .05em;
+    text-transform: uppercase; color: var(--chalk-dim); padding: .6rem .7rem; background: var(--surface-2); border-bottom: 1px solid var(--line); }
+  .pa-table td { padding: .65rem .7rem; border-bottom: 1px solid var(--line); vertical-align: middle; font-size: .98rem; }
+  .pa-table tr:last-child td { border-bottom: 0; }
+  .pa-table tr.pa-self td { background: var(--surface-2); }
+  .pa-status { display: inline-block; border-radius: 999px; padding: .12rem .6rem; font-size: .8rem; font-weight: 700; white-space: nowrap; }
+  .pa-status.quiet { background: #ece7f6; color: #45357a; }
+  .pa-status.overdue { background: #fbeecb; color: #7a4f00; }
+  .pa-status.due { background: #dceef7; color: #0a5a7c; }
+  .pa-status.ok { background: #e3f1ea; color: #245c45; }
+  .pa-status.aside { background: #ecebef; color: #4b4856; }
+  .pa-statuses { display: flex; flex-direction: column; gap: 4px; align-items: flex-start; }
+  .pa-mini { font-size: .86rem; color: var(--chalk-dim); }
+  .pa-actions { display: flex; gap: 6px; justify-content: flex-end; flex-wrap: nowrap; }
+  .pa-expand { display: inline-flex; align-items: center; justify-content: center; width: 1.5rem; height: 1.5rem; border: 1.5px solid var(--line);
+    border-radius: 6px; background: var(--surface); color: var(--chalk); font-size: .75rem; cursor: pointer; flex: none; padding: 0; }
+  #service-body tr.pa-child td:first-child { padding-left: 3rem; position: relative; }
+  #service-body tr.pa-child td:first-child::before { content: ""; position: absolute; left: 1.5rem; top: 0; bottom: 50%; width: 1rem;
+    border-left: 2px solid var(--line); border-bottom: 2px solid var(--line); }
+  #service-body tr.pa-parent-row td, #service-body tr.pa-child td { background: var(--surface-2); }
+  .pa-hint { font-size: .9rem; color: var(--chalk-dim); margin: .2rem 0 .6rem; }
+  .pa-example { display: inline-block; background: var(--surface); border: 1.5px dashed var(--line); border-radius: 8px; padding: .2rem .6rem; font-weight: 600; }
+  .pa-results { border: 1.5px solid var(--line); border-radius: 8px; background: var(--surface); overflow: hidden; margin-top: 6px; max-height: 260px; overflow-y: auto; }
+  .pa-result { display: flex; align-items: center; gap: 10px; padding: .55rem .7rem; border-bottom: 1px solid var(--line); cursor: pointer; }
+  .pa-result:last-child { border-bottom: 0; }
+  .pa-result.sel { background: var(--surface-2); }
+  .pa-radio { width: 1.05rem; height: 1.05rem; border-radius: 50%; border: 2px solid var(--chalk-dim); flex: none; }
+  .pa-result.sel .pa-radio { border-color: var(--brand-blue); box-shadow: inset 0 0 0 3px var(--surface); background: var(--brand-blue); }
+  .pa-fixed { border: 1.5px solid var(--line); border-radius: 8px; background: var(--surface-2); padding: .55rem .7rem; }
+  #link-parent-modal input[type=text] { width: 100%; background: var(--surface-2); border: 1.5px solid var(--line); color: var(--chalk);
+    border-radius: 6px; padding: 8px 10px; font-family: 'Inter', sans-serif; font-size: 1rem; }
 </style>
 </head>
 <body>
@@ -1605,32 +1653,11 @@
       </div>
 
       <div class="tool-box">
-        <h2>Roll a branch up to corporate</h2>
-        <p class="tool-sub">Hides a branch under its corporate account and moves its notes up. Can be undone below.</p>
-        <button class="btn" onclick="toggleRollUpForm()">Open</button>
-        <div style="margin-top:10px;"></div>
-      <div class="leads-row" id="roll-up-form" style="display:none; flex-wrap:wrap;">
-        <div class="who">
-          <label for="roll-up-branch">Branch customer #</label>
-          <input type="text" id="roll-up-branch" class="text-input" placeholder="e.g. 102687" style="width:140px;" oninput="previewRollUp()" />
-        </div>
-        <div class="who">
-          <label for="roll-up-corp">Corporate customer #</label>
-          <input type="text" id="roll-up-corp" class="text-input" placeholder="e.g. 102683" style="width:140px;" oninput="previewRollUp()" />
-        </div>
-        <div class="who">
-          <label for="roll-up-label">Branch label</label>
-          <input type="text" id="roll-up-label" class="text-input" placeholder="e.g. Atlanta" style="width:140px;" />
-        </div>
-        <button class="refresh-btn" onclick="runRollUpBranch()">Roll it up</button>
-        <button class="refresh-btn" onclick="previewBackfillLinks()">Reconnect branch addresses</button>
-        <button class="refresh-btn" onclick="toggleRollUpForm()">Cancel</button>
-        <div id="backfill-result" style="flex-basis:100%; margin-top:8px;"></div>
-        <div id="rolled-up-list" style="flex-basis:100%; margin-top:10px;"></div>
-      </div>
-      <p class="empty-note" id="roll-up-preview" style="display:none; margin-bottom:0.5rem;"></p>
-      <p class="empty-note" id="roll-up-result" style="display:none; margin-bottom:1.25rem;"></p>
-
+        <h2>Parent accounts &amp; locations</h2>
+        <p class="tool-sub">A location is its own customer (own contact, rep, next call and loads) shown under a parent account. Link one from its customer page with <b>Link to parent account</b>, or from the parent with <b>+ Link a location</b>. Nothing is grouped automatically.</p>
+        <button class="btn" onclick="runMigrateRollups()">Turn old roll-ups into locations</button>
+        <div id="migrate-result" class="empty-note" style="display:none; margin-top:8px;"></div>
+        <div id="rolled-up-list" style="margin-top:10px;"></div>
       </div>
     </div>
   </div>
@@ -1703,6 +1730,26 @@
     </div>
   </div>
 
+  <div id="link-parent-modal" class="modal-overlay" onclick="if(event.target===this) closeLinkDialog()">
+    <div class="modal-box" role="dialog" aria-labelledby="link-parent-title" style="max-width:620px;">
+      <h2 id="link-parent-title">Link to parent account</h2>
+      <p class="modal-sub" id="link-parent-sub"></p>
+      <div class="modal-field"><span class="field-label" id="link-fixed-label">Customer being linked</span>
+        <div class="pa-fixed" id="link-fixed"></div></div>
+      <div class="modal-field" style="margin-top:12px;"><label class="field-label" for="link-search" id="link-search-label">Parent account</label>
+        <input type="text" id="link-search" placeholder="Search by name or customer #" oninput="renderLinkResults()" autocomplete="off" />
+        <div class="pa-results" id="link-results"></div></div>
+      <div class="modal-field" style="margin-top:12px;"><label class="field-label" for="link-label">Location name (optional, shown in lists)</label>
+        <input type="text" id="link-label" maxlength="80" placeholder="e.g. Atlanta" oninput="renderLinkNote()" /></div>
+      <p class="dead-note" id="link-note"></p>
+      <p class="modal-error" id="link-error"></p>
+      <div class="modal-actions">
+        <button class="btn" onclick="closeLinkDialog()">Cancel</button>
+        <button class="btn btn-primary" id="link-ok" onclick="confirmLinkDialog()">Link to parent</button>
+      </div>
+    </div>
+  </div>
+
   <div id="toast" class="toast" role="status"><span id="toast-text"></span><button class="btn-link" id="toast-undo" style="display:none;">Undo</button></div>
 
   <div id="overdue-reminder-modal" style="display:none;" class="reminder-overlay">
@@ -1745,6 +1792,9 @@
   // These stay out of the Operations CRM list even though Aljex keeps
   // syncing them.
   let hiddenCustomers = {};
+  // Parent accounts: location customer id -> { parent_id, location_label, ... }
+  let parentLinks = {};
+  let loadCountByCustomer = {};
   // Customers someone moved to the Dead Customers tab (customer_id -> {moved_by, moved_at, reason}).
   let deadCustomers = {};
   // Possible duplicate customers from /customer-duplicates (a warning only).
@@ -1840,7 +1890,7 @@
   }
 
   async function loadAll() {
-    const [custRes, repRes, loadRes, notesRes, leadsStatusRes, assignRes, serviceAssignRes, serviceNotesRes, contactsRes, deletedLeadsRes, manualLeadsRes, leadQuotesRes, hiddenRes, noteHistRes, deadRes, rareRes, dupRes] = await Promise.all([
+    const [custRes, repRes, loadRes, notesRes, leadsStatusRes, assignRes, serviceAssignRes, serviceNotesRes, contactsRes, deletedLeadsRes, manualLeadsRes, leadQuotesRes, hiddenRes, noteHistRes, deadRes, rareRes, dupRes, parentLinksRes] = await Promise.all([
       fetchJson("/records/customers?limit=all"),
       fetchJson("/records/salesreps?limit=all"),
       fetchJson("/records/loads?limit=all"),
@@ -1858,6 +1908,7 @@
       fetchJsonOptional("/dead-customers", []),
       fetchJsonOptional("/rarely-ships", []),
       fetchJsonOptional("/customer-duplicates", { groups: [] }),
+      fetchJsonOptional("/parent-links", []),
     ]);
 
     customers = custRes.map(r => r.data);
@@ -1867,6 +1918,7 @@
     loadsByCustomer = {};
     loadDetailsByCustomer = {};
     loadDatesByCustomer = {};
+    loadCountByCustomer = {};
     // Aljex carries loads that are booked but haven't delivered yet. Taking
     // the plain maximum delivery date picked those up, which made "days
     // since load" negative and let a customer with a future booking look
@@ -1885,6 +1937,7 @@
         loadDetailsByCustomer[cid] = { date: d, pro: l.id || '' };
       }
       (loadDatesByCustomer[cid] = loadDatesByCustomer[cid] || new Set()).add(String(d).slice(0, 10));
+      loadCountByCustomer[cid] = (loadCountByCustomer[cid] || 0) + 1;
     });
 
     notesByCustomer = {};
@@ -1913,6 +1966,8 @@
 
     hiddenCustomers = {};
     (hiddenRes || []).forEach(h => { hiddenCustomers[h.customer_id] = h; });
+    parentLinks = {};
+    (parentLinksRes || []).forEach(l => { parentLinks[String(l.customer_id)] = l; });
 
     deadCustomers = {};
     (deadRes || []).forEach(d => { deadCustomers[d.customer_id] = d; });
@@ -3508,7 +3563,7 @@
     body.innerHTML = rows.map(r => `
       <tr>
         <td>
-          <div class="cust-name cust-name-link" onclick="openCustomerDetail('${escapeAttr(r.cid)}')" title="Open customer detail">${escapeHtml(displayName(r.name))}</div>
+          <div class="cust-name cust-name-link" onclick="openCustomerDetail('${escapeAttr(r.cid)}')" title="Open customer detail">${escapeHtml(custLabel(r.cid))}</div>
           <div class="cust-id">${escapeHtml(r.cid)}</div>
         </td>
         <td>${escapeHtml(titleName(r.rep))}</td>
@@ -3546,7 +3601,7 @@
 
     document.getElementById('overdue-reminder-list').innerHTML = overdueList.map(o => `
       <div class="reminder-item">
-        <div class="reminder-item-name">${escapeHtml(o.name)}</div>
+        <div class="reminder-item-name">${escapeHtml(custLabel(o.cid))}</div>
         <div class="reminder-item-due">${o.neverContacted ? 'No load or touch on file at all' : `No contact in ${o.overdueDays} days`}</div>
       </div>
     `).join("");
@@ -3653,6 +3708,288 @@
     sel.value = serviceStatusFilter;
   }
 
+  // ===== Parent accounts and locations =====
+  function parentOf(cid) { const l = parentLinks[String(cid)]; return l ? String(l.parent_id) : null; }
+  function locationsOf(pid) {
+    return Object.values(parentLinks).filter(l => String(l.parent_id) === String(pid)).map(l => String(l.customer_id))
+      .sort((a, b) => locationLabelOf(a).localeCompare(locationLabelOf(b)));
+  }
+  function isParentAccount(cid) { return Object.values(parentLinks).some(l => String(l.parent_id) === String(cid)); }
+  function locationLabelOf(cid) {
+    const l = parentLinks[String(cid)];
+    if (l && String(l.location_label || '').trim()) return titleName(String(l.location_label).trim());
+    return customerNameOf(cid);
+  }
+  // "Atlanta (Cinelease Headquarters)" for a location, the plain name otherwise.
+  function custLabel(cid) {
+    const pid = parentOf(cid);
+    return pid ? `${locationLabelOf(cid)} (${customerNameOf(pid)})` : customerNameOf(cid);
+  }
+  let collapsedParents = new Set();
+  try { collapsedParents = new Set(JSON.parse(localStorage.getItem('crmCollapsedParents') || '[]')); } catch (e) {}
+  function toggleParentRows(pid) {
+    if (collapsedParents.has(pid)) collapsedParents.delete(pid); else collapsedParents.add(pid);
+    try { localStorage.setItem('crmCollapsedParents', JSON.stringify([...collapsedParents])); } catch (e) {}
+    renderServiceRoster();
+  }
+  // Orders My Customers rows so each parent is followed by its own locations.
+  function groupRosterRows(rows) {
+    const inList = new Set(rows.map(r => r.cid));
+    const byCid = new Map(rows.map(r => [r.cid, r]));
+    const out = [];
+    rows.forEach(r => {
+      const pid = parentOf(r.cid);
+      if (pid && inList.has(pid)) return;  // drawn under its parent
+      const locs = locationsOf(r.cid);
+      if (locs.length) {
+        const collapsed = collapsedParents.has(r.cid);
+        const shown = locs.filter(x => inList.has(x));
+        out.push({ r, g: { cls: ' pa-parent-row', hide: false, child: false,
+          expand: shown.length ? `<button class="pa-expand" title="${collapsed ? 'Show' : 'Hide'} locations" aria-expanded="${!collapsed}" onclick="toggleParentRows('${escapeAttr(r.cid)}')">${collapsed ? '&#9654;' : '&#9660;'}</button>` : '',
+          badge: `<div class="pa-badgeline"><span class="pa-badge">Parent · ${locs.length} location${locs.length === 1 ? '' : 's'}</span></div>` } });
+        shown.forEach(x => out.push({ r: byCid.get(x), g: { cls: ' pa-child', hide: collapsed, child: true, expand: '',
+          badge: `<div class="pa-badgeline"><span class="pa-badge loc" title="Location of ${escapeAttr(customerNameOf(r.cid))}">Location</span></div>` } }));
+      } else if (pid) {
+        out.push({ r, g: { cls: '', hide: false, child: true, expand: '',
+          badge: `<div class="pa-badgeline"><span class="pa-badge loc pa-badge-link" onclick="openCustomerDetail('${escapeAttr(pid)}')" title="Open the parent account">Location · ${escapeHtml(customerNameOf(pid))}</span></div>` } });
+      } else {
+        out.push({ r, g: { cls: '', hide: false, child: false, expand: '', badge: '' } });
+      }
+    });
+    return out;
+  }
+
+  // Status of one account for the parent page (same rules as My Day).
+  function accountStatusOf(cid) {
+    if (isDead(cid)) return { key: 'aside', tags: [['aside', 'Dead customer']] };
+    if (isRare(cid)) return { key: 'aside', tags: [['aside', 'Rarely ships']] };
+    const note = workingNoteFor(cid);
+    const today = todayISO();
+    const tags = [];
+    const due = note.next_touch_date && note.next_touch_date <= today && !loadHandledNextCall(cid, note.next_touch_date);
+    const overdue = !due && isOverdueFollowup(note.next_touch_date, cid, note.last_touched);
+    if (due) tags.push(['due', 'Call due']);
+    if (overdue) tags.push(['overdue', 'Overdue follow-up']);
+    const days = daysSince(loadsByCustomer[cid]);
+    const quiet = days === null || days >= 60;
+    if (days === null) tags.push(['quiet', 'No loads']);
+    else if (days >= 60) tags.push(['quiet', 'No loads 60+']);
+    if (!tags.length) tags.push(['ok', days !== null && days < 15 ? 'Shipping' : 'On track']);
+    return { due, overdue, quiet, tags };
+  }
+
+  function parentSectionHtml(pid) {
+    const locs = locationsOf(pid);
+    const members = [pid, ...locs];
+    const st = new Map(members.map(m => [m, accountStatusOf(m)]));
+    const totalLoads = members.reduce((n, m) => n + (loadCountByCustomer[m] || 0), 0);
+    const loadParts = members.filter(m => loadCountByCustomer[m]).sort((a, b) => loadCountByCustomer[b] - loadCountByCustomer[a])
+      .map(m => `${m === pid ? 'HQ' : locationLabelOf(m)} ${loadCountByCustomer[m]}`);
+    let lastLoad = null, lastBy = null;
+    members.forEach(m => { const d = loadsByCustomer[m]; if (d && (!lastLoad || new Date(d) > new Date(lastLoad))) { lastLoad = d; lastBy = m; } });
+    const cnt = k => members.filter(m => st.get(m)[k]).length;
+    const nDue = cnt('due'), nOver = cnt('overdue'), nQuiet = members.filter(m => st.get(m).quiet && !st.get(m).key).length;
+    const whoOf = k => { const w = members.filter(m => st.get(m)[k]).map(m => m === pid ? 'HQ' : locationLabelOf(m)); return w.length ? w.slice(0, 4).join(', ') + (w.length > 4 ? ` +${w.length - 4}` : '') : 'none'; };
+    const box = (color, n, l, sub) => `<div class="pa-stat" style="--sec:${color}"><div class="n">${n}</div><div class="l">${l}</div><div class="s">${escapeHtml(sub)}</div></div>`;
+    const stats = `<div class="pa-stats">
+      ${box('#0a6e97', locs.length, locs.length === 1 ? 'Location' : 'Locations', 'HQ is tracked too')}
+      ${box('#2d6a52', totalLoads, 'Loads, all locations', loadParts.join(' · ') || 'none yet')}
+      ${box('#2d6a52', lastLoad ? formatDateMDY(lastLoad) : '—', 'Last load, any location', lastLoad ? `${daysSince(lastLoad)} days ago · ${lastBy === pid ? 'HQ' : locationLabelOf(lastBy)}` : 'no loads on record')}
+      ${box('#0a6e97', nDue, 'Calls due', whoOf('due'))}
+      ${box('#8a5b00', nOver, 'Overdue follow-ups', whoOf('overdue'))}
+      ${box('#45357a', nQuiet, 'No loads 60+ days', 'gone quiet, incl. never shipped')}
+    </div>`;
+    const ex = locs[0] ? `${locationLabelOf(locs[0])} (${customerNameOf(pid)})` : `Location (${customerNameOf(pid)})`;
+    const rowHtml = m => {
+      const c = customers.find(x => x.id === m) || {};
+      const safe = escapeAttr(m);
+      const contacts = contactsByCustomer[m] || [];
+      const primary = contacts.find(ct => ct.is_primary) || contacts[0];
+      const contact = primary ? displayName(primary.name || '', true) : (c.contact1 ? displayName(c.contact1, true) : '');
+      const svc = serviceAssignments[m] && serviceAssignments[m].service_rep;
+      const rep = svc || repLabelOf(effectiveRep(c)) || '';
+      const days = daysSince(loadsByCustomer[m]);
+      const daysHtml = days === null ? '<span class="days-none">No loads</span>'
+        : `<span class="days-cell"><span class="days-badge ${days >= 30 ? 'days-alert' : days >= 14 ? 'days-warn' : 'days-ok'}">${days}</span><span class="days-date">${escapeHtml(formatDateMDY(loadsByCustomer[m]))}</span></span>`;
+      const note = workingNoteFor(m);
+      const s2 = st.get(m);
+      const nameHtml = m === pid
+        ? `<span class="cust-name">Headquarters</span> <span class="pa-mini">(this account)</span>`
+        : `<span class="cust-name cust-name-link" onclick="openCustomerDetail('${safe}')" title="Open this location">${escapeHtml(locationLabelOf(m))}</span>`;
+      return `<tr class="${m === pid ? 'pa-self' : ''}">
+        <td><div class="nm-line">${nameHtml}</div><div class="id-line" title="${escapeAttr(fullAddressOf(m))}">${idCityLine(m)}${loadCountByCustomer[m] ? ' · ' + loadCountByCustomer[m] + ' loads' : ''}</div></td>
+        <td>${contact ? escapeHtml(contact) : '<span class="pa-mini">No contact</span>'}</td>
+        <td>${rep ? escapeHtml(titleName(rep)) : '<span class="pa-mini">Nobody</span>'}</td>
+        <td>${daysHtml}</td>
+        <td>${note.last_touched ? escapeHtml(formatDateMDY(note.last_touched)) : '—'}</td>
+        <td>${note.next_touch_date ? escapeHtml(formatDateMDY(note.next_touch_date)) : '—'}</td>
+        <td><div class="pa-statuses">${s2.tags.map(t => `<span class="pa-status ${t[0]}">${t[1]}</span>`).join('')}</div></td>
+        <td><div class="pa-actions"><button class="btn btn-log" onclick="openLogCall('${safe}')">Log call</button>${m === pid ? '' : `<button class="refresh-btn" onclick="unlinkLocation('${safe}')">Unlink</button>`}</div></td>
+      </tr>`;
+    };
+    return `<div class="pa-section" id="pa-section">
+      <div class="sec-hd tone-due"><h2>Locations <span class="count-pill">${locs.length}</span></h2>
+        <button class="btn" onclick="openLinkDialog('${escapeAttr(pid)}', 'addLocation')">+ Link a location</button></div>
+      ${stats}
+      <div class="pa-hint">Each location is its own customer with its own contact, rep, next call and load history. In Calls Due and Overdue it shows as <span class="pa-example">${escapeHtml(ex)}</span></div>
+      <div class="roster"><table class="pa-table">
+        <thead><tr><th style="width:23%">Location</th><th style="width:13%">Contact</th><th style="width:11%">Rep</th><th style="width:13%">Days since load</th>
+          <th style="width:9%">Last contact</th><th style="width:9%">Next call</th><th style="width:12%">Status</th><th style="width:10%"></th></tr></thead>
+        <tbody>${members.map(rowHtml).join('')}</tbody>
+      </table></div>
+    </div>`;
+  }
+
+  async function unlinkLocation(cid) {
+    const pid = parentOf(cid);
+    if (!pid) return;
+    if (!await askConfirm(`Unlink ${locationLabelOf(cid)} from ${customerNameOf(pid)}?\n\nIt stays a customer with its own contacts, rep, notes and loads. It just won't show under ${customerNameOf(pid)} anymore.`, 'Unlink')) return;
+    try {
+      const res = await fetch(`${endpoint}/parent-links/${encodeURIComponent(cid)}/unlink`, { method: 'POST', headers: jsonHeaders() });
+      if (!res.ok) throw new Error('unlink failed');
+      delete parentLinks[cid];
+      afterParentLinkChange();
+      showToast(`${customerNameOf(cid)} unlinked from ${customerNameOf(pid)}.`);
+    } catch (e) {
+      alert("Couldn't unlink — try again.");
+    }
+  }
+  function afterParentLinkChange() {
+    renderServiceRoster();
+    renderMyDay();
+    renderOverdueReport();
+    if (currentTab === 'customer') renderCustomerPage();
+  }
+
+  // ----- Link dialog -----
+  let linkState = null;
+  function guessLocationLabel(cid) {
+    const c = customers.find(x => x.id === cid) || {};
+    const nm = String(c.name || '');
+    const m = nm.match(/\s*-\s*(.+)$/);
+    const city = String(c.city || '').trim();
+    if (m && m[1].trim().length > 2) {
+      const suf = m[1].trim();
+      // Aljex cuts names off ("LOS ANGELE"); use the full city when it starts the same way.
+      if (city && city.toUpperCase().startsWith(suf.toUpperCase())) return titleName(city);
+      return titleName(suf);
+    }
+    return city ? titleName(city) : '';
+  }
+  function validParentFor(p, child) {
+    return p && p !== child && !hiddenCustomers[p] && !parentLinks[p];
+  }
+  function validLocationFor(ch, parent) {
+    return ch && ch !== parent && !hiddenCustomers[ch] && !parentLinks[ch] && !isParentAccount(ch);
+  }
+  function openLinkDialog(cid, mode) {
+    closeActMenus();
+    linkState = { cid, mode: mode || 'toParent', selected: null };
+    const toParent = linkState.mode === 'toParent';
+    document.getElementById('link-parent-title').textContent = toParent ? 'Link to parent account' : 'Link a location';
+    document.getElementById('link-parent-sub').textContent = toParent
+      ? 'This customer will show as a location under the parent. It keeps its own contact, rep, next call date, calls and load history. Nothing is grouped automatically.'
+      : 'The customer you pick will show as a location under this account. It keeps its own contact, rep, next call date, calls and load history.';
+    document.getElementById('link-fixed-label').textContent = toParent ? 'Customer being linked' : 'Parent account';
+    const city = cityStateOf(cid);
+    const n = loadCountByCustomer[cid] || 0;
+    document.getElementById('link-fixed').innerHTML = `<div class="nm-line"><span class="cust-name">${escapeHtml(customerNameOf(cid))}</span></div>
+      <div class="id-line">${escapeHtml(cid)}${city ? ' · ' + escapeHtml(city) : ''} · ${n} load${n === 1 ? '' : 's'}${loadsByCustomer[cid] ? ' · last load ' + escapeHtml(formatDateMDY(loadsByCustomer[cid])) : ''}</div>`;
+    document.getElementById('link-search-label').textContent = toParent ? 'Parent account' : 'Customer to add as a location';
+    const first = String((customers.find(x => x.id === cid) || {}).name || '').split(/[\s\-\/]+/).filter(Boolean)[0] || '';
+    document.getElementById('link-search').value = toParent ? first.toLowerCase() : '';
+    document.getElementById('link-label').value = toParent ? guessLocationLabel(cid) : '';
+    document.getElementById('link-error').style.display = 'none';
+    document.getElementById('link-ok').disabled = false;
+    renderLinkResults();
+    document.getElementById('link-parent-modal').classList.add('open');
+    setTimeout(() => document.getElementById('link-search').focus(), 0);
+  }
+  function closeLinkDialog() { document.getElementById('link-parent-modal').classList.remove('open'); linkState = null; }
+  function renderLinkResults() {
+    if (!linkState) return;
+    const q = document.getElementById('link-search').value.trim().toUpperCase();
+    const out = document.getElementById('link-results');
+    const toParent = linkState.mode === 'toParent';
+    const ok = c => toParent ? validParentFor(c.id, linkState.cid) : validLocationFor(c.id, linkState.cid);
+    let matches = q.length < 2 ? [] : customers.filter(c => ok(c) && ((c.name || '').toUpperCase().includes(q) || String(c.id || '').includes(q)));
+    // Existing parents first, then by loads.
+    matches.sort((a, b) => (isParentAccount(b.id) - isParentAccount(a.id)) || ((loadCountByCustomer[b.id] || 0) - (loadCountByCustomer[a.id] || 0)));
+    matches = matches.slice(0, 8);
+    if (linkState.selected && !matches.some(c => c.id === linkState.selected)) {
+      const sc = customers.find(c => c.id === linkState.selected);
+      if (sc) matches.unshift(sc);
+    }
+    if (!matches.length) {
+      out.innerHTML = `<div class="pa-result" style="cursor:default"><span class="pa-mini">${q.length < 2 ? 'Type at least 2 letters.' : (toParent ? 'No valid parent matches. Locations and rolled-up records can’t be parents.' : 'No customer matches that can be a location.')}</span></div>`;
+    } else {
+      out.innerHTML = matches.map(c => {
+        const nLocs = locationsOf(c.id).length;
+        const city = cityStateOf(c.id);
+        return `<div class="pa-result${linkState.selected === c.id ? ' sel' : ''}" onclick="selectLinkTarget('${escapeAttr(c.id)}')"><span class="pa-radio"></span>
+          <div style="flex:1; min-width:0"><div class="nm-line"><span class="cust-name">${escapeHtml(displayName(c.name) || c.id)}</span>${nLocs ? ` <span class="pa-badge">Parent · ${nLocs} location${nLocs === 1 ? '' : 's'}</span>` : ''}</div>
+          <div class="id-line">${escapeHtml(c.id)}${city ? ' · ' + escapeHtml(city) : ''} · ${loadCountByCustomer[c.id] || 0} loads</div></div></div>`;
+      }).join('');
+    }
+    renderLinkNote();
+  }
+  function selectLinkTarget(id) {
+    linkState.selected = id;
+    if (linkState.mode === 'addLocation') document.getElementById('link-label').value = guessLocationLabel(id);
+    renderLinkResults();
+  }
+  function renderLinkNote() {
+    if (!linkState) return;
+    const toParent = linkState.mode === 'toParent';
+    const child = toParent ? linkState.cid : linkState.selected;
+    const parent = toParent ? linkState.selected : linkState.cid;
+    const label = document.getElementById('link-label').value.trim() || (child ? customerNameOf(child) : 'This location');
+    document.getElementById('link-note').innerHTML = parent
+      ? `In Calls Due and Overdue this location will show as <b>${escapeHtml(titleName(label))} (${escapeHtml(customerNameOf(parent))})</b>. Rep assignments don't change. You can undo this anytime with Unlink.`
+      : 'Pick one account above. A location can have only one parent.';
+  }
+  async function confirmLinkDialog() {
+    if (!linkState) return;
+    const toParent = linkState.mode === 'toParent';
+    const child = toParent ? linkState.cid : linkState.selected;
+    const parent = toParent ? linkState.selected : linkState.cid;
+    const err = document.getElementById('link-error');
+    if (!child || !parent) { err.textContent = 'Pick an account first.'; err.style.display = 'block'; return; }
+    const ok = document.getElementById('link-ok');
+    ok.disabled = true;
+    try {
+      const res = await fetch(`${endpoint}/parent-links`, {
+        method: 'POST', headers: jsonHeaders(),
+        body: JSON.stringify({ customer_id: child, parent_id: parent, location_label: document.getElementById('link-label').value.trim(), linked_by: deadMover() }),
+      });
+      const d = await res.json().catch(() => ({}));
+      if (!res.ok) throw new Error(d.error || 'link failed');
+      parentLinks[String(child)] = d;
+      closeLinkDialog();
+      afterParentLinkChange();
+      showToast(`${locationLabelOf(child)} is now a location of ${customerNameOf(parent)}.`);
+    } catch (e) {
+      err.textContent = "Couldn't link: " + e.message;
+      err.style.display = 'block';
+      ok.disabled = false;
+    }
+  }
+  async function runMigrateRollups() {
+    const out = document.getElementById('migrate-result');
+    out.style.display = 'block';
+    out.textContent = 'Checking…';
+    try {
+      const dry = await (await fetch(`${endpoint}/parent-links/migrate-rollups`, { method: 'POST', headers: jsonHeaders(), body: '{}' })).json();
+      if (!dry.branches) { out.textContent = 'Nothing to convert — there are no rolled-up branches left.'; return; }
+      if (!await askConfirm(`Turn ${dry.branches} rolled-up branch${dry.branches === 1 ? '' : 'es'} under ${dry.parents.length} account${dry.parents.length === 1 ? '' : 's'} back into their own customers, linked as locations? Their contacts move back onto each branch with their dates.`, 'Convert')) { out.style.display = 'none'; return; }
+      const res = await (await fetch(`${endpoint}/parent-links/migrate-rollups`, { method: 'POST', headers: jsonHeaders(), body: JSON.stringify({ commit: true }) })).json();
+      out.textContent = `Done — ${res.branches} branch${res.branches === 1 ? '' : 'es'} are locations now.`;
+      await loadAll();
+    } catch (e) {
+      out.textContent = "Couldn't convert — try again.";
+    }
+  }
+
   function renderServiceRoster() {
     const repName = document.getElementById('service-whoami-select').value;
     const allRows = buildMyCustomerRows(repName);
@@ -3681,7 +4018,7 @@
       return;
     }
 
-    body.innerHTML = rows.map(r => {
+    body.innerHTML = groupRosterRows(rows).map(({ r, g }) => {
       const c = r.c;
       const cid = c.id;
       const safe = escapeAttr(cid);
@@ -3744,9 +4081,9 @@
           ? `<button class="danger" onclick="closeActMenus(); releaseCustomerOverride('${safe}', customerNameOf('${safe}'))">Release assignment</button>` : '',
       ].join('');
 
-      return `<tr class="${rowClass}" data-service-cid="${safe}" data-kind="${r.kind}">
+      return `<tr class="${rowClass}${g.cls}" data-service-cid="${safe}" data-kind="${r.kind}"${g.hide ? ' style="display:none"' : ''}>
         <td>
-          <div class="nm-line"><span class="cust-name cust-name-link" onclick="openCustomerDetail('${safe}')" title="${escapeAttr(c.name || '')} — open customer">${escapeHtml(displayName(c.name) || "—")}</span>${chip}</div>
+          <div class="nm-line">${g.expand}<span class="cust-name cust-name-link" onclick="openCustomerDetail('${safe}')" title="${escapeAttr(c.name || '')} — open customer">${escapeHtml((g.child ? locationLabelOf(cid) : displayName(c.name)) || "—")}</span>${chip}</div>${g.badge}
           <div class="id-line" title="${escapeAttr(fullAddressOf(cid))}">${idCityLine(cid)}</div>
           <input type="hidden" value="${escapeAttr(note.last_touched || '')}" data-service-field="last_touched" />
         </td>
@@ -4290,9 +4627,12 @@
     out.innerHTML = matches.map(c => {
       const rolled = hiddenCustomers[c.id];
       const corp = rolled ? customers.find(x => x.id === rolled.rolled_into) : null;
+      const pid = parentOf(c.id);
+      const nLocs = locationsOf(c.id).length;
       const meta = rolled
         ? `${c.id} · under ${corp ? displayName(corp.name || rolled.rolled_into) : rolled.rolled_into}`
-        : `${c.id}${cityStateOf(c.id) ? ' · ' + cityStateOf(c.id) : ''}`;
+        : `${c.id}${cityStateOf(c.id) ? ' · ' + cityStateOf(c.id) : ''}` +
+          (pid ? ` · location of ${customerNameOf(pid)}` : nLocs ? ` · parent of ${nLocs} location${nLocs === 1 ? '' : 's'}` : '');
       return `<div class="gs-row" onclick="openCustomerDetail('${escapeAttr(c.id)}')">
         <span class="gs-name">${escapeHtml(displayName(c.name) || c.id)}</span>
         <span class="gs-meta">${escapeHtml(meta)}</span>
@@ -4593,7 +4933,7 @@
     const cid = escapeAttr(r.cid);
     return `<div class="day-item${team ? ' team' : ''}${done ? ' done' : ''}">
       <div style="min-width:0">
-        <div class="nm-line"><span class="cust-name cust-name-link" onclick="openCustomerDetail('${cid}')" title="Open customer">${escapeHtml(displayName(r.c ? (r.c.name || r.cid) : r.cid))}</span></div>
+        <div class="nm-line"><span class="cust-name cust-name-link" onclick="openCustomerDetail('${cid}')" title="Open customer">${escapeHtml(custLabel(r.cid))}</span></div>
         <div class="id-line">${idCityLine(r.cid)}</div>
       </div>
       ${team ? `<div class="day-who">${escapeHtml(titleName(r.who || ''))}</div>` : ''}
@@ -5150,6 +5490,11 @@
     if (svc && !sameName(svc, salesName)) who.push(`<strong>${escapeHtml(titleName(svc))}</strong> works it for operations`);
     else if (svc) who.push(`also on the operations list`);
     if (!who.length) who.push('Nobody is working this account yet.');
+    const myParent = parentOf(cid);
+    const myLocs = locationsOf(cid);
+    if (myParent) {
+      who.push(`Location of <span class="cust-name-link" onclick="openCustomerDetail('${escapeAttr(myParent)}')">${escapeHtml(customerNameOf(myParent))}</span>${parentLinks[cid].location_label ? ' as “' + escapeHtml(locationLabelOf(cid)) + '”' : ''} <button class="btn-link" onclick="unlinkLocation('${safe}')">Unlink</button>`);
+    }
     if (hidden && hidden.parent_customer_id) {
       who.push(`rolled up under <span class="cust-name-link" onclick="openCustomerDetail('${escapeAttr(hidden.parent_customer_id)}')">${escapeHtml(hidden.parent_customer_id)}</span>`);
     }
@@ -5268,20 +5613,22 @@
     else smalls.push(`<button class="btn btn-dead" onclick="openMoveToDead('${safe}')">Move to Dead</button>`);
     if (isRare(cid)) smalls.push(`<span class="rare-badge">Rarely ships · moved ${escapeHtml(formatDateMDY(String(rarelyShips[cid].moved_at || '').slice(0, 10)))}${rarelyShips[cid].note ? ' · ' + escapeHtml(rarelyShips[cid].note) : ''}</span><button class="btn" onclick="restoreFromRare('${safe}')">Restore</button>`);
     else smalls.push(`<button class="btn btn-rare" onclick="openMoveToRare('${safe}')">Move to Rarely Ships</button>`);
+    if (!myParent && !myLocs.length && !hidden) smalls.push(`<button class="btn-link" onclick="openLinkDialog('${safe}', 'toParent')">Link to parent account</button>`);
 
     el.innerHTML = `${back}
       <div class="cust-hero">
-        <div><h1 class="page-title">${escapeHtml(displayName(c.name) || cid)}</h1>
+        <div><h1 class="page-title">${escapeHtml(displayName(c.name) || cid)}${myLocs.length ? ` <span class="pa-badge">Parent account · ${myLocs.length} location${myLocs.length === 1 ? '' : 's'}</span>` : ''}${myParent ? ` <span class="pa-badge loc pa-badge-link" onclick="openCustomerDetail('${escapeAttr(myParent)}')">Location · ${escapeHtml(customerNameOf(myParent))}</span>` : ''}</h1>
           <div class="id-line" style="font-size:0.841rem">${idCityLine(cid)}${fullAddressOf(cid) ? ' · ' + escapeHtml(fullAddressOf(cid)) : ''}</div></div>
         <button class="btn btn-primary btn-big" onclick="openLogCall('${safe}')">Log call</button>
       </div>
       ${dupBannerHtml(cid)}
       <div class="who-box">${who.join(' · ')}</div>
+      ${myLocs.length ? parentSectionHtml(cid) : ''}
       <div class="cp-grid">
         <div>${standsHtml}${contactsHtml}</div>
         <div>
           <div class="cp-box"><h2>Notes &amp; calls — newest first</h2>${historyHtml}</div>
-          <div class="cp-box${customerLoadsAll ? ' loads-all' : ''}" id="loads-box"><h2>Last 10 loads</h2>${loadsHtml}</div>
+          <div class="cp-box${customerLoadsAll ? ' loads-all' : ''}" id="loads-box"><h2>Last 10 loads${myLocs.length ? ' — this account (HQ) only' : ''}</h2>${loadsHtml}</div>
           ${smalls.length ? `<div class="cp-small-actions">${smalls.join('')}</div>` : ''}
         </div>
       </div>`;
