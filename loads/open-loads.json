@@ -1,22 +1,5 @@
 [
   {
-    "pro": "51709",
-    "status": "OPEN",
-    "pu_date": "2026-12-08",
-    "pu_city": "COLUMBIA",
-    "pu_state": "SC",
-    "pu_hours": "0730-1530",
-    "del_date": "2026-12-08",
-    "del_city": "ATLANTA",
-    "del_state": "GA",
-    "del_hours": "0800-1600",
-    "equipment": "Van",
-    "weight_lbs": 44000,
-    "carrier_rate": 850,
-    "updated_at": "2026-12-08T14:32:56.536629+00:00",
-    "lane": "COLUMBIA SC-ATLANTA GA"
-  },
-  {
     "pro": "51710",
     "status": "OPEN",
     "pu_date": "2026-12-08",
@@ -735,5 +718,22 @@
     "carrier_rate": 2600,
     "updated_at": "2026-12-08T14:46:28.184054+00:00",
     "lane": "MINERVA OH-CONYERS GA"
+  },
+  {
+    "pro": "51709",
+    "status": "COVERED",
+    "pu_date": "2026-12-08",
+    "pu_city": "COLUMBIA",
+    "pu_state": "SC",
+    "pu_hours": "0730-1530",
+    "del_date": "2026-12-08",
+    "del_city": "ATLANTA",
+    "del_state": "GA",
+    "del_hours": "0800-1600",
+    "equipment": "Van",
+    "weight_lbs": 44000,
+    "carrier_rate": 850,
+    "updated_at": "2026-12-08T15:19:25.204491+00:00",
+    "lane": "COLUMBIA SC-ATLANTA GA"
   }
 ]
