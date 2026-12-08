@@ -47,25 +47,8 @@
     "equipment": "Flatbed w/ Tarps",
     "weight_lbs": 42500,
     "carrier_rate": 2500,
-    "updated_at": "2026-12-08T13:19:47.766577+00:00",
+    "updated_at": "2026-12-08T13:24:34.511110+00:00",
     "lane": "MINERVA OH-CONYERS GA"
-  },
-  {
-    "pro": "51707",
-    "status": "OPEN",
-    "pu_date": "2026-12-08",
-    "pu_city": "ANAHEIM",
-    "pu_state": "CA",
-    "pu_hours": "0800",
-    "del_date": "2026-12-08",
-    "del_city": "CERRITOS",
-    "del_state": "CA",
-    "del_hours": "0800-1200",
-    "equipment": "26' Straight Box Truck",
-    "weight_lbs": 1000,
-    "carrier_rate": 200,
-    "updated_at": "2026-12-08T12:59:22.046473+00:00",
-    "lane": "ANAHEIM CA-CERRITOS CA"
   },
   {
     "pro": "8890478",
