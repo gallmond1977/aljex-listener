@@ -1,22 +1,5 @@
 [
   {
-    "pro": "51700",
-    "status": "OPEN",
-    "pu_date": "2026-12-08",
-    "pu_city": "MOUNT PLEASANT",
-    "pu_state": "TN",
-    "pu_hours": "0800-1530",
-    "del_date": "2026-12-08",
-    "del_city": "SHEFFIELD",
-    "del_state": "AL",
-    "del_hours": "0700-1500",
-    "equipment": "Van",
-    "weight_lbs": 15000,
-    "carrier_rate": 600,
-    "updated_at": "2026-12-08T15:48:42.405883+00:00",
-    "lane": "MOUNT PLEASANT TN-SHEFFIELD AL"
-  },
-  {
     "pro": "51710",
     "status": "OPEN",
     "pu_date": "2026-12-08",
