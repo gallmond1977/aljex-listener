@@ -1205,13 +1205,6 @@
     font-size: .8rem; font-weight: 700; letter-spacing: .03em; padding: .2rem .5rem; text-transform: uppercase; }
   .req-mark { color: var(--alert-red); font-weight: 700; }
   .quick-when { margin-bottom: 8px; }
-  .dup-banner { background: #2a2214; border: 1px solid var(--warn-amber); border-left: 6px solid var(--warn-amber); border-radius: 8px;
-    padding: 10px 14px; margin: 0 0 14px; font-size: 1rem; color: var(--chalk); }
-  .dup-banner a, .dup-banner .btn-link { font-weight: 700; }
-  html:not([data-theme="dark"]) .dup-banner { background: #fff6e0; }
-  .dup-group { margin-bottom: 16px; }
-  .dup-chip { display: inline-block; font-size: .8rem; font-weight: 700; padding: 2px 9px; border-radius: 999px; margin-left: 8px;
-    background: var(--warn-amber); color: #10151b; text-transform: none; letter-spacing: 0; }
   .score-table { width: 100%; border-collapse: collapse; }
   .score-table th, .score-table td { padding: .75rem 1rem; text-align: right; border-bottom: 1px solid var(--line); }
   .score-table th:first-child, .score-table td:first-child { text-align: left; }
@@ -1317,7 +1310,6 @@
       <button class="tab-btn" id="tab-btn-unassigned" onclick="switchTab('unassigned')">Unassigned<span class="count-pill" id="unassigned-count-pill">0</span></button>
       <button class="tab-btn" id="tab-btn-dead" onclick="switchTab('dead')">Dead Customers<span class="count-pill" id="dead-count-pill">0</span></button>
       <button class="tab-btn" id="tab-btn-rare" onclick="switchTab('rare')">Rarely Ships<span class="count-pill" id="rare-count-pill">0</span></button>
-      <button class="tab-btn" id="tab-btn-duplicates" onclick="switchTab('duplicates')">Duplicates<span class="count-pill" id="dup-count-pill">0</span></button>
       <button class="tab-btn" id="tab-btn-scorecard" onclick="switchTab('scorecard')">Scorecard</button>
       <span class="tab-spacer"></span>
       <button class="tab-btn tools-tab" id="tab-btn-tools" onclick="switchTab('tools')">Tools</button>
@@ -1539,22 +1531,6 @@
           <tbody id="dead-body"></tbody>
         </table>
       </div>
-    </div>
-
-    <div class="tab-panel" id="tab-panel-duplicates">
-      <div class="head-row">
-        <div>
-          <h1 class="page-title">Possible Duplicates</h1>
-          <p class="page-sub" style="margin:0;">Customer records that share a name (ignoring Inc, LLC and punctuation) or the same street address in the same city and state. This is a warning only. Nothing is merged or changed. Open each customer to check, then fix it in Aljex or use Tools → Fix a wrong customer number.</p>
-        </div>
-      </div>
-      <div class="leads-row">
-        <input type="text" id="dup-search" placeholder="Search duplicates by name or number..."
-               oninput="renderDuplicatesTab()"
-               style="flex:1; max-width:420px; background:var(--surface-2); border:1px solid var(--line); color:var(--chalk); border-radius:4px; padding:8px 10px; font-family:'Inter',sans-serif; font-size:0.994rem;" />
-        <button class="refresh-btn" onclick="loadAll()">Refresh</button>
-      </div>
-      <div id="dup-body"></div>
     </div>
 
     <div class="tab-panel" id="tab-panel-scorecard">
@@ -1797,10 +1773,6 @@
   let loadCountByCustomer = {};
   // Customers someone moved to the Dead Customers tab (customer_id -> {moved_by, moved_at, reason}).
   let deadCustomers = {};
-  // Possible duplicate customers from /customer-duplicates (a warning only).
-  let duplicateGroups = [];      // likely duplicates: same name in one city, or same street address
-  let branchNameGroups = [];     // same name in different places (usually branches)
-  let duplicateByCid = {};
   // Customers someone moved to the Rarely Ships tab (customer_id -> {moved_by, moved_at, note}).
   let rarelyShips = {};
   // Append-only call log, keyed by customer id, newest entry first. The
@@ -1812,9 +1784,13 @@
 
   // Reps that should never appear anywhere in this tool, regardless of
   // what Aljex still has on file for them.
+  // Goforward is the salesreps-table name for the Aljex code MV (Gene, 12/8: "remove the goforward from crm").
+  // It is only hidden from the rep pickers and the scorecard; stored assignments on customers are left as they are.
   const GLOBALLY_EXCLUDED_REPS = ['MITCHEL ANDREWS', 'ADAM D DOUGLAS'];
+  const EXCLUDED_REP_PREFIXES = ['GOFORWARD'];
   function isExcludedRep(name) {
-    return GLOBALLY_EXCLUDED_REPS.includes((name || '').trim().toUpperCase());
+    const n = (name || '').trim().toUpperCase();
+    return GLOBALLY_EXCLUDED_REPS.includes(n) || EXCLUDED_REP_PREFIXES.some(p => n.startsWith(p));
   }
 
   // The full team roster used for any "assign this customer to a rep"
@@ -1890,7 +1866,7 @@
   }
 
   async function loadAll() {
-    const [custRes, repRes, loadRes, notesRes, leadsStatusRes, assignRes, serviceAssignRes, serviceNotesRes, contactsRes, deletedLeadsRes, manualLeadsRes, leadQuotesRes, hiddenRes, noteHistRes, deadRes, rareRes, dupRes, parentLinksRes] = await Promise.all([
+    const [custRes, repRes, loadRes, notesRes, leadsStatusRes, assignRes, serviceAssignRes, serviceNotesRes, contactsRes, deletedLeadsRes, manualLeadsRes, leadQuotesRes, hiddenRes, noteHistRes, deadRes, rareRes, parentLinksRes] = await Promise.all([
       fetchJson("/records/customers?limit=all"),
       fetchJson("/records/salesreps?limit=all"),
       fetchJson("/records/loads?limit=all"),
@@ -1907,7 +1883,6 @@
       fetchJsonOptional("/note-history", []),
       fetchJsonOptional("/dead-customers", []),
       fetchJsonOptional("/rarely-ships", []),
-      fetchJsonOptional("/customer-duplicates", { groups: [] }),
       fetchJsonOptional("/parent-links", []),
     ]);
 
@@ -1975,12 +1950,6 @@
     rarelyShips = {};
     (rareRes || []).forEach(r => { rarelyShips[r.customer_id] = r; });
     updateRarePill();
-    const allDupGroups = (dupRes && dupRes.groups) || [];
-    duplicateGroups = allDupGroups.filter(g => g.tier !== 'branches');
-    branchNameGroups = allDupGroups.filter(g => g.tier === 'branches');
-    duplicateByCid = {};
-    duplicateGroups.forEach(g => g.customers.forEach(c => { duplicateByCid[c.id] = g; }));
-    updateDupPill();
 
     // Grouped per customer, newest first, so a row can show its log
     // without filtering the whole list on every render.
@@ -4673,7 +4642,6 @@
           <strong>${escapeHtml(displayName(c.name) || '—')}</strong>
           <span class="cust-id">${c.id}</span>
           ${current ? `<span style="color:var(--chalk-dim)"> · currently ${escapeHtml(current.service_rep)}</span>` : ''}
-          ${duplicateByCid[c.id] ? `<div class="dup-banner" style="margin:6px 0 0;">⚠ Possible duplicate of ${escapeHtml(duplicateByCid[c.id].customers.filter(x => x.id !== c.id).slice(0, 3).map(x => displayName(x.name) + ' ' + x.id).join(', '))}. Check before assigning.</div>` : ''}
         </div>
         <div style="display:flex; gap:6px; align-items:center;">
           <select id="assign-service-${domId}">
@@ -4722,7 +4690,7 @@
   // =================================================================
   let currentTab = 'day';
   let previousTab = 'day';
-  const TAB_IDS = ['day', 'service', 'leads', 'unassigned', 'dead', 'rare', 'duplicates', 'scorecard', 'overdue', 'customer', 'tools'];
+  const TAB_IDS = ['day', 'service', 'leads', 'unassigned', 'dead', 'rare', 'scorecard', 'overdue', 'customer', 'tools'];
 
   function switchTab(tab) {
     if (tab === 'customer' && currentTab !== 'customer') previousTab = currentTab;
@@ -4738,7 +4706,6 @@
     if (tab === 'day') renderMyDay();
     if (tab === 'dead') renderDeadTab();
     if (tab === 'rare') renderRareTab();
-    if (tab === 'duplicates') renderDuplicatesTab();
     if (tab === 'scorecard') renderScorecard();
     window.scrollTo(0, 0);
   }
@@ -5105,58 +5072,6 @@
     switchTab('customer');
     renderCustomerPage();
   }
-  // ===== Possible duplicate customers (warning only; nothing is merged) =====
-  function updateDupPill() {
-    const el = document.getElementById('dup-count-pill');
-    if (el) el.textContent = duplicateGroups.length;
-  }
-  function dupReasonText(g) {
-    const t = { name_city: 'Same name, same city', address: 'Same address', name: 'Same name, different places' };
-    return g.reasons.map(r => t[r] || r).join(' + ');
-  }
-  function dupGroupHtml(g) {
-    const rows = g.customers.map(c => {
-      const safe = escapeAttr(c.id);
-      const tag = isDead(c.id) ? ' <span class="cust-id">· Dead</span>' : isRare(c.id) ? ' <span class="cust-id">· Rarely Ships</span>' : '';
-      const rep = repLabelOf(effectiveRep(customers.find(x => x.id === c.id) || {})) || '—';
-      return `<tr>
-        <td><div class="cust-name cust-name-link" onclick="openCustomerDetail('${safe}')">${escapeHtml(displayName(c.name) || c.id)}</div><div class="cust-id">${escapeHtml(c.id)}${tag}</div></td>
-        <td>${escapeHtml(c.address1 || '')}</td>
-        <td>${escapeHtml(cityStateOf(c.id) || '—')}</td>
-        <td>${loadsByCustomer[c.id] ? escapeHtml(formatDateMDY(loadsByCustomer[c.id])) : '<span style="color:var(--chalk-dim)">No loads yet</span>'}</td>
-        <td>${escapeHtml(titleName(rep))}</td>
-      </tr>`;
-    }).join('');
-    return `<div class="dup-group">
-      <div class="sec-hd tone-overdue"><h2>${escapeHtml(displayName(g.customers[0].name) || g.customers[0].id)}<span class="dup-chip">${escapeHtml(dupReasonText(g))}</span></h2><span class="count-pill">${g.customers.length}</span></div>
-      <div class="roster"><table class="dead-table"><thead><tr><th style="width:28%">Customer</th><th style="width:28%">Address</th><th style="width:16%">City / State</th><th style="width:14%">Last load</th><th style="width:14%">Rep</th></tr></thead><tbody>${rows}</tbody></table></div>
-    </div>`;
-  }
-  function renderDuplicatesTab() {
-    updateDupPill();
-    const body = document.getElementById('dup-body');
-    if (!body) return;
-    const q = ((document.getElementById('dup-search') || {}).value || '').trim().toUpperCase();
-    const pick = list => q ? list.filter(g => g.customers.some(c => String(c.id).includes(q) || String(c.name || '').toUpperCase().includes(q))) : list;
-    const likely = pick(duplicateGroups), branches = pick(branchNameGroups);
-    let html = `<div class="dup-banner">⚠ <strong>${duplicateGroups.length}</strong> groups of customer records look like the same customer entered more than once (same name in the same city, or the same street address). Check them in Aljex. Nothing here is merged or changed.</div>`;
-    html += likely.length ? likely.map(dupGroupHtml).join('') : `<div class="empty-note">${q ? 'No duplicate groups match.' : 'No possible duplicates found.'}</div>`;
-    if (branchNameGroups.length) {
-      html += `<details class="dup-branches" ${q && branches.length ? 'open' : ''}><summary class="btn-link" style="margin:12px 0; cursor:pointer;">Same name in different places: ${branches.length} group${branches.length === 1 ? '' : 's'} (usually separate branches, shown for reference)</summary>${branches.map(dupGroupHtml).join('')}</details>`;
-    }
-    body.innerHTML = html;
-  }
-  // On a customer page: warn when this record shares a name or address with another.
-  function dupBannerHtml(cid) {
-    const g = duplicateByCid[cid];
-    if (!g) return '';
-    const others = g.customers.filter(c => c.id !== cid);
-    return `<div class="dup-banner" id="dup-banner">⚠ Possible duplicate (${escapeHtml(dupReasonText(g).toLowerCase())}): ` +
-      others.slice(0, 4).map(c => `<button class="btn-link" onclick="openCustomerDetail('${escapeAttr(c.id)}')">${escapeHtml(displayName(c.name) || c.id)} · ${escapeHtml(c.id)}</button>`).join(', ') +
-      (others.length > 4 ? ` and ${others.length - 4} more` : '') +
-      `. Nothing has been changed. <button class="btn-link" onclick="switchTab('duplicates')">See all possible duplicates</button></div>`;
-  }
-
   // ===== Weekly scorecard (current week, Monday to Sunday, Eastern Time) =====
   const ET_ZONE = 'America/New_York';
   function etISO(d) {
@@ -5621,7 +5536,6 @@
           <div class="id-line" style="font-size:0.841rem">${idCityLine(cid)}${fullAddressOf(cid) ? ' · ' + escapeHtml(fullAddressOf(cid)) : ''}</div></div>
         <button class="btn btn-primary btn-big" onclick="openLogCall('${safe}')">Log call</button>
       </div>
-      ${dupBannerHtml(cid)}
       <div class="who-box">${who.join(' · ')}</div>
       ${myLocs.length ? parentSectionHtml(cid) : ''}
       <div class="cp-grid">
