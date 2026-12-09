@@ -463,23 +463,6 @@
     "lane": "BUFFALO NY-BELCAMP MD"
   },
   {
-    "pro": "51597",
-    "status": "DELIVERED",
-    "pu_date": "2026-12-01",
-    "pu_city": "WINCHESTER",
-    "pu_state": "KY",
-    "pu_hours": "0900-1130",
-    "del_date": "2026-12-01",
-    "del_city": "JOLIET",
-    "del_state": "IL",
-    "del_hours": "2130",
-    "equipment": "Van",
-    "weight_lbs": 11280,
-    "carrier_rate": 1100,
-    "updated_at": "2026-12-02T12:53:57.518861+00:00",
-    "lane": "WINCHESTER KY-JOLIET IL"
-  },
-  {
     "pro": "51529",
     "status": "RELEASED",
     "pu_date": "2026-12-02",
@@ -680,7 +663,7 @@
     "equipment": "Van",
     "weight_lbs": 41328,
     "carrier_rate": 2800,
-    "updated_at": "2026-12-08T20:40:49.421352+00:00",
+    "updated_at": "2026-12-09T12:54:10.662559+00:00",
     "lane": "LA PORTE TX-PIEDMONT SC"
   },
   {
