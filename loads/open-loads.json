@@ -888,7 +888,7 @@
   },
   {
     "pro": "51702",
-    "status": "PICKUP",
+    "status": "LOADED",
     "pu_date": "2026-12-09",
     "pu_city": "MOUNT STERLING",
     "pu_state": "KY",
@@ -900,7 +900,7 @@
     "equipment": "Van",
     "weight_lbs": 12480,
     "carrier_rate": 1100,
-    "updated_at": "2026-12-09T16:48:49.189235+00:00",
+    "updated_at": "2026-12-09T19:01:52.939397+00:00",
     "lane": "MOUNT STERLING KY-JOLIET IL"
   },
   {
