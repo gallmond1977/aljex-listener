@@ -394,6 +394,23 @@
     "lane": "COLUMBUS GA-VAN WERT OH"
   },
   {
+    "pro": "51737",
+    "status": "OPEN",
+    "pu_date": "2026-12-18",
+    "pu_city": "MARIETTA",
+    "pu_state": "GA",
+    "pu_hours": "0800-1400",
+    "del_date": "",
+    "del_city": "SPRINGDALE",
+    "del_state": "AR",
+    "del_hours": "",
+    "equipment": "26' Straight Box Truck",
+    "weight_lbs": 4000,
+    "carrier_rate": 1150,
+    "updated_at": "2026-12-09T20:52:30.647808+00:00",
+    "lane": "MARIETTA GA-SPRINGDALE AR"
+  },
+  {
     "pro": "51711",
     "status": "OPEN",
     "pu_date": "2027-01-04",
