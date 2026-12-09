@@ -138,24 +138,6 @@
     "lane": "COOKEVILLE TN-OMAHA NE"
   },
   {
-    "pro": "8890484",
-    "status": "OPEN",
-    "spot": true,
-    "pu_date": "2026-12-09",
-    "pu_city": "DREW",
-    "pu_state": "MS",
-    "pu_hours": "",
-    "del_date": "2026-12-10",
-    "del_city": "CARTERSVILLE",
-    "del_state": "GA",
-    "del_hours": "",
-    "equipment": "Van",
-    "weight_lbs": 40000,
-    "carrier_rate": 1550,
-    "updated_at": "2026-12-08T20:54:53.659242+00:00",
-    "lane": "DREW MS-CARTERSVILLE GA"
-  },
-  {
     "pro": "8890485",
     "status": "OPEN",
     "spot": true,
