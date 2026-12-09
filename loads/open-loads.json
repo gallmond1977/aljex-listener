@@ -82,7 +82,7 @@
     "equipment": "Sprinter Van",
     "weight_lbs": 350,
     "carrier_rate": 650,
-    "updated_at": "2026-12-09T18:40:44.318543+00:00",
+    "updated_at": "2026-12-09T18:50:23.003330+00:00",
     "lane": "ORLANDO FL-KNOXVILLE TN"
   },
   {
@@ -170,6 +170,23 @@
     "carrier_rate": 500,
     "updated_at": "2026-12-09T16:38:18.991481+00:00",
     "lane": "RALEIGH NC-WINSTON SALEM NC"
+  },
+  {
+    "pro": "51735",
+    "status": "OPEN",
+    "pu_date": "2026-12-10",
+    "pu_city": "LAWRENCEVILLE",
+    "pu_state": "GA",
+    "pu_hours": "0800-1200",
+    "del_date": "2026-12-10",
+    "del_city": "LEESBURG",
+    "del_state": "GA",
+    "del_hours": "0800-1700",
+    "equipment": "Flatbed Hot Shot",
+    "weight_lbs": 350,
+    "carrier_rate": 450,
+    "updated_at": "2026-12-09T18:50:11.271743+00:00",
+    "lane": "LAWRENCEVILLE GA-LEESBURG GA"
   },
   {
     "pro": "8890486",
@@ -341,6 +358,40 @@
     "carrier_rate": 1300,
     "updated_at": "2026-12-09T13:04:51.776700+00:00",
     "lane": "RICHMOND VA-FISHERS ISLAND NY"
+  },
+  {
+    "pro": "51733",
+    "status": "OPEN",
+    "pu_date": "2026-12-14",
+    "pu_city": "ALPHARETTA",
+    "pu_state": "GA",
+    "pu_hours": "0900-1200",
+    "del_date": "2026-12-15",
+    "del_city": "BELCAMP",
+    "del_state": "MD",
+    "del_hours": "0700-1500",
+    "equipment": "Flatbed w/ Tarps",
+    "weight_lbs": 42000,
+    "carrier_rate": 3000,
+    "updated_at": "2026-12-09T18:48:06.969541+00:00",
+    "lane": "ALPHARETTA GA-BELCAMP MD"
+  },
+  {
+    "pro": "51734",
+    "status": "OPEN",
+    "pu_date": "2026-12-14",
+    "pu_city": "ALPHARETTA",
+    "pu_state": "GA",
+    "pu_hours": "1200-1600",
+    "del_date": "2026-12-15",
+    "del_city": "BELCAMP",
+    "del_state": "MD",
+    "del_hours": "0700-1500",
+    "equipment": "Flatbed w/ Tarps",
+    "weight_lbs": 42000,
+    "carrier_rate": 3000,
+    "updated_at": "2026-12-09T18:48:01.349553+00:00",
+    "lane": "ALPHARETTA GA-BELCAMP MD"
   },
   {
     "pro": "51730",
