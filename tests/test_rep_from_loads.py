@@ -38,6 +38,7 @@ def fixtures():
         ("9009", "SALES VS SERVICE CO", ""),  # load Sales Rep DGW, Service Rep MSTR9 -> both
         ("9010", "GOFORWARD CO", ""),       # MV is a hidden/odd code -> nothing
         ("9011", "SAVE TEST CO", ""),       # the one the Assign-click test uses
+        ("9012", "OPS REP CO", ""),         # no sales rep, but on Melissa's ops list -> no suggestion
     ]
     loads = []
     n = [100]
@@ -59,6 +60,8 @@ def fixtures():
     load("9009", 2, sales="DGW", srv="MSTR9")
     load("9010", 2, sales="MV")
     load("9011", 2, srv="MSTR5")
+    load("9012", 2, srv="MSTR5")
+    load("9012", 3, srv="MSTR6")
     return {
         "/records/customers": [{"data": {"id": c, "name": nm, "sales_rep": rep, "city": "MACON", "state": "GA"}} for c, nm, rep in cust],
         "/records/salesreps": [
@@ -69,6 +72,7 @@ def fixtures():
         ],
         "/records/loads": loads,
         "/customer-assignments": [],
+        "/service-assignments": [{"customer_id": "9012", "service_rep": "MELISSA HERFENDAL"}],
     }
 
 
@@ -146,6 +150,21 @@ class RepFromLoadsTest(unittest.TestCase):
         self.assertNotIn("Rep in Aljex (from loads)", p.inner_text("#customer-page"))
         p.evaluate("() => openCustomerDetail('9001')")
         self.assertIn("Rep in Aljex (from loads): Melissa Herfendal", p.inner_text("#customer-page"))
+        p.evaluate("() => switchTab('unassigned')")
+
+    def test_no_suggestion_when_customer_already_has_a_rep(self):
+        p = self.page
+        # ops/service rep in the CRM -> hidden, even though the loads name two people
+        self.assertEqual(self.names("9012"), ["DANIEL G WEATHERS:1", "MELISSA HERFENDAL:1"])
+        self.assertTrue(p.evaluate("() => crmHasRep('9012')"))
+        self.assertEqual(p.locator("#unassigned-body .rep-from-loads[data-rfl='9012']").count(), 0)
+        p.evaluate("() => openCustomerDetail('9012')")
+        self.assertNotIn("Rep in Aljex (from loads)", p.inner_text("#customer-page"))
+        # sales rep in the CRM -> hidden too
+        self.assertTrue(p.evaluate("() => crmHasRep('9006')"))
+        # nobody in the CRM -> suggestion still shown
+        self.assertFalse(p.evaluate("() => crmHasRep('9003')"))
+        self.assertEqual(p.locator("#unassigned-body .rep-from-loads[data-rfl='9003']").count(), 1)
         p.evaluate("() => switchTab('unassigned')")
 
     def test_nothing_saved_until_a_person_clicks_and_confirms(self):
