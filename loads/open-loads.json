@@ -69,23 +69,6 @@
     "lane": "MEMPHIS TN-SUMTER SC"
   },
   {
-    "pro": "51722",
-    "status": "OPEN",
-    "pu_date": "2026-12-09",
-    "pu_city": "BELCAMP",
-    "pu_state": "MD",
-    "pu_hours": "0800-1500",
-    "del_date": "2026-12-11",
-    "del_city": "FOUNTAIN",
-    "del_state": "CO",
-    "del_hours": "0700-1500",
-    "equipment": "26' Straight Box Truck",
-    "weight_lbs": 5000,
-    "carrier_rate": 3300,
-    "updated_at": "2026-12-09T16:13:14.981992+00:00",
-    "lane": "BELCAMP MD-FOUNTAIN CO"
-  },
-  {
     "pro": "8890480",
     "status": "OPEN",
     "spot": true,
@@ -832,7 +815,7 @@
     "equipment": "Van",
     "weight_lbs": 12480,
     "carrier_rate": 1100,
-    "updated_at": "2026-12-09T16:30:06.373220+00:00",
+    "updated_at": "2026-12-09T16:48:49.189235+00:00",
     "lane": "MOUNT STERLING KY-JOLIET IL"
   }
 ]
