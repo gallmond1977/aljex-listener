@@ -280,7 +280,7 @@
     "pu_date": "2026-12-11",
     "pu_city": "MOUNT STERLING",
     "pu_state": "KY",
-    "pu_hours": "REQ",
+    "pu_hours": "1000",
     "del_date": "2026-12-11",
     "del_city": "JOLIET",
     "del_state": "IL",
@@ -288,7 +288,7 @@
     "equipment": "Van",
     "weight_lbs": 12480,
     "carrier_rate": 1000,
-    "updated_at": "2026-12-09T15:59:49.118877+00:00",
+    "updated_at": "2026-12-09T16:02:51.203040+00:00",
     "lane": "MOUNT STERLING KY-JOLIET IL"
   },
   {
@@ -297,15 +297,15 @@
     "pu_date": "2026-12-11",
     "pu_city": "MOUNT STERLING",
     "pu_state": "KY",
-    "pu_hours": "",
+    "pu_hours": "1000",
     "del_date": "2026-12-11",
     "del_city": "JOLIET",
     "del_state": "IL",
     "del_hours": "2130",
     "equipment": "Van",
     "weight_lbs": 12480,
-    "carrier_rate": null,
-    "updated_at": "2026-12-09T15:53:09.231865+00:00",
+    "carrier_rate": 1000,
+    "updated_at": "2026-12-09T16:03:07.307934+00:00",
     "lane": "MOUNT STERLING KY-JOLIET IL"
   },
   {
