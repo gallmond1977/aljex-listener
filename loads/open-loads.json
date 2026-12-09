@@ -531,7 +531,7 @@
   },
   {
     "pro": "51642",
-    "status": "DELIVERED",
+    "status": "RELEASED",
     "pu_date": "2026-12-07",
     "pu_city": "WINCHESTER",
     "pu_state": "KY",
@@ -543,7 +543,7 @@
     "equipment": "Van",
     "weight_lbs": 10140,
     "carrier_rate": 3150,
-    "updated_at": "2026-12-08T17:02:36.071458+00:00",
+    "updated_at": "2026-12-09T14:19:49.529586+00:00",
     "lane": "WINCHESTER KY-JACKSONVILLE FL"
   },
   {
@@ -560,7 +560,7 @@
     "equipment": "Van",
     "weight_lbs": 4000,
     "carrier_rate": 3000,
-    "updated_at": "2026-12-08T21:00:54.273270+00:00",
+    "updated_at": "2026-12-09T14:20:18.322192+00:00",
     "lane": "WINCHESTER KY-BURLINGTON NJ"
   },
   {
