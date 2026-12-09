@@ -786,7 +786,7 @@
   },
   {
     "pro": "51686",
-    "status": "LOADED",
+    "status": "CONSIGNEE",
     "pu_date": "2026-12-08",
     "pu_city": "MONCURE",
     "pu_state": "NC",
@@ -798,7 +798,7 @@
     "equipment": "Van",
     "weight_lbs": 44000,
     "carrier_rate": 900,
-    "updated_at": "2026-12-09T14:06:18.982550+00:00",
+    "updated_at": "2026-12-09T16:29:38.173336+00:00",
     "lane": "MONCURE NC-ATLANTA GA"
   },
   {
@@ -854,7 +854,7 @@
   },
   {
     "pro": "51702",
-    "status": "DISPATCHED",
+    "status": "PICKUP",
     "pu_date": "2026-12-09",
     "pu_city": "MOUNT STERLING",
     "pu_state": "KY",
@@ -866,7 +866,7 @@
     "equipment": "Van",
     "weight_lbs": 12480,
     "carrier_rate": 1100,
-    "updated_at": "2026-12-09T16:23:05.749257+00:00",
+    "updated_at": "2026-12-09T16:30:06.373220+00:00",
     "lane": "MOUNT STERLING KY-JOLIET IL"
   }
 ]
