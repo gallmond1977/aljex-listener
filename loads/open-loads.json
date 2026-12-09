@@ -118,7 +118,7 @@
     "equipment": "Van",
     "weight_lbs": 38000,
     "carrier_rate": 2550,
-    "updated_at": "2026-12-09T15:53:41.799374+00:00",
+    "updated_at": "2026-12-09T21:04:51.169177+00:00",
     "lane": "TORONTO ON-BALL GROUND GA"
   },
   {
@@ -136,8 +136,26 @@
     "equipment": "Flatbed",
     "weight_lbs": 42000,
     "carrier_rate": 6100,
-    "updated_at": "2026-12-09T20:59:09.758808+00:00",
+    "updated_at": "2026-12-09T21:04:01.411710+00:00",
     "lane": "ROANOKE AL-CONCORD NH"
+  },
+  {
+    "pro": "8890488",
+    "status": "OPEN",
+    "spot": true,
+    "pu_date": "2026-12-10",
+    "pu_city": "ROANOKE",
+    "pu_state": "AL",
+    "pu_hours": "",
+    "del_date": "2026-12-11",
+    "del_city": "WATERVILLE",
+    "del_state": "ME",
+    "del_hours": "",
+    "equipment": "Flatbed",
+    "weight_lbs": 42000,
+    "carrier_rate": 7100,
+    "updated_at": "2026-12-09T21:04:36.997304+00:00",
+    "lane": "ROANOKE AL-WATERVILLE ME"
   },
   {
     "pro": "50924",
@@ -170,7 +188,7 @@
     "equipment": "Van",
     "weight_lbs": 10742,
     "carrier_rate": 3800,
-    "updated_at": "2026-12-08T15:44:10.765293+00:00",
+    "updated_at": "2026-12-09T21:01:48.132342+00:00",
     "lane": "WINCHESTER KY-UXBRIDGE MA"
   },
   {
