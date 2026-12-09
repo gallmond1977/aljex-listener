@@ -81,8 +81,8 @@
     "del_hours": "0700-1500",
     "equipment": "26' Straight Box Truck",
     "weight_lbs": 5000,
-    "carrier_rate": 3000,
-    "updated_at": "2026-12-09T15:55:37.718436+00:00",
+    "carrier_rate": 3300,
+    "updated_at": "2026-12-09T16:13:14.981992+00:00",
     "lane": "BELCAMP MD-FOUNTAIN CO"
   },
   {
@@ -307,6 +307,23 @@
     "carrier_rate": 1000,
     "updated_at": "2026-12-09T16:03:07.307934+00:00",
     "lane": "MOUNT STERLING KY-JOLIET IL"
+  },
+  {
+    "pro": "51729",
+    "status": "OPEN",
+    "pu_date": "2026-12-11",
+    "pu_city": "PHENIX CITY",
+    "pu_state": "AL",
+    "pu_hours": "0800-1200",
+    "del_date": "2026-12-14",
+    "del_city": "ROCKLAND",
+    "del_state": "ME",
+    "del_hours": "1200-1400",
+    "equipment": "Van",
+    "weight_lbs": 40000,
+    "carrier_rate": 4200,
+    "updated_at": "2026-12-09T16:12:49.158519+00:00",
+    "lane": "PHENIX CITY AL-ROCKLAND ME"
   },
   {
     "pro": "51391",
@@ -664,6 +681,23 @@
     "carrier_rate": 900,
     "updated_at": "2026-12-07T19:11:46.965935+00:00",
     "lane": "MONCURE NC-ATLANTA GA"
+  },
+  {
+    "pro": "51655",
+    "status": "RELEASED",
+    "pu_date": "2026-12-04",
+    "pu_city": "PHENIX CITY",
+    "pu_state": "AL",
+    "pu_hours": "0800-1200",
+    "del_date": "2026-12-07",
+    "del_city": "ROCKLAND",
+    "del_state": "ME",
+    "del_hours": "1200-1400",
+    "equipment": "Van",
+    "weight_lbs": 40000,
+    "carrier_rate": 4200,
+    "updated_at": "2026-12-09T14:04:30.088579+00:00",
+    "lane": "PHENIX CITY AL-ROCKLAND ME"
   },
   {
     "pro": "51663",
