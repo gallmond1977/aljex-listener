@@ -311,6 +311,23 @@
     "lane": "RICHMOND VA-FISHERS ISLAND NY"
   },
   {
+    "pro": "51730",
+    "status": "OPEN",
+    "pu_date": "2026-12-14",
+    "pu_city": "WINCHESTER",
+    "pu_state": "KY",
+    "pu_hours": "",
+    "del_date": "2026-12-15",
+    "del_city": "MOUNT STERLING",
+    "del_state": "IL",
+    "del_hours": "1430",
+    "equipment": "Van",
+    "weight_lbs": 9640,
+    "carrier_rate": null,
+    "updated_at": "2026-12-09T21:35:01.789284+00:00",
+    "lane": "WINCHESTER KY-MOUNT STERLING IL"
+  },
+  {
     "pro": "51733",
     "status": "OPEN",
     "pu_date": "2026-12-14",
@@ -360,23 +377,6 @@
     "carrier_rate": 2400,
     "updated_at": "2026-12-09T19:08:43.147834+00:00",
     "lane": "SOUTHAVEN MS-CHARLESTON SC"
-  },
-  {
-    "pro": "51730",
-    "status": "OPEN",
-    "pu_date": "2026-12-15",
-    "pu_city": "WINCHESTER",
-    "pu_state": "KY",
-    "pu_hours": "",
-    "del_date": "2026-12-16",
-    "del_city": "MOUNT STERLING",
-    "del_state": "IL",
-    "del_hours": "NEED APPT",
-    "equipment": "Van",
-    "weight_lbs": 9640,
-    "carrier_rate": null,
-    "updated_at": "2026-12-09T17:39:49.164849+00:00",
-    "lane": "WINCHESTER KY-MOUNT STERLING IL"
   },
   {
     "pro": "51706",
