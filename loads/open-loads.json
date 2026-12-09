@@ -78,11 +78,11 @@
     "del_date": "2026-12-10",
     "del_city": "KALAMAZOO",
     "del_state": "MI",
-    "del_hours": "CALL!",
+    "del_hours": "0700-1500",
     "equipment": "26' Straight Box Truck",
     "weight_lbs": 5000,
     "carrier_rate": 1100,
-    "updated_at": "2026-12-08T21:27:49.509057+00:00",
+    "updated_at": "2026-12-09T13:35:18.536609+00:00",
     "lane": "BELCAMP MD-KALAMAZOO MI"
   },
   {
