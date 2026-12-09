@@ -195,14 +195,14 @@
     "pu_city": "RALEIGH",
     "pu_state": "NC",
     "pu_hours": "0900",
-    "del_date": "",
+    "del_date": "2026-12-10",
     "del_city": "WINSTON SALEM",
     "del_state": "NC",
     "del_hours": "0800-1500",
     "equipment": "Van",
     "weight_lbs": 6847,
     "carrier_rate": 500,
-    "updated_at": "2026-12-09T15:47:31.009481+00:00",
+    "updated_at": "2026-12-09T16:38:18.991481+00:00",
     "lane": "RALEIGH NC-WINSTON SALEM NC"
   },
   {
