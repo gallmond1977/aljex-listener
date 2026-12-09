@@ -1342,7 +1342,14 @@
   .pa-status.nonext { background: transparent; color: var(--chalk-dim); font-weight: 500; padding-left: 0; }
   .days-calm { color: var(--chalk-dim); font-weight: 500; white-space: nowrap; }
   .pa-billto-note { font-size: .9rem; color: var(--chalk-dim); margin: .55rem 0 0; }
-  .pa-expand.inline { width: 1.25rem; height: 1.25rem; margin-right: 6px; vertical-align: middle; }
+  .pa-expand { width: auto; height: auto; min-height: 1.6rem; gap: .35rem; padding: .15rem .55rem; white-space: nowrap; font-size: .8rem; font-weight: 600;
+    border-color: #0a6e97; color: #0a6e97; background: var(--surface); border-radius: 999px; margin: 0 .4rem 0 0; }
+  .pa-expand:hover { background: #e6f2f8; }
+  .pa-expand[aria-expanded="true"] { background: #0a6e97; color: #fff; }
+  .pa-caret { font-size: .8rem; line-height: 1; }
+  html[data-theme="dark"] .pa-expand { color: #7cc4e6; border-color: #7cc4e6; }
+  html[data-theme="dark"] .pa-expand[aria-expanded="true"] { background: #1f6f95; color: #fff; }
+  .pa-expand.inline { margin-right: 6px; vertical-align: middle; }
   .pa-hint { font-size: .9rem; color: var(--chalk-dim); margin: .2rem 0 .6rem; }
   .pa-example { display: inline-block; background: var(--surface); border: 1.5px dashed var(--line); border-radius: 8px; padding: .2rem .6rem; font-weight: 600; }
   .pa-results { border: 1.5px solid var(--line); border-radius: 8px; background: var(--surface); overflow: hidden; margin-top: 6px; max-height: 260px; overflow-y: auto; }
@@ -2524,7 +2531,7 @@
     if (!locs.length && !parentOf(cid)) return '';
     const gkey = 'lead:' + cid;
     const open = locs.length && expandedListGroups.has(gkey);
-    const arrow = locs.length ? `<button class="pa-expand inline" title="${open ? 'Hide' : 'Show'} locations" aria-expanded="${!!open}" onclick="event.stopPropagation(); toggleListGroup('${escapeAttr(gkey)}')">${open ? '&#9662;' : '&#9656;'}</button>` : '';
+    const arrow = locs.length ? expandBtnHtml(open, `event.stopPropagation(); toggleListGroup('${escapeAttr(gkey)}')`, locs.length) : '';
     const subs = open ? `<div class="pcard-subs">${locs.map(x => `<div class="pcard-sub"><span class="cust-name-link" onclick="openCustomerDetail('${escapeAttr(x)}')">${escapeHtml(locationTitleOf(x))}</span> <span class="id-line">${escapeHtml(x)}</span></div>`).join('')}</div>` : '';
     return `<div class="pcard-pa">${arrow}${listGroupBadgeHtml(cid)}</div>${subs}`;
   }
@@ -3871,7 +3878,9 @@
     if (expandedParentPages.has(pid)) expandedParentPages.delete(pid); else expandedParentPages.add(pid);
     renderCustomerPage();
   }
-  const expandBtnHtml = (open, onclick) => `<button class="pa-expand" title="${open ? 'Hide' : 'Show'} locations" aria-expanded="${open}" onclick="${onclick}">${open ? '&#9660;' : '&#9654;'}</button>`;
+  // Text dropdown button: "Show 2 locations ▾" / "Hide locations ▴" (Gene, 12/9 10:28 AM: the
+  // play-style triangle didn't read as a dropdown).
+  const expandBtnHtml = (open, onclick, n) => `<button type="button" class="pa-expand" title="${open ? 'Hide' : 'Show'} locations" aria-expanded="${!!open}" onclick="${onclick}"><span class="pa-expand-txt">${open ? 'Hide locations' : `Show ${n ? n + ' ' : ''}location${n === 1 ? '' : 's'}`}</span><span class="pa-caret" aria-hidden="true">${open ? '&#9652;' : '&#9662;'}</span></button>`;
   // A location that isn't in this person's My Customers list still shows under its parent.
   function locationRowFor(cid) {
     const c = customers.find(x => x.id === cid);
@@ -3913,7 +3922,7 @@
         const od = overdueLocationsOf(r.cid);
         out.push({ r, g: { cls: ' pa-parent-row', hide: false, child: false, daysHtml,
           dot: od.length ? `<span class="pa-od-dot" title="Overdue next call at ${escapeAttr(od.map(locationTitleOf).join(', '))}" aria-label="A location has an overdue next call"></span>` : '',
-          expand: shown.length ? expandBtnHtml(!collapsed, `toggleParentRows('${escapeAttr(r.cid)}')`) : '',
+          expand: shown.length ? expandBtnHtml(!collapsed, `toggleParentRows('${escapeAttr(r.cid)}')`, shown.length) : '',
           badge: `<div class="pa-badgeline"><span class="pa-badge">Parent · ${locs.length} location${locs.length === 1 ? '' : 's'}</span></div>` } });
         shown.forEach(x => out.push({ r: x, g: { cls: ' pa-child', hide: collapsed, child: true, grouped: true, expand: '',
           badge: `<div class="pa-badgeline"><span class="pa-badge loc" title="Location of ${escapeAttr(customerNameOf(r.cid))}">Location</span></div>` } }));
@@ -3988,7 +3997,7 @@
       const s2 = st.get(m);
       const open = expandedParentPages.has(pid);
       const nameHtml = m === pid
-        ? `${expandBtnHtml(open, `toggleParentPageLocations('${escapeAttr(pid)}')`)}<span class="cust-name">Bill-to</span> <span class="pa-mini">(this account)</span>`
+        ? `${locs.length ? expandBtnHtml(open, `toggleParentPageLocations('${escapeAttr(pid)}')`, locs.length) : ''}<span class="cust-name">Bill-to</span> <span class="pa-mini">(this account)</span>`
         : `<span class="cust-name cust-name-link" onclick="openCustomerDetail('${safe}')" title="Open this location">${escapeHtml(locationTitleOf(m))}</span>`;
       const repDiffers = m !== pid && rep && !sameName(rep, parentRep);
       return `<tr class="${m === pid ? 'pa-self' : 'pa-loc-row'}"${m !== pid && !open ? ' style="display:none"' : ''}>
@@ -5022,7 +5031,7 @@
           (pid ? ` · location of ${customerNameOf(pid)}` : nLocs ? ` · parent of ${nLocs} location${nLocs === 1 ? '' : 's'}` : '');
       const gkey = 'search:' + c.id;
       const open = nLocs && expandedListGroups.has(gkey);
-      const arrow = nLocs ? `<button class="pa-expand inline" title="${open ? 'Hide' : 'Show'} locations" aria-expanded="${!!open}" onclick="event.stopPropagation(); toggleListGroup('${escapeAttr(gkey)}')">${open ? '&#9662;' : '&#9656;'}</button>` : '';
+      const arrow = nLocs ? expandBtnHtml(open, `event.stopPropagation(); toggleListGroup('${escapeAttr(gkey)}')`, nLocs) : '';
       const subs = open ? locationsOf(c.id).map(x => `<div class="gs-row gs-sub" onclick="openCustomerDetail('${escapeAttr(x)}')">
           <span class="gs-name">${escapeHtml(locationTitleOf(x))}</span>
           <span class="gs-meta">${escapeHtml(x + (cityStateOf(x) ? ' · ' + cityStateOf(x) : ''))}</span>
@@ -5347,7 +5356,7 @@
   }
   function listGroupArrowHtml(g) {
     if (!g.locs.length) return '';
-    return expandBtnHtml(expandedListGroups.has(g.key), `toggleListGroup('${escapeAttr(g.key)}')`);
+    return expandBtnHtml(expandedListGroups.has(g.key), `toggleListGroup('${escapeAttr(g.key)}')`, g.locs.length);
   }
   function listGroupBadgeHtml(cid) {
     const n = locationsOf(cid).length;
@@ -5457,20 +5466,37 @@
     </div>`;
 
     const snip = r => {
-      const bits = [r.note.next_action, r.note.notes].filter(Boolean).join(' — ');
+      const nt = r.note || workingNoteFor(r.cid);
+      const bits = [nt.next_action, nt.notes].filter(Boolean).join(' — ');
       return bits ? `<span class="snip" title="${escapeAttr(bits)}">${escapeHtml(bits)}</span>` : '';
     };
+    const subNextCallHtml = r => {
+      // a location tucked under its parent in a My Day list: say where its own next call stands
+      if (!r.__sub) return null;
+      const st = nextCallStateOf(r.cid);
+      const nd = String((r.note || workingNoteFor(r.cid)).next_touch_date || '').slice(0, 10);
+      if (st === 'none') return `<span class="days-calm">No next call</span>`;
+      if (st === 'today') return null;
+      if (st === 'future') return `<span class="days-calm">Next call ${escapeHtml(formatDateMDY(effectiveDueDate(r.cid, nd)))}</span>`;
+      return null;
+    };
     const dueItem = r => {
-      const dueOn = effectiveDueDate(r.cid, r.note.next_touch_date);
+      const subHtml = subNextCallHtml(r);
+      if (subHtml) return dayItemHtml(r, subHtml + snip(r), team);
+      const rnote = r.note || workingNoteFor(r.cid);
+      const dueOn = effectiveDueDate(r.cid, rnote.next_touch_date);
       const late = daysSince(dueOn);
-      const pushedNote = dueOn !== String(r.note.next_touch_date).slice(0, 10) ? ' (moved after the ' + formatDateMDY(loadsByCustomer[r.cid]) + ' load)' : '';
+      const pushedNote = dueOn !== String(rnote.next_touch_date).slice(0, 10) ? ' (moved after the ' + formatDateMDY(loadsByCustomer[r.cid]) + ' load)' : '';
       const txt = !late ? 'Call due today' : `Call was due ${formatDateMDY(dueOn)}${pushedNote} · ${late} day${late === 1 ? '' : 's'} late`;
       return dayItemHtml(r, `<span class="${late ? 'bad' : 'ok'}">${txt}</span>${snip(r)}`, team);
     };
     const overdueItem = r => {
-      const dueOn = effectiveDueDate(r.cid, r.note.next_touch_date);
+      const rnote = r.note || workingNoteFor(r.cid);
+      const subHtml = subNextCallHtml(r);
+      if (subHtml) return dayItemHtml(r, subHtml + snip(r), team);
+      const dueOn = effectiveDueDate(r.cid, rnote.next_touch_date);
       const late = daysSince(dueOn);
-      const pushedNote = dueOn !== String(r.note.next_touch_date || '').slice(0, 10) ? ' (moved after the ' + formatDateMDY(loadsByCustomer[r.cid]) + ' load)' : '';
+      const pushedNote = dueOn !== String(rnote.next_touch_date || '').slice(0, 10) ? ' (moved after the ' + formatDateMDY(loadsByCustomer[r.cid]) + ' load)' : '';
       const txt = `Call was due ${formatDateMDY(dueOn)}${pushedNote} · ${late} day${late === 1 ? '' : 's'} late`;
       return dayItemHtml(r, `<span class="bad">${txt}</span>${snip(r)}`, team);
     };
@@ -5509,7 +5535,7 @@
     return groupListItems(items, x => x.cid, 'day-' + key).map(g => {
       const head = renderItem(Object.assign({}, g.item, { __group: g.locs.length ? g : null }));
       if (!g.locs.length || !expandedListGroups.has(g.key)) return head;
-      return head + g.locs.map(x => renderItem({ cid: x, c: customers.find(c => c.id === x), __sub: true })).join('');
+      return head + g.locs.map(x => renderItem({ cid: x, c: customers.find(c => c.id === x), note: workingNoteFor(x), __sub: true })).join('');
     }).join('');
   }
   function dayViewHtml(key, title, items, renderItem, emptyText, withBack = true) {
