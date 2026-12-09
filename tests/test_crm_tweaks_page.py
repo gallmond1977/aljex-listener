@@ -148,7 +148,7 @@ class PageTest(unittest.TestCase):
     def test_back_shipping_box_and_list(self):
         stats = self.ev("() => [...document.querySelectorAll('.day-stat')].map(e => e.innerText.replace(/\\n/, '|'))")
         self.assertEqual(len(stats), 6)  # 15-29, 30-44 and 45-59 share one box
-        self.assertEqual(stats[-1], "2|Back shipping")
+        self.assertEqual(stats[-1], "2|Returning customers")
         self.page.evaluate("() => openDayView('back')")
         text = self.page.inner_text("#day-body")
         self.assertIn("Welcome Back", text)

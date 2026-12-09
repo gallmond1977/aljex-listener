@@ -1564,7 +1564,7 @@
               <th title="Calls logged with Log call this week">Calls logged</th>
               <th title="Customers with no load or call for 15+ days, not already in Calls due">Overdue now</th>
               <th title="Customers with a load this week">Shipped this week</th>
-              <th title="Customers that were quiet 30+ days or on Rarely Ships and have shipped again in the last 7 days">Back shipping</th>
+              <th title="Customers that were quiet 30+ days or on Rarely Ships and have shipped again in the last 7 days">Returning customers</th>
             </tr>
           </thead>
           <tbody id="score-body"></tbody>
@@ -4692,7 +4692,7 @@
       ${stat('shipped', shipped.length, 'Shipped this week', false)}
       ${stat('nl-15-59', midCount, 'No loads 15\u201359 days', false, midBuckets.map(b => `${b.label.replace(' days', '')}: ${noRecentBuckets[b.id].length}`).join(' · '))}
       ${stat('nl-' + lastBucket.key, noRecentBuckets[lastBucket.id].length, 'No loads ' + lastBucket.label, false)}
-      ${stat('back', backRows.length, 'Back shipping', false)}
+      ${stat('back', backRows.length, 'Returning customers', false)}
     </div>`;
 
     const snip = r => {
@@ -4715,7 +4715,7 @@
       return dayItemHtml(r, `<span class="ok">Shipped ${formatDateMDY(loadsByCustomer[r.cid])}${det.pro ? ' · Pro ' + escapeHtml(det.pro) : ''}</span>`, team);
     };
     const backItem = r => dayItemHtml(r,
-      `<span class="ok">Back shipping · load ${formatDateMDY(r.back.loadDate)}</span><span class="snip">${r.back.gap == null ? 'On Rarely Ships and just shipped' : `Was quiet ${r.back.gap} days (${r.back.bucket})`}. Call to say thanks. Stays here until ${formatDateMDY(addDaysISO(r.back.loadDate, BACK_SHIPPING_DAYS))}.</span>`, team);
+      `<span class="ok">Returning customer · load ${formatDateMDY(r.back.loadDate)}</span><span class="snip">${r.back.gap == null ? 'On Rarely Ships and just shipped' : `Was quiet ${r.back.gap} days (${r.back.bucket})`}. Call to say thanks. Stays here until ${formatDateMDY(addDaysISO(r.back.loadDate, BACK_SHIPPING_DAYS))}.</span>`, team);
     const quietItem = r => dayItemHtml(r, `${daysSince(loadsByCustomer[r.cid])} days since last load · ${formatDateMDY(loadsByCustomer[r.cid])}${snip(r)}`, team);
     const loggedItem = x => dayItemHtml(
       { cid: x.cid, c: x.c, who: x.who },
@@ -4729,7 +4729,7 @@
       dayViewHtml('logged', 'Logged Today', logged, loggedItem, 'Nothing logged yet today.', false);
     else if (dayView === 'overdue') viewHtml = dayViewHtml('overdue', 'Overdue Follow-ups', overdue, overdueItem, 'Nobody is overdue.');
     else if (dayView === 'shipped') viewHtml = dayViewHtml('shipped', 'Shipped This Week', shipped, shippedItem, 'No loads yet this week.');
-    else if (dayView === 'back') viewHtml = dayViewHtml('back', 'Back Shipping', backRows, backItem, 'Nobody has come back in the last 7 days.');
+    else if (dayView === 'back') viewHtml = dayViewHtml('back', 'Returning Customers', backRows, backItem, 'Nobody has come back in the last 7 days.');
     else if (String(dayView).startsWith('nl-')) viewHtml = noRecentSectionHtml(noRecentBuckets, quietItem);
 
     body.innerHTML = statsHtml + viewHtml;
