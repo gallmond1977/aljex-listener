@@ -77,7 +77,7 @@ def build_fixtures():
 
 
 @unittest.skipUnless(sync_playwright and CHROME, "needs Playwright and Chrome")
-class PageTest(unittest.TestCase):
+class PageFixture(unittest.TestCase):
     @classmethod
     def setUpClass(cls):
         cls.fix = build_fixtures()
@@ -95,7 +95,9 @@ class PageTest(unittest.TestCase):
             if req.method == "POST":
                 cls.posts.append((path, req.post_data))
                 if path.startswith("/note-history/"):
-                    body = {"id": 99, "customer_id": path.split("/")[-1], "created_by": "x", "created_at": datetime.now(timezone.utc).isoformat(), "note": "x"}
+                    sent = json.loads(req.post_data or "{}")
+                    body = {"id": 99, "customer_id": path.split("/")[-1], "created_by": "x",
+                            "created_at": datetime.now(timezone.utc).isoformat(), "note": sent.get("note", "x")}
                 else:
                     body = {"status": "ok"}
                 return route.fulfill(status=200, content_type="application/json", body=json.dumps(body))
@@ -123,6 +125,9 @@ class PageTest(unittest.TestCase):
     def ev(self, js):
         return self.page.evaluate(js)
 
+
+@unittest.skipUnless(sync_playwright and CHROME, "needs Playwright and Chrome")
+class PageTest(PageFixture):
     def test_no_script_errors(self):
         self.assertEqual(self.errors, [])
 
@@ -262,3 +267,106 @@ class PageTest(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+@unittest.skipUnless(sync_playwright and CHROME, "needs Playwright and Chrome")
+class FollowupNotesColumnsTest(PageFixture):
+    """My Customers: the Next follow-up, Commission and Notes cells."""
+
+    @classmethod
+    def setUpClass(cls):
+        super().setUpClass()
+        cls.page.evaluate("() => switchTab('service')")
+        cls.page.select_option("#service-whoami-select", "MITCHELL TUCKER")
+        cls.page.wait_for_timeout(300)
+
+    def test_no_script_errors(self):
+        self.assertEqual(self.errors, [])
+
+    def row(self, cid):
+        return f'tr[data-service-cid="{cid}"]'
+
+    def test_one_follow_up_column_and_no_old_columns(self):
+        heads = [h.strip().lower() for h in self.ev("() => [...document.querySelectorAll('.my-customers-table thead th')].map(t => t.innerText)")]
+        self.assertIn("next follow-up", heads)
+        self.assertNotIn("next call", heads)
+        self.assertNotIn("next action", heads)
+        self.assertEqual(len(heads), 7)
+
+    def test_late_call_shows_weekday_date_and_days_late(self):
+        sel = self.row("7001")
+        self.assertEqual(self.page.inner_text(sel + " .fu-sub"), "15 days late")
+        shown = self.page.inner_text(sel + " .fu-d")
+        self.assertRegex(shown, r"^[A-Z][a-z]{2} \d{1,2}/\d{1,2}(/\d{2})?$")
+        self.assertIn("over", self.ev(f"() => document.querySelector('{sel} .fu-d').className"))
+
+    def test_a_load_that_counts_as_a_touch_is_not_shown_late(self):
+        sel = self.row("7002")
+        self.assertEqual(self.ev(f"() => document.querySelectorAll('{sel} .fu-sub').length"), 0)
+        self.assertNotIn("over", self.ev(f"() => document.querySelector('{sel} .fu-d').className"))
+
+    def test_empty_date_and_action_prompts(self):
+        sel = self.row("7003")
+        self.assertEqual(self.page.inner_text(sel + " .fu-d"), "No next call")
+        self.assertEqual(self.page.inner_text(sel + " .act-chip"), "+ Set action")
+
+    def test_picking_an_action_saves_to_the_same_field(self):
+        sel = self.row("7003")
+        before = len(self.posts)
+        self.page.click(sel + " .act-chip")
+        self.page.click('#action-pick [data-pick="Email"]')
+        self.page.wait_for_timeout(700)
+        sent = [(p, json.loads(b)) for p, b in self.posts[before:] if p == "/service-notes/7003"]
+        self.assertTrue(sent)
+        self.assertEqual(sent[-1][1]["next_action"], "Email")
+        self.assertIn("next_touch_date", sent[-1][1])
+        self.assertEqual(self.page.inner_text(sel + " .act-chip"), "Email")
+
+    def test_typing_your_own_action(self):
+        sel = self.row("7004")
+        before = len(self.posts)
+        self.page.click(sel + " .act-chip")
+        self.page.fill("#action-pick input", "Send rate sheet")
+        self.page.press("#action-pick input", "Enter")
+        self.page.wait_for_timeout(700)
+        sent = [json.loads(b) for p, b in self.posts[before:] if p == "/service-notes/7004"]
+        self.assertEqual(sent[-1]["next_action"], "Send rate sheet")
+        self.assertEqual(self.page.inner_text(sel + " .act-chip"), "Send rate sheet")
+
+    def test_changing_the_date_saves_to_the_same_field(self):
+        sel = self.row("7004")
+        target = (date.today() + timedelta(days=6)).isoformat()
+        before = len(self.posts)
+        self.page.click(sel + " .fu-d")
+        self.page.fill(sel + " .fu-date-in", target)
+        self.page.dispatch_event(sel + " .fu-date-in", "change")
+        self.page.wait_for_timeout(700)
+        sent = [json.loads(b) for p, b in self.posts[before:] if p == "/service-notes/7004"]
+        self.assertEqual(sent[-1]["next_touch_date"], target)
+
+    def test_notes_show_no_notes_yet_and_add_link(self):
+        sel = self.row("7006")
+        self.assertEqual(self.page.inner_text(sel + " .notes-none"), "No notes yet")
+        self.assertEqual(self.page.inner_text(sel + " .notes-add"), "+ Add note")
+
+    def test_zz_add_note_goes_to_call_history_and_is_not_a_call(self):
+        sel = self.row("7006")
+        before = len(self.posts)
+        self.page.click(sel + " .notes-add")
+        self.page.fill(sel + " .note-editor textarea", "Wants a quote on Atlanta")
+        self.page.click(sel + " .note-save")
+        self.page.wait_for_timeout(700)
+        sent = [json.loads(b) for p, b in self.posts[before:] if p == "/note-history/7006"]
+        self.assertEqual(len(sent), 1)
+        self.assertTrue(sent[0]["note"].endswith("Wants a quote on Atlanta"))
+        self.assertTrue(sent[0]["created_by"])
+        self.assertIn("Wants a quote on Atlanta", self.page.inner_text(sel + " .notes-txt"))
+        # No dates were touched by adding a note.
+        self.assertFalse([1 for p, b in self.posts[before:] if p == "/service-notes/7006"])
+        # clean up so other tests see the original history
+        self.page.evaluate("() => { noteHistoryByCustomer['7006'] = (noteHistoryByCustomer['7006'] || []).filter(n => n.id !== 99); }")
+
+    def test_commission_date_is_short(self):
+        self.assertEqual(self.ev("() => shortDateYY('2027-03-31')"), "3/31/27")
+        self.assertIn("soon", self.ev(f"() => {{ const t = new Date(); t.setDate(t.getDate() + 10); return commissionCellHtml('x', 'x', localISO(t)); }}"))
+        self.assertNotIn("soon", self.ev("() => commissionCellHtml('x', 'x', '2099-01-01')"))
