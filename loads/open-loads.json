@@ -35,24 +35,6 @@
     "lane": "MEMPHIS TN-SUMTER SC"
   },
   {
-    "pro": "8890480",
-    "status": "OPEN",
-    "spot": true,
-    "pu_date": "2026-12-09",
-    "pu_city": "COOKEVILLE",
-    "pu_state": "TN",
-    "pu_hours": "",
-    "del_date": "2026-12-10",
-    "del_city": "OMAHA",
-    "del_state": "NE",
-    "del_hours": "",
-    "equipment": "Flatbed w/ Tarps",
-    "weight_lbs": 47500,
-    "carrier_rate": 3200,
-    "updated_at": "2026-12-08T20:55:05.106751+00:00",
-    "lane": "COOKEVILLE TN-OMAHA NE"
-  },
-  {
     "pro": "51656",
     "status": "OPEN",
     "pu_date": "2026-12-10",
@@ -104,6 +86,24 @@
     "lane": "COLUMBIA SC-ATLANTA GA"
   },
   {
+    "pro": "8890480",
+    "status": "OPEN",
+    "spot": true,
+    "pu_date": "2026-12-10",
+    "pu_city": "COOKEVILLE",
+    "pu_state": "TN",
+    "pu_hours": "",
+    "del_date": "2026-12-10",
+    "del_city": "OMAHA",
+    "del_state": "NE",
+    "del_hours": "",
+    "equipment": "Flatbed w/ Tarps",
+    "weight_lbs": 47500,
+    "carrier_rate": 3200,
+    "updated_at": "2026-12-09T21:00:18.838195+00:00",
+    "lane": "COOKEVILLE TN-OMAHA NE"
+  },
+  {
     "pro": "8890486",
     "status": "OPEN",
     "spot": true,
@@ -120,6 +120,24 @@
     "carrier_rate": 2550,
     "updated_at": "2026-12-09T15:53:41.799374+00:00",
     "lane": "TORONTO ON-BALL GROUND GA"
+  },
+  {
+    "pro": "8890487",
+    "status": "OPEN",
+    "spot": true,
+    "pu_date": "2026-12-10",
+    "pu_city": "ROANOKE",
+    "pu_state": "AL",
+    "pu_hours": "",
+    "del_date": "2026-12-11",
+    "del_city": "CONCORD",
+    "del_state": "NH",
+    "del_hours": "",
+    "equipment": "Flatbed",
+    "weight_lbs": 42000,
+    "carrier_rate": 6100,
+    "updated_at": "2026-12-09T20:59:09.758808+00:00",
+    "lane": "ROANOKE AL-CONCORD NH"
   },
   {
     "pro": "50924",
