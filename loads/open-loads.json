@@ -65,7 +65,7 @@
     "equipment": "Van Hazmat",
     "weight_lbs": 41330,
     "carrier_rate": 2600,
-    "updated_at": "2026-12-09T15:18:15.735084+00:00",
+    "updated_at": "2026-12-09T15:22:26.905223+00:00",
     "lane": "MEMPHIS TN-SUMTER SC"
   },
   {
@@ -202,7 +202,24 @@
     "equipment": "Van",
     "weight_lbs": 12480,
     "carrier_rate": null,
-    "updated_at": "2026-12-09T15:18:50.666793+00:00",
+    "updated_at": "2026-12-09T15:22:43.441883+00:00",
+    "lane": "MOUNT STERLING KY-JOLIET IL"
+  },
+  {
+    "pro": "51725",
+    "status": "OPEN",
+    "pu_date": "2026-12-10",
+    "pu_city": "MOUNT STERLING",
+    "pu_state": "KY",
+    "pu_hours": "",
+    "del_date": "2026-12-10",
+    "del_city": "JOLIET",
+    "del_state": "IL",
+    "del_hours": "",
+    "equipment": "Van",
+    "weight_lbs": 12480,
+    "carrier_rate": null,
+    "updated_at": "2026-12-09T15:23:59.881234+00:00",
     "lane": "MOUNT STERLING KY-JOLIET IL"
   },
   {
@@ -763,7 +780,7 @@
     "equipment": "Van",
     "weight_lbs": 12480,
     "carrier_rate": 1100,
-    "updated_at": "2026-12-09T14:54:38.681296+00:00",
+    "updated_at": "2026-12-09T15:24:57.375157+00:00",
     "lane": "MOUNT STERLING KY-JOLIET IL"
   }
 ]
