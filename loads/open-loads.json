@@ -82,7 +82,7 @@
     "equipment": "26' Straight Box Truck",
     "weight_lbs": 5000,
     "carrier_rate": 2500,
-    "updated_at": "2026-12-09T14:59:07.253520+00:00",
+    "updated_at": "2026-12-09T15:01:56.410636+00:00",
     "lane": "BELCAMP MD-FOUNTAIN CO"
   },
   {
@@ -170,6 +170,23 @@
     "carrier_rate": 4200,
     "updated_at": "2026-12-04T13:08:04.683769+00:00",
     "lane": "BELCAMP MD-EL PASO TX"
+  },
+  {
+    "pro": "51723",
+    "status": "OPEN",
+    "pu_date": "2026-12-10",
+    "pu_city": "COLUMBUS",
+    "pu_state": "GA",
+    "pu_hours": "0800-1500",
+    "del_date": "2026-12-11",
+    "del_city": "STEVENS",
+    "del_state": "PA",
+    "del_hours": "0700-1200",
+    "equipment": "Reefer",
+    "weight_lbs": 42850,
+    "carrier_rate": null,
+    "updated_at": "2026-12-09T15:04:08.446841+00:00",
+    "lane": "COLUMBUS GA-STEVENS PA"
   },
   {
     "pro": "50924",
@@ -561,6 +578,23 @@
     "carrier_rate": 900,
     "updated_at": "2026-12-07T19:11:46.965935+00:00",
     "lane": "MONCURE NC-ATLANTA GA"
+  },
+  {
+    "pro": "51663",
+    "status": "RELEASED",
+    "pu_date": "2026-12-04",
+    "pu_city": "COLUMBUS",
+    "pu_state": "GA",
+    "pu_hours": "0800-1500",
+    "del_date": "2026-12-07",
+    "del_city": "STEVENS",
+    "del_state": "PA",
+    "del_hours": "0700",
+    "equipment": "Van",
+    "weight_lbs": 44106,
+    "carrier_rate": 2600,
+    "updated_at": "2026-12-09T14:07:46.331811+00:00",
+    "lane": "COLUMBUS GA-STEVENS PA"
   },
   {
     "pro": "51642",
