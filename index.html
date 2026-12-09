@@ -169,7 +169,6 @@
   .reminder-modal-sub { font-size: 0.918rem; color: var(--chalk-dim); margin-bottom: 9px; }
   /* The list scrolls on its own so a rep with 30 overdue accounts gets the
      same compact box as one with three. */
-  #overdue-reminder-list { max-height: 34vh; overflow-y: auto; margin-bottom: 4px; }
   .reminder-item { background: var(--surface); border-radius: 5px; padding: 5px 8px; margin-bottom: 5px; }
   .reminder-item-name { font-weight: 600; font-size: 0.918rem; }
   .reminder-item-due { font-size: 0.824rem; color: var(--alert-red); margin-top: 1px; }
@@ -1223,7 +1222,7 @@
   .pa-badgeline { margin-top: 3px; }
   .pa-badge-link { cursor: pointer; }
   .pa-section { margin: 0 0 16px; }
-  .pa-stats { display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); gap: 10px; margin: 0 0 10px; }
+  .pa-stats { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 10px; margin: 0 0 10px; }
   @media (max-width: 900px) { .pa-stats { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
   .pa-stat { background: var(--surface); border: 1.5px solid var(--line); border-left: 6px solid var(--sec, var(--brand-blue)); border-radius: 10px;
     padding: .7rem .9rem; box-shadow: var(--shadow); }
@@ -1284,6 +1283,8 @@
     .cust-hero { flex-wrap: wrap; gap: 8px; }
     .cust-hero > div { min-width: 0; }
   }
+  .ct-old-note { margin-top: 8px; padding: 6px 9px; border-left: 3px solid var(--line); background: var(--surface-2); border-radius: 6px; font-size: .9rem; color: var(--chalk); }
+  .ct-old-note .field-label { display: block; margin-bottom: 2px; }
   .gs-more { font-size: .85rem; color: var(--chalk-dim); padding: .55rem 1rem; border-top: 1px solid var(--line); }
   .modal-warn { background: var(--brand-blue-dim); border-left: 3px solid var(--warn-amber); padding: 8px 10px; border-radius: 6px; font-size: .9rem; margin: 6px 0 10px; }
   .show-more-row td { text-align: center; padding: 12px; }
@@ -1302,6 +1303,7 @@
         <button type="button" data-size-btn="lg" onclick="setTextSize('lg')" title="Larger text">A+</button>
       </div>
       <button type="button" class="theme-toggle" id="theme-toggle" onclick="toggleTheme()"></button>
+      <button type="button" class="theme-toggle" id="global-refresh" style="display:none;" onclick="refreshAll()" title="Reload everything from Aljex and the CRM">Refresh</button>
     </div>
   </div>
   <div class="lane-divider"></div>
@@ -1338,7 +1340,6 @@
       <button class="tab-btn" id="tab-btn-scorecard" onclick="switchTab('scorecard')">Scorecard</button>
       <span class="tab-spacer"></span>
       <button class="tab-btn tools-tab" id="tab-btn-tools" onclick="switchTab('tools')">Tools</button>
-      <span id="overdue-count-pill" style="display:none;">0</span>
     </div>
 
     <div class="tab-panel active" id="tab-panel-day">
@@ -1352,7 +1353,6 @@
             <label class="field-label" for="day-person-select">Working as</label>
             <select id="day-person-select" class="pick" onchange="onDayPersonChange()"></select>
           </div>
-          <button class="btn" onclick="loadAll()" title="Reload everything">Refresh</button>
         </div>
       </div>
       <div id="day-body"><p class="empty-note">Loading…</p></div>
@@ -1376,7 +1376,6 @@
           </select>
         </div>
         <button class="refresh-btn" onclick="toggleAddLeadForm()">+ Add lead</button>
-        <button class="refresh-btn" onclick="loadAll()">Refresh</button>
       </div>
 
       <div class="leads-row" id="add-lead-form" style="display:none; flex-wrap:wrap;">
@@ -1408,7 +1407,6 @@
         <input type="text" id="unassigned-search" placeholder="Search by customer name or city..."
                oninput="resetUnassignedAndRender()"
                style="flex:1; max-width:420px; background:var(--surface-2); border:1px solid var(--line); color:var(--chalk); border-radius:4px; padding:8px 10px; font-family:'Inter',sans-serif; font-size:0.994rem;" />
-        <button class="refresh-btn" onclick="loadAll()">Refresh</button>
       </div>
       <p class="gate-note" id="unassigned-note" style="margin-bottom:1rem;"></p>
 
@@ -1465,7 +1463,6 @@
             <label class="field-label" for="service-whoami-select">Showing</label>
             <select id="service-whoami-select" class="pick" onchange="rememberWhoami(this.value); serviceStatusFilter='all'; serviceKindFilter='all'; renderServiceRoster()"></select>
           </div>
-          <button class="btn" onclick="loadAll()">Refresh</button>
         </div>
       </div>
 
@@ -1496,37 +1493,6 @@
       </div>
     </div>
 
-    <div class="tab-panel" id="tab-panel-overdue">
-      <button class="back-link" onclick="switchTab('day')">← Back to My Day</button>
-      <h1 class="page-title">Overdue follow-ups</h1>
-      <p class="page-sub">Operations accounts with no load and no logged call in 15+ days. Click a name to open it and log a call.</p>
-      <div class="rep-row">
-        <div class="who">
-          <label for="overdue-rep-filter">Rep</label>
-          <select id="overdue-rep-filter" onchange="renderOverdueReport()">
-            <option value="all">All reps</option>
-          </select>
-        </div>
-        <button class="refresh-btn" onclick="loadAll()">Refresh</button>
-      </div>
-
-      <div class="roster">
-        <table>
-          <thead>
-            <tr>
-              <th style="width:20%">Customer</th>
-              <th style="width:15%">Rep</th>
-              <th style="width:18%">Contact</th>
-              <th style="width:13%">Last touched</th>
-              <th style="width:12%">No contact for</th>
-              <th style="width:22%">Next action</th>
-            </tr>
-          </thead>
-          <tbody id="overdue-body"></tbody>
-        </table>
-      </div>
-    </div>
-
     <div class="tab-panel" id="tab-panel-dead">
       <div class="head-row">
         <div>
@@ -1538,7 +1504,6 @@
         <input type="text" id="dead-search" placeholder="Search dead customers by name or number..."
                oninput="renderDeadTab()"
                style="flex:1; max-width:420px; background:var(--surface-2); border:1px solid var(--line); color:var(--chalk); border-radius:4px; padding:8px 10px; font-family:'Inter',sans-serif; font-size:0.994rem;" />
-        <button class="refresh-btn" onclick="loadAll()">Refresh</button>
       </div>
       <div class="roster">
         <table class="dead-table">
@@ -1565,7 +1530,6 @@
           <p class="page-sub" style="margin:0;" id="score-sub"></p>
         </div>
       </div>
-      <div class="leads-row"><button class="refresh-btn" onclick="loadAll()">Refresh</button></div>
       <div class="roster">
         <table class="score-table">
           <thead>
@@ -1593,7 +1557,6 @@
         <input type="text" id="rare-search" placeholder="Search rarely-ships customers by name or number..."
                oninput="renderRareTab()"
                style="flex:1; max-width:420px; background:var(--surface-2); border:1px solid var(--line); color:var(--chalk); border-radius:4px; padding:8px 10px; font-family:'Inter',sans-serif; font-size:0.994rem;" />
-        <button class="refresh-btn" onclick="loadAll()">Refresh</button>
       </div>
       <div class="roster">
         <table class="dead-table">
@@ -1655,10 +1618,7 @@
 
       <div class="tool-box">
         <h2>Parent accounts &amp; locations</h2>
-        <p class="tool-sub">A location is its own customer (own contact, rep, next call and loads) shown under a parent account. Link one from its customer page with <b>Link to parent account</b>, or from the parent with <b>+ Link a location</b>. Nothing is grouped automatically.</p>
-        <button class="btn" onclick="runMigrateRollups()">Turn old roll-ups into locations</button>
-        <div id="migrate-result" class="empty-note" style="display:none; margin-top:8px;"></div>
-        <div id="rolled-up-list" style="margin-top:10px;"></div>
+        <p class="tool-sub">Link a location to its parent from the location's page with <b>Link to parent account</b>, or from the parent with <b>+ Link a location</b>.</p>
       </div>
     </div>
   </div>
@@ -1755,20 +1715,6 @@
 
   <div id="toast" class="toast" role="status"><span id="toast-text"></span><button class="btn-link" id="toast-undo" style="display:none;">Undo</button></div>
 
-  <div id="overdue-reminder-modal" style="display:none;" class="reminder-overlay">
-    <div class="reminder-modal">
-      <div class="reminder-modal-title">
-        <span style="color:var(--alert-red); font-size:1.376rem;">&#9888;</span>
-        <span>You have overdue accounts</span>
-      </div>
-      <div class="reminder-modal-sub" id="overdue-reminder-count"></div>
-      <div id="overdue-reminder-list"></div>
-      <div class="reminder-modal-buttons">
-        <button class="import-btn" onclick="goToOverdueFromReminder()">Take me there</button>
-        <button class="refresh-btn" onclick="dismissOverdueReminder()">Dismiss</button>
-      </div>
-    </div>
-  </div>
 
 </div>
 
@@ -1790,11 +1736,6 @@
   let serviceAssignments = {};
   let serviceNotesByCustomer = {};
   let contactsByCustomer = {};
-  // Branch locations rolled up under a corporate account — keyed by the
-  // branch's customer id, valued with the corporate id it was rolled into.
-  // These stay out of the Operations CRM list even though Aljex keeps
-  // syncing them.
-  let hiddenCustomers = {};
   // Parent accounts: location customer id -> { parent_id, location_label, ... }
   let parentLinks = {};
   let loadCountByCustomer = {};
@@ -1866,7 +1807,7 @@
       // request. Wrapped because private windows can refuse storage.
       saveAuth(authHeader);
       document.getElementById('gate').style.display = 'none';
-      document.getElementById('app-view').style.display = 'block';
+      showAppView();
     } catch (e) {
       errEl.textContent = String(e.message || '').includes('401')
         ? "Couldn't connect. Check the username and password."
@@ -1877,6 +1818,18 @@
     }
   }
 
+  function showAppView() {
+    document.getElementById('app-view').style.display = 'block';
+    const r = document.getElementById('global-refresh');
+    if (r) r.style.display = '';
+  }
+  async function refreshAll() {
+    const r = document.getElementById('global-refresh');
+    if (r) { r.disabled = true; r.textContent = 'Refreshing…'; }
+    try { await loadAll(); showToast('Up to date.'); }
+    catch (e) { showToast("Couldn't refresh — the server may be redeploying. Try again in a minute."); }
+    finally { if (r) { r.disabled = false; r.textContent = 'Refresh'; } }
+  }
   async function fetchJson(path) {
     const res = await fetch(endpoint + path, { headers: { "Authorization": authHeader } });
     if (!res.ok) { const err = new Error("request failed: " + path); err.status = res.status; throw err; }
@@ -1897,7 +1850,7 @@
   }
 
   async function loadAll() {
-    const [custRes, repRes, loadRes, notesRes, leadsStatusRes, assignRes, serviceAssignRes, serviceNotesRes, contactsRes, deletedLeadsRes, manualLeadsRes, leadQuotesRes, hiddenRes, noteHistRes, deadRes, rareRes, parentLinksRes] = await Promise.all([
+    const [custRes, repRes, loadRes, notesRes, leadsStatusRes, assignRes, serviceAssignRes, serviceNotesRes, contactsRes, deletedLeadsRes, manualLeadsRes, leadQuotesRes, noteHistRes, deadRes, rareRes, parentLinksRes] = await Promise.all([
       fetchJson("/records/customers?limit=all"),
       fetchJson("/records/salesreps?limit=all"),
       fetchJson("/records/loads?limit=all"),
@@ -1910,7 +1863,6 @@
       fetchJson("/deleted-leads"),
       fetchJson("/manual-leads"),
       fetchJson("/lead-quotes"),
-      fetchJsonOptional("/hidden-customers", []),
       fetchJsonOptional("/note-history", []),
       fetchJsonOptional("/dead-customers", []),
       fetchJsonOptional("/rarely-ships", []),
@@ -1970,8 +1922,6 @@
     deletedLeadKeys = new Set(deletedLeadsRes.map(d => d.lead_key));
     manualLeads = manualLeadsRes;
 
-    hiddenCustomers = {};
-    (hiddenRes || []).forEach(h => { hiddenCustomers[h.customer_id] = h; });
     parentLinks = {};
     (parentLinksRes || []).forEach(l => { parentLinks[String(l.customer_id)] = l; });
 
@@ -2002,8 +1952,6 @@
     populateServiceWhoamiSelect();
     renderUnassigned();
     renderServiceRoster();
-    renderRolledUpList();
-    renderOverdueReport();
     // Re-draw the Lead Pipeline without resetting the "Assigned to" filter.
     // (syncLeadsFilterToWhoami here forced "Assigned to" = "You are" on every
     // Refresh, because the filter's options only exist after the first draw,
@@ -2980,7 +2928,6 @@
   function getUnassignedCustomers() {
     return customers.filter(c =>
       !effectiveRep(c) &&
-      !hiddenCustomers[c.id] &&
       !isSetAside(c.id) &&
       !isClaimedAsCustomerLead(c.id) &&
       !deletedLeadKeys.has(CUSTOMER_HIDE_PREFIX + c.id)
@@ -3337,7 +3284,7 @@
       const key = clean.toUpperCase();
       if (!byKey.has(key)) byKey.set(key, clean);
     };
-    customers.forEach(c => { if (!hiddenCustomers[c.id]) add(repLabelOf(effectiveRep(c))); });
+    customers.forEach(c => { add(repLabelOf(effectiveRep(c))); });
     getServiceRepNames().forEach(add);
     return [...byKey.values()].sort((a, b) => a.localeCompare(b));
   }
@@ -3521,112 +3468,6 @@
     return Math.max(0, Math.floor((now - mostRecent) / (1000 * 60 * 60 * 24)));
   }
 
-  function renderOverdueReport() {
-    const allRows = Object.keys(serviceAssignments)
-      .map(cid => {
-        if (hiddenCustomers[cid]) return null;
-        if (isSetAside(cid)) return null;
-        const note = serviceNotesByCustomer[cid] || {};
-        if (!isOverdueFollowup(note.next_touch_date, cid, note.last_touched)) return null;
-        const c = customers.find(cc => cc.id === cid);
-        if (!c) return null;
-        const contacts = contactsByCustomer[cid] || [];
-        const primary = contacts.find(ct => ct.is_primary) || contacts[0];
-        const daysCold = daysSinceLastContact(cid, note.last_touched);
-        return {
-          cid,
-          name: c.name || '—',
-          rep: serviceAssignments[cid].service_rep || '—',
-          contactName: primary ? primary.name : '',
-          lastTouched: note.last_touched || '',
-          overdueDays: daysCold === null ? 99999 : daysCold,
-          neverContacted: daysCold === null,
-          nextAction: note.next_action || '',
-        };
-      })
-      .filter(Boolean)
-      .sort((a, b) => b.overdueDays - a.overdueDays);
-
-    document.getElementById('overdue-count-pill').textContent = allRows.length;
-
-    // Rep filter dropdown — repopulate while keeping the current selection.
-    const repFilterSelect = document.getElementById('overdue-rep-filter');
-    const currentFilter = repFilterSelect.value || 'all';
-    const repNames = getTeamRepFullNames();
-    repFilterSelect.innerHTML = `<option value="all">All reps</option>` +
-      repNames.map(n => `<option value="${escapeAttr(n)}">${escapeHtml(n)}</option>`).join("");
-    if (repNames.includes(currentFilter) || currentFilter === 'all') repFilterSelect.value = currentFilter;
-
-    const rows = repFilterSelect.value === 'all'
-      ? allRows
-      : allRows.filter(r => r.rep === repFilterSelect.value);
-
-    const body = document.getElementById('overdue-body');
-    if (rows.length === 0) {
-      body.innerHTML = `<tr><td colspan="6"><div class="empty-note">${allRows.length === 0 ? 'Nothing overdue right now — nice work.' : 'Nothing overdue for this rep.'}</div></td></tr>`;
-      return;
-    }
-
-    body.innerHTML = rows.map(r => `
-      <tr>
-        <td>
-          <div class="cust-name cust-name-link" onclick="openCustomerDetail('${escapeAttr(r.cid)}')" title="Open customer detail">${escapeHtml(custLabel(r.cid))}</div>
-          <div class="cust-id">${escapeHtml(r.cid)}</div>
-        </td>
-        <td>${escapeHtml(titleName(r.rep))}</td>
-        <td>${r.contactName ? escapeHtml(displayName(r.contactName, true)) : '<span style="color:var(--chalk-dim)">—</span>'}</td>
-        <td>${r.lastTouched ? formatDateMDY(r.lastTouched) : '<span style="color:var(--chalk-dim)">—</span>'}</td>
-        <td><span class="days-badge days-alert">${r.neverContacted ? 'Never' : r.overdueDays + ' days'}</span></td>
-        <td>${r.nextAction ? escapeHtml(r.nextAction) : '<span style="color:var(--chalk-dim)">—</span>'}</td>
-      </tr>
-    `).join("");
-  }
-
-  let overdueReminderShownFor = null;
-
-  function maybeShowOverdueReminder(repName, assignedCustomerIds) {
-    if (repName === overdueReminderShownFor) return;
-    overdueReminderShownFor = repName;
-
-    const overdueList = assignedCustomerIds
-      .map(cid => {
-        const note = serviceNotesByCustomer[cid] || {};
-        if (!isOverdueFollowup(note.next_touch_date, cid, note.last_touched)) return null;
-        const c = customers.find(cc => cc.id === cid);
-        const daysCold = daysSinceLastContact(cid, note.last_touched);
-        return {
-          cid,
-          name: c ? (c.name || cid) : cid,
-          overdueDays: daysCold === null ? 99999 : daysCold,
-          neverContacted: daysCold === null,
-        };
-      })
-      .filter(Boolean)
-      .sort((a, b) => b.overdueDays - a.overdueDays);
-
-    if (overdueList.length === 0) return;
-
-    document.getElementById('overdue-reminder-list').innerHTML = overdueList.map(o => `
-      <div class="reminder-item">
-        <div class="reminder-item-name">${escapeHtml(custLabel(o.cid))}</div>
-        <div class="reminder-item-due">${o.neverContacted ? 'No load or touch on file at all' : `No contact in ${o.overdueDays} days`}</div>
-      </div>
-    `).join("");
-    document.getElementById('overdue-reminder-count').textContent =
-      overdueList.length + (overdueList.length === 1 ? ' overdue account' : ' overdue accounts');
-    document.getElementById('overdue-reminder-modal').style.display = 'flex';
-  }
-
-  function dismissOverdueReminder() {
-    document.getElementById('overdue-reminder-modal').style.display = 'none';
-  }
-
-  function goToOverdueFromReminder() {
-    dismissOverdueReminder();
-    serviceStatusFilter = 'overdue';
-    renderServiceRoster();
-  }
-
   let serviceKindFilter = 'all';   // all | commission | service
   function setServiceKindFilter(kind) {
     serviceKindFilter = kind;
@@ -3655,7 +3496,6 @@
     const includeRare = !!(opts && opts.includeRare);
     customers.forEach(c => {
       const cid = c.id;
-      if (hiddenCustomers[cid]) return;
       if (isSetAside(cid) && !(includeRare && isRare(cid) && !isDead(cid))) return;
       const repKey = effectiveRep(c);
       const isSales = !!repKey && sameName(repLabelOf(repKey), person);
@@ -3799,7 +3639,6 @@
     const whoOf = k => { const w = members.filter(m => st.get(m)[k]).map(m => m === pid ? 'HQ' : locationLabelOf(m)); return w.length ? w.slice(0, 4).join(', ') + (w.length > 4 ? ` +${w.length - 4}` : '') : 'none'; };
     const box = (color, n, l, sub) => `<div class="pa-stat" style="--sec:${color}"><div class="n">${n}</div><div class="l">${l}</div><div class="s">${escapeHtml(sub)}</div></div>`;
     const stats = `<div class="pa-stats">
-      ${box('#0a6e97', locs.length, locs.length === 1 ? 'Location' : 'Locations', 'HQ is tracked too')}
       ${box('#2d6a52', totalLoads, 'Loads, all locations', loadParts.join(' · ') || 'none yet')}
       ${box('#2d6a52', lastLoad ? formatDateMDY(lastLoad) : '—', 'Last load, any location', lastLoad ? `${daysSince(lastLoad)} days ago · ${lastBy === pid ? 'HQ' : locationLabelOf(lastBy)}` : 'no loads on record')}
       ${box('#0a6e97', nDue, 'Calls due', whoOf('due'))}
@@ -3825,17 +3664,17 @@
         : `<span class="cust-name cust-name-link" onclick="openCustomerDetail('${safe}')" title="Open this location">${escapeHtml(locationLabelOf(m))}</span>`;
       return `<tr class="${m === pid ? 'pa-self' : ''}">
         <td><div class="nm-line">${nameHtml}</div><div class="id-line" title="${escapeAttr(fullAddressOf(m))}">${idCityLine(m)}${loadCountByCustomer[m] ? ' · ' + loadCountByCustomer[m] + ' loads' : ''}</div></td>
-        <td>${contact ? escapeHtml(contact) : '<span class="pa-mini">No contact</span>'}</td>
-        <td>${rep ? escapeHtml(titleName(rep)) : '<span class="pa-mini">Nobody</span>'}</td>
+        <td>${m === pid ? '<span class="pa-mini">See below</span>' : contact ? escapeHtml(contact) : '<span class="pa-mini">No contact</span>'}</td>
+        <td>${m === pid ? '<span class="pa-mini">See above</span>' : rep ? escapeHtml(titleName(rep)) : '<span class="pa-mini">Unassigned</span>'}</td>
         <td>${daysHtml}</td>
         <td>${note.last_touched ? escapeHtml(formatDateMDY(note.last_touched)) : '—'}</td>
         <td>${note.next_touch_date ? escapeHtml(formatDateMDY(note.next_touch_date)) : '—'}</td>
-        <td><div class="pa-statuses">${s2.tags.map(t => `<span class="pa-status ${t[0]}">${t[1]}</span>`).join('')}</div></td>
+        <td><div class="pa-statuses" title="${escapeAttr(s2.tags.map(t => t[1]).join(' · '))}"><span class="pa-status ${s2.tags[0][0]}">${s2.tags[0][1]}</span></div></td>
         <td><div class="pa-actions"><button class="btn btn-log" onclick="openLogCall('${safe}')">Log call</button>${m === pid ? '' : `<button class="refresh-btn" onclick="unlinkLocation('${safe}')">Unlink</button>`}</div></td>
       </tr>`;
     };
     return `<div class="pa-section" id="pa-section">
-      <div class="sec-hd tone-due"><h2>Locations <span class="count-pill">${locs.length}</span></h2>
+      <div class="sec-hd tone-due"><h2>Locations</h2>
         <button class="btn" onclick="openLinkDialog('${escapeAttr(pid)}', 'addLocation')">+ Link a location</button></div>
       ${stats}
       <div class="pa-hint">Each location is its own customer with its own contact, rep, next call and load history. In Calls Due and Overdue it shows as <span class="pa-example">${escapeHtml(ex)}</span></div>
@@ -3864,7 +3703,6 @@
   function afterParentLinkChange() {
     renderServiceRoster();
     renderMyDay();
-    renderOverdueReport();
     if (currentTab === 'customer') renderCustomerPage();
   }
 
@@ -3884,10 +3722,10 @@
     return city ? titleName(city) : '';
   }
   function validParentFor(p, child) {
-    return p && p !== child && !hiddenCustomers[p] && !parentLinks[p];
+    return p && p !== child && !parentLinks[p];
   }
   function validLocationFor(ch, parent) {
-    return ch && ch !== parent && !hiddenCustomers[ch] && !parentLinks[ch] && !isParentAccount(ch);
+    return ch && ch !== parent && !parentLinks[ch] && !isParentAccount(ch);
   }
   function openLinkDialog(cid, mode) {
     closeActMenus();
@@ -3981,22 +3819,6 @@
       ok.disabled = false;
     }
   }
-  async function runMigrateRollups() {
-    const out = document.getElementById('migrate-result');
-    out.style.display = 'block';
-    out.textContent = 'Checking…';
-    try {
-      const dry = await (await fetch(`${endpoint}/parent-links/migrate-rollups`, { method: 'POST', headers: jsonHeaders(), body: '{}' })).json();
-      if (!dry.branches) { out.textContent = 'Nothing to convert — there are no rolled-up branches left.'; return; }
-      if (!await askConfirm(`Turn ${dry.branches} rolled-up branch${dry.branches === 1 ? '' : 'es'} under ${dry.parents.length} account${dry.parents.length === 1 ? '' : 's'} back into their own customers, linked as locations? Their contacts move back onto each branch with their dates.`, 'Convert')) { out.style.display = 'none'; return; }
-      const res = await (await fetch(`${endpoint}/parent-links/migrate-rollups`, { method: 'POST', headers: jsonHeaders(), body: JSON.stringify({ commit: true }) })).json();
-      out.textContent = `Done — ${res.branches} branch${res.branches === 1 ? '' : 'es'} are locations now.`;
-      await loadAll();
-    } catch (e) {
-      out.textContent = "Couldn't convert — try again.";
-    }
-  }
-
   function renderServiceRoster() {
     const repName = document.getElementById('service-whoami-select').value;
     const allRows = buildMyCustomerRows(repName);
@@ -4366,148 +4188,6 @@
     }
   }
 
-  function toggleRollUpForm() {
-    const form = document.getElementById('roll-up-form');
-    const opening = form.style.display === 'none';
-    form.style.display = opening ? 'flex' : 'none';
-    document.getElementById('roll-up-result').style.display = 'none';
-    document.getElementById('roll-up-preview').style.display = 'none';
-    if (opening) document.getElementById('roll-up-branch').focus();
-  }
-
-  // Shows what's actually going to move before anything is committed —
-  // the branch's saved contacts plus its customer-level touch tracking,
-  // since those are the only two things a roll-up touches.
-  function previewRollUp() {
-    const branchId = document.getElementById('roll-up-branch').value.trim();
-    const corpId = document.getElementById('roll-up-corp').value.trim();
-    const el = document.getElementById('roll-up-preview');
-
-    if (!branchId) { el.style.display = 'none'; return; }
-
-    const branch = customers.find(c => c.id === branchId);
-    if (!branch) {
-      el.style.display = 'block';
-      el.textContent = `No customer found with # ${branchId}.`;
-      return;
-    }
-
-    const parts = [`${branch.name || branchId} (${[branch.city, branch.state].filter(Boolean).join(', ') || 'no city on file'})`];
-
-    const contacts = contactsByCustomer[branchId] || [];
-    parts.push(contacts.length
-      ? `${contacts.length} contact${contacts.length === 1 ? '' : 's'} will move: ${contacts.map(ct => ct.name || 'unnamed').join(', ')}`
-      : `No saved contacts on this branch`);
-
-    const note = serviceNotesByCustomer[branchId];
-    const hasTouch = note && [note.last_touched, note.next_touch_date, note.next_action, note.notes].some(Boolean);
-    parts.push(hasTouch ? `Touch history will move too` : `No touch history recorded`);
-
-    if (!contacts.length && !hasTouch) {
-      parts.push(`Nothing to move — this would only hide ${branchId} from the list`);
-    }
-
-    if (corpId) {
-      const corp = customers.find(c => c.id === corpId);
-      parts.push(corp ? `Filing under ${corp.name || corpId}` : `No customer found with # ${corpId}`);
-    }
-
-    el.style.display = 'block';
-    el.textContent = parts.join(' · ');
-  }
-
-  async function runRollUpBranch() {
-    const branchId = document.getElementById('roll-up-branch').value.trim();
-    const corpId = document.getElementById('roll-up-corp').value.trim();
-    const label = document.getElementById('roll-up-label').value.trim();
-    const resultEl = document.getElementById('roll-up-result');
-
-    if (!branchId || !corpId) {
-      alert("Enter both the branch customer # and the corporate customer #.");
-      return;
-    }
-    if (branchId === corpId) {
-      alert("The branch and corporate customer numbers are the same.");
-      return;
-    }
-
-    const branch = customers.find(c => c.id === branchId);
-    const corp = customers.find(c => c.id === corpId);
-    const branchName = branch ? (branch.name || branchId) : branchId;
-    const corpName = corp ? (corp.name || corpId) : corpId;
-
-    if (!await askConfirm(`Move ${branchName}'s contacts and touch history under ${corpName}, and stop listing ${branchId} on its own?\n\nNothing in Aljex changes. You can undo this later.`, 'Yes, roll it up')) return;
-
-    try {
-      const res = await fetch(endpoint + "/roll-up-branch", {
-        method: "POST",
-        headers: { "Authorization": authHeader, "Content-Type": "application/json" },
-        body: JSON.stringify({
-          branch_id: branchId,
-          corporate_id: corpId,
-          branch_label: label,
-          rolled_up_by: document.getElementById('service-whoami-select').value,
-        }),
-      });
-      const data = await res.json();
-      if (!res.ok) throw new Error(data.error || "request failed");
-
-      resultEl.style.display = 'block';
-      resultEl.textContent = data.moved_contacts && data.moved_contacts.length
-        ? `Done — ${data.moved_contacts.join(', ')} now filed under ${corpName}. ${branchId} is hidden from the list.`
-        : `${branchId} is now hidden from the list. It had no contacts or touch history to move.`;
-
-      document.getElementById('roll-up-branch').value = '';
-      document.getElementById('roll-up-corp').value = '';
-      document.getElementById('roll-up-label').value = '';
-      document.getElementById('roll-up-preview').style.display = 'none';
-
-      await loadAll();
-    } catch (e) {
-      resultEl.style.display = 'block';
-      resultEl.textContent = "Couldn't roll that up — " + e.message;
-    }
-  }
-
-  // Rolled-up branches are invisible everywhere else by design, so this
-  // is the one place they can still be seen and put back.
-  function renderRolledUpList() {
-    const el = document.getElementById('rolled-up-list');
-    if (!el) return;
-    const ids = Object.keys(hiddenCustomers);
-    if (ids.length === 0) { el.innerHTML = ''; return; }
-
-    const items = ids.map(cid => {
-      const branch = customers.find(c => c.id === cid);
-      const corpId = hiddenCustomers[cid].rolled_into;
-      const corp = customers.find(c => c.id === corpId);
-      const branchName = branch ? (branch.name || cid) : cid;
-      const corpName = corp ? (corp.name || corpId) : corpId;
-      return `<div style="display:flex; align-items:center; gap:10px; padding:4px 0;">
-        <span style="font-family:'Inter',sans-serif; font-size:0.841rem; color:var(--chalk-dim);">${escapeHtml(cid)}</span>
-        <span style="font-size:0.918rem;">${escapeHtml(branchName)} &rarr; ${escapeHtml(corpName)}</span>
-        <button class="release-btn" onclick="undoRollUp('${escapeAttr(cid)}', '${escapeAttr(branchName)}')">Put back in list</button>
-      </div>`;
-    }).join('');
-
-    el.innerHTML = `<div class="empty-note" style="margin-bottom:6px;">Rolled up under a corporate account (${ids.length}):</div><div style="max-height:150px; overflow-y:auto;">${items}</div>`;
-  }
-
-  async function undoRollUp(cid, branchName) {
-    if (!await askConfirm(`Put ${branchName} back in the customer list?\n\nContacts already moved onto the corporate record stay where they are — delete them by hand if you don't want them there.`, 'Yes, put it back')) return;
-    try {
-      const res = await fetch(endpoint + "/roll-up-branch/undo/" + encodeURIComponent(cid), {
-        method: "POST",
-        headers: { "Authorization": authHeader, "Content-Type": "application/json" },
-        body: JSON.stringify({}),
-      });
-      if (!res.ok) throw new Error("request failed");
-      await loadAll();
-    } catch (e) {
-      alert("Couldn't undo that — " + e.message);
-    }
-  }
-
   // "ATLANTA", "GA" -> "Atlanta, GA". Aljex stores these upper-case, which
   // shouts on screen next to normal-case text. A trailing two-letter token
   // is a state abbreviation ("CARLSTADT NJ"), so it stays upper-case rather
@@ -4536,84 +4216,9 @@
   // A contact only shows a location when it's somewhere other than the
   // customer's own — otherwise every row would repeat the same address and
   // the list would just be taller for nothing.
-  function contactLocationHtml(ct, customerId) {
-    if (!ct.source_branch_id) return '';
-    const branchCity = cityStateOf(ct.source_branch_id);
-    if (!branchCity) return '';
-    if (branchCity === cityStateOf(customerId)) return '';
-    return ` <span class="contact-loc" title="${escapeAttr(fullAddressOf(ct.source_branch_id))}">· ${escapeHtml(branchCity)}</span>`;
-  }
-
-  // Two-step on purpose: the first click only reports what it would do,
-  // so a bad match can be spotted before anything is written.
-  async function previewBackfillLinks() {
-    const el = document.getElementById('backfill-result');
-    el.innerHTML = '<div class="empty-note">Checking…</div>';
-    try {
-      const res = await fetch(endpoint + "/backfill-branch-links", {
-        method: "POST",
-        headers: { "Authorization": authHeader, "Content-Type": "application/json" },
-        body: JSON.stringify({ commit: false }),
-      });
-      if (!res.ok) throw new Error("request failed");
-      const data = await res.json();
-      renderBackfillPreview(data);
-    } catch (e) {
-      el.innerHTML = `<div class="empty-note">Couldn't check — ${escapeHtml(e.message)}</div>`;
-    }
-  }
-
-  function renderBackfillPreview(data) {
-    const el = document.getElementById('backfill-result');
-    const matched = data.matched || [];
-    const unmatched = data.unmatched || [];
-    const ambiguous = data.ambiguous || [];
-
-    if (matched.length === 0 && unmatched.length === 0 && ambiguous.length === 0) {
-      el.innerHTML = '<div class="empty-note">Every rolled-up contact is already linked to its branch.</div>';
-      return;
-    }
-
-    const matchRows = matched.map(m =>
-      `<div style="font-size:0.918rem; padding:2px 0;">${escapeHtml(m.contact_name)} &rarr; ${escapeHtml(titleCaseCity(m.city))}
-       <span style="font-family:'Inter',sans-serif; font-size:0.824rem; color:var(--chalk-dim);">${escapeHtml(m.branch_id)}</span></div>`
-    ).join('');
-
-    const problem = [...unmatched, ...ambiguous];
-    const problemRows = problem.length
-      ? `<div class="empty-note" style="margin-top:8px;">No clear branch for ${problem.length} contact${problem.length === 1 ? '' : 's'} — left alone: ${problem.map(p => escapeHtml(p.contact_name)).join(', ')}</div>`
-      : '';
-
-    el.innerHTML = `
-      <div class="empty-note" style="margin-bottom:4px;">${matched.length} contact${matched.length === 1 ? '' : 's'} can be reconnected:</div>
-      <div style="max-height:150px; overflow-y:auto;">${matchRows}</div>
-      ${problemRows}
-      ${matched.length ? `<button class="refresh-btn" style="margin-top:8px;" onclick="applyBackfillLinks()">Apply these ${matched.length}</button>` : ''}`;
-  }
-
-  async function applyBackfillLinks() {
-    const el = document.getElementById('backfill-result');
-    try {
-      const res = await fetch(endpoint + "/backfill-branch-links", {
-        method: "POST",
-        headers: { "Authorization": authHeader, "Content-Type": "application/json" },
-        body: JSON.stringify({ commit: true }),
-      });
-      if (!res.ok) throw new Error("request failed");
-      const data = await res.json();
-      el.innerHTML = `<div class="empty-note">Reconnected ${(data.matched || []).length} contact(s).</div>`;
-      await loadAll();
-    } catch (e) {
-      el.innerHTML = `<div class="empty-note">Couldn't apply — ${escapeHtml(e.message)}</div>`;
-    }
-  }
-
   // -----------------------------------------------------------------
   // Global search and the customer detail panel. The search covers every
   // customer regardless of which tab is open or who they're assigned to,
-  // including branches rolled up under a corporate account — those are
-  // hidden from the lists on purpose, but a rep looking one up by name
-  // should still find it and be told where it went.
   // -----------------------------------------------------------------
   const GLOBAL_SEARCH_LIMIT = 12;
   // Best matches first: exact number, parent accounts, names that start
@@ -4647,13 +4252,9 @@
     }
 
     out.innerHTML = matches.map(c => {
-      const rolled = hiddenCustomers[c.id];
-      const corp = rolled ? customers.find(x => x.id === rolled.rolled_into) : null;
       const pid = parentOf(c.id);
       const nLocs = locationsOf(c.id).length;
-      const meta = rolled
-        ? `${c.id} · under ${corp ? displayName(corp.name || rolled.rolled_into) : rolled.rolled_into}`
-        : `${c.id}${cityStateOf(c.id) ? ' · ' + cityStateOf(c.id) : ''}` +
+      const meta = `${c.id}${cityStateOf(c.id) ? ' · ' + cityStateOf(c.id) : ''}` +
           (pid ? ` · location of ${customerNameOf(pid)}` : nLocs ? ` · parent of ${nLocs} location${nLocs === 1 ? '' : 's'}` : '');
       return `<div class="gs-row" onclick="openCustomerDetail('${escapeAttr(c.id)}')">
         <span class="gs-name">${escapeHtml(displayName(c.name) || c.id)}</span>
@@ -4676,7 +4277,6 @@
     if (!q) { container.innerHTML = ''; return; }
 
     const allMatches = rankCustomerMatches(customers.filter(c =>
-      !hiddenCustomers[c.id] &&
       ((c.name || '').toUpperCase().includes(q) || String(c.id || '').includes(q))
     ), q);
     const matches = allMatches.slice(0, 8);
@@ -4747,7 +4347,7 @@
   // =================================================================
   let currentTab = 'day';
   let previousTab = 'day';
-  const TAB_IDS = ['day', 'service', 'leads', 'unassigned', 'dead', 'rare', 'scorecard', 'overdue', 'customer', 'tools'];
+  const TAB_IDS = ['day', 'service', 'leads', 'unassigned', 'dead', 'rare', 'scorecard', 'customer', 'tools'];
 
   function switchTab(tab) {
     if (tab === 'customer' && currentTab !== 'customer') previousTab = currentTab;
@@ -4759,7 +4359,6 @@
       if (panel) panel.classList.toggle('active', t === tab);
     });
     closeActMenus();
-    if (tab === 'overdue') renderOverdueReport();
     if (tab === 'day') renderMyDay();
     if (tab === 'dead') renderDeadTab();
     if (tab === 'rare') renderRareTab();
@@ -4908,7 +4507,7 @@
   // Which My Day box is open below the summary row: due (Calls due + Logged today) | overdue | shipped | quiet, or null for just the boxes.
   let dayView = 'due';
   function openDayView(key) { dayView = key; renderMyDay(); }
-  function backToMyDay() { dayView = null; renderMyDay(); }
+  function backToMyDay() { dayView = 'due'; renderMyDay(); }
   function dayRows(person, opts) {
     if (person !== TEAM_VALUE) return buildMyCustomerRows(person, opts).map(r => Object.assign({ who: person }, r));
     const byCid = new Map();
@@ -5080,7 +4679,7 @@
 
     // One standalone view under the boxes, for whichever box is open.
     let viewHtml = '';
-    if (dayView === 'due') viewHtml = dayViewBackHtml() +
+    if (dayView === 'due') viewHtml =
       dayViewHtml('due', 'Calls Due', due, dueItem, 'No calls due. Nice work.', false) +
       dayViewHtml('logged', 'Logged Today', logged, loggedItem, 'Nothing logged yet today.', false);
     else if (dayView === 'overdue') viewHtml = dayViewHtml('overdue', 'Overdue Follow-ups', overdue, overdueItem, 'Nobody is overdue.');
@@ -5103,7 +4702,6 @@
     </div>`;
   }
 
-  function openOverdueFromDay() { openDayView('overdue'); }
 
   // ---------- Customer page ----------
   let customerPageCid = null;
@@ -5454,6 +5052,18 @@
     switchTab(previousTab && previousTab !== 'customer' ? previousTab : 'day');
   }
 
+  // Follow-up dates and notes used to be kept per contact as well as on the
+  // account. The account's "Where it stands" is the one place now; anything
+  // saved on a contact before is still shown here (read-only) so nothing is lost.
+  function contactFollowupNote(ct) {
+    const bits = [];
+    if (ct.notes) bits.push(escapeHtml(ct.notes));
+    if (ct.next_action) bits.push('Next action: ' + escapeHtml(ct.next_action));
+    if (ct.last_touched) bits.push('Last touched ' + escapeHtml(formatDateMDY(ct.last_touched)));
+    if (ct.next_touch_date) bits.push('Next call ' + escapeHtml(formatDateMDY(ct.next_touch_date)));
+    if (!bits.length) return '';
+    return `<div class="ct-old-note" title="Saved on this contact earlier. Use Where it stands or Log call for new follow-ups."><span class="field-label">Earlier note on this contact</span><div>${bits.join(' · ')}</div></div>`;
+  }
   function renderCustomerPage() {
     const el = document.getElementById('customer-page');
     const cid = customerPageCid;
@@ -5470,7 +5080,6 @@
     const svc = serviceAssignments[cid] && serviceAssignments[cid].service_rep;
     const repNote = notesByCustomer[cid] || {};
     const working = workingNoteFor(cid);
-    const hidden = hiddenCustomers[cid];
 
     // Who works it
     const who = [];
@@ -5487,9 +5096,6 @@
     const myLocs = locationsOf(cid);
     if (myParent) {
       who.push(`Location of <span class="cust-name-link" onclick="openCustomerDetail('${escapeAttr(myParent)}')">${escapeHtml(customerNameOf(myParent))}</span>${parentLinks[cid].location_label ? ' as “' + escapeHtml(locationLabelOf(cid)) + '”' : ''} <button class="btn-link" onclick="unlinkLocation('${safe}')">Unlink</button>`);
-    }
-    if (hidden && hidden.parent_customer_id) {
-      who.push(`rolled up under <span class="cust-name-link" onclick="openCustomerDetail('${escapeAttr(hidden.parent_customer_id)}')">${escapeHtml(hidden.parent_customer_id)}</span>`);
     }
 
     // Where it stands (same fields as the My Customers row)
@@ -5523,7 +5129,6 @@
     if (contacts.length) {
       contactsInner = contacts.map(ct => {
         const id = ct.id;
-        const detailsOpen = ct.last_touched || ct.next_touch_date || ct.next_action || ct.notes;
         return `<div class="cp-contact" data-contact-row="${id}">
           <div class="cp-contact-grid">
             <div class="full"><input type="text" value="${escapeAttr(displayName(ct.name || '', true))}" placeholder="Name" data-contact-id="${id}" data-contact-field="name" onchange="scheduleContactFieldSave('${safe}', ${id}, 'name', this.value)" /></div>
@@ -5534,15 +5139,7 @@
             ${ct.is_primary ? '<span class="chip also">Main contact</span>' : `<button class="btn-link" onclick="makeContactPrimary('${safe}', ${id})">Make main contact</button>`}
             
           </div>
-          <details ${detailsOpen ? 'open' : ''} style="margin-top:6px">
-            <summary class="field-label" style="cursor:pointer;display:list-item">Follow-up for this contact</summary>
-            <div class="cp-contact-grid" style="margin-top:6px">
-              <div><label class="field-label">Last touched</label><input type="date" value="${escapeAttr(ct.last_touched || '')}" data-contact-id="${id}" data-contact-field="last_touched" class="dt" required onchange="scheduleContactFieldSave('${safe}', ${id}, 'last_touched', this.value)" /></div>
-              <div><label class="field-label">Next call</label><input type="date" value="${escapeAttr(ct.next_touch_date || '')}" data-contact-id="${id}" data-contact-field="next_touch_date" class="dt" required onchange="scheduleContactFieldSave('${safe}', ${id}, 'next_touch_date', this.value)" /></div>
-              <div class="full"><input type="text" value="${escapeAttr(ct.next_action || '')}" placeholder="Next action" data-contact-id="${id}" data-contact-field="next_action" onchange="scheduleContactFieldSave('${safe}', ${id}, 'next_action', this.value)" /></div>
-              <div class="full"><input type="text" value="${escapeAttr(ct.notes || '')}" placeholder="Notes" data-contact-id="${id}" data-contact-field="notes" onchange="scheduleContactFieldSave('${safe}', ${id}, 'notes', this.value)" /></div>
-            </div>
-          </details>
+          ${contactFollowupNote(ct)}
         </div>`;
       }).join('');
     } else {
@@ -5600,19 +5197,18 @@
 
     // Small account actions
     const smalls = [];
-    if (svc) smalls.push(`<button class="btn-link" style="color:var(--alert-red)" onclick="removeFromServiceList('${safe}', customerNameOf('${safe}'))">Remove from operations list</button>`);
     if (customerAssignments[cid] && customerAssignments[cid].assigned_rep) smalls.push(`<button class="btn-link" style="color:var(--alert-red)" onclick="releaseCustomerOverride('${safe}', customerNameOf('${safe}'))">Release assignment</button>`);
     if (isDead(cid)) smalls.push(`<span class="dead-badge">Dead customer · moved ${escapeHtml(formatDateMDY(String(deadCustomers[cid].moved_at || '').slice(0, 10)))}${deadCustomers[cid].reason ? ' · ' + escapeHtml(deadCustomers[cid].reason) : ''}</span><button class="btn" onclick="restoreFromDead('${safe}')">Restore</button>`);
     else smalls.push(`<button class="btn btn-dead" onclick="openMoveToDead('${safe}')">Move to Dead</button>`);
     if (isRare(cid)) smalls.push(`<span class="rare-badge">Rarely ships · moved ${escapeHtml(formatDateMDY(String(rarelyShips[cid].moved_at || '').slice(0, 10)))}${rarelyShips[cid].note ? ' · ' + escapeHtml(rarelyShips[cid].note) : ''}</span><button class="btn" onclick="restoreFromRare('${safe}')">Restore</button>`);
     else smalls.push(`<button class="btn btn-rare" onclick="openMoveToRare('${safe}')">Move to Rarely Ships</button>`);
-    if (!myParent && !myLocs.length && !hidden) smalls.push(`<button class="btn-link" onclick="openLinkDialog('${safe}', 'toParent')">Link to parent account</button>`);
+    if (!myParent && !myLocs.length) smalls.push(`<button class="btn-link" onclick="openLinkDialog('${safe}', 'toParent')">Link to parent account</button>`);
 
     el.innerHTML = `${back}
       <div class="cust-hero">
         <div><h1 class="page-title">${escapeHtml(displayName(c.name) || cid)}${myLocs.length ? ` <span class="pa-badge">Parent account · ${myLocs.length} location${myLocs.length === 1 ? '' : 's'}</span>` : ''}${myParent ? ` <span class="pa-badge loc pa-badge-link" onclick="openCustomerDetail('${escapeAttr(myParent)}')">Location · ${escapeHtml(customerNameOf(myParent))}</span>` : ''}</h1>
           <div class="id-line" style="font-size:0.841rem">${idCityLine(cid)}${fullAddressOf(cid) ? ' · ' + escapeHtml(fullAddressOf(cid)) : ''}</div></div>
-        <button class="btn btn-primary btn-big" onclick="openLogCall('${safe}')">Log call</button>
+        <button class="btn btn-primary btn-big" onclick="openLogCall('${safe}')">${myLocs.length ? 'Log call for HQ' : 'Log call'}</button>
       </div>
       <div class="who-box">${who.join(' · ')}</div>
       ${myLocs.length ? parentSectionHtml(cid) : ''}
@@ -5855,7 +5451,7 @@
     try {
       await loadAll();
       document.getElementById('gate').style.display = 'none';
-      document.getElementById('app-view').style.display = 'block';
+      showAppView();
     } catch (e) {
       authHeader = "";
       if (e && e.status === 401) clearSavedAuth();
