@@ -406,8 +406,8 @@
     "del_hours": "CALL!",
     "equipment": "Van",
     "weight_lbs": 11500,
-    "carrier_rate": null,
-    "updated_at": "2026-12-09T19:50:11.023394+00:00",
+    "carrier_rate": 1500,
+    "updated_at": "2026-12-09T19:55:15.421586+00:00",
     "lane": "COLUMBUS GA-VAN WERT OH"
   },
   {
