@@ -86,6 +86,23 @@
     "lane": "BELCAMP MD-FOUNTAIN CO"
   },
   {
+    "pro": "51726",
+    "status": "OPEN",
+    "pu_date": "2026-12-09",
+    "pu_city": "ADDISON",
+    "pu_state": "TX",
+    "pu_hours": "0800-1500",
+    "del_date": "2026-12-10",
+    "del_city": "GAINESVILLE",
+    "del_state": "GA",
+    "del_hours": "0700-1600",
+    "equipment": "Van",
+    "weight_lbs": 12000,
+    "carrier_rate": 2100,
+    "updated_at": "2026-12-09T15:40:27.565818+00:00",
+    "lane": "ADDISON TX-GAINESVILLE GA"
+  },
+  {
     "pro": "8890480",
     "status": "OPEN",
     "spot": true,
@@ -746,7 +763,7 @@
     "equipment": "Van",
     "weight_lbs": 44000,
     "carrier_rate": 900,
-    "updated_at": "2026-12-09T15:14:21.961876+00:00",
+    "updated_at": "2026-12-09T15:32:03.664426+00:00",
     "lane": "MONCURE NC-ATLANTA GA"
   },
   {
