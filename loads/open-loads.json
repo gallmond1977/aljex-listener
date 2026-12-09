@@ -1,23 +1,5 @@
 [
   {
-    "pro": "8890478",
-    "status": "OPEN",
-    "spot": true,
-    "pu_date": "2026-12-08",
-    "pu_city": "COOKEVILLE",
-    "pu_state": "TN",
-    "pu_hours": "",
-    "del_date": "2026-12-08",
-    "del_city": "OMAHA",
-    "del_state": "NE",
-    "del_hours": "",
-    "equipment": "Flatbed w/ Tarps",
-    "weight_lbs": 47500,
-    "carrier_rate": 3100,
-    "updated_at": "2026-12-07T21:00:19.106953+00:00",
-    "lane": "COOKEVILLE TN-OMAHA NE"
-  },
-  {
     "pro": "8890479",
     "status": "OPEN",
     "spot": true,
