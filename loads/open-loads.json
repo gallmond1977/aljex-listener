@@ -91,7 +91,7 @@
     "pu_date": "2026-12-09",
     "pu_city": "ADDISON",
     "pu_state": "TX",
-    "pu_hours": "0800-1500",
+    "pu_hours": "0800-1600",
     "del_date": "2026-12-10",
     "del_city": "GAINESVILLE",
     "del_state": "GA",
@@ -99,7 +99,7 @@
     "equipment": "Van",
     "weight_lbs": 12000,
     "carrier_rate": 2100,
-    "updated_at": "2026-12-09T15:40:27.565818+00:00",
+    "updated_at": "2026-12-09T15:45:08.839278+00:00",
     "lane": "ADDISON TX-GAINESVILLE GA"
   },
   {
@@ -238,6 +238,23 @@
     "carrier_rate": null,
     "updated_at": "2026-12-09T15:23:59.881234+00:00",
     "lane": "MOUNT STERLING KY-JOLIET IL"
+  },
+  {
+    "pro": "51727",
+    "status": "OPEN",
+    "pu_date": "2026-12-10",
+    "pu_city": "RICHMOND",
+    "pu_state": "VA",
+    "pu_hours": "0730-0800",
+    "del_date": "2026-12-10",
+    "del_city": "WEEMS",
+    "del_state": "VA",
+    "del_hours": "CALL!",
+    "equipment": "Sprinter Van",
+    "weight_lbs": 150,
+    "carrier_rate": null,
+    "updated_at": "2026-12-09T15:44:24.832192+00:00",
+    "lane": "RICHMOND VA-WEEMS VA"
   },
   {
     "pro": "50924",
