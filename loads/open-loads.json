@@ -74,7 +74,7 @@
     "pu_date": "2026-12-09",
     "pu_city": "ORLANDO",
     "pu_state": "FL",
-    "pu_hours": "0800-1500",
+    "pu_hours": "0800-1600",
     "del_date": "2026-12-10",
     "del_city": "KNOXVILLE",
     "del_state": "TN",
@@ -82,7 +82,7 @@
     "equipment": "Sprinter Van",
     "weight_lbs": 350,
     "carrier_rate": 650,
-    "updated_at": "2026-12-09T18:30:39.581818+00:00",
+    "updated_at": "2026-12-09T18:35:15.301876+00:00",
     "lane": "ORLANDO FL-KNOXVILLE TN"
   },
   {
