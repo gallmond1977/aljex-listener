@@ -85,8 +85,8 @@ class DropdownTest(unittest.TestCase):
         self.assertNotIn("Log call for HQ", txt)
         self.assertNotIn("Headquarters", txt)
         self.assertIn("billed to this account", txt)
-        self.assertFalse(p.is_visible("#pa-section tr.pa-loc-row"))
-        p.click("#pa-section tr.pa-self .pa-expand")
+        # Gene, 12/9 12:01 PM: the parent page lists its locations open, with no toggle.
+        self.assertEqual(p.locator("#pa-section tr.pa-self .pa-expand").count(), 0)
         self.assertTrue(p.is_visible("#pa-section tr.pa-loc-row"))
         status = p.inner_text("#pa-section")
         self.assertNotIn("Overdue follow-up", status)

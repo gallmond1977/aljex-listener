@@ -2531,7 +2531,7 @@
     if (!locs.length && !parentOf(cid)) return '';
     const gkey = 'lead:' + cid;
     const open = locs.length && expandedListGroups.has(gkey);
-    const arrow = locs.length ? expandBtnHtml(open, `event.stopPropagation(); toggleListGroup('${escapeAttr(gkey)}')`, locs.length) : '';
+    const arrow = locs.length ? expandBtnHtml(open, 'list', gkey, locs.length) : '';
     const subs = open ? `<div class="pcard-subs">${locs.map(x => `<div class="pcard-sub"><span class="cust-name-link" onclick="openCustomerDetail('${escapeAttr(x)}')">${escapeHtml(locationTitleOf(x))}</span> <span class="id-line">${escapeHtml(x)}</span></div>`).join('')}</div>` : '';
     return `<div class="pcard-pa">${arrow}${listGroupBadgeHtml(cid)}</div>${subs}`;
   }
@@ -3880,7 +3880,20 @@
   }
   // Text dropdown button: "Show 2 locations ▾" / "Hide locations ▴" (Gene, 12/9 10:28 AM: the
   // play-style triangle didn't read as a dropdown).
-  const expandBtnHtml = (open, onclick, n) => `<button type="button" class="pa-expand" title="${open ? 'Hide' : 'Show'} locations" aria-expanded="${!!open}" onclick="${onclick}"><span class="pa-expand-txt">${open ? 'Hide locations' : `Show ${n ? n + ' ' : ''}location${n === 1 ? '' : 's'}`}</span><span class="pa-caret" aria-hidden="true">${open ? '&#9652;' : '&#9662;'}</span></button>`;
+  // One dropdown pill for every list. The click is handled once, by delegation
+  // (see the 'click' listener below), so no list needs its own inline handler.
+  const expandBtnHtml = (open, kind, key, n) => `<button type="button" class="pa-expand" data-expand-kind="${kind}" data-expand-key="${escapeAttr(key)}" title="${open ? 'Hide' : 'Show'} locations" aria-expanded="${!!open}"><span class="pa-expand-txt">${open ? 'Hide locations' : `Show ${n ? n + ' ' : ''}location${n === 1 ? '' : 's'}`}</span><span class="pa-caret" aria-hidden="true">${open ? '&#9652;' : '&#9662;'}</span></button>`;
+  // Delegated handler: works for pills added by any render, including re-rendered rows.
+  document.addEventListener('click', e => {
+    const btn = e.target.closest && e.target.closest('button.pa-expand[data-expand-kind]');
+    if (!btn) return;
+    e.preventDefault();
+    e.stopPropagation();
+    const kind = btn.dataset.expandKind, key = btn.dataset.expandKey;
+    if (kind === 'roster') toggleParentRows(key);
+    else if (kind === 'page') toggleParentPageLocations(key);
+    else toggleListGroup(key);
+  }, true);
   // A location that isn't in this person's My Customers list still shows under its parent.
   function locationRowFor(cid) {
     const c = customers.find(x => x.id === cid);
@@ -3922,7 +3935,7 @@
         const od = overdueLocationsOf(r.cid);
         out.push({ r, g: { cls: ' pa-parent-row', hide: false, child: false, daysHtml,
           dot: od.length ? `<span class="pa-od-dot" title="Overdue next call at ${escapeAttr(od.map(locationTitleOf).join(', '))}" aria-label="A location has an overdue next call"></span>` : '',
-          expand: shown.length ? expandBtnHtml(!collapsed, `toggleParentRows('${escapeAttr(r.cid)}')`, shown.length) : '',
+          expand: shown.length ? expandBtnHtml(!collapsed, 'roster', r.cid, shown.length) : '',
           badge: `<div class="pa-badgeline"><span class="pa-badge">Parent · ${locs.length} location${locs.length === 1 ? '' : 's'}</span></div>` } });
         shown.forEach(x => out.push({ r: x, g: { cls: ' pa-child', hide: collapsed, child: true, grouped: true, expand: '',
           badge: `<div class="pa-badgeline"><span class="pa-badge loc" title="Location of ${escapeAttr(customerNameOf(r.cid))}">Location</span></div>` } }));
@@ -3979,31 +3992,30 @@
     </div>`;
     const pc = customers.find(x => x.id === pid) || {};
     const parentRep = (serviceAssignments[pid] && serviceAssignments[pid].service_rep) || repLabelOf(effectiveRep(pc)) || '';
-    const repOfMember = m => { const c = customers.find(x => x.id === m) || {}; return (serviceAssignments[m] && serviceAssignments[m].service_rep) || repLabelOf(effectiveRep(c)) || ''; };
-    const showRepCol = locs.some(m => { const r = repOfMember(m); return r && !sameName(r, parentRep); });
+    const ownRepOf = m => { const c = customers.find(x => x.id === m) || {}; return (serviceAssignments[m] && serviceAssignments[m].service_rep) || repLabelOf(effectiveRep(c)) || ''; };
+    // A location with no rep of its own is worked by the parent's rep.
+    const repOfMember = m => ownRepOf(m) || (m !== pid ? parentRep : '');
+    const showRepCol = members.some(m => !!repOfMember(m));
     const rowHtml = m => {
       const c = customers.find(x => x.id === m) || {};
       const safe = escapeAttr(m);
       const contacts = contactsByCustomer[m] || [];
       const primary = contacts.find(ct => ct.is_primary) || contacts[0];
       const contact = primary ? displayName(primary.name || '', true) : (c.contact1 ? displayName(c.contact1, true) : '');
-      const svc = serviceAssignments[m] && serviceAssignments[m].service_rep;
-      const rep = svc || repLabelOf(effectiveRep(c)) || '';
+      const rep = repOfMember(m);
       const days = daysSince(loadsByCustomer[m]);
       const daysHtml = days === null ? '<span class="days-none">No loads</span>'
         : days >= 60 ? `<span class="days-calm" title="${days} days since last load">Last load ${escapeHtml(formatDateMDY(loadsByCustomer[m]))}</span>`
         : `<span class="days-cell"><span class="days-badge ${days >= 30 ? 'days-alert' : days >= 14 ? 'days-warn' : 'days-ok'}">${days}</span><span class="days-date">${escapeHtml(formatDateMDY(loadsByCustomer[m]))}</span></span>`;
       const note = workingNoteFor(m);
       const s2 = st.get(m);
-      const open = expandedParentPages.has(pid);
       const nameHtml = m === pid
-        ? `${locs.length ? expandBtnHtml(open, `toggleParentPageLocations('${escapeAttr(pid)}')`, locs.length) : ''}<span class="cust-name">Bill-to</span> <span class="pa-mini">(this account)</span>`
+        ? `<span class="cust-name">Bill-to</span> <span class="pa-mini">(this account)</span>`
         : `<span class="cust-name cust-name-link" onclick="openCustomerDetail('${safe}')" title="Open this location">${escapeHtml(locationTitleOf(m))}</span>`;
-      const repDiffers = m !== pid && rep && !sameName(rep, parentRep);
-      return `<tr class="${m === pid ? 'pa-self' : 'pa-loc-row'}"${m !== pid && !open ? ' style="display:none"' : ''}>
+      return `<tr class="${m === pid ? 'pa-self' : 'pa-loc-row'}">
         <td><div class="nm-line">${nameHtml}</div><div class="id-line" title="${escapeAttr(fullAddressOf(m))}">${idCityLine(m)}${loadCountByCustomer[m] ? ' · ' + loadCountByCustomer[m] + (m === pid ? ' loads billed' : ' loads') : ''}</div></td>
         <td>${contact ? escapeHtml(contact) : '<span class="pa-mini">No contact</span>'}</td>
-        ${showRepCol ? `<td>${repDiffers ? escapeHtml(titleName(rep)) : ''}</td>` : ''}
+        ${showRepCol ? `<td>${rep ? escapeHtml(titleName(rep)) : '<span class="pa-mini">No rep</span>'}</td>` : ''}
         <td>${daysHtml}</td>
         <td>${note.last_touched ? escapeHtml(formatDateMDY(note.last_touched)) : '—'}</td>
         <td>${note.next_touch_date ? escapeHtml(formatDateMDY(note.next_touch_date)) : '—'}</td>
@@ -4061,25 +4073,39 @@
   function sameCompanyName(p, w) {
     if (!p.length || !w.length) return false;
     if (p.length === 1 || w.length === 1) return p[0] === w[0] && p[0].length >= 4;
-    return p[0] === w[0] && p[1] === w[1];
+    if (p[0] !== w[0] || p[1] !== w[1]) return false;
+    // Initials only ("M S", "B L") aren't a clear company match unless the next word agrees too
+    // (M S International vs M&S Specialty Welding).
+    const initialsOnly = [p[0], p[1]].every(x => x.length <= 1 || x === 'AND');
+    if (initialsOnly) return !!p[2] && !!w[2] && p[2] === w[2];
+    return true;
   }
   function dismissedSuggestions(pid) {
     try { return new Set((JSON.parse(localStorage.getItem('crmDismissedSuggest') || '{}'))[pid] || []); } catch (e) { return new Set(); }
+  }
+  function ownRepNameOf(cid) {
+    const c = customers.find(x => x.id === cid) || {};
+    const svc = serviceAssignments[cid] && serviceAssignments[cid].service_rep;
+    return svc || repLabelOf(effectiveRep(c)) || '';
   }
   function suggestedLocationsFor(pid) {
     const pc = customers.find(x => x.id === pid);
     if (!pc) return [];
     const pw = nameRootWords(pc.name);
-    const pDom = emailDomainsOf(pid);
     const dismissed = dismissedSuggestions(pid);
     const out = [];
     customers.forEach(c => {
       if (!validLocationFor(c.id, pid) || dismissed.has(c.id) || isDead(c.id)) return;
       if ((BILLS_ITSELF[pid] || []).includes(String(c.id))) return;
       const byName = sameCompanyName(pw, nameRootWords(c.name));
-      let byDomain = false;
-      if (!byName && pDom.size) { for (const d of emailDomainsOf(c.id)) if (pDom.has(d)) { byDomain = true; break; } }
-      if (byName || byDomain) out.push({ cid: c.id, byName, loads: loadCountByCustomer[c.id] || 0 });
+      // Gene, 12/9 12:02 PM: a shared email domain alone never makes two customers the same company
+      // (BBC vs Continental Stucco). Only a clear company-name match suggests a location, and never
+      // for an account that already has its own rep.
+      if (!byName) return;
+      // an account with its own rep that isn't the parent's rep is its own separate account
+      const candRep = ownRepNameOf(c.id), parRep = ownRepNameOf(pid);
+      if (candRep && !sameName(candRep, parRep)) return;
+      out.push({ cid: c.id, byName, loads: loadCountByCustomer[c.id] || 0 });
     });
     out.sort((a, b) => (b.loads - a.loads) || String(customerNameOf(a.cid)).localeCompare(String(customerNameOf(b.cid))));
     return out;
@@ -4099,7 +4125,7 @@
     };
     const nChecked = 0;
     return `<div class="pa-sugg" id="pa-sugg">
-      <div class="pa-sugg-hd"><h3>Possible locations<span class="pa-mini">${all.length} found with the same company name or email</span></h3>
+      <div class="pa-sugg-hd"><h3>Possible locations<span class="pa-mini">${all.length} found with the same company name</span></h3>
         <button class="pa-quiet-link" onclick="dismissSuggestions('${escapeAttr(pid)}')">Not these</button></div>
       ${list.map(rowH).join('')}
       ${!shipped.length && !showRest ? `<div class="pa-sugg-ft"><span class="pa-mini">None of them have shipped yet.</span>
@@ -5031,7 +5057,7 @@
           (pid ? ` · location of ${customerNameOf(pid)}` : nLocs ? ` · parent of ${nLocs} location${nLocs === 1 ? '' : 's'}` : '');
       const gkey = 'search:' + c.id;
       const open = nLocs && expandedListGroups.has(gkey);
-      const arrow = nLocs ? expandBtnHtml(open, `event.stopPropagation(); toggleListGroup('${escapeAttr(gkey)}')`, nLocs) : '';
+      const arrow = nLocs ? expandBtnHtml(open, 'list', gkey, nLocs) : '';
       const subs = open ? locationsOf(c.id).map(x => `<div class="gs-row gs-sub" onclick="openCustomerDetail('${escapeAttr(x)}')">
           <span class="gs-name">${escapeHtml(locationTitleOf(x))}</span>
           <span class="gs-meta">${escapeHtml(x + (cityStateOf(x) ? ' · ' + cityStateOf(x) : ''))}</span>
@@ -5356,7 +5382,7 @@
   }
   function listGroupArrowHtml(g) {
     if (!g.locs.length) return '';
-    return expandBtnHtml(expandedListGroups.has(g.key), `toggleListGroup('${escapeAttr(g.key)}')`, g.locs.length);
+    return expandBtnHtml(expandedListGroups.has(g.key), 'list', g.key, g.locs.length);
   }
   function listGroupBadgeHtml(cid) {
     const n = locationsOf(cid).length;
@@ -5530,12 +5556,32 @@
     return `<button type="button" class="back-link day-view-back" onclick="backToMyDay()">← Back to My Day</button>`;
   }
 
+  function dayLocationSubHtml(cid, team) {
+    const note = workingNoteFor(cid);
+    const st = nextCallStateOf(cid);
+    const nd = String(note.next_touch_date || '').slice(0, 10);
+    let why;
+    if (st === 'none') why = '<span class="days-calm">No next call</span>';
+    else if (st === 'today') why = '<span class="ok">Call due today</span>';
+    else if (st === 'future') why = `<span class="days-calm">Next call ${escapeHtml(formatDateMDY(effectiveDueDate(cid, nd)))}</span>`;
+    else {
+      const dueOn = effectiveDueDate(cid, nd);
+      const late = daysSince(dueOn);
+      why = `<span class="bad">Call was due ${escapeHtml(formatDateMDY(dueOn))} · ${late} day${late === 1 ? '' : 's'} late</span>`;
+    }
+    const last = loadsByCustomer[cid];
+    if (last) why += `<span class="snip">Last load ${escapeHtml(formatDateMDY(last))}</span>`;
+    return dayItemHtml({ cid, c: customers.find(c => c.id === cid), note, __sub: true }, why, team);
+  }
+
   // Renders a My Day list with parents' locations tucked under them (collapsed by default).
   function groupedDayItemsHtml(key, items, renderItem) {
     return groupListItems(items, x => x.cid, 'day-' + key).map(g => {
       const head = renderItem(Object.assign({}, g.item, { __group: g.locs.length ? g : null }));
       if (!g.locs.length || !expandedListGroups.has(g.key)) return head;
-      return head + g.locs.map(x => renderItem({ cid: x, c: customers.find(c => c.id === x), note: workingNoteFor(x), __sub: true })).join('');
+      // Location rows use one shared template, never the list's own item renderer:
+      // logged-call rows, for example, expect a call entry (x.n) that a location doesn't have.
+      return head + g.locs.map(x => dayLocationSubHtml(x, document.getElementById('day-person-select') && document.getElementById('day-person-select').value === TEAM_VALUE)).join('');
     }).join('');
   }
   function dayViewHtml(key, title, items, renderItem, emptyText, withBack = true) {
