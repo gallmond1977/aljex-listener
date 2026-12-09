@@ -739,7 +739,67 @@
   .my-customers-table input[type=text], .my-customers-table input[type=date] { height: 30px; }
   .my-customers-table .save-state { position: absolute; right: 12px; bottom: 1px; height: auto; margin: 0; }
   .my-customers-table .dash { color: var(--chalk-dim); }
-  .status-pick { display: flex; align-items: center; gap: 8px; margin-left: auto; }
+
+  /* ---- My Customers: Next follow-up / Commission / Notes cells ---- */
+  .my-customers-table .fu { display: flex; flex-direction: column; align-items: flex-start; gap: 3px; min-width: 0; }
+  .my-customers-table .fu-date { min-width: 0; max-width: 100%; }
+  .my-customers-table .fu-d, .my-customers-table .comm {
+    font: inherit; font-size: .94rem; background: transparent; border: 1px solid transparent; border-radius: 6px;
+    padding: 1px 5px; margin-left: -5px; color: var(--chalk); cursor: pointer; text-align: left; white-space: nowrap;
+  }
+  .my-customers-table .fu-d:hover, .my-customers-table .comm:hover { border-color: var(--line); background: var(--surface-2); }
+  .my-customers-table .fu-d:focus-visible, .my-customers-table .comm:focus-visible, .my-customers-table .act-chip:focus-visible,
+  .my-customers-table .notes-add:focus-visible { outline: 2px solid var(--brand-blue); outline-offset: 1px; }
+  .fu-d.over { color: var(--alert-red); font-weight: 700; }
+  .fu-d.today { font-weight: 800; }
+  .fu-d.future { color: var(--chalk-dim); font-weight: 500; }
+  .fu-d.none { color: var(--chalk-dim); font-style: italic; font-weight: 400; }
+  .fu-sub { font-size: .8rem; color: var(--alert-red); font-weight: 600; line-height: 1.1; }
+  .fu-sub.today { color: var(--brand-blue); }
+  .my-customers-table .fu .pushed-next { margin: 0; }
+  .act-chip {
+    font: inherit; font-size: .82rem; font-weight: 600; line-height: 1.2; cursor: pointer;
+    background: var(--brand-blue-dim); color: var(--brand-blue); border: 1px solid transparent;
+    border-radius: 999px; padding: 2px 10px; max-width: 100%; overflow: hidden; text-overflow: ellipsis; white-space: nowrap;
+  }
+  .act-chip:hover { border-color: var(--brand-blue); }
+  .act-chip.none { background: transparent; color: var(--chalk-dim); border: 1px dashed var(--line); font-weight: 500; }
+  .act-chip.none:hover { color: var(--brand-blue); border-color: var(--brand-blue); }
+  .my-customers-table .fu-date-in, .my-customers-table .comm-in { width: 100%; max-width: 9.5rem; }
+  .comm.soon { background: rgba(224, 160, 30, .22); color: var(--warn-amber); font-weight: 700; }
+  .comm.expired { color: var(--alert-red); font-weight: 700; }
+  .comm.none { color: var(--chalk-dim); font-style: italic; }
+  .notes-cell { display: flex; flex-direction: column; align-items: flex-start; gap: 2px; min-width: 0; }
+  .notes-txt {
+    font-size: .88rem; line-height: 1.3; overflow: hidden; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical;
+    overflow-wrap: anywhere; cursor: default;
+  }
+  .notes-meta { font-size: .76rem; color: var(--chalk-dim); }
+  .notes-none { font-size: .88rem; color: var(--chalk-dim); font-style: italic; }
+  .notes-add { font: inherit; font-size: .82rem; background: none; border: none; color: var(--chalk-dim); cursor: pointer; padding: 1px 0; text-decoration: none; }
+  .notes-add:hover { color: var(--brand-blue); text-decoration: underline; }
+  .note-editor { width: 100%; display: flex; flex-direction: column; gap: 6px; }
+  .note-editor textarea, .note-editor select { width: 100%; box-sizing: border-box; font: inherit; font-size: .88rem; padding: 6px 8px; }
+  .note-editor-err { color: var(--alert-red); font-size: .8rem; }
+  .note-editor-err:empty { display: none; }
+  .note-editor-btns { display: flex; gap: 8px; }
+  .pick-pop {
+    position: fixed; z-index: 1000; min-width: 220px; max-width: calc(100vw - 16px); box-sizing: border-box;
+    background: var(--surface); border: 1px solid var(--line); border-radius: 10px; padding: 6px;
+    box-shadow: 0 8px 24px rgba(0, 0, 0, .28); display: flex; flex-direction: column; gap: 2px;
+  }
+  .pick-opt { font: inherit; font-size: .94rem; text-align: left; background: transparent; color: var(--chalk); border: none; border-radius: 6px; padding: 8px 10px; cursor: pointer; }
+  .pick-opt:hover, .pick-opt:focus-visible { background: var(--brand-blue-dim); outline: none; }
+  .pick-opt.on { font-weight: 700; color: var(--brand-blue); }
+  .pick-clear { color: var(--chalk-dim); border-top: 1px solid var(--line); border-radius: 0 0 6px 6px; margin-top: 4px; }
+  .pick-other { border-top: 1px solid var(--line); margin-top: 4px; padding: 8px 6px 4px; }
+  .pick-other label { display: block; font-size: .85rem; font-weight: 600; margin-bottom: 4px; }
+  .pick-other label span { font-weight: 400; color: var(--chalk-dim); }
+  .pick-other-row { display: flex; gap: 6px; }
+  .pick-other-row input { flex: 1; min-width: 0; box-sizing: border-box; font: inherit; font-size: .9rem; padding: 5px 8px; }
+  .status-pick { display: flex; align-items: center; gap: 8px; margin-left: auto; max-width: 100%; box-sizing: border-box; }
+  .status-pick select { min-width: 0; max-width: 100%; }
+  @media (max-width: 600px) { .status-pick { width: 100%; margin-left: 0; } .status-pick select { flex: 1 1 auto; width: 0; } }
   .status-pick label { font-family: 'Inter', sans-serif; font-size: 0.824rem; color: var(--chalk-dim); text-transform: uppercase; }
   .status-pick select { background: var(--surface-2); border: 1px solid var(--line); color: var(--chalk);
     border-radius: 6px; padding: 6px 8px; font-family: 'Inter', sans-serif; font-size: 0.918rem; }
@@ -1515,12 +1575,11 @@
         <table class="my-customers-table">
           <thead>
             <tr>
-              <th style="width:20%">Customer</th>
-              <th style="width:18%">Contact</th>
-              <th style="width:10%">Days since load</th>
-              <th style="width:12%">Next call</th>
-              <th style="width:12%">Next action</th>
-              <th style="width:12%">Commission exp.</th>
+              <th style="width:18%">Customer</th>
+              <th style="width:17%">Contact</th>
+              <th style="width:9%">Days since load</th>
+              <th style="width:17%">Next follow-up</th>
+              <th style="width:11%">Commission exp.</th>
               <th style="width:auto">Notes</th>
               <th style="width:46px"></th>
             </tr>
@@ -4048,6 +4107,288 @@
       ok.disabled = false;
     }
   }
+  // -----------------------------------------------------------------
+  // My Customers: Next follow-up, Commission exp. and Notes cells.
+  // Everything reads as plain text until it is clicked. The saves go to
+  // the same places as before: the date and action to the service notes
+  // (through the row's hidden fields), the commission date to the sales
+  // notes, and "+ Add note" to the customer's call/notes history.
+  // -----------------------------------------------------------------
+  const FOLLOWUP_PICKS = ['Call', 'Email', 'Quote', 'Visit', 'Follow up'];
+  const NOTE_ENTRY_PREFIX = 'Note \u2014 ';
+  const COMMISSION_AMBER_DAYS = 30;
+
+  function isoDateDiffDays(a, b) {
+    const da = parseLocalDate(a), db = parseLocalDate(b);
+    if (!da || !db) return null;
+    return Math.round((da - db) / 86400000);
+  }
+  function weekdayShortDate(iso) {
+    const d = parseLocalDate(iso);
+    if (!d) return '';
+    let out = d.toLocaleDateString('en-US', { weekday: 'short' }) + ' ' + (d.getMonth() + 1) + '/' + d.getDate();
+    if (d.getFullYear() !== new Date().getFullYear()) out += '/' + String(d.getFullYear()).slice(2);
+    return out;
+  }
+  function shortDateYY(iso) {
+    const d = parseLocalDate(iso);
+    if (!d) return '';
+    return (d.getMonth() + 1) + '/' + d.getDate() + '/' + String(d.getFullYear()).slice(2);
+  }
+  function shortMD(isoOrStamp) {
+    const d = isoOrStamp ? new Date(isoOrStamp) : null;
+    return d && !isNaN(d) ? (d.getMonth() + 1) + '/' + d.getDate() : '';
+  }
+
+  function followupCellHtml(cid, safe, note) {
+    const next = String(note.next_touch_date || '').slice(0, 10);
+    const today = todayISO();
+    let dateHtml, subHtml = '';
+    if (!next || !parseLocalDate(next)) {
+      dateHtml = `<button type="button" class="fu-d none" onclick="editFollowupDate('${safe}')" title="Click to pick the next call date">No next call</button>`;
+    } else {
+      const handled = loadHandledNextCall(cid, next);
+      const due = effectiveDueDate(cid, next);
+      let cls = 'future';
+      if (!handled && due < today) {
+        cls = 'over';
+        const late = isoDateDiffDays(today, due);
+        subHtml = `<div class="fu-sub">${late} day${late === 1 ? '' : 's'} late</div>`;
+      } else if (!handled && due === today) {
+        cls = 'today';
+        subHtml = `<div class="fu-sub today">Today</div>`;
+      } else if (next < today) {
+        cls = 'future';
+      }
+      dateHtml = `<button type="button" class="fu-d ${cls}" onclick="editFollowupDate('${safe}')" title="Next call ${escapeAttr(formatDateMDY(next))} \u2014 click to change">${escapeHtml(weekdayShortDate(next))}</button>`;
+      subHtml += pushedNextCallHintHtml(cid, next);
+    }
+    const act = String(note.next_action || '').trim();
+    const actHtml = act
+      ? `<button type="button" class="act-chip" onclick="openActionPick(event, '${safe}')" title="${escapeAttr(act)} \u2014 click to change">${escapeHtml(act)}</button>`
+      : `<button type="button" class="act-chip none" onclick="openActionPick(event, '${safe}')">+ Set action</button>`;
+    return `<div class="fu">
+        <div class="fu-date">${dateHtml}</div>${subHtml}
+        <div class="fu-act">${actHtml}</div>
+        <input type="hidden" value="${escapeAttr(note.next_touch_date || '')}" data-service-field="next_touch_date" />
+        <input type="hidden" value="${escapeAttr(note.next_action || '')}" data-service-field="next_action" />
+      </div>`;
+  }
+
+  function commissionCellHtml(cid, safe, value) {
+    const v = String(value || '').slice(0, 10);
+    const d = parseLocalDate(v);
+    const dom = leadDomId(cid);
+    let btn;
+    if (!v || !d) {
+      btn = `<button type="button" class="comm none" onclick="editCommissionDate('${safe}')" title="Commission expiration \u2014 click to set">No date</button>`;
+    } else {
+      const days = isoDateDiffDays(v, todayISO());
+      const cls = days < 0 ? 'expired' : days <= COMMISSION_AMBER_DAYS ? 'soon' : '';
+      const tip = days < 0 ? 'Commission expired ' : 'Commission expires ';
+      btn = `<button type="button" class="comm ${cls}" onclick="editCommissionDate('${safe}')" title="${tip}${escapeAttr(formatDateMDY(v))} \u2014 click to change">${escapeHtml(shortDateYY(v))}</button>`;
+    }
+    return `<div class="comm-cell" data-comm-val="${escapeAttr(v)}">${btn}<div class="save-state" id="commission-save-${dom}"></div></div>`;
+  }
+
+  // The newest note worth showing: the latest entry in the customer's
+  // call/notes history that has real text, else the account's standing note.
+  function latestNoteFor(cid, note, rep) {
+    const hist = noteHistoryByCustomer[cid] || [];
+    const entry = hist.find(n => {
+      const t = String(n.note || '').replace(NOTE_ENTRY_PREFIX, '').trim();
+      return t && !/^(Talked|Left VM|No answer|Quoting|Won load|Left voicemail)$/i.test(t);
+    });
+    const standing = String(note.notes || '').trim();
+    const earlier = rep && rep.notes && rep.notes !== note.notes ? String(rep.notes).trim() : '';
+    if (entry) {
+      const txt = String(entry.note).replace(NOTE_ENTRY_PREFIX, '').trim();
+      const who = entry.created_by ? ' \u00b7 ' + titleName(entry.created_by) : '';
+      const tip = [txt + '  (' + shortMD(entry.created_at) + who.replace(' \u00b7', ',') + ')',
+        standing ? 'Account note: ' + standing : '',
+        earlier ? 'Earlier sales note: ' + earlier : ''].filter(Boolean).join('\n');
+      return { text: txt, meta: shortMD(entry.created_at) + who, tip };
+    }
+    if (standing) {
+      return { text: standing, meta: earlier ? 'Earlier sales note on hover' : '', tip: [standing, earlier ? 'Earlier sales note: ' + earlier : ''].filter(Boolean).join('\n') };
+    }
+    if (earlier) return { text: earlier, meta: 'Earlier sales note', tip: 'Earlier sales note: ' + earlier };
+    return null;
+  }
+
+  function notesCellHtml(cid, safe, dom, note, rep) {
+    const L = latestNoteFor(cid, note, rep);
+    const body = L
+      ? `<div class="notes-txt" title="${escapeAttr(L.tip)}">${escapeHtml(L.text)}</div>${L.meta ? `<div class="notes-meta">${escapeHtml(L.meta)}</div>` : ''}`
+      : `<div class="notes-none">No notes yet</div>`;
+    return `<div class="notes-cell" id="notes-cell-${dom}">${body}<button type="button" class="notes-add" onclick="startAddNote('${safe}')">+ Add note</button></div>`;
+  }
+
+  // ---- Next follow-up date ----
+  function setServiceHidden(cid, field, value) {
+    const row = document.querySelector(`tr[data-service-cid="${cid}"]`);
+    const el = row && row.querySelector(`[data-service-field="${field}"]`);
+    if (el) el.value = value;
+    return !!el;
+  }
+  function editFollowupDate(cid) {
+    closeActionPick();
+    const row = document.querySelector(`tr[data-service-cid="${cid}"]`);
+    const holder = row && row.querySelector('.fu-date');
+    if (!holder) return;
+    const cur = (row.querySelector('[data-service-field="next_touch_date"]') || {}).value || '';
+    holder.innerHTML = `<input type="date" class="dt fu-date-in" value="${escapeAttr(cur)}" aria-label="Next call date" />`;
+    const inp = holder.querySelector('input');
+    let done = false;
+    const finish = (save) => {
+      if (done) return; done = true;
+      if (save && inp.value !== cur) {
+        setServiceHidden(cid, 'next_touch_date', inp.value);
+        saveServiceRow(cid);
+      } else {
+        renderServiceRoster();
+      }
+    };
+    inp.addEventListener('change', () => finish(true));
+    inp.addEventListener('keydown', e => { if (e.key === 'Escape') finish(false); });
+    inp.addEventListener('blur', () => setTimeout(() => { if (!done && document.activeElement !== inp) finish(false); }, 250));
+    inp.focus();
+    try { if (inp.showPicker) inp.showPicker(); } catch (e) { /* needs a user click in some browsers */ }
+  }
+
+  // ---- Next action picker ----
+  function closeActionPick() {
+    const old = document.getElementById('action-pick');
+    if (old) old.remove();
+  }
+  function openActionPick(ev, cid) {
+    ev.stopPropagation();
+    const had = document.getElementById('action-pick');
+    closeActionPick();
+    if (had && had.dataset.cid === cid) return;
+    const row = document.querySelector(`tr[data-service-cid="${cid}"]`);
+    const cur = ((row && row.querySelector('[data-service-field="next_action"]')) || {}).value || '';
+    const safe = escapeAttr(cid);
+    const pop = document.createElement('div');
+    pop.id = 'action-pick';
+    pop.className = 'pick-pop';
+    pop.dataset.cid = cid;
+    pop.setAttribute('role', 'dialog');
+    pop.setAttribute('aria-label', 'Pick the next action');
+    pop.innerHTML = FOLLOWUP_PICKS.map(a =>
+        `<button type="button" class="pick-opt${a.toLowerCase() === cur.trim().toLowerCase() ? ' on' : ''}" data-pick="${escapeAttr(a)}">${escapeHtml(a)}</button>`).join('')
+      + `<div class="pick-other"><label>Other\u2026 <span>type your own</span></label><div class="pick-other-row"><input type="text" maxlength="80" placeholder="e.g. Send rate sheet" value="${FOLLOWUP_PICKS.some(a => a.toLowerCase() === cur.trim().toLowerCase()) ? '' : escapeAttr(cur)}" /><button type="button" class="btn-small pick-set">Set</button></div></div>`
+      + (cur ? `<button type="button" class="pick-opt pick-clear" data-pick="">Clear action</button>` : '');
+    document.body.appendChild(pop);
+    const r = ev.currentTarget.getBoundingClientRect();
+    const w = pop.offsetWidth, h = pop.offsetHeight;
+    let left = Math.min(Math.max(8, r.left), window.innerWidth - w - 8);
+    let top = r.bottom + 6;
+    if (top + h > window.innerHeight - 8) top = Math.max(8, r.top - h - 6);
+    pop.style.left = left + 'px';
+    pop.style.top = top + 'px';
+    const choose = (val) => {
+      closeActionPick();
+      if (val === cur) return;
+      setServiceHidden(cid, 'next_action', val);
+      saveServiceRow(cid);
+    };
+    pop.querySelectorAll('[data-pick]').forEach(b => b.addEventListener('click', () => choose(b.dataset.pick)));
+    const inp = pop.querySelector('input');
+    pop.querySelector('.pick-set').addEventListener('click', () => { if (inp.value.trim()) choose(inp.value.trim()); });
+    inp.addEventListener('keydown', e => {
+      if (e.key === 'Enter') { e.preventDefault(); if (inp.value.trim()) choose(inp.value.trim()); }
+    });
+    pop.addEventListener('click', e => e.stopPropagation());
+    const first = pop.querySelector('.pick-opt');
+    if (first) first.focus();
+  }
+  document.addEventListener('click', closeActionPick);
+  document.addEventListener('keydown', e => { if (e.key === 'Escape') closeActionPick(); });
+  window.addEventListener('resize', closeActionPick);
+
+  // ---- Commission date ----
+  function editCommissionDate(cid) {
+    const row = document.querySelector(`tr[data-service-cid="${cid}"]`);
+    const cell = row && row.querySelector('.comm-cell');
+    if (!cell) return;
+    const cur = cell.dataset.commVal || '';
+    const holder = document.createElement('div');
+    holder.innerHTML = `<input type="date" class="dt comm-in" value="${escapeAttr(cur)}" aria-label="Commission expiration date" />`;
+    cell.querySelector('.comm').replaceWith(holder.firstChild);
+    const inp = cell.querySelector('.comm-in');
+    let done = false;
+    const finish = (save) => {
+      if (done) return; done = true;
+      if (save && inp.value !== cur) saveCommissionExp(cid, inp.value);
+      else renderServiceRoster();
+    };
+    inp.addEventListener('change', () => finish(true));
+    inp.addEventListener('keydown', e => { if (e.key === 'Escape') finish(false); });
+    inp.addEventListener('blur', () => setTimeout(() => { if (!done && document.activeElement !== inp) finish(false); }, 250));
+    inp.focus();
+    try { if (inp.showPicker) inp.showPicker(); } catch (e) { /* needs a user click in some browsers */ }
+  }
+
+  // ---- + Add note (goes into the same call/notes history as the customer page) ----
+  function startAddNote(cid) {
+    const dom = leadDomId(cid);
+    const cell = document.getElementById('notes-cell-' + dom);
+    if (!cell || cell.querySelector('.note-editor')) return;
+    const add = cell.querySelector('.notes-add');
+    if (add) add.style.display = 'none';
+    const safe = escapeAttr(cid);
+    const needWho = !realPerson();
+    const ed = document.createElement('div');
+    ed.className = 'note-editor';
+    ed.innerHTML = `<textarea rows="3" maxlength="2000" placeholder="Type a note\u2026" aria-label="New note"></textarea>
+      ${needWho ? `<select id="note-who-${dom}" aria-label="Who is adding this note"></select>` : ''}
+      <div class="note-editor-err" role="alert"></div>
+      <div class="note-editor-btns"><button type="button" class="btn-small primary note-save">Save note</button><button type="button" class="btn-small note-cancel">Cancel</button></div>`;
+    cell.appendChild(ed);
+    if (needWho && typeof fillWhoSelect === 'function') fillWhoSelect('note-who-' + dom, '');
+    const ta = ed.querySelector('textarea');
+    ta.focus();
+    ed.querySelector('.note-cancel').addEventListener('click', () => renderServiceRoster());
+    ta.addEventListener('keydown', e => {
+      if (e.key === 'Escape') renderServiceRoster();
+      if (e.key === 'Enter' && (e.ctrlKey || e.metaKey)) { e.preventDefault(); saveAddedNote(cid); }
+    });
+    ed.querySelector('.note-save').addEventListener('click', () => saveAddedNote(cid));
+  }
+
+  async function saveAddedNote(cid) {
+    const dom = leadDomId(cid);
+    const cell = document.getElementById('notes-cell-' + dom);
+    const ed = cell && cell.querySelector('.note-editor');
+    if (!ed) return;
+    const err = ed.querySelector('.note-editor-err');
+    const text = ed.querySelector('textarea').value.trim();
+    const sel = ed.querySelector('select');
+    const by = (sel && sel.value) || realPerson();
+    if (!text) { err.textContent = 'Type the note first.'; return; }
+    if (!by) { err.textContent = 'Pick your name so the note shows who wrote it.'; return; }
+    if (sel && sel.value) rememberWhoami(sel.value);
+    const btn = ed.querySelector('.note-save');
+    btn.disabled = true;
+    try {
+      const res = await fetch(`${endpoint}/note-history/${encodeURIComponent(cid)}`, {
+        method: 'POST', headers: jsonHeaders(),
+        body: JSON.stringify({ note: NOTE_ENTRY_PREFIX + text, created_by: by }),
+      });
+      if (!res.ok) throw new Error('note failed');
+      const entry = await res.json();
+      noteHistoryByCustomer[cid] = [entry, ...(noteHistoryByCustomer[cid] || [])];
+      undoableCalls[entry.id] = { cid, at: Date.now(), noteOnly: true };
+      renderServiceRoster();
+      renderMyDay();
+      showToast(`Note added for ${customerNameOf(cid) || cid}.`, () => undoLoggedCall(entry.id));
+    } catch (e) {
+      btn.disabled = false;
+      err.textContent = "Couldn't save the note. Check your connection and try again.";
+    }
+  }
+
   function renderServiceRoster() {
     const repName = document.getElementById('service-whoami-select').value;
     const allRows = buildMyCustomerRows(repName);
@@ -4060,7 +4401,7 @@
 
     const body = document.getElementById('service-body');
     if (allRows.length === 0) {
-      body.innerHTML = `<tr><td colspan="8"><div class="empty-note">No customers for this person yet. Use Tools → Add a customer to someone's operations list.</div></td></tr>`;
+      body.innerHTML = `<tr><td colspan="7"><div class="empty-note">No customers for this person yet. Use Tools → Add a customer to someone's operations list.</div></td></tr>`;
       return;
     }
 
@@ -4072,7 +4413,7 @@
     });
 
     if (rows.length === 0) {
-      body.innerHTML = `<tr><td colspan="8"><div class="empty-note">No customers in this category.</div></td></tr>`;
+      body.innerHTML = `<tr><td colspan="7"><div class="empty-note">No customers in this category.</div></td></tr>`;
       return;
     }
 
@@ -4119,18 +4460,14 @@
 
       // Commission date: sales rows only, saved to the same place as before.
       const commissionHtml = r.isSales
-        ? `<input type="date" value="${escapeAttr(r.repNote.commission_expiration || '')}" onchange="saveCommissionExp('${safe}', this.value)" data-commission-field="1" title="Commission expires" class="dt" required />
-           <div class="save-state" id="commission-save-${dom}"></div>`
-        : `<span class="dash">—</span>`;
-
+        ? commissionCellHtml(cid, safe, r.repNote.commission_expiration || '')
+        : `<span class="dash">\u2014</span>`;
 
       const rowClass = r.isSales
         ? (['soon', 'expired'].includes(r.commissionStatus) ? 'row-warn' : 'row-commission')
         : 'row-service';
 
       const rep = r.repNote;
-      const notesTitle = [note.notes, (rep.notes && rep.notes !== note.notes) ? 'Earlier sales note: ' + rep.notes : ''].filter(Boolean).join('\n');
-
       const menuItems = [
         `<button onclick="closeActMenus(); openLogCall('${safe}')">Log call</button>`,
         `<button onclick="closeActMenus(); openCustomerDetail('${safe}')">Open customer</button>`,
@@ -4148,12 +4485,10 @@
         </td>
         <td>${contactHtml}</td>
         <td>${g.daysHtml || daysHtml}</td>
-        <td><input type="date" value="${escapeAttr(note.next_touch_date || '')}" onchange="scheduleServiceSave('${safe}')" data-service-field="next_touch_date" title="Next call" class="dt" required />${pushedNextCallHintHtml(cid, note.next_touch_date)}</td>
-        <td><input type="text" value="${escapeAttr(note.next_action || '')}" placeholder="—" title="${escapeAttr(note.next_action || '')}" onchange="scheduleServiceSave('${safe}')" data-service-field="next_action" /></td>
+        <td class="fu-td">${followupCellHtml(cid, safe, note)}<div class="save-state" id="service-save-${dom}"></div></td>
         <td>${commissionHtml}</td>
-        <td>
-          <input type="text" value="${escapeAttr(note.notes || '')}" placeholder="—" title="${escapeAttr(notesTitle)}" onchange="scheduleServiceSave('${safe}')" data-service-field="notes" />
-          <div class="save-state" id="service-save-${dom}"></div>
+        <td class="notes-td">${notesCellHtml(cid, safe, dom, note, rep)}
+          <input type="hidden" value="${escapeAttr(note.notes || '')}" data-service-field="notes" />
         </td>
         <td style="text-align:right">
           <div class="act" id="act-${dom}">
@@ -4992,6 +5327,7 @@
       Object.keys(noteHistoryByCustomer).forEach(cid => {
         (noteHistoryByCustomer[cid] || []).forEach(n => {
           if (!sameName(n.created_by, person)) return;
+          if (String(n.note || '').startsWith(NOTE_ENTRY_PREFIX)) return; // a note, not a call
           const d = n.created_at ? new Date(n.created_at) : null;
           if (!d || isNaN(d)) return;
           const day = etISO(d);
@@ -5623,27 +5959,29 @@
   async function undoLoggedCall(entryId) {
     const u = undoableCalls[entryId];
     if (!u) return;
-    const restore = { last_touched: u.prev.last_touched, next_touch_date: u.prev.next_touch_date };
-    if (!u.hadOwnData) { restore.next_action = u.prev.next_action; restore.notes = u.prev.notes; }
+    const restore = u.noteOnly ? null : { last_touched: u.prev.last_touched, next_touch_date: u.prev.next_touch_date };
+    if (restore && !u.hadOwnData) { restore.next_action = u.prev.next_action; restore.notes = u.prev.notes; }
     try {
       const r1 = await fetch(`${endpoint}/note-history/${encodeURIComponent(u.cid)}/${entryId}/undo`, {
         method: 'POST', headers: jsonHeaders(), body: '{}',
       });
       if (!r1.ok && r1.status !== 404) throw new Error('undo failed');
-      const r2 = await fetch(`${endpoint}/service-notes/${encodeURIComponent(u.cid)}`, {
-        method: 'POST', headers: jsonHeaders(), body: JSON.stringify(restore),
-      });
-      if (!r2.ok) throw new Error('restore failed');
+      if (restore) {
+        const r2 = await fetch(`${endpoint}/service-notes/${encodeURIComponent(u.cid)}`, {
+          method: 'POST', headers: jsonHeaders(), body: JSON.stringify(restore),
+        });
+        if (!r2.ok) throw new Error('restore failed');
+      }
     } catch (e) {
       showToast("Couldn't undo that call. Refresh and check the customer page.");
       return;
     }
-    serviceNotesByCustomer[u.cid] = Object.assign({}, serviceNotesByCustomer[u.cid] || {}, restore);
+    if (restore) serviceNotesByCustomer[u.cid] = Object.assign({}, serviceNotesByCustomer[u.cid] || {}, restore);
     noteHistoryByCustomer[u.cid] = (noteHistoryByCustomer[u.cid] || []).filter(n => n.id !== entryId);
     delete undoableCalls[entryId];
     renderServiceRoster();
     renderMyDay();
-    showToast('Call removed. Dates put back the way they were.');
+    showToast(u.noteOnly ? 'Note removed.' : 'Call removed. Dates put back the way they were.');
   }
 
   applyLook();
