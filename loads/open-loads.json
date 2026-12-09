@@ -81,26 +81,9 @@
     "del_hours": "0700-1500",
     "equipment": "26' Straight Box Truck",
     "weight_lbs": 5000,
-    "carrier_rate": 2500,
-    "updated_at": "2026-12-09T15:01:56.410636+00:00",
+    "carrier_rate": 3000,
+    "updated_at": "2026-12-09T15:55:37.718436+00:00",
     "lane": "BELCAMP MD-FOUNTAIN CO"
-  },
-  {
-    "pro": "51726",
-    "status": "OPEN",
-    "pu_date": "2026-12-09",
-    "pu_city": "ADDISON",
-    "pu_state": "TX",
-    "pu_hours": "0800-1600",
-    "del_date": "2026-12-10",
-    "del_city": "GAINESVILLE",
-    "del_state": "GA",
-    "del_hours": "0700-1600",
-    "equipment": "Van",
-    "weight_lbs": 12000,
-    "carrier_rate": 2100,
-    "updated_at": "2026-12-09T15:45:08.839278+00:00",
-    "lane": "ADDISON TX-GAINESVILLE GA"
   },
   {
     "pro": "8890480",
@@ -218,8 +201,8 @@
     "del_hours": "CALL!",
     "equipment": "Sprinter Van",
     "weight_lbs": 150,
-    "carrier_rate": null,
-    "updated_at": "2026-12-09T15:45:23.739887+00:00",
+    "carrier_rate": 250,
+    "updated_at": "2026-12-09T15:56:36.981003+00:00",
     "lane": "RICHMOND VA-WEEMS VA"
   },
   {
@@ -297,15 +280,15 @@
     "pu_date": "2026-12-11",
     "pu_city": "MOUNT STERLING",
     "pu_state": "KY",
-    "pu_hours": "",
+    "pu_hours": "REQ",
     "del_date": "2026-12-11",
     "del_city": "JOLIET",
     "del_state": "IL",
     "del_hours": "2130",
     "equipment": "Van",
     "weight_lbs": 12480,
-    "carrier_rate": null,
-    "updated_at": "2026-12-09T15:51:38.316282+00:00",
+    "carrier_rate": 1000,
+    "updated_at": "2026-12-09T15:59:49.118877+00:00",
     "lane": "MOUNT STERLING KY-JOLIET IL"
   },
   {
