@@ -399,15 +399,15 @@
     "pu_date": "2026-12-17",
     "pu_city": "COLUMBUS",
     "pu_state": "GA",
-    "pu_hours": "1300",
+    "pu_hours": "1100",
     "del_date": "2026-12-18",
     "del_city": "VAN WERT",
     "del_state": "OH",
-    "del_hours": "0900",
+    "del_hours": "CALL!",
     "equipment": "Van",
     "weight_lbs": 11500,
     "carrier_rate": null,
-    "updated_at": "2026-12-09T14:32:56.759887+00:00",
+    "updated_at": "2026-12-09T19:50:11.023394+00:00",
     "lane": "COLUMBUS GA-VAN WERT OH"
   },
   {
