@@ -253,8 +253,43 @@
     "equipment": "Sprinter Van",
     "weight_lbs": 150,
     "carrier_rate": null,
-    "updated_at": "2026-12-09T15:44:24.832192+00:00",
+    "updated_at": "2026-12-09T15:45:23.739887+00:00",
     "lane": "RICHMOND VA-WEEMS VA"
+  },
+  {
+    "pro": "51728",
+    "status": "OPEN",
+    "pu_date": "2026-12-10",
+    "pu_city": "RALEIGH",
+    "pu_state": "NC",
+    "pu_hours": "0900",
+    "del_date": "",
+    "del_city": "WINSTON SALEM",
+    "del_state": "NC",
+    "del_hours": "0800-1500",
+    "equipment": "Van",
+    "weight_lbs": 6847,
+    "carrier_rate": 500,
+    "updated_at": "2026-12-09T15:47:31.009481+00:00",
+    "lane": "RALEIGH NC-WINSTON SALEM NC"
+  },
+  {
+    "pro": "8890486",
+    "status": "OPEN",
+    "spot": true,
+    "pu_date": "2026-12-10",
+    "pu_city": "TORONTO",
+    "pu_state": "ON",
+    "pu_hours": "",
+    "del_date": "2026-12-11",
+    "del_city": "BALL GROUND",
+    "del_state": "GA",
+    "del_hours": "",
+    "equipment": "Van",
+    "weight_lbs": 38000,
+    "carrier_rate": 2550,
+    "updated_at": "2026-12-09T15:49:32.752782+00:00",
+    "lane": "TORONTO ON-BALL GROUND GA"
   },
   {
     "pro": "50924",
@@ -563,6 +598,23 @@
     "lane": "COLUMBIA SC-ATLANTA GA"
   },
   {
+    "pro": "51660",
+    "status": "DELIVERED",
+    "pu_date": "2026-12-03",
+    "pu_city": "RALEIGH",
+    "pu_state": "NC",
+    "pu_hours": "0800-1200",
+    "del_date": "2026-12-03",
+    "del_city": "WINSTON SALEM",
+    "del_state": "NC",
+    "del_hours": "0800-1500",
+    "equipment": "Van",
+    "weight_lbs": 7238,
+    "carrier_rate": 550,
+    "updated_at": "2026-12-03T23:05:15.864850+00:00",
+    "lane": "RALEIGH NC-WINSTON SALEM NC"
+  },
+  {
     "pro": "51392",
     "status": "RELEASED",
     "pu_date": "2026-12-04",
@@ -802,7 +854,7 @@
   },
   {
     "pro": "51702",
-    "status": "COVERED",
+    "status": "DISPATCHED",
     "pu_date": "2026-12-09",
     "pu_city": "MOUNT STERLING",
     "pu_state": "KY",
@@ -814,7 +866,7 @@
     "equipment": "Van",
     "weight_lbs": 12480,
     "carrier_rate": 1100,
-    "updated_at": "2026-12-09T15:24:57.375157+00:00",
+    "updated_at": "2026-12-09T15:46:18.988521+00:00",
     "lane": "MOUNT STERLING KY-JOLIET IL"
   }
 ]
