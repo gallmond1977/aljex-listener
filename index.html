@@ -2182,9 +2182,21 @@
       .sort((a, b) => b.n - a.n || a.name.localeCompare(b.name));
   }
 
+  // True when the CRM already has a sales rep (Aljex or override) or an
+  // ops/service rep for this customer.
+  function crmHasRep(cid) {
+    const c = customers.find(x => String(x.id) === String(cid));
+    if (c && effectiveRep(c)) return true;
+    const sa = serviceAssignments[cid] || serviceAssignments[String(cid)];
+    return !!(sa && String(sa.service_rep || '').trim());
+  }
+
   // Small "Rep in Aljex (from loads)" line with one Assign button per person.
-  // Callers only use it for customers that have no sales rep in the CRM.
+  // Only for customers that have nobody in the CRM yet (no sales rep, no ops
+  // rep) - Gene, 12/9 10:32 AM: don't show a second name next to an account
+  // that already has a rep.
   function repFromLoadsHtml(cid) {
+    if (crmHasRep(cid)) return '';
     const sug = repsFromLoadsFor(cid);
     if (!sug.length) return '';
     const multi = sug.length > 1;
