@@ -31,7 +31,7 @@
     "equipment": "Van",
     "weight_lbs": 44000,
     "carrier_rate": 900,
-    "updated_at": "2026-12-09T19:08:55.089026+00:00",
+    "updated_at": "2026-12-09T19:15:39.268255+00:00",
     "lane": "COLUMBIA SC-ATLANTA GA"
   },
   {
@@ -136,23 +136,6 @@
     "carrier_rate": 500,
     "updated_at": "2026-12-09T16:38:18.991481+00:00",
     "lane": "RALEIGH NC-WINSTON SALEM NC"
-  },
-  {
-    "pro": "51735",
-    "status": "OPEN",
-    "pu_date": "2026-12-10",
-    "pu_city": "LAWRENCEVILLE",
-    "pu_state": "GA",
-    "pu_hours": "0800-1200",
-    "del_date": "2026-12-10",
-    "del_city": "LEESBURG",
-    "del_state": "GA",
-    "del_hours": "0800-1700",
-    "equipment": "Flatbed Hot Shot",
-    "weight_lbs": 350,
-    "carrier_rate": 450,
-    "updated_at": "2026-12-09T19:08:54.334335+00:00",
-    "lane": "LAWRENCEVILLE GA-LEESBURG GA"
   },
   {
     "pro": "8890486",
