@@ -18,23 +18,6 @@
     "lane": "SOUTHAVEN MS-BROWNSVILLE TX"
   },
   {
-    "pro": "51721",
-    "status": "OPEN",
-    "pu_date": "2026-12-09",
-    "pu_city": "MEMPHIS",
-    "pu_state": "TN",
-    "pu_hours": "0800-1600",
-    "del_date": "2026-12-10",
-    "del_city": "SUMTER",
-    "del_state": "SC",
-    "del_hours": "",
-    "equipment": "Van Hazmat",
-    "weight_lbs": 41330,
-    "carrier_rate": 2720,
-    "updated_at": "2026-12-09T22:02:04.510055+00:00",
-    "lane": "MEMPHIS TN-SUMTER SC"
-  },
-  {
     "pro": "51656",
     "status": "OPEN",
     "pu_date": "2026-12-10",
@@ -84,6 +67,23 @@
     "carrier_rate": 900,
     "updated_at": "2026-12-09T20:19:45.074006+00:00",
     "lane": "COLUMBIA SC-ATLANTA GA"
+  },
+  {
+    "pro": "51721",
+    "status": "OPEN",
+    "pu_date": "2026-12-10",
+    "pu_city": "MEMPHIS",
+    "pu_state": "TN",
+    "pu_hours": "0800-1600",
+    "del_date": "2026-12-11",
+    "del_city": "SUMTER",
+    "del_state": "SC",
+    "del_hours": "",
+    "equipment": "Van Hazmat",
+    "weight_lbs": 41330,
+    "carrier_rate": 2720,
+    "updated_at": "2026-12-09T22:10:32.114167+00:00",
+    "lane": "MEMPHIS TN-SUMTER SC"
   },
   {
     "pro": "8890480",
