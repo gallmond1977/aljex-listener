@@ -349,15 +349,15 @@
     "pu_date": "2026-12-17",
     "pu_city": "WINCHESTER",
     "pu_state": "KY",
-    "pu_hours": "NEEDED",
+    "pu_hours": "",
     "del_date": "2026-12-18",
     "del_city": "JACKSONVILLE",
     "del_state": "FL",
-    "del_hours": "REQ",
+    "del_hours": "1000",
     "equipment": "Van",
     "weight_lbs": 4735,
     "carrier_rate": null,
-    "updated_at": "2026-12-08T13:03:12.919518+00:00",
+    "updated_at": "2026-12-09T12:33:34.193299+00:00",
     "lane": "WINCHESTER KY-JACKSONVILLE FL"
   },
   {
