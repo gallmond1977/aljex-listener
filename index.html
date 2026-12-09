@@ -3919,9 +3919,6 @@
            <div class="save-state" id="commission-save-${dom}"></div>`
         : `<span class="dash">—</span>`;
 
-      const chip = r.isSales
-        ? (r.isService ? `<span class="chip also" title="Also on the operations list">+ Ops</span>` : '')
-        : `<span class="chip">Ops</span>`;
 
       const rowClass = r.isSales
         ? (['soon', 'expired'].includes(r.commissionStatus) ? 'row-warn' : 'row-commission')
@@ -3940,7 +3937,7 @@
 
       return `<tr class="${rowClass}${g.cls}" data-service-cid="${safe}" data-kind="${r.kind}"${g.hide ? ' style="display:none"' : ''}>
         <td>
-          <div class="nm-line">${g.expand}<span class="cust-name cust-name-link" onclick="openCustomerDetail('${safe}')" title="${escapeAttr(c.name || '')} — open customer">${escapeHtml((g.child ? locationLabelOf(cid) : displayName(c.name)) || "—")}</span>${chip}</div>${g.badge}
+          <div class="nm-line">${g.expand}<span class="cust-name cust-name-link" onclick="openCustomerDetail('${safe}')" title="${escapeAttr(c.name || '')} — open customer">${escapeHtml((g.child ? locationLabelOf(cid) : displayName(c.name)) || "—")}</span></div>${g.badge}
           <div class="id-line" title="${escapeAttr(fullAddressOf(cid))}">${idCityLine(cid)}</div>
           <input type="hidden" value="${escapeAttr(note.last_touched || '')}" data-service-field="last_touched" />
         </td>
