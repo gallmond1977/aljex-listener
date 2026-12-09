@@ -31,7 +31,7 @@
     "equipment": "Van",
     "weight_lbs": 44000,
     "carrier_rate": 850,
-    "updated_at": "2026-12-08T20:48:56.340214+00:00",
+    "updated_at": "2026-12-09T16:06:26.870386+00:00",
     "lane": "COLUMBIA SC-ATLANTA GA"
   },
   {
@@ -64,8 +64,8 @@
     "del_hours": "",
     "equipment": "Van Hazmat",
     "weight_lbs": 41330,
-    "carrier_rate": 2600,
-    "updated_at": "2026-12-09T15:22:26.905223+00:00",
+    "carrier_rate": 2720,
+    "updated_at": "2026-12-09T16:08:29.988473+00:00",
     "lane": "MEMPHIS TN-SUMTER SC"
   },
   {
