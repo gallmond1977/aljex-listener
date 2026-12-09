@@ -1285,6 +1285,32 @@
   }
   .ct-old-note { margin-top: 8px; padding: 6px 9px; border-left: 3px solid var(--line); background: var(--surface-2); border-radius: 6px; font-size: .9rem; color: var(--chalk); }
   .ct-old-note .field-label { display: block; margin-bottom: 2px; }
+  /* ---- Dec 8 polish ---- */
+  .masthead .logo { border-radius: 8px; padding: 3px 8px; background: #fff; box-shadow: 0 0 0 1px var(--line); box-sizing: content-box; }
+  .my-customers-table .email-link { display: block; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; max-width: 100%; }
+  .my-customers-table .ct-line { min-width: 0; max-width: 100%; }
+  .my-customers-table td input[type=text], .my-customers-table td input[type=date] { width: 100%; max-width: 100%; min-width: 0; box-sizing: border-box; }
+  .my-customers-table td input[type=date] { padding-left: 4px; padding-right: 2px; font-size: .82rem; }
+  .my-customers-table td input[type=date]::-webkit-calendar-picker-indicator { margin-left: 0; padding: 0; }
+  .pa-results:has(> .pa-hint-text) { border: 0; background: none; }
+  .pa-hint-text { font-size: .85rem; color: var(--chalk-dim); padding: 2px 2px 0; }
+  .unassigned-actions { display: flex; align-items: center; gap: 6px; justify-content: flex-end; }
+  .tab-row-wrap { position: relative; }
+  @media (max-width: 900px) {
+    .tab-row-wrap::after { content: ''; position: absolute; top: 0; right: 0; bottom: 1px; width: 28px; pointer-events: none;
+      background: linear-gradient(to right, transparent, var(--asphalt)); transition: opacity .15s; }
+    .tab-row-wrap.at-end::after { opacity: 0; }
+  }
+  @media (max-width: 700px) {
+    .masthead { align-items: flex-start; gap: 10px; }
+    .masthead .logo { height: 34px; }
+    .view-controls { gap: .45rem; max-width: 62%; }
+    .view-controls .tag { display: none; }
+  }
+  .day-stat .s { font-size: .78rem; color: var(--chalk-dim); margin-top: 2px; }
+  .tone-nl-15-59 { --sec: #8877bb; }
+  html[data-theme="dark"] .tone-nl-15-59 { --sec: #a99bd1; }
+  .day-stat.tone-nl-15-59 { border-left: 6px solid var(--sec); }
   .gs-more { font-size: .85rem; color: var(--chalk-dim); padding: .55rem 1rem; border-top: 1px solid var(--line); }
   .modal-warn { background: var(--brand-blue-dim); border-left: 3px solid var(--warn-amber); padding: 8px 10px; border-radius: 6px; font-size: .9rem; margin: 6px 0 10px; }
   .show-more-row td { text-align: center; padding: 12px; }
@@ -1330,7 +1356,7 @@
              oninput="renderGlobalSearch()" onfocus="renderGlobalSearch()" />
       <div id="global-search-results" class="global-search-results"></div>
     </div>
-    <div class="tab-row">
+    <div class="tab-row-wrap" id="tab-row-wrap"><div class="tab-row" id="tab-row" onscroll="updateTabFade()">
       <button class="tab-btn active" id="tab-btn-day" onclick="switchTab('day')">My Day</button>
       <button class="tab-btn" id="tab-btn-service" onclick="switchTab('service')">My Customers<span class="count-pill" id="service-count-pill">0</span></button>
       <button class="tab-btn" id="tab-btn-leads" onclick="switchTab('leads')">Lead Pipeline<span class="count-pill" id="leads-count-pill">0</span></button>
@@ -1340,7 +1366,7 @@
       <button class="tab-btn" id="tab-btn-scorecard" onclick="switchTab('scorecard')">Scorecard</button>
       <span class="tab-spacer"></span>
       <button class="tab-btn tools-tab" id="tab-btn-tools" onclick="switchTab('tools')">Tools</button>
-    </div>
+    </div></div>
 
     <div class="tab-panel active" id="tab-panel-day">
       <div class="head-row">
@@ -1818,8 +1844,14 @@
     }
   }
 
+  function updateTabFade() {
+    const r = document.getElementById('tab-row'), w = document.getElementById('tab-row-wrap');
+    if (r && w) w.classList.toggle('at-end', r.scrollLeft + r.clientWidth >= r.scrollWidth - 4);
+  }
+  window.addEventListener('resize', updateTabFade);
   function showAppView() {
     document.getElementById('app-view').style.display = 'block';
+    setTimeout(updateTabFade, 0);
     const r = document.getElementById('global-refresh');
     if (r) r.style.display = '';
   }
@@ -2099,8 +2131,8 @@
   function emailLinkHtml(raw) {
     const e = String(raw || '').trim(); const href = mailHref(e);
     if (!e) return '';
-    const shown = escapeHtml(e).replace('@', '@<wbr>');
-    return href ? `<a class="email-link" href="${escapeAttr(href)}">${shown}</a>` : shown;
+    const shown = escapeHtml(e);
+    return href ? `<a class="email-link" href="${escapeAttr(href)}" title="${escapeAttr(e)}">${shown}</a>` : shown;
   }
   // Keeps the Call / Email buttons beside an editable field in step with what was typed.
   function syncContactLink(input) {
@@ -3061,8 +3093,8 @@
           </select>
         </td>
         <td>
-          <button class="refresh-btn" onclick="${actionFn}('${escapeAttr(rawId)}', 'assign-select-${domId}')">Assign</button>
-          ${item.type === 'customer' ? `<button class="refresh-btn btn-dead" style="margin-left:6px" onclick="openMoveToDead('${escapeAttr(rawId)}')">Move to Dead</button><button class="refresh-btn btn-rare" style="margin-left:6px" onclick="openMoveToRare('${escapeAttr(rawId)}')">Move to Rarely Ships</button>` : ''}
+          <div class="unassigned-actions"><button class="refresh-btn" onclick="${actionFn}('${escapeAttr(rawId)}', 'assign-select-${domId}')">Assign</button>
+          ${item.type === 'customer' ? `<div class="act" id="act-un-${domId}"><button class="act-btn" title="More actions" aria-label="More actions" onclick="toggleActMenu(event, 'act-un-${domId}')">···</button><div class="act-menu"><button onclick="closeActMenus(); openCustomerDetail('${escapeAttr(rawId)}')">Open customer</button><button onclick="closeActMenus(); openMoveToDead('${escapeAttr(rawId)}')">Move to Dead</button><button onclick="closeActMenus(); openMoveToRare('${escapeAttr(rawId)}')">Move to Rarely Ships</button></div></div>` : ''}</div>
           <div class="lead-save-state" id="assign-save-${domId}"></div>
         </td>
       </tr>`;
@@ -3766,7 +3798,7 @@
       if (sc) matches.unshift(sc);
     }
     if (!matches.length) {
-      out.innerHTML = `<div class="pa-result" style="cursor:default"><span class="pa-mini">${q.length < 2 ? 'Type at least 2 letters.' : (toParent ? 'No valid parent matches. Locations and rolled-up records can’t be parents.' : 'No customer matches that can be a location.')}</span></div>`;
+      out.innerHTML = `<div class="pa-hint-text"><span>${q.length < 2 ? 'Type at least 2 letters.' : (toParent ? 'No valid parent matches. Locations can’t be parents.' : 'No customer matches that can be a location.')}</span></div>`;
     } else {
       out.innerHTML = matches.map(c => {
         const nLocs = locationsOf(c.id).length;
@@ -4577,6 +4609,15 @@
   }
 
   function noRecentSectionHtml(buckets, renderItem) {
+    if (dayView === 'nl-15-59') {
+      return dayViewBackHtml() + NO_RECENT_BUCKETS.filter(b => b.max !== Infinity).map(b => {
+        const items = buckets[b.id];
+        return `<div class="day-section" id="day-sec-quiet-${b.key}">
+      <div class="sec-hd tone-nl-${b.key}"><h2>No Loads ${b.label.replace('days', 'Days')} (${items.length})</h2></div>
+      <div class="day-card">${items.length ? items.map(renderItem).join('') : `<div class="day-empty">No customers in this range.</div>`}</div>
+    </div>`;
+      }).join('');
+    }
     const bucket = NO_RECENT_BUCKETS.find(b => 'nl-' + b.key === dayView) || NO_RECENT_BUCKETS[0];
     const items = buckets[bucket.id];
     return dayViewBackHtml() + `<div class="day-section" id="day-sec-quiet">
@@ -4640,13 +4681,17 @@
     });
     logged.sort((a, b) => String(b.n.created_at).localeCompare(String(a.n.created_at)));
 
-    const stat = (key, n, label, alert) =>
-      `<button class="day-stat tone-${key}${alert && n ? ' alert' : ''}${dayView === key ? ' selected' : ''}" aria-pressed="${dayView === key}" onclick="openDayView('${key}')"><div class="n">${n}</div><div class="l">${label}</div></button>`;
+    const stat = (key, n, label, alert, sub) =>
+      `<button class="day-stat tone-${key}${alert && n ? ' alert' : ''}${dayView === key ? ' selected' : ''}" aria-pressed="${dayView === key}" onclick="openDayView('${key}')"><div class="n">${n}</div><div class="l">${label}</div>${sub ? `<div class="s">${sub}</div>` : ''}</button>`;
+    const midBuckets = NO_RECENT_BUCKETS.filter(b => b.max !== Infinity);
+    const lastBucket = NO_RECENT_BUCKETS.find(b => b.max === Infinity);
+    const midCount = midBuckets.reduce((n, b) => n + noRecentBuckets[b.id].length, 0);
     const statsHtml = `<div class="day-stats">
       ${stat('due', due.length, 'Calls due', true)}
       ${stat('overdue', overdue.length, 'Overdue follow-ups', true)}
       ${stat('shipped', shipped.length, 'Shipped this week', false)}
-      ${NO_RECENT_BUCKETS.map(b => stat('nl-' + b.key, noRecentBuckets[b.id].length, 'No loads ' + b.label, false)).join('')}
+      ${stat('nl-15-59', midCount, 'No loads 15\u201359 days', false, midBuckets.map(b => `${b.label.replace(' days', '')}: ${noRecentBuckets[b.id].length}`).join(' · '))}
+      ${stat('nl-' + lastBucket.key, noRecentBuckets[lastBucket.id].length, 'No loads ' + lastBucket.label, false)}
       ${stat('back', backRows.length, 'Back shipping', false)}
     </div>`;
 
