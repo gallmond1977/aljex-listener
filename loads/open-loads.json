@@ -275,6 +275,23 @@
     "lane": "WINCHESTER KY-JACKSONVILLE FL"
   },
   {
+    "pro": "51720",
+    "status": "OPEN",
+    "pu_date": "2026-12-17",
+    "pu_city": "COLUMBUS",
+    "pu_state": "GA",
+    "pu_hours": "1300",
+    "del_date": "2026-12-18",
+    "del_city": "VAN WERT",
+    "del_state": "OH",
+    "del_hours": "0900",
+    "equipment": "Van",
+    "weight_lbs": 11500,
+    "carrier_rate": null,
+    "updated_at": "2026-12-09T14:32:56.759887+00:00",
+    "lane": "COLUMBUS GA-VAN WERT OH"
+  },
+  {
     "pro": "50288",
     "status": "OPEN",
     "pu_date": "2026-12-18",
