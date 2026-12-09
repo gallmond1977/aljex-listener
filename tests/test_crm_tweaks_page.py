@@ -131,14 +131,32 @@ class PageTest(PageFixture):
     def test_no_script_errors(self):
         self.assertEqual(self.errors, [])
 
-    def test_pushed_next_call_counts_as_due_once_it_passes(self):
-        # Last load 25 days ago, usual gap 10 days, so the call moved to 15 days ago: due.
+    def test_pushed_next_call_counts_as_overdue_once_it_passes(self):
+        # Last load 25 days ago, usual gap 10 days, so the call moved to 15 days ago: a late
+        # scheduled call is an "Overdue next call", not "Calls due" (Gene, 12/9 10:03 AM).
         self.assertIsNone(self.ev("() => loadHandledNextCall('7001', workingNoteFor('7001').next_touch_date)"))
         self.assertEqual(self.ev("() => effectiveDueDate('7001', workingNoteFor('7001').next_touch_date)"), d(15))
         self.page.evaluate("() => openDayView('due')")
-        text = self.page.inner_text("#day-body")
+        body = self.page.inner_text("#day-body")
+        self.assertIn("Calls Due (0)", body)
+        due_section = body.split("Logged Today")[0]
+        self.assertNotIn("Pushed Past", due_section)
+        self.page.evaluate("() => openDayView('overdue')")
+        text = self.page.inner_text("#day-body").split("Logged Today")[0]
+        self.assertIn("Overdue Next Calls (1)", text)
         self.assertIn("Pushed Past", text)
         self.assertIn("15 days late", text)
+        tiles = self.ev("() => [...document.querySelectorAll('.day-stat')].slice(0, 2).map(e => e.innerText.replace(/\\n/, ' '))")
+        self.assertTrue(tiles[0].endswith("Calls due"), tiles)
+        self.assertTrue(tiles[1].endswith("Overdue next calls"), tiles)
+        # the two lists never share a customer
+        overlap = self.ev('''() => {
+          const rows = dayRows(document.getElementById('day-person-select').value);
+          const today = todayISO();
+          const due = rows.filter(r => r.note.next_touch_date && effectiveDueDate(r.cid, r.note.next_touch_date) === today && !loadHandledNextCall(r.cid, r.note.next_touch_date));
+          return rows.filter(r => isOverdueFollowup(r.note.next_touch_date, r.cid, r.note.last_touched)).filter(r => due.some(x => x.cid === r.cid)).length;
+        }''')
+        self.assertEqual(overlap, 0)
 
     def test_a_load_this_week_still_holds_the_call_off(self):
         self.assertIsNotNone(self.ev("() => loadHandledNextCall('7002', workingNoteFor('7002').next_touch_date)"))

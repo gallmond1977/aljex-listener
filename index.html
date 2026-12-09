@@ -1647,7 +1647,7 @@
             <tr>
               <th>Rep</th>
               <th title="Calls logged with Log call this week">Calls logged</th>
-              <th title="Customers whose scheduled next call date has passed, not already in Calls due">Overdue next calls</th>
+              <th title="Customers whose scheduled next call date has passed (calls due today are in Calls due)">Overdue next calls</th>
               <th title="Customers with a load this week">Shipped this week</th>
               <th title="Customers that were quiet 30+ days or on Rarely Ships and have shipped again in the last 7 days">Returning customers</th>
             </tr>
@@ -3818,7 +3818,7 @@
     const today = todayISO();
     const tags = [];
     const ncs = nextCallStateOf(cid);
-    const due = ncs === 'today' || ncs === 'over';
+    const due = ncs === 'today';
     const overdue = ncs === 'over';
     if (ncs === 'today') tags.push(['due', 'Call due']);
     if (overdue) tags.push(['overdue', 'Overdue next call']);
@@ -5288,7 +5288,7 @@
     const today = todayISO();
     const monday = mondayThisWeek();
 
-    const due = rows.filter(r => r.note.next_touch_date && effectiveDueDate(r.cid, r.note.next_touch_date) <= today &&
+    const due = rows.filter(r => r.note.next_touch_date && effectiveDueDate(r.cid, r.note.next_touch_date) === today &&
         !loadHandledNextCall(r.cid, r.note.next_touch_date))
       .sort((a, b) => effectiveDueDate(a.cid, a.note.next_touch_date).localeCompare(effectiveDueDate(b.cid, b.note.next_touch_date)));
     const dueSet = new Set(due.map(r => r.cid));
@@ -5350,7 +5350,10 @@
       return dayItemHtml(r, `<span class="${late ? 'bad' : 'ok'}">${txt}</span>${snip(r)}`, team);
     };
     const overdueItem = r => {
-      const txt = r.quietDays == null ? 'No loads or calls on record' : `${r.quietDays} days since last load or call`;
+      const dueOn = effectiveDueDate(r.cid, r.note.next_touch_date);
+      const late = daysSince(dueOn);
+      const pushedNote = dueOn !== String(r.note.next_touch_date || '').slice(0, 10) ? ' (moved after the ' + formatDateMDY(loadsByCustomer[r.cid]) + ' load)' : '';
+      const txt = `Call was due ${formatDateMDY(dueOn)}${pushedNote} · ${late} day${late === 1 ? '' : 's'} late`;
       return dayItemHtml(r, `<span class="bad">${txt}</span>${snip(r)}`, team);
     };
     const shippedItem = r => {
@@ -5444,7 +5447,7 @@
   // Same rules as the My Day boxes, for one person's rows.
   function dueAndOverdue(rows) {
     const today = todayISO();
-    const due = rows.filter(r => r.note.next_touch_date && effectiveDueDate(r.cid, r.note.next_touch_date) <= today &&
+    const due = rows.filter(r => r.note.next_touch_date && effectiveDueDate(r.cid, r.note.next_touch_date) === today &&
       !loadHandledNextCall(r.cid, r.note.next_touch_date));
     const dueSet = new Set(due.map(r => r.cid));
     const overdue = rows.filter(r => !dueSet.has(r.cid) && isOverdueFollowup(r.note.next_touch_date, r.cid, r.note.last_touched));
