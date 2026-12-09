@@ -104,23 +104,6 @@
     "lane": "WINCHESTER KY-BURLINGTON NJ"
   },
   {
-    "pro": "51649",
-    "status": "OPEN",
-    "pu_date": "2026-12-10",
-    "pu_city": "RICHMOND",
-    "pu_state": "VA",
-    "pu_hours": "0800-1200",
-    "del_date": "2026-12-11",
-    "del_city": "FISHERS ISLAND",
-    "del_state": "NY",
-    "del_hours": "0700-0900",
-    "equipment": "26' Straight Box Truck",
-    "weight_lbs": 7700,
-    "carrier_rate": 1300,
-    "updated_at": "2026-12-09T16:41:07.481763+00:00",
-    "lane": "RICHMOND VA-FISHERS ISLAND NY"
-  },
-  {
     "pro": "51656",
     "status": "OPEN",
     "pu_date": "2026-12-10",
@@ -403,11 +386,11 @@
     "del_date": "2026-12-21",
     "del_city": "PIEDMONT",
     "del_state": "SC",
-    "del_hours": "CONFIRM",
+    "del_hours": "0630-1300",
     "equipment": "Van",
-    "weight_lbs": 41667,
-    "carrier_rate": null,
-    "updated_at": "2026-10-22T18:15:37.833153+00:00",
+    "weight_lbs": 41328,
+    "carrier_rate": 2700,
+    "updated_at": "2026-12-09T17:44:06.855034+00:00",
     "lane": "LA PORTE TX-PIEDMONT SC"
   },
   {
@@ -834,5 +817,22 @@
     "carrier_rate": 1100,
     "updated_at": "2026-12-09T16:48:49.189235+00:00",
     "lane": "MOUNT STERLING KY-JOLIET IL"
+  },
+  {
+    "pro": "51649",
+    "status": "COVERED",
+    "pu_date": "2026-12-10",
+    "pu_city": "RICHMOND",
+    "pu_state": "VA",
+    "pu_hours": "0800-1200",
+    "del_date": "2026-12-11",
+    "del_city": "FISHERS ISLAND",
+    "del_state": "NY",
+    "del_hours": "0700-0900",
+    "equipment": "26' Straight Box Truck",
+    "weight_lbs": 7700,
+    "carrier_rate": 1300,
+    "updated_at": "2026-12-09T17:44:28.481875+00:00",
+    "lane": "RICHMOND VA-FISHERS ISLAND NY"
   }
 ]
