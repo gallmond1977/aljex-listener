@@ -124,7 +124,10 @@ class ParentLocationsPageTest(unittest.TestCase):
         self.assertNotIn("ACME BAG", card.upper())
         self.assertNotIn("ACME PIPE SITE", card.upper())
         self.assertIn("Show 1 more with no loads", card)
-        self.assertTrue(p.is_checked("#pa-sugg input[data-sugg='7103']"))
+        # Nothing is pre-ticked (Gene, 12/9 9:34 AM): tick it yourself.
+        self.assertFalse(p.is_checked("#pa-sugg input[data-sugg='7103']"))
+        self.assertIn("Link 0 selected", p.inner_text("#pa-sugg-go"))
+        p.check("#pa-sugg input[data-sugg='7103']")
         self.assertIn("Link 1 selected", p.inner_text("#pa-sugg-go"))
         before = len(self.posts)
         p.click("#pa-sugg-go")

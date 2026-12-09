@@ -357,6 +357,10 @@
   .global-search-results:empty { display: none; }
   .gs-row { padding: 8px 12px; cursor: pointer; display: flex; justify-content: space-between; gap: 10px; }
   .gs-row:hover { background: var(--surface); }
+  .gs-row { align-items: center; }
+  .gs-row .gs-meta { margin-left: auto; }
+  .gs-row .pa-expand { margin-right: 8px; }
+  .gs-sub { padding-left: 2.6rem; background: var(--surface-2); }
   .gs-name { font-size: 0.994rem; color: var(--brand-blue); }
   .gs-meta { font-family: 'Inter', sans-serif; font-size: 0.841rem; color: var(--chalk-dim); white-space: nowrap; }
   .gs-none { padding: 9px 12px; font-size: 0.918rem; color: var(--chalk-dim); }
@@ -1318,12 +1322,23 @@
   .pa-statuses { display: flex; flex-direction: column; gap: 4px; align-items: flex-start; }
   .pa-mini { font-size: .86rem; color: var(--chalk-dim); }
   .pa-actions { display: flex; gap: 6px; justify-content: flex-end; flex-wrap: nowrap; }
-  .pa-expand { display: inline-flex; align-items: center; justify-content: center; width: 1.5rem; height: 1.5rem; border: 1.5px solid var(--line);
-    border-radius: 6px; background: var(--surface); color: var(--chalk); font-size: .75rem; cursor: pointer; flex: none; padding: 0; }
+  .pa-expand { display: inline-flex; align-items: center; justify-content: center; width: 1.6rem; height: 1.6rem; border: 1.5px solid #9aa6b2;
+    border-radius: 6px; background: var(--surface); color: var(--chalk); font-size: .95rem; line-height: 1; cursor: pointer; flex: none; padding: 0; }
   #service-body tr.pa-child td:first-child { padding-left: 3rem; position: relative; }
   #service-body tr.pa-child td:first-child::before { content: ""; position: absolute; left: 1.5rem; top: 0; bottom: 50%; width: 1rem;
     border-left: 2px solid var(--line); border-bottom: 2px solid var(--line); }
   #service-body tr.pa-parent-row td, #service-body tr.pa-child td { background: var(--surface-2); }
+  /* Same dropdown on the other lists (My Day, Unassigned, Dead, Rarely Ships) and the parent page. */
+  tr.pa-sub td:first-child, .day-item.pa-sub { padding-left: 3rem; position: relative; }
+  tr.pa-sub td:first-child::before, .day-item.pa-sub::before { content: ""; position: absolute; left: 1.5rem; top: 0; bottom: 50%; width: 1rem;
+    border-left: 2px solid var(--line); border-bottom: 2px solid var(--line); }
+  .pa-table tr.pa-loc-row td:first-child { padding-left: 3rem; position: relative; }
+  .pa-table tr.pa-loc-row td:first-child::before { content: ""; position: absolute; left: 1.5rem; top: 0; bottom: 50%; width: 1rem;
+    border-left: 2px solid var(--line); border-bottom: 2px solid var(--line); }
+  .pa-status.nonext { background: transparent; color: var(--chalk-dim); font-weight: 500; padding-left: 0; }
+  .days-calm { color: var(--chalk-dim); font-weight: 500; white-space: nowrap; }
+  .pa-billto-note { font-size: .9rem; color: var(--chalk-dim); margin: .55rem 0 0; }
+  .pa-expand.inline { width: 1.25rem; height: 1.25rem; margin-right: 6px; vertical-align: middle; }
   .pa-hint { font-size: .9rem; color: var(--chalk-dim); margin: .2rem 0 .6rem; }
   .pa-example { display: inline-block; background: var(--surface); border: 1.5px dashed var(--line); border-radius: 8px; padding: .2rem .6rem; font-weight: 600; }
   .pa-results { border: 1.5px solid var(--line); border-radius: 8px; background: var(--surface); overflow: hidden; margin-top: 6px; max-height: 260px; overflow-y: auto; }
@@ -1632,7 +1647,7 @@
             <tr>
               <th>Rep</th>
               <th title="Calls logged with Log call this week">Calls logged</th>
-              <th title="Customers with no load or call for 15+ days, not already in Calls due">Overdue now</th>
+              <th title="Customers whose scheduled next call date has passed, not already in Calls due">Overdue next calls</th>
               <th title="Customers with a load this week">Shipped this week</th>
               <th title="Customers that were quiet 30+ days or on Rarely Ships and have shipped again in the last 7 days">Returning customers</th>
             </tr>
@@ -2407,6 +2422,19 @@
   // as usual.
   const CUSTOMER_HIDE_PREFIX = 'HIDDEN_CUSTOMER:';
 
+  // Lead Pipeline: parent/location badge (and a dropdown of the locations) for leads that are CRM customers.
+  function leadParentBadgeHtml(key) {
+    if (!isCustomerLeadKey(key)) return '';
+    const cid = key.slice(CUSTOMER_LEAD_PREFIX.length);
+    const locs = locationsOf(cid);
+    if (!locs.length && !parentOf(cid)) return '';
+    const gkey = 'lead:' + cid;
+    const open = locs.length && expandedListGroups.has(gkey);
+    const arrow = locs.length ? `<button class="pa-expand inline" title="${open ? 'Hide' : 'Show'} locations" aria-expanded="${!!open}" onclick="event.stopPropagation(); toggleListGroup('${escapeAttr(gkey)}')">${open ? '&#9662;' : '&#9656;'}</button>` : '';
+    const subs = open ? `<div class="pcard-subs">${locs.map(x => `<div class="pcard-sub"><span class="cust-name-link" onclick="openCustomerDetail('${escapeAttr(x)}')">${escapeHtml(locationTitleOf(x))}</span> <span class="id-line">${escapeHtml(x)}</span></div>`).join('')}</div>` : '';
+    return `<div class="pcard-pa">${arrow}${listGroupBadgeHtml(cid)}</div>${subs}`;
+  }
+
   function customerLeadKey(customerId) {
     return CUSTOMER_LEAD_PREFIX + customerId;
   }
@@ -2784,6 +2812,7 @@
                 ondragstart="handleLeadDragStart('${escapeAttr(l.key)}', event)"
                 title="Drag to move this lead">⠿⠿</span>
         </div>
+        ${leadParentBadgeHtml(l.key)}
         <div class="pcard-summary" onclick="toggleLeadCard(this)">
           <span>${summaryHtml}</span>
           <span class="pcard-chevron">\u25be</span>
@@ -3133,7 +3162,8 @@
       .map(name => `<option value="${escapeAttr(name)}">${escapeAttr(name)}</option>`)
       .join("");
 
-    body.innerHTML = shown.map(item => {
+    body.innerHTML = groupListItems(shown, it => it.type === 'customer' ? String(it.id) : 'lead:' + it.key, 'unassigned').map(g => {
+      const item = g.item;
       const rawId = item.type === 'customer' ? String(item.id) : item.key;
       const domId = leadDomId(rawId);
       const selKey = item.type + ':' + rawId;
@@ -3146,10 +3176,14 @@
       const actionFn = item.type === 'customer' ? 'claimCustomerAsLead' : 'claimLead';
       const checked = unassignedSelection.has(selKey) ? 'checked' : '';
 
+      const subs = item.type === 'customer' && g.locs.length && expandedListGroups.has(g.key) ? g.locs.map(x => {
+        const xs = escapeAttr(x);
+        return `<tr class="pa-sub"><td></td><td><div class="nm-line"><span class="cust-name">${escapeHtml(locationTitleOf(x))}</span>${listGroupBadgeHtml(x)}</div><div class="cust-id">${escapeHtml(x)}</div></td><td>${escapeHtml(cityStateOf(x) || '—')}</td><td>${loadsByCustomer[x] ? escapeHtml(formatDateMDY(loadsByCustomer[x])) : '<span style="color:var(--chalk-dim)">No loads yet</span>'}</td><td colspan="2"></td></tr>`;
+      }).join('') : '';
       return `<tr>
         <td><input type="checkbox" data-sel-key="${escapeAttr(selKey)}" ${checked} onchange="toggleUnassignedSelection('${escapeAttr(selKey)}', this.checked)" /></td>
         <td>
-          <div class="cust-name">${escapeHtml(displayName(item.name))}${typeTag}</div>
+          <div class="nm-line">${item.type === 'customer' ? listGroupArrowHtml(g) : ''}<span class="cust-name">${escapeHtml(displayName(item.name))}</span>${typeTag}${item.type === 'customer' ? listGroupBadgeHtml(String(item.id)) : ''}</div>
           ${idLine}
         </td>
         <td>${[displayName(item.city || '', true), item.state].filter(Boolean).map(escapeHtml).join(', ') || '—'}</td>
@@ -3167,7 +3201,7 @@
           ${item.type === 'customer' ? `<div class="act" id="act-un-${domId}"><button class="act-btn" title="More actions" aria-label="More actions" onclick="toggleActMenu(event, 'act-un-${domId}')">···</button><div class="act-menu"><button onclick="closeActMenus(); openCustomerDetail('${escapeAttr(rawId)}')">Open customer</button><button onclick="closeActMenus(); openMoveToDead('${escapeAttr(rawId)}')">Move to Dead</button><button onclick="closeActMenus(); openMoveToRare('${escapeAttr(rawId)}')">Move to Rarely Ships</button></div></div>` : ''}</div>
           <div class="lead-save-state" id="assign-save-${domId}"></div>
         </td>
-      </tr>`;
+      </tr>${subs}`;
     }).join("") + (moreLeft > 0
       ? `<tr class="show-more-row"><td colspan="6"><button class="btn" onclick="showMoreUnassigned()">Show ${Math.min(UNASSIGNED_DISPLAY_LIMIT, moreLeft)} more (${moreLeft} not shown yet)</button></td></tr>` : '');
   }
@@ -3511,16 +3545,11 @@
   function isOverdueFollowup(nextTouchDate, cid, lastTouchedDate) {
     // Use the same next-call date My Day uses (service note, else sales note).
     const effectiveNext = cid ? (workingNoteFor(cid).next_touch_date || nextTouchDate) : nextTouchDate;
-    if (loadHandledNextCall(cid, effectiveNext)) return false;
-    const loadDate = cid && loadDetailsByCustomer[cid] ? parseLocalDate(loadDetailsByCustomer[cid].date) : null;
-    const touchDate = lastTouchedDate ? parseLocalDate(lastTouchedDate) : null;
-    const candidates = [loadDate, touchDate].filter(Boolean);
-
-    if (candidates.length === 0) return true; // never loaded or touched at all
-
-    const mostRecent = candidates.sort((a, b) => b - a)[0];
-    const days = Math.floor((new Date() - mostRecent) / (1000 * 60 * 60 * 24));
-    return days >= OVERDUE_NEGLECT_DAYS;
+    // Overdue means a next call was scheduled and its date has passed (Gene, 12/9 9:34 AM:
+    // no "fake overdue" for accounts with no next call).
+    if (!effectiveNext || !parseLocalDate(String(effectiveNext).slice(0, 10))) return false;
+    if (cid && effectiveDueDate(cid, effectiveNext) >= todayISO()) return false;
+    return !loadHandledNextCall(cid, effectiveNext);
   }
 
   const SERVICE_STATUS_META = {
@@ -3649,7 +3678,7 @@
       ['cold', 'Cold — 30+ days', counts.cold],
       ['never', 'Never loaded', counts.never],
       ['commission', 'Commission expiring', commissionCount],
-      ['overdue', 'Overdue follow-ups', overdueCount],
+      ['overdue', 'Overdue next calls', overdueCount],
     ];
     const sel = document.getElementById('service-dashboard');
     if (!sel) return;
@@ -3687,6 +3716,7 @@
   function daysCellHtml(dateStr, tip) {
     const days = daysSince(dateStr);
     if (days === null) return `<span class="days-none">No loads</span>`;
+    if (days >= 60) return `<span class="days-calm" title="${days} days since last load">Last load ${escapeHtml(formatDateMDY(dateStr).replace(/\/(\d{2})(\d{2})$/, '/$2'))}</span>`;
     const cls = days >= 30 ? "days-alert" : days >= 14 ? "days-warn" : "days-ok";
     return `<span class="days-cell" title="${escapeAttr(tip || '')}"><span class="days-badge ${cls}">${days}</span><span class="days-date">${escapeHtml(formatDateMDY(dateStr).replace(/\/(\d{2})(\d{2})$/, '/$2'))}</span></span>`;
   }
@@ -3697,48 +3727,78 @@
     return { date: best, by };
   }
   function overdueLocationsOf(pid) {
-    return locationsOf(pid).filter(x => { const n = workingNoteFor(x); return isOverdueFollowup(n.next_touch_date, x, n.last_touched); });
+    return locationsOf(pid).filter(x => nextCallStateOf(x) === 'over');
   }
   function linkerName() {
     return storedWhoami() || ((document.getElementById('service-whoami-select') || {}).value || '');
   }
-  let collapsedParents = new Set();
-  try { collapsedParents = new Set(JSON.parse(localStorage.getItem('crmCollapsedParents') || '[]')); } catch (e) {}
+  // Parents start collapsed: only the parents someone opened are remembered.
+  let expandedParents = new Set();
+  try { expandedParents = new Set(JSON.parse(localStorage.getItem('crmExpandedParents') || '[]')); } catch (e) {}
+  function saveExpandedParents() {
+    try { localStorage.setItem('crmExpandedParents', JSON.stringify([...expandedParents])); } catch (e) {}
+  }
   function toggleParentRows(pid) {
-    if (collapsedParents.has(pid)) collapsedParents.delete(pid); else collapsedParents.add(pid);
-    try { localStorage.setItem('crmCollapsedParents', JSON.stringify([...collapsedParents])); } catch (e) {}
+    if (expandedParents.has(pid)) expandedParents.delete(pid); else expandedParents.add(pid);
+    saveExpandedParents();
     renderServiceRoster();
   }
   function setAllParentsCollapsed(collapse) {
-    collapsedParents = collapse ? new Set(Object.values(parentLinks).map(l => String(l.parent_id))) : new Set();
-    try { localStorage.setItem('crmCollapsedParents', JSON.stringify([...collapsedParents])); } catch (e) {}
+    expandedParents = collapse ? new Set() : new Set(Object.values(parentLinks).map(l => String(l.parent_id)));
+    saveExpandedParents();
     renderServiceRoster();
   }
+  // Parent page: its own locations dropdown, collapsed by default too.
+  let expandedParentPages = new Set();
+  function toggleParentPageLocations(pid) {
+    if (expandedParentPages.has(pid)) expandedParentPages.delete(pid); else expandedParentPages.add(pid);
+    renderCustomerPage();
+  }
+  const expandBtnHtml = (open, onclick) => `<button class="pa-expand" title="${open ? 'Hide' : 'Show'} locations" aria-expanded="${open}" onclick="${onclick}">${open ? '&#9660;' : '&#9654;'}</button>`;
+  // A location that isn't in this person's My Customers list still shows under its parent.
+  function locationRowFor(cid) {
+    const c = customers.find(x => x.id === cid);
+    if (!c || isSetAside(cid)) return null;
+    const repNote = notesByCustomer[cid] || {};
+    return { c, cid, isSales: false, isService: false, kind: 'location', note: workingNoteFor(cid), repNote, commissionStatus: 'none' };
+  }
+  // Real overdue = a next call was scheduled and its date has passed (same rule as the Next follow-up cell).
+  function nextCallStateOf(cid) {
+    const next = String(workingNoteFor(cid).next_touch_date || '').slice(0, 10);
+    if (!next || !parseLocalDate(next)) return 'none';
+    if (loadHandledNextCall(cid, next)) return 'future';
+    const due = effectiveDueDate(cid, next);
+    const today = todayISO();
+    return due < today ? 'over' : due === today ? 'today' : 'future';
+  }
   // Orders My Customers rows so each parent is followed by its own locations.
+  // Every location of a parent in the list is shown under it, even when the
+  // location isn't on this person's list itself (that was why Armstrong and
+  // B&L had no arrow). Collapsed by default.
   function groupRosterRows(rows) {
     const inList = new Set(rows.map(r => r.cid));
     const byCid = new Map(rows.map(r => [r.cid, r]));
+    const parentsInList = new Set(rows.filter(r => locationsOf(r.cid).length).map(r => r.cid));
     const out = [];
     rows.forEach(r => {
       const pid = parentOf(r.cid);
-      if (pid && inList.has(pid)) return;  // drawn under its parent
+      if (pid && parentsInList.has(pid)) return;  // drawn under its parent
       const locs = locationsOf(r.cid);
       if (locs.length) {
-        const collapsed = collapsedParents.has(r.cid);
-        const shown = locs.filter(x => inList.has(x));
-        // Collapsed (or nothing to expand): the Days cell speaks for the whole account.
+        const collapsed = !expandedParents.has(r.cid);
+        const shown = locs.map(x => byCid.get(x) || locationRowFor(x)).filter(Boolean);
         let daysHtml = '';
-        if (collapsed || !shown.length) {
+        if (collapsed) {
           const fr = groupFreshestLoad(r.cid);
-          if (fr.date) daysHtml = daysCellHtml(fr.date, `Freshest load across ${customerNameOf(r.cid)} and its locations: ${fr.by === r.cid ? 'HQ' : locationTitleOf(fr.by)}`)
+          if (fr.date) daysHtml = daysCellHtml(fr.date, `Freshest load across ${customerNameOf(r.cid)} and its locations: ${fr.by === r.cid ? 'Bill-to' : locationTitleOf(fr.by)}`)
             + `<div class="pa-bestof">best of ${locs.length + 1} locations</div>`;
         }
         const od = overdueLocationsOf(r.cid);
         out.push({ r, g: { cls: ' pa-parent-row', hide: false, child: false, daysHtml,
-          dot: od.length ? `<span class="pa-od-dot" title="Overdue follow-up at ${escapeAttr(od.map(locationTitleOf).join(', '))}" aria-label="A location is overdue"></span>` : '',
-          expand: shown.length ? `<button class="pa-expand" title="${collapsed ? 'Show' : 'Hide'} locations" aria-expanded="${!collapsed}" onclick="toggleParentRows('${escapeAttr(r.cid)}')">${collapsed ? '&#9654;' : '&#9660;'}</button>` : '',
+          dot: od.length ? `<span class="pa-od-dot" title="Overdue next call at ${escapeAttr(od.map(locationTitleOf).join(', '))}" aria-label="A location has an overdue next call"></span>` : '',
+          expand: shown.length ? expandBtnHtml(!collapsed, `toggleParentRows('${escapeAttr(r.cid)}')`) : '',
           badge: `<div class="pa-badgeline"><span class="pa-badge">Parent · ${locs.length} location${locs.length === 1 ? '' : 's'}</span></div>` } });
-        shown.forEach(x => out.push({ r: byCid.get(x), g: { cls: ' pa-child', hide: collapsed, child: true, grouped: true, expand: '',
+        shown.forEach(x => out.push({ r: x, g: { cls: ' pa-child', hide: collapsed, child: true, grouped: true, expand: '',
           badge: `<div class="pa-badgeline"><span class="pa-badge loc" title="Location of ${escapeAttr(customerNameOf(r.cid))}">Location</span></div>` } }));
       } else if (pid) {
         out.push({ r, g: { cls: '', hide: false, child: true, expand: '',
@@ -3757,10 +3817,12 @@
     const note = workingNoteFor(cid);
     const today = todayISO();
     const tags = [];
-    const due = note.next_touch_date && note.next_touch_date <= today && !loadHandledNextCall(cid, note.next_touch_date);
-    const overdue = !due && isOverdueFollowup(note.next_touch_date, cid, note.last_touched);
-    if (due) tags.push(['due', 'Call due']);
-    if (overdue) tags.push(['overdue', 'Overdue follow-up']);
+    const ncs = nextCallStateOf(cid);
+    const due = ncs === 'today' || ncs === 'over';
+    const overdue = ncs === 'over';
+    if (ncs === 'today') tags.push(['due', 'Call due']);
+    if (overdue) tags.push(['overdue', 'Overdue next call']);
+    if (ncs === 'none') tags.push(['nonext', 'No next call']);
     const days = daysSince(loadsByCustomer[cid]);
     const quiet = days === null || days >= 60;
     if (days === null) tags.push(['quiet', 'No loads']);
@@ -3775,21 +3837,24 @@
     const st = new Map(members.map(m => [m, accountStatusOf(m)]));
     const totalLoads = members.reduce((n, m) => n + (loadCountByCustomer[m] || 0), 0);
     const loadParts = members.filter(m => loadCountByCustomer[m]).sort((a, b) => loadCountByCustomer[b] - loadCountByCustomer[a])
-      .map(m => `${m === pid ? 'HQ' : locationLabelOf(m)} ${loadCountByCustomer[m]}`);
+      .map(m => `${m === pid ? 'Bill-to' : locationLabelOf(m)} ${loadCountByCustomer[m]}`);
     let lastLoad = null, lastBy = null;
     members.forEach(m => { const d = loadsByCustomer[m]; if (d && (!lastLoad || new Date(d) > new Date(lastLoad))) { lastLoad = d; lastBy = m; } });
     const cnt = k => members.filter(m => st.get(m)[k]).length;
     const nDue = cnt('due'), nOver = cnt('overdue'), nQuiet = members.filter(m => st.get(m).quiet && !st.get(m).key).length;
-    const whoOf = k => { const w = members.filter(m => st.get(m)[k]).map(m => m === pid ? 'HQ' : locationLabelOf(m)); return w.length ? w.slice(0, 4).join(', ') + (w.length > 4 ? ` +${w.length - 4}` : '') : 'none'; };
+    const whoOf = k => { const w = members.filter(m => st.get(m)[k]).map(m => m === pid ? 'Bill-to' : locationLabelOf(m)); return w.length ? w.slice(0, 4).join(', ') + (w.length > 4 ? ` +${w.length - 4}` : '') : 'none'; };
     const box = (color, n, l, sub) => `<div class="pa-stat" style="--sec:${color}"><div class="n">${n}</div><div class="l">${l}</div><div class="s">${escapeHtml(sub)}</div></div>`;
     const stats = `<div class="pa-stats">
-      ${box('#2d6a52', totalLoads, 'Loads, all locations', loadParts.join(' · ') || 'none yet')}
-      ${box('#2d6a52', lastLoad ? formatDateMDY(lastLoad) : '—', 'Last load, any location', lastLoad ? `${daysSince(lastLoad)} days ago · ${lastBy === pid ? 'HQ' : locationLabelOf(lastBy)}` : 'no loads on record')}
+      ${box('#2d6a52', totalLoads, 'Loads billed here', loadParts.join(' · ') || 'none yet')}
+      ${box('#2d6a52', lastLoad ? formatDateMDY(lastLoad) : '—', 'Last load, any location', lastLoad ? `${daysSince(lastLoad)} days ago · ${lastBy === pid ? 'Bill-to' : locationLabelOf(lastBy)}` : 'no loads on record')}
       ${box('#0a6e97', nDue, 'Calls due', whoOf('due'))}
-      ${box('#8a5b00', nOver, 'Overdue follow-ups', whoOf('overdue'))}
+      ${box('#8a5b00', nOver, 'Overdue next calls', whoOf('overdue'))}
       ${box('#45357a', nQuiet, 'No loads 60+ days', 'gone quiet, incl. never shipped')}
     </div>`;
-    const ex = locs[0] ? `${locationLabelOf(locs[0])} (${customerNameOf(pid)})` : `Location (${customerNameOf(pid)})`;
+    const pc = customers.find(x => x.id === pid) || {};
+    const parentRep = (serviceAssignments[pid] && serviceAssignments[pid].service_rep) || repLabelOf(effectiveRep(pc)) || '';
+    const repOfMember = m => { const c = customers.find(x => x.id === m) || {}; return (serviceAssignments[m] && serviceAssignments[m].service_rep) || repLabelOf(effectiveRep(c)) || ''; };
+    const showRepCol = locs.some(m => { const r = repOfMember(m); return r && !sameName(r, parentRep); });
     const rowHtml = m => {
       const c = customers.find(x => x.id === m) || {};
       const safe = escapeAttr(m);
@@ -3800,16 +3865,19 @@
       const rep = svc || repLabelOf(effectiveRep(c)) || '';
       const days = daysSince(loadsByCustomer[m]);
       const daysHtml = days === null ? '<span class="days-none">No loads</span>'
+        : days >= 60 ? `<span class="days-calm" title="${days} days since last load">Last load ${escapeHtml(formatDateMDY(loadsByCustomer[m]))}</span>`
         : `<span class="days-cell"><span class="days-badge ${days >= 30 ? 'days-alert' : days >= 14 ? 'days-warn' : 'days-ok'}">${days}</span><span class="days-date">${escapeHtml(formatDateMDY(loadsByCustomer[m]))}</span></span>`;
       const note = workingNoteFor(m);
       const s2 = st.get(m);
+      const open = expandedParentPages.has(pid);
       const nameHtml = m === pid
-        ? `<span class="cust-name">Headquarters</span> <span class="pa-mini">(this account)</span>`
+        ? `${expandBtnHtml(open, `toggleParentPageLocations('${escapeAttr(pid)}')`)}<span class="cust-name">Bill-to</span> <span class="pa-mini">(this account)</span>`
         : `<span class="cust-name cust-name-link" onclick="openCustomerDetail('${safe}')" title="Open this location">${escapeHtml(locationTitleOf(m))}</span>`;
-      return `<tr class="${m === pid ? 'pa-self' : ''}">
-        <td><div class="nm-line">${nameHtml}</div><div class="id-line" title="${escapeAttr(fullAddressOf(m))}">${idCityLine(m)}${loadCountByCustomer[m] ? ' · ' + loadCountByCustomer[m] + ' loads' : ''}</div></td>
-        <td>${m === pid ? '<span class="pa-mini">See below</span>' : contact ? escapeHtml(contact) : '<span class="pa-mini">No contact</span>'}</td>
-        <td>${m === pid ? '<span class="pa-mini">See above</span>' : rep ? escapeHtml(titleName(rep)) : '<span class="pa-mini">Unassigned</span>'}</td>
+      const repDiffers = m !== pid && rep && !sameName(rep, parentRep);
+      return `<tr class="${m === pid ? 'pa-self' : 'pa-loc-row'}"${m !== pid && !open ? ' style="display:none"' : ''}>
+        <td><div class="nm-line">${nameHtml}</div><div class="id-line" title="${escapeAttr(fullAddressOf(m))}">${idCityLine(m)}${loadCountByCustomer[m] ? ' · ' + loadCountByCustomer[m] + (m === pid ? ' loads billed' : ' loads') : ''}</div></td>
+        <td>${contact ? escapeHtml(contact) : '<span class="pa-mini">No contact</span>'}</td>
+        ${showRepCol ? `<td>${repDiffers ? escapeHtml(titleName(rep)) : ''}</td>` : ''}
         <td>${daysHtml}</td>
         <td>${note.last_touched ? escapeHtml(formatDateMDY(note.last_touched)) : '—'}</td>
         <td>${note.next_touch_date ? escapeHtml(formatDateMDY(note.next_touch_date)) : '—'}</td>
@@ -3821,14 +3889,24 @@
       <div class="sec-hd tone-due"><h2>Locations</h2>
         <button class="btn" onclick="openLinkDialog('${escapeAttr(pid)}', 'addLocation')">+ Link a location</button></div>
       ${stats}
-      <div class="pa-hint">Each location is its own customer with its own contact, rep, next call and load history. In Calls Due and Overdue it shows as <span class="pa-example">${escapeHtml(ex)}</span></div>
       <div class="roster"><table class="pa-table">
-        <thead><tr><th style="width:23%">Location</th><th style="width:13%">Contact</th><th style="width:11%">Rep</th><th style="width:13%">Days since load</th>
+        <thead><tr><th style="width:23%">Location</th><th style="width:13%">Contact</th>${showRepCol ? '<th style="width:11%">Rep</th>' : ''}<th style="width:13%">Days since load</th>
           <th style="width:9%">Last contact</th><th style="width:9%">Next call</th><th style="width:12%">Status</th><th style="width:10%"></th></tr></thead>
         <tbody>${members.map(rowHtml).join('')}</tbody>
       </table></div>
+      ${billToNoteHtml(pid)}
       ${possibleLocationsHtml(pid)}
     </div>`;
+  }
+
+  // Accounts Gene said bill themselves even though they look related (Armstrong: Wave - Buffalo bills itself).
+  const BILLS_ITSELF = { '102841': ['104673'] };
+  function billToNoteHtml(pid) {
+    const ex = (BILLS_ITSELF[pid] || []).map(x => `${escapeHtml(displayName(customerNameOf(x)))} (${escapeHtml(x)})`);
+    const txt = ex.length
+      ? `Pays for every location except ${ex.join(', ')}, which bills itself.`
+      : `Loads for these locations are billed to this account.`;
+    return `<div class="pa-billto-note">${txt}</div>`;
   }
 
   function locationMenuItemsHtml(cid) {
@@ -3871,6 +3949,7 @@
     const out = [];
     customers.forEach(c => {
       if (!validLocationFor(c.id, pid) || dismissed.has(c.id) || isDead(c.id)) return;
+      if ((BILLS_ITSELF[pid] || []).includes(String(c.id))) return;
       const byName = sameCompanyName(pw, nameRootWords(c.name));
       let byDomain = false;
       if (!byName && pDom.size) { for (const d of emailDomainsOf(c.id)) if (pDom.has(d)) { byDomain = true; break; } }
@@ -3889,10 +3968,10 @@
     const list = showRest ? shipped.concat(rest) : shipped;
     const rowH = x => {
       const last = loadsByCustomer[x.cid];
-      return `<label class="pa-sugg-row"><input type="checkbox" data-sugg="${escapeAttr(x.cid)}" ${x.loads ? 'checked' : ''} onchange="updateSuggestCount('${escapeAttr(pid)}')" />
+      return `<label class="pa-sugg-row"><input type="checkbox" data-sugg="${escapeAttr(x.cid)}" onchange="updateSuggestCount('${escapeAttr(pid)}')" />
         <div style="flex:1; min-width:0"><span class="cust-name">${escapeHtml(customerNameOf(x.cid))}</span><span class="id-line">${idCityLine(x.cid)}${last ? ' · last load ' + escapeHtml(formatDateMDY(last)) : ''}${x.byName ? '' : ' · same email domain'}</span></div></label>`;
     };
-    const nChecked = shipped.length;
+    const nChecked = 0;
     return `<div class="pa-sugg" id="pa-sugg">
       <div class="pa-sugg-hd"><h3>Possible locations<span class="pa-mini">${all.length} found with the same company name or email</span></h3>
         <button class="pa-quiet-link" onclick="dismissSuggestions('${escapeAttr(pid)}')">Not these</button></div>
@@ -4452,6 +4531,8 @@
       let daysHtml;
       if (days === null) {
         daysHtml = `<span class="days-none">No loads</span>`;
+      } else if (days >= 60) {
+        daysHtml = `<span class="days-calm" title="${days} days since last load">Last load ${escapeHtml(formatDateMDY(loadsByCustomer[cid]).replace(/\/(\d{2})(\d{2})$/, '/$2'))}</span>`;
       } else {
         const cls = days >= 30 ? "days-alert" : days >= 14 ? "days-warn" : "days-ok";
         const tip = loadDetail ? `Last load ${formatDateMDY(loadDetail.date)}${loadDetail.pro ? ' · Pro #' + loadDetail.pro : ''}` : '';
@@ -4821,10 +4902,17 @@
       const nLocs = locationsOf(c.id).length;
       const meta = `${c.id}${cityStateOf(c.id) ? ' · ' + cityStateOf(c.id) : ''}` +
           (pid ? ` · location of ${customerNameOf(pid)}` : nLocs ? ` · parent of ${nLocs} location${nLocs === 1 ? '' : 's'}` : '');
+      const gkey = 'search:' + c.id;
+      const open = nLocs && expandedListGroups.has(gkey);
+      const arrow = nLocs ? `<button class="pa-expand inline" title="${open ? 'Hide' : 'Show'} locations" aria-expanded="${!!open}" onclick="event.stopPropagation(); toggleListGroup('${escapeAttr(gkey)}')">${open ? '&#9662;' : '&#9656;'}</button>` : '';
+      const subs = open ? locationsOf(c.id).map(x => `<div class="gs-row gs-sub" onclick="openCustomerDetail('${escapeAttr(x)}')">
+          <span class="gs-name">${escapeHtml(locationTitleOf(x))}</span>
+          <span class="gs-meta">${escapeHtml(x + (cityStateOf(x) ? ' · ' + cityStateOf(x) : ''))}</span>
+        </div>`).join('') : '';
       return `<div class="gs-row" onclick="openCustomerDetail('${escapeAttr(c.id)}')">
-        <span class="gs-name">${escapeHtml(displayName(c.name) || c.id)}</span>
+        ${arrow}<span class="gs-name">${escapeHtml(displayName(c.name) || c.id)}</span>
         <span class="gs-meta">${escapeHtml(meta)}</span>
-      </div>`;
+      </div>${subs}`;
     }).join("") + (allMatches.length > matches.length
       ? `<div class="gs-more">Showing ${matches.length} of ${allMatches.length} matches. Type more of the name to narrow it down.</div>` : '');
   }
@@ -5117,11 +5205,46 @@
       .sort((a, b) => String(b.back.loadDate).localeCompare(String(a.back.loadDate)));
   }
 
+  // Dropdown grouping for lists of customers (My Day boxes, Unassigned, Dead, Rarely Ships).
+  // Keyed per list so opening a parent in one list doesn't open it everywhere.
+  let expandedListGroups = new Set();
+  function toggleListGroup(key) {
+    if (expandedListGroups.has(key)) expandedListGroups.delete(key); else expandedListGroups.add(key);
+    renderMyDay(); renderUnassigned(); renderDeadTab(); renderRareTab(); renderGlobalSearch(); renderLeads();
+  }
+  // items: array; idOf(item) -> customer id. Returns [{ item, pid, locs: [items], key }] in display order;
+  // a location whose parent is in the same list is drawn under that parent.
+  function groupListItems(items, idOf, listKey) {
+    const ids = new Set(items.map(x => String(idOf(x))));
+    const byId = new Map(items.map(x => [String(idOf(x)), x]));
+    const out = [];
+    items.forEach(it => {
+      const cid = String(idOf(it));
+      const pid = parentOf(cid);
+      if (pid && ids.has(pid) && locationsOf(pid).length) return;
+      const locs = locationsOf(cid).slice();
+      out.push({ item: it, cid, locs, key: listKey + ':' + cid });
+    });
+    return out;
+  }
+  function listGroupArrowHtml(g) {
+    if (!g.locs.length) return '';
+    return expandBtnHtml(expandedListGroups.has(g.key), `toggleListGroup('${escapeAttr(g.key)}')`);
+  }
+  function listGroupBadgeHtml(cid) {
+    const n = locationsOf(cid).length;
+    if (n) return ` <span class="pa-badge">Parent · ${n} location${n === 1 ? '' : 's'}</span>`;
+    const pid = parentOf(cid);
+    if (pid) return ` <span class="pa-badge loc pa-badge-link" onclick="event.stopPropagation(); openCustomerDetail('${escapeAttr(pid)}')" title="Open the parent account">Location · ${escapeHtml(customerNameOf(pid))}</span>`;
+    return '';
+  }
+
   function dayItemHtml(r, whyHtml, team, done) {
     const cid = escapeAttr(r.cid);
-    return `<div class="day-item${team ? ' team' : ''}${done ? ' done' : ''}">
+    const g = r.__group;
+    return `<div class="day-item${team ? ' team' : ''}${done ? ' done' : ''}${r.__sub ? ' pa-sub' : ''}">
       <div style="min-width:0">
-        <div class="nm-line"><span class="cust-name cust-name-link" onclick="openCustomerDetail('${cid}')" title="Open customer">${escapeHtml(custLabel(r.cid))}</span></div>
+        <div class="nm-line">${g ? listGroupArrowHtml(g) : ''}<span class="cust-name cust-name-link" onclick="openCustomerDetail('${cid}')" title="Open customer">${escapeHtml(r.__sub ? locationTitleOf(r.cid) : custLabel(r.cid))}</span>${listGroupBadgeHtml(r.cid)}</div>
         <div class="id-line">${idCityLine(r.cid)}</div>
       </div>
       ${team ? `<div class="day-who">${escapeHtml(titleName(r.who || ''))}</div>` : ''}
@@ -5146,7 +5269,7 @@
     const items = buckets[bucket.id];
     return dayViewBackHtml() + `<div class="day-section" id="day-sec-quiet">
       <div class="sec-hd tone-nl-${bucket.key}"><h2>No Loads ${bucket.label.replace('days', 'Days')} (${items.length})</h2></div>
-      <div class="day-card">${items.length ? items.map(renderItem).join('') : `<div class="day-empty">No customers in this range.</div>`}</div>
+      <div class="day-card">${items.length ? groupedDayItemsHtml('nl-' + bucket.key, items, renderItem) : `<div class="day-empty">No customers in this range.</div>`}</div>
     </div>`;
   }
 
@@ -5165,7 +5288,7 @@
     const today = todayISO();
     const monday = mondayThisWeek();
 
-    const due = rows.filter(r => r.note.next_touch_date && r.note.next_touch_date <= today &&
+    const due = rows.filter(r => r.note.next_touch_date && effectiveDueDate(r.cid, r.note.next_touch_date) <= today &&
         !loadHandledNextCall(r.cid, r.note.next_touch_date))
       .sort((a, b) => effectiveDueDate(a.cid, a.note.next_touch_date).localeCompare(effectiveDueDate(b.cid, b.note.next_touch_date)));
     const dueSet = new Set(due.map(r => r.cid));
@@ -5209,7 +5332,7 @@
       `<button class="day-stat tone-${key}${alert && n ? ' alert' : ''}${dayView === key ? ' selected' : ''}" aria-pressed="${dayView === key}" onclick="openDayView('${key}')"><div class="n">${n}</div><div class="l">${label}</div>${sub ? `<div class="s">${sub}</div>` : ''}</button>`;
     const statsHtml = `<div class="day-stats">
       ${stat('due', due.length, 'Calls due', true)}
-      ${stat('overdue', overdue.length, 'Overdue follow-ups', true)}
+      ${stat('overdue', overdue.length, 'Overdue next calls', true)}
       ${stat('shipped', shipped.length, 'Shipped this week', false)}
       ${NO_RECENT_BUCKETS.map(b => stat('nl-' + b.key, noRecentBuckets[b.id].length, 'No loads ' + b.label, false)).join('')}
       ${stat('back', backRows.length, 'Returning customers', false)}
@@ -5238,7 +5361,7 @@
       `<span class="ok">Returning customer · load ${formatDateMDY(r.back.loadDate)}</span><span class="snip">${r.back.gap == null ? 'On Rarely Ships and just shipped' : `Was quiet ${r.back.gap} days (${r.back.bucket})`}. Call to say thanks. Stays here until ${formatDateMDY(addDaysISO(r.back.loadDate, BACK_SHIPPING_DAYS))}.</span>`, team);
     const quietItem = r => dayItemHtml(r, `${daysSince(loadsByCustomer[r.cid])} days since last load · ${formatDateMDY(loadsByCustomer[r.cid])}${snip(r)}`, team);
     const loggedItem = x => dayItemHtml(
-      { cid: x.cid, c: x.c, who: x.who },
+      { cid: x.cid, c: x.c, who: x.who, __sub: x.__sub, __group: x.__group },
       `<span class="ok">${escapeHtml(formatNoteStamp(x.n.created_at))}${x.n.created_by ? ' · ' + escapeHtml(titleName(x.n.created_by)) : ''}</span><span class="snip" title="${escapeAttr(x.n.note)}">${escapeHtml(x.n.note)}</span>`,
       team, true);
 
@@ -5247,7 +5370,7 @@
     if (dayView === 'due') viewHtml =
       dayViewHtml('due', 'Calls Due', due, dueItem, 'No calls due. Nice work.', false) +
       dayViewHtml('logged', 'Logged Today', logged, loggedItem, 'Nothing logged yet today.', false);
-    else if (dayView === 'overdue') viewHtml = dayViewHtml('overdue', 'Overdue Follow-ups', overdue, overdueItem, 'Nobody is overdue.');
+    else if (dayView === 'overdue') viewHtml = dayViewHtml('overdue', 'Overdue Next Calls', overdue, overdueItem, 'Nobody is overdue.');
     else if (dayView === 'shipped') viewHtml = dayViewHtml('shipped', 'Shipped This Week', shipped, shippedItem, 'No loads yet this week.');
     else if (dayView === 'back') viewHtml = dayViewHtml('back', 'Returning Customers', backRows, backItem, 'Nobody has come back in the last 7 days.');
     else if (String(dayView).startsWith('nl-')) viewHtml = noRecentSectionHtml(noRecentBuckets, quietItem);
@@ -5260,10 +5383,18 @@
     return `<button type="button" class="back-link day-view-back" onclick="backToMyDay()">← Back to My Day</button>`;
   }
 
+  // Renders a My Day list with parents' locations tucked under them (collapsed by default).
+  function groupedDayItemsHtml(key, items, renderItem) {
+    return groupListItems(items, x => x.cid, 'day-' + key).map(g => {
+      const head = renderItem(Object.assign({}, g.item, { __group: g.locs.length ? g : null }));
+      if (!g.locs.length || !expandedListGroups.has(g.key)) return head;
+      return head + g.locs.map(x => renderItem({ cid: x, c: customers.find(c => c.id === x), __sub: true })).join('');
+    }).join('');
+  }
   function dayViewHtml(key, title, items, renderItem, emptyText, withBack = true) {
     return (withBack ? dayViewBackHtml() : '') + `<div class="day-section" id="day-sec-${key}">
       <div class="sec-hd tone-${key}"><h2>${title} (${items.length})</h2></div>
-      <div class="day-card">${items.length ? items.map(renderItem).join('') : `<div class="day-empty">${emptyText}</div>`}</div>
+      <div class="day-card">${items.length ? groupedDayItemsHtml(key, items, renderItem) : `<div class="day-empty">${emptyText}</div>`}</div>
     </div>`;
   }
 
@@ -5313,7 +5444,7 @@
   // Same rules as the My Day boxes, for one person's rows.
   function dueAndOverdue(rows) {
     const today = todayISO();
-    const due = rows.filter(r => r.note.next_touch_date && r.note.next_touch_date <= today &&
+    const due = rows.filter(r => r.note.next_touch_date && effectiveDueDate(r.cid, r.note.next_touch_date) <= today &&
       !loadHandledNextCall(r.cid, r.note.next_touch_date));
     const dueSet = new Set(due.map(r => r.cid));
     const overdue = rows.filter(r => !dueSet.has(r.cid) && isOverdueFollowup(r.note.next_touch_date, r.cid, r.note.last_touched));
@@ -5376,18 +5507,23 @@
       body.innerHTML = `<tr><td colspan="7"><div class="empty-note">${q ? 'No dead customers match.' : 'No dead customers yet. Use Move to Dead on a customer to put one here.'}</div></td></tr>`;
       return;
     }
-    body.innerHTML = ids.map(cid => {
+    body.innerHTML = groupListItems(ids, x => x, 'dead').map(g => {
+      const cid = g.cid;
       const d = deadCustomers[cid];
       const safe = escapeAttr(cid);
+      const subs = g.locs.length && expandedListGroups.has(g.key) ? g.locs.map(x => {
+        const xs = escapeAttr(x);
+        return `<tr class="pa-sub"><td><div class="nm-line"><span class="cust-name cust-name-link" onclick="openCustomerDetail('${xs}')">${escapeHtml(locationTitleOf(x))}</span>${listGroupBadgeHtml(x)}</div><div class="cust-id">${escapeHtml(x)}</div></td><td>${escapeHtml(cityStateOf(x) || '—')}</td><td>${loadsByCustomer[x] ? escapeHtml(formatDateMDY(loadsByCustomer[x])) : '<span style="color:var(--chalk-dim)">No loads yet</span>'}</td><td colspan="4"></td></tr>`;
+      }).join('') : '';
       return `<tr>
-        <td><div class="cust-name cust-name-link" onclick="openCustomerDetail('${safe}')">${escapeHtml(customerNameOf(cid))}</div><div class="cust-id">${escapeHtml(cid)}</div></td>
+        <td><div class="nm-line">${listGroupArrowHtml(g)}<span class="cust-name cust-name-link" onclick="openCustomerDetail('${safe}')">${escapeHtml(customerNameOf(cid))}</span>${listGroupBadgeHtml(cid)}</div><div class="cust-id">${escapeHtml(cid)}</div></td>
         <td>${escapeHtml(cityStateOf(cid) || '—')}</td>
         <td>${loadsByCustomer[cid] ? escapeHtml(formatDateMDY(loadsByCustomer[cid])) : '<span style="color:var(--chalk-dim)">No loads yet</span>'}</td>
         <td>${escapeHtml(formatDateMDY(String(d.moved_at || '').slice(0, 10)))}</td>
         <td>${escapeHtml(moverLabel(d))}</td>
         <td>${d.reason ? escapeHtml(d.reason) : '<span style="color:var(--chalk-dim)">—</span>'}</td>
         <td><div class="set-aside-actions"><button class="refresh-btn" onclick="restoreFromDead('${safe}')">Restore</button><button class="refresh-btn btn-rare" onclick="openMoveToRare('${safe}')">Move to Rarely Ships</button></div></td>
-      </tr>`;
+      </tr>${subs}`;
     }).join('');
   }
   const DEAD_REASONS = ['Out of business', 'Went with another broker', 'Bad payer', 'Other'];
@@ -5534,18 +5670,23 @@
       body.innerHTML = `<tr><td colspan="7"><div class="empty-note">${q ? 'No rarely-ships customers match.' : 'No rarely-ships customers yet. Use Move to Rarely Ships on a customer to put one here.'}</div></td></tr>`;
       return;
     }
-    body.innerHTML = ids.map(cid => {
+    body.innerHTML = groupListItems(ids, x => x, 'rare').map(g => {
+      const cid = g.cid;
       const d = rarelyShips[cid];
       const safe = escapeAttr(cid);
+      const subs = g.locs.length && expandedListGroups.has(g.key) ? g.locs.map(x => {
+        const xs = escapeAttr(x);
+        return `<tr class="pa-sub"><td><div class="nm-line"><span class="cust-name cust-name-link" onclick="openCustomerDetail('${xs}')">${escapeHtml(locationTitleOf(x))}</span>${listGroupBadgeHtml(x)}</div><div class="cust-id">${escapeHtml(x)}</div></td><td>${escapeHtml(cityStateOf(x) || '—')}</td><td>${loadsByCustomer[x] ? escapeHtml(formatDateMDY(loadsByCustomer[x])) : '<span style="color:var(--chalk-dim)">No loads yet</span>'}</td><td colspan="4"></td></tr>`;
+      }).join('') : '';
       return `<tr>
-        <td><div class="cust-name cust-name-link" onclick="openCustomerDetail('${safe}')">${escapeHtml(customerNameOf(cid))}</div><div class="cust-id">${escapeHtml(cid)}</div></td>
+        <td><div class="nm-line">${listGroupArrowHtml(g)}<span class="cust-name cust-name-link" onclick="openCustomerDetail('${safe}')">${escapeHtml(customerNameOf(cid))}</span>${listGroupBadgeHtml(cid)}</div><div class="cust-id">${escapeHtml(cid)}</div></td>
         <td>${escapeHtml(cityStateOf(cid) || '—')}</td>
         <td>${loadsByCustomer[cid] ? escapeHtml(formatDateMDY(loadsByCustomer[cid])) : '<span style="color:var(--chalk-dim)">No loads yet</span>'}</td>
         <td>${escapeHtml(formatDateMDY(String(d.moved_at || '').slice(0, 10)))}</td>
         <td>${escapeHtml(moverLabel(d))}</td>
         <td>${d.note ? escapeHtml(d.note) : '<span style="color:var(--chalk-dim)">—</span>'}</td>
         <td><div class="set-aside-actions"><button class="refresh-btn" onclick="restoreFromRare('${safe}')">Restore</button><button class="refresh-btn btn-dead" onclick="openMoveToDead('${safe}')">Move to Dead</button></div></td>
-      </tr>`;
+      </tr>${subs}`;
     }).join('');
   }
   let moveToRareState = null;
@@ -5661,7 +5802,7 @@
     const myParent = parentOf(cid);
     const myLocs = locationsOf(cid);
     if (myParent) {
-      who.push(`Location of <span class="cust-name-link" onclick="openCustomerDetail('${escapeAttr(myParent)}')">${escapeHtml(customerNameOf(myParent))}</span>${parentLinks[cid].location_label ? ' as “' + escapeHtml(locationTitleOf(cid)) + '”' : ''} <button class="btn-link" onclick="openLinkDialog('${safe}', 'move')">Move</button> <button class="btn-link" onclick="unlinkLocation('${safe}')">Unlink</button>`);
+      who.push(`Location of <span class="cust-name-link" onclick="openCustomerDetail('${escapeAttr(myParent)}')">${escapeHtml(customerNameOf(myParent))}</span> (bill-to)${parentLinks[cid].location_label ? ' as “' + escapeHtml(locationTitleOf(cid)) + '”' : ''} <button class="btn-link" onclick="openLinkDialog('${safe}', 'move')">Move</button> <button class="btn-link" onclick="unlinkLocation('${safe}')">Unlink</button>`);
     } else if (!myLocs.length) {
       const sp = suggestedParentFor(cid);
       if (sp) who.push(`<span class="pa-mini">Looks like a location of <span class="cust-name-link" onclick="openCustomerDetail('${escapeAttr(sp)}')">${escapeHtml(customerNameOf(sp))}</span></span> <button class="btn-link" onclick="quickLinkToParent('${safe}', '${escapeAttr(sp)}')">Link as location</button>`);
@@ -5777,7 +5918,7 @@
       <div class="cust-hero">
         <div><h1 class="page-title">${escapeHtml(displayName(c.name) || cid)}${myLocs.length ? ` <span class="pa-badge">Parent account · ${myLocs.length} location${myLocs.length === 1 ? '' : 's'}</span>` : ''}${myParent ? ` <span class="pa-badge loc pa-badge-link" onclick="openCustomerDetail('${escapeAttr(myParent)}')">Location · ${escapeHtml(customerNameOf(myParent))}</span>` : ''}</h1>
           <div class="id-line" style="font-size:0.841rem">${idCityLine(cid)}${fullAddressOf(cid) ? ' · ' + escapeHtml(fullAddressOf(cid)) : ''}</div></div>
-        <button class="btn btn-primary btn-big" onclick="openLogCall('${safe}')">${myLocs.length ? 'Log call for HQ' : 'Log call'}</button>
+        <button class="btn btn-primary btn-big" onclick="openLogCall('${safe}')">Log call</button>
       </div>
       <div class="who-box">${who.join(' · ')}</div>
       ${myLocs.length ? parentSectionHtml(cid) : ''}
@@ -5785,7 +5926,7 @@
         <div>${standsHtml}${contactsHtml}</div>
         <div>
           <div class="cp-box"><h2>Notes &amp; calls — newest first</h2>${historyHtml}</div>
-          <div class="cp-box${customerLoadsAll ? ' loads-all' : ''}" id="loads-box"><h2>Last 10 loads${myLocs.length ? ' — this account (HQ) only' : ''}</h2>${loadsHtml}</div>
+          <div class="cp-box${customerLoadsAll ? ' loads-all' : ''}" id="loads-box"><h2>Last 10 loads${myLocs.length ? ' — this account (bill-to) only' : ''}</h2>${loadsHtml}</div>
           ${smalls.length ? `<div class="cp-small-actions">${smalls.join('')}</div>` : ''}
         </div>
       </div>`;
