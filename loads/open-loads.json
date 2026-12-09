@@ -35,23 +35,6 @@
     "lane": "COLUMBIA SC-ATLANTA GA"
   },
   {
-    "pro": "51712",
-    "status": "OPEN",
-    "pu_date": "2026-12-09",
-    "pu_city": "MOUNT PLEASANT",
-    "pu_state": "TN",
-    "pu_hours": "0800-1530",
-    "del_date": "2026-12-09",
-    "del_city": "TALLAPOOSA",
-    "del_state": "GA",
-    "del_hours": "0700-1500",
-    "equipment": "Van",
-    "weight_lbs": 11000,
-    "carrier_rate": 1000,
-    "updated_at": "2026-12-09T13:12:34.866420+00:00",
-    "lane": "MOUNT PLEASANT TN-TALLAPOOSA GA"
-  },
-  {
     "pro": "51719",
     "status": "OPEN",
     "pu_date": "2026-12-09",
@@ -65,7 +48,7 @@
     "equipment": "Van",
     "weight_lbs": 44000,
     "carrier_rate": null,
-    "updated_at": "2026-12-09T14:00:29.786701+00:00",
+    "updated_at": "2026-12-09T14:02:55.218893+00:00",
     "lane": "MONCURE NC-ATLANTA GA"
   },
   {
