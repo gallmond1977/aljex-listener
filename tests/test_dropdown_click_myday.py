@@ -44,6 +44,9 @@ def build_fixtures():
             {"customer_id": "9000", "next_touch_date": d(5), "last_touched": "", "next_action": "", "notes": "call"},
             {"customer_id": "9100", "next_touch_date": d(3), "last_touched": "", "next_action": "", "notes": ""},
         ],
+        "/note-history": [
+            {"id": 1, "customer_id": "9000", "created_by": "MITCHELL TUCKER", "created_at": datetime.now(timezone.utc).isoformat(), "note": "Talked"},
+        ],
         "/parent-links": [
             {"customer_id": "9001", "parent_id": "9000", "location_label": "Loc One", "source": "manual"},
             {"customer_id": "9002", "parent_id": "9000", "location_label": "Loc Two", "source": "manual"},
@@ -95,7 +98,7 @@ class DropdownClickTest(unittest.TestCase):
         p = self.page
         p.evaluate("() => openDayView('overdue')")
         p.wait_for_timeout(200)
-        btn = p.locator("#day-sec-overdue button.pa-expand[onclick*=\"day-overdue:9000\"]")
+        btn = p.locator("#day-sec-overdue button.pa-expand[data-expand-key='day-overdue:9000']")
         self.assertEqual(btn.count(), 1)
         self.assertEqual(self.subs().count(), 0)
         btn.click()
@@ -103,7 +106,7 @@ class DropdownClickTest(unittest.TestCase):
         self.assertEqual(self.errors, [])
         self.assertEqual(self.subs().count(), 2)
         self.assertIn("Loc One", p.inner_text("#day-sec-overdue"))
-        btn = p.locator("#day-sec-overdue button.pa-expand[onclick*=\"day-overdue:9000\"]")
+        btn = p.locator("#day-sec-overdue button.pa-expand[data-expand-key='day-overdue:9000']")
         self.assertEqual(btn.get_attribute("aria-expanded"), "true")
         self.assertIn("Hide locations", btn.inner_text())
         btn.click()
@@ -111,9 +114,28 @@ class DropdownClickTest(unittest.TestCase):
         self.assertEqual(self.subs().count(), 0)
         self.assertEqual(self.errors, [])
 
+    def test_myday_logged_today_parent_opens_and_closes(self):
+        # Gene, 12/9 12:00 PM: Armstrong in Mitchell's Logged Today did nothing (logged rows
+        # carry a call entry; the location sub-rows didn't, and the redraw crashed).
+        p = self.page
+        p.evaluate("() => backToMyDay()")
+        p.wait_for_timeout(200)
+        btn = p.locator("#day-sec-logged button.pa-expand[data-expand-key='day-logged:9000']")
+        self.assertEqual(btn.count(), 1)
+        self.assertEqual(p.locator("#day-sec-logged .day-item.pa-sub").count(), 0)
+        btn.click()
+        p.wait_for_timeout(200)
+        self.assertEqual(self.errors, [])
+        self.assertEqual(p.locator("#day-sec-logged .day-item.pa-sub").count(), 2)
+        self.assertIn("Hide locations", btn.inner_text())
+        btn.click()
+        p.wait_for_timeout(200)
+        self.assertEqual(p.locator("#day-sec-logged .day-item.pa-sub").count(), 0)
+        self.assertEqual(self.errors, [])
+
     def test_button_is_text_not_play_triangle(self):
         p = self.page
-        html = p.evaluate("() => expandBtnHtml(false, '', 3) + '|' + expandBtnHtml(true, '', 3)")
+        html = p.evaluate("() => expandBtnHtml(false, 'list', 'k', 3) + '|' + expandBtnHtml(true, 'list', 'k', 3)")
         self.assertIn("Show 3 locations", html)
         self.assertIn("Hide locations", html)
         self.assertNotIn("\u25b6", html)
