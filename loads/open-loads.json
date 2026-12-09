@@ -720,7 +720,7 @@
   },
   {
     "pro": "51684",
-    "status": "LOADED",
+    "status": "CONSIGNEE",
     "pu_date": "2026-12-08",
     "pu_city": "BUFFALO",
     "pu_state": "NY",
@@ -732,7 +732,7 @@
     "equipment": "Van",
     "weight_lbs": 13512,
     "carrier_rate": 1800,
-    "updated_at": "2026-12-08T17:21:49.704362+00:00",
+    "updated_at": "2026-12-09T01:11:27.048067+00:00",
     "lane": "BUFFALO NY-BELCAMP MD"
   },
   {
