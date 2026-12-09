@@ -52,23 +52,6 @@
     "lane": "MOUNT PLEASANT TN-TALLAPOOSA GA"
   },
   {
-    "pro": "51718",
-    "status": "OPEN",
-    "pu_date": "2026-12-09",
-    "pu_city": "BUFFALO",
-    "pu_state": "NY",
-    "pu_hours": "0900-1200",
-    "del_date": "2026-12-10",
-    "del_city": "BELCAMP",
-    "del_state": "MD",
-    "del_hours": "0700-0800",
-    "equipment": "Van",
-    "weight_lbs": 11500,
-    "carrier_rate": 2000,
-    "updated_at": "2026-12-09T13:51:36.990543+00:00",
-    "lane": "BUFFALO NY-BELCAMP MD"
-  },
-  {
     "pro": "51719",
     "status": "OPEN",
     "pu_date": "2026-12-09",
@@ -82,7 +65,7 @@
     "equipment": "Van",
     "weight_lbs": 44000,
     "carrier_rate": null,
-    "updated_at": "2026-12-09T13:44:10.114652+00:00",
+    "updated_at": "2026-12-09T14:00:29.786701+00:00",
     "lane": "MONCURE NC-ATLANTA GA"
   },
   {
@@ -411,23 +394,6 @@
     "lane": "OLD FORT NC-COLUMBUS GA"
   },
   {
-    "pro": "51603",
-    "status": "RELEASED",
-    "pu_date": "2026-11-30",
-    "pu_city": "BUFFALO",
-    "pu_state": "NY",
-    "pu_hours": "0900-1500",
-    "del_date": "2026-12-01",
-    "del_city": "BELCAMP",
-    "del_state": "MD",
-    "del_hours": "0700-0800",
-    "equipment": "26' Straight Box Truck",
-    "weight_lbs": 3000,
-    "carrier_rate": 900,
-    "updated_at": "2026-12-02T15:06:06.347410+00:00",
-    "lane": "BUFFALO NY-BELCAMP MD"
-  },
-  {
     "pro": "51608",
     "status": "RELEASED",
     "pu_date": "2026-12-01",
@@ -479,23 +445,6 @@
     "lane": "MONCURE NC-ATLANTA GA"
   },
   {
-    "pro": "51638",
-    "status": "RELEASED",
-    "pu_date": "2026-12-02",
-    "pu_city": "BUFFALO",
-    "pu_state": "NY",
-    "pu_hours": "1400",
-    "del_date": "2026-12-03",
-    "del_city": "BELCAMP",
-    "del_state": "MD",
-    "del_hours": "0700-0800",
-    "equipment": "Van",
-    "weight_lbs": 16925,
-    "carrier_rate": 1800,
-    "updated_at": "2026-12-03T14:37:40.505238+00:00",
-    "lane": "BUFFALO NY-BELCAMP MD"
-  },
-  {
     "pro": "51609",
     "status": "RELEASED",
     "pu_date": "2026-12-03",
@@ -531,7 +480,7 @@
   },
   {
     "pro": "51392",
-    "status": "DELIVERED",
+    "status": "RELEASED",
     "pu_date": "2026-12-04",
     "pu_city": "OAKLAND",
     "pu_state": "TN",
@@ -543,7 +492,7 @@
     "equipment": "Van Hazmat",
     "weight_lbs": 44900,
     "carrier_rate": 2100,
-    "updated_at": "2026-12-08T14:22:52.942345+00:00",
+    "updated_at": "2026-12-09T13:59:33.768621+00:00",
     "lane": "OAKLAND TN-MONTICELLO IL"
   },
   {
@@ -664,23 +613,6 @@
     "carrier_rate": 2800,
     "updated_at": "2026-12-09T12:54:10.662559+00:00",
     "lane": "LA PORTE TX-PIEDMONT SC"
-  },
-  {
-    "pro": "51684",
-    "status": "DELIVERED",
-    "pu_date": "2026-12-08",
-    "pu_city": "BUFFALO",
-    "pu_state": "NY",
-    "pu_hours": "1000-1400",
-    "del_date": "2026-12-09",
-    "del_city": "BELCAMP",
-    "del_state": "MD",
-    "del_hours": "0700-0800",
-    "equipment": "Van",
-    "weight_lbs": 13512,
-    "carrier_rate": 1800,
-    "updated_at": "2026-12-09T13:08:48.384049+00:00",
-    "lane": "BUFFALO NY-BELCAMP MD"
   },
   {
     "pro": "51685",
