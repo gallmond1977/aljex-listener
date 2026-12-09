@@ -209,7 +209,7 @@ class PageTest(unittest.TestCase):
 
     def test_move_needs_a_real_name_and_sends_it(self):
         # Whole team picked and nobody chosen yet: the form must ask, not guess "Bud Mealor".
-        self.page.evaluate("() => { sessionStorage.removeItem('crmWhoami'); }")
+        self.page.evaluate("() => { sessionStorage.removeItem('crmWhoami'); localStorage.removeItem('crmWhoami'); }")
         self.page.select_option("#day-person-select", "__team__")
         self.page.evaluate("() => openMoveToDead('7004')")
         self.assertEqual(self.page.input_value("#dead-mover"), "")
