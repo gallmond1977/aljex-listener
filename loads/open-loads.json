@@ -130,11 +130,11 @@
     "del_date": "2026-12-11",
     "del_city": "FISHERS ISLAND",
     "del_state": "NY",
-    "del_hours": "CALL!",
+    "del_hours": "0700-0900",
     "equipment": "26' Straight Box Truck",
     "weight_lbs": 7700,
     "carrier_rate": 1300,
-    "updated_at": "2026-12-09T13:04:38.195268+00:00",
+    "updated_at": "2026-12-09T16:41:07.481763+00:00",
     "lane": "RICHMOND VA-FISHERS ISLAND NY"
   },
   {
@@ -170,23 +170,6 @@
     "carrier_rate": 4200,
     "updated_at": "2026-12-04T13:08:04.683769+00:00",
     "lane": "BELCAMP MD-EL PASO TX"
-  },
-  {
-    "pro": "51723",
-    "status": "OPEN",
-    "pu_date": "2026-12-10",
-    "pu_city": "COLUMBUS",
-    "pu_state": "GA",
-    "pu_hours": "0800-1500",
-    "del_date": "2026-12-11",
-    "del_city": "STEVENS",
-    "del_state": "PA",
-    "del_hours": "0700-1200",
-    "equipment": "Reefer",
-    "weight_lbs": 42850,
-    "carrier_rate": 2650,
-    "updated_at": "2026-12-09T15:17:39.052889+00:00",
-    "lane": "COLUMBUS GA-STEVENS PA"
   },
   {
     "pro": "51728",
@@ -681,23 +664,6 @@
     "carrier_rate": 4200,
     "updated_at": "2026-12-09T14:04:30.088579+00:00",
     "lane": "PHENIX CITY AL-ROCKLAND ME"
-  },
-  {
-    "pro": "51663",
-    "status": "RELEASED",
-    "pu_date": "2026-12-04",
-    "pu_city": "COLUMBUS",
-    "pu_state": "GA",
-    "pu_hours": "0800-1500",
-    "del_date": "2026-12-07",
-    "del_city": "STEVENS",
-    "del_state": "PA",
-    "del_hours": "0700",
-    "equipment": "Van",
-    "weight_lbs": 44106,
-    "carrier_rate": 2600,
-    "updated_at": "2026-12-09T14:07:46.331811+00:00",
-    "lane": "COLUMBUS GA-STEVENS PA"
   },
   {
     "pro": "51642",
