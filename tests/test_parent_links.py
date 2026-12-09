@@ -87,5 +87,40 @@ class ParentLinksTest(unittest.TestCase):
         after = [a for a in c.get("/service-assignments", headers=AUTH).get_json() if a["customer_id"] == "7301"]
         self.assertEqual(before, after)
 
+    def test_move_location_to_another_parent(self):
+        c = self.c
+        c.post("/parent-links", headers=AUTH, json={"customer_id": "7401", "parent_id": "7400", "location_label": "Leesburg"})
+        r = c.post("/parent-links/7401/move", headers=AUTH, json={"parent_id": "7500", "linked_by": "Gene"})
+        self.assertEqual(r.status_code, 200, r.get_json())
+        self.assertEqual((self.links()["7401"]["parent_id"], self.links()["7401"]["location_label"]), ("7500", "Leesburg"))
+        # same parent again, a location as parent, and an unlinked customer are refused; nothing changes
+        self.assertEqual(c.post("/parent-links/7401/move", headers=AUTH, json={"parent_id": "7500"}).status_code, 409)
+        c.post("/parent-links", headers=AUTH, json={"customer_id": "7402", "parent_id": "7400"})
+        self.assertEqual(c.post("/parent-links/7401/move", headers=AUTH, json={"parent_id": "7402"}).status_code, 409)
+        self.assertEqual(self.links()["7401"]["parent_id"], "7500")
+        self.assertEqual(c.post("/parent-links/7999/move", headers=AUTH, json={"parent_id": "7400"}).status_code, 404)
+        for x in ("7401", "7402"):
+            c.post(f"/parent-links/{x}/unlink", headers=AUTH)
+
+    def test_promote_location_to_parent(self):
+        c = self.c
+        for loc in ("7601", "7602", "7603"):
+            c.post("/parent-links", headers=AUTH, json={"customer_id": loc, "parent_id": "7600"})
+        c.post("/service-assignments/7601", headers=AUTH, json={"service_rep": "CODY DAVLIN", "assigned_by": "Gene"})
+        before = [a for a in c.get("/service-assignments", headers=AUTH).get_json() if a["customer_id"] == "7601"]
+        r = c.post("/parent-links/7601/promote", headers=AUTH, json={"old_parent_label": "Columbus", "linked_by": "Gene"})
+        self.assertEqual(r.status_code, 200, r.get_json())
+        links = self.links()
+        self.assertNotIn("7601", links)
+        self.assertEqual({k: v["parent_id"] for k, v in links.items() if k in ("7600", "7602", "7603")},
+                         {"7600": "7601", "7602": "7601", "7603": "7601"})
+        self.assertEqual(links["7600"]["location_label"], "Columbus")
+        after = [a for a in c.get("/service-assignments", headers=AUTH).get_json() if a["customer_id"] == "7601"]
+        self.assertEqual(before, after)
+        self.assertEqual(c.post("/parent-links/7601/promote", headers=AUTH, json={}).status_code, 404)
+        for x in ("7600", "7602", "7603"):
+            c.post(f"/parent-links/{x}/unlink", headers=AUTH)
+
+
 if __name__ == "__main__":
     unittest.main()

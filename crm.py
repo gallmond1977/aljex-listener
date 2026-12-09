@@ -1348,6 +1348,83 @@ def unlink_from_parent(customer_id):
     return jsonify({"status": "ok", "customer_id": str(customer_id).strip(), "removed": cur.rowcount})
 
 
+@crm_bp.route("/parent-links/<customer_id>/move", methods=["POST"])
+@requires_auth
+def move_location(customer_id):
+    """
+    Moves a location to a different parent in one step (instead of Unlink,
+    then Link). Body: {"parent_id": "...", "location_label": "...", "linked_by": "..."}.
+    The usual rules apply to the new parent. Rep assignments are never touched.
+    """
+    cid = str(customer_id).strip()
+    body = request.get_json(force=True, silent=True) or {}
+    new_parent = str(body.get("parent_id", "")).strip()
+    conn = get_db()
+    _ensure_parent_links_table(conn)
+    cur = conn.execute("SELECT * FROM parent_links WHERE customer_id = ?", (cid,)).fetchone()
+    if not cur:
+        conn.close()
+        return jsonify({"error": "This customer isn't a location of any parent"}), 404
+    if new_parent == cur["parent_id"]:
+        conn.close()
+        return jsonify({"error": "It's already a location of that parent"}), 409
+    conn.execute("DELETE FROM parent_links WHERE customer_id = ?", (cid,))
+    problem = _parent_link_problem(conn, cid, new_parent)
+    if problem:
+        conn.rollback()
+        conn.close()
+        return jsonify({"error": problem[0]}), problem[1]
+    label = str(body.get("location_label", cur["location_label"] or "")).strip()[:80]
+    linked_by = str(body.get("linked_by", "")).strip()[:80]
+    conn.execute(
+        """
+        INSERT INTO parent_links (customer_id, parent_id, location_label, linked_by, linked_at, source)
+        VALUES (?, ?, ?, ?, ?, 'manual')
+        """,
+        (cid, new_parent, label, linked_by, datetime.now(timezone.utc).isoformat()),
+    )
+    conn.commit()
+    row = conn.execute("SELECT * FROM parent_links WHERE customer_id = ?", (cid,)).fetchone()
+    conn.close()
+    return jsonify(dict(row))
+
+
+@crm_bp.route("/parent-links/<customer_id>/promote", methods=["POST"])
+@requires_auth
+def promote_location(customer_id):
+    """
+    "Make this its own parent": the location becomes the parent of the group.
+    Every other location of the old parent moves under it, and the old parent
+    becomes one of its locations. Body: {"old_parent_label": "...", "linked_by": "..."}.
+    Contacts, reps, notes and loads are untouched; only parent_links changes.
+    """
+    cid = str(customer_id).strip()
+    body = request.get_json(force=True, silent=True) or {}
+    conn = get_db()
+    _ensure_parent_links_table(conn)
+    cur = conn.execute("SELECT * FROM parent_links WHERE customer_id = ?", (cid,)).fetchone()
+    if not cur:
+        conn.close()
+        return jsonify({"error": "This customer isn't a location of any parent"}), 404
+    old_parent = cur["parent_id"]
+    linked_by = str(body.get("linked_by", "")).strip()[:80]
+    label = str(body.get("old_parent_label", "")).strip()[:80]
+    now = datetime.now(timezone.utc).isoformat()
+    conn.execute("DELETE FROM parent_links WHERE customer_id = ?", (cid,))
+    conn.execute("UPDATE parent_links SET parent_id = ? WHERE parent_id = ?", (cid, old_parent))
+    conn.execute(
+        """
+        INSERT INTO parent_links (customer_id, parent_id, location_label, linked_by, linked_at, source)
+        VALUES (?, ?, ?, ?, ?, 'manual')
+        """,
+        (old_parent, cid, label, linked_by, now),
+    )
+    conn.commit()
+    rows = conn.execute("SELECT * FROM parent_links WHERE parent_id = ? ORDER BY customer_id", (cid,)).fetchall()
+    conn.close()
+    return jsonify({"status": "ok", "parent_id": cid, "locations": [dict(r) for r in rows]})
+
+
 @crm_bp.route("/parent-links", methods=["OPTIONS"])
 @crm_bp.route("/parent-links/<path:_subpath>", methods=["OPTIONS"])
 def cors_preflight_parent_links(_subpath=None):

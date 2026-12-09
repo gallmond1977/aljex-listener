@@ -1215,10 +1215,23 @@
   .set-aside-actions .refresh-btn { white-space: nowrap; }
 
   /* ===== Parent accounts and their locations ===== */
-  .pa-badge { white-space: nowrap; display: inline-block; background: var(--surface-2); color: var(--brand-blue); border: 1px solid var(--brand-blue);
-    border-radius: 4px; font-family: 'Inter', sans-serif; font-size: .72rem; font-weight: 700; letter-spacing: .04em; padding: .12rem .45rem;
+  .pa-badge { white-space: nowrap; display: inline-block; background: transparent; color: var(--chalk-dim); border: 1px solid #c3cbd3;
+    border-radius: 4px; font-family: 'Inter', sans-serif; font-size: .68rem; font-weight: 600; letter-spacing: .04em; padding: .06rem .4rem;
     text-transform: uppercase; vertical-align: middle; }
-  .pa-badge.loc { color: var(--chalk-dim); border-color: var(--line); white-space: normal; }
+  .pa-badge.loc { white-space: normal; }
+  html[data-theme="dark"] .pa-badge { border-color: var(--line); }
+  .pa-bestof { font-size: .76rem; color: var(--chalk-dim); opacity: .85; margin-top: 3px; }
+  .pa-od-dot { display: inline-block; width: .55rem; height: .55rem; border-radius: 50%; background: var(--alert-red); flex: none; align-self: center; }
+  .pa-expall { display: flex; align-items: center; gap: 6px; font-size: .88rem; color: var(--chalk-dim); }
+  .pa-expall button { background: none; border: 0; padding: 0; color: var(--chalk-dim); font: inherit; text-decoration: underline; text-underline-offset: 2px; cursor: pointer; }
+  .pa-sugg { margin-top: 14px; background: var(--surface); border: 1.5px solid var(--line); border-radius: 10px; box-shadow: var(--shadow); }
+  .pa-sugg-hd { display: flex; justify-content: space-between; align-items: center; gap: 10px; padding: .6rem 1rem; border-bottom: 1px solid var(--line); }
+  .pa-sugg-hd h3 { margin: 0; font-size: 1rem; } .pa-sugg-hd .pa-mini { font-weight: 400; margin-left: 8px; }
+  .pa-sugg-row { display: flex; gap: 12px; align-items: center; padding: .5rem 1rem; border-bottom: 1px solid var(--surface-2); cursor: pointer; }
+  .pa-sugg-row input { width: 1.05rem; height: 1.05rem; flex: none; }
+  .pa-sugg-row .id-line { display: inline; margin-left: 6px; }
+  .pa-sugg-ft { display: flex; align-items: center; gap: 16px; padding: .6rem 1rem; flex-wrap: wrap; }
+  .pa-quiet-link { background: none; border: 0; padding: 0; color: var(--chalk-dim); font: inherit; font-size: .88rem; text-decoration: underline; text-underline-offset: 2px; cursor: pointer; }
   .pa-badgeline { margin-top: 3px; }
   .pa-badge-link { cursor: pointer; }
   .pa-section { margin: 0 0 16px; }
@@ -1490,6 +1503,7 @@
 
       <div class="filter-line">
         <div class="filter-row" id="kind-filter-row"></div>
+        <div class="pa-expall" id="pa-expall" style="display:none"><button type="button" onclick="setAllParentsCollapsed(false)">Expand all</button><span aria-hidden="true">·</span><button type="button" onclick="setAllParentsCollapsed(true)">Collapse all</button></div>
         <div class="status-pick">
           <label for="service-dashboard">Show</label>
           <select id="service-dashboard" onchange="setServiceStatusFilter(this.value)"></select>
@@ -3600,10 +3614,43 @@
     const pid = parentOf(cid);
     return pid ? `${locationLabelOf(cid)} (${customerNameOf(pid)})` : customerNameOf(cid);
   }
+  // Location title with its state: "Leesburg, GA". Falls back to the plain
+  // customer name when the link has no label.
+  function locationTitleOf(cid) {
+    const l = parentLinks[String(cid)];
+    if (!l || !String(l.location_label || '').trim()) return customerNameOf(cid);
+    const base = locationLabelOf(cid);
+    const c = customers.find(x => x.id === cid) || {};
+    const st = String(c.state || '').trim().toUpperCase();
+    return st && /^[A-Z]{2}$/.test(st) && !new RegExp('(,|\\s)' + st + '$', 'i').test(base) ? `${base}, ${st}` : base;
+  }
+  function daysCellHtml(dateStr, tip) {
+    const days = daysSince(dateStr);
+    if (days === null) return `<span class="days-none">No loads</span>`;
+    const cls = days >= 30 ? "days-alert" : days >= 14 ? "days-warn" : "days-ok";
+    return `<span class="days-cell" title="${escapeAttr(tip || '')}"><span class="days-badge ${cls}">${days}</span><span class="days-date">${escapeHtml(formatDateMDY(dateStr).replace(/\/(\d{2})(\d{2})$/, '/$2'))}</span></span>`;
+  }
+  // Freshest load across a parent and all its locations.
+  function groupFreshestLoad(pid) {
+    let best = null, by = null;
+    [pid, ...locationsOf(pid)].forEach(m => { const d = loadsByCustomer[m]; if (d && (!best || new Date(d) > new Date(best))) { best = d; by = m; } });
+    return { date: best, by };
+  }
+  function overdueLocationsOf(pid) {
+    return locationsOf(pid).filter(x => { const n = workingNoteFor(x); return isOverdueFollowup(n.next_touch_date, x, n.last_touched); });
+  }
+  function linkerName() {
+    return storedWhoami() || ((document.getElementById('service-whoami-select') || {}).value || '');
+  }
   let collapsedParents = new Set();
   try { collapsedParents = new Set(JSON.parse(localStorage.getItem('crmCollapsedParents') || '[]')); } catch (e) {}
   function toggleParentRows(pid) {
     if (collapsedParents.has(pid)) collapsedParents.delete(pid); else collapsedParents.add(pid);
+    try { localStorage.setItem('crmCollapsedParents', JSON.stringify([...collapsedParents])); } catch (e) {}
+    renderServiceRoster();
+  }
+  function setAllParentsCollapsed(collapse) {
+    collapsedParents = collapse ? new Set(Object.values(parentLinks).map(l => String(l.parent_id))) : new Set();
     try { localStorage.setItem('crmCollapsedParents', JSON.stringify([...collapsedParents])); } catch (e) {}
     renderServiceRoster();
   }
@@ -3619,10 +3666,19 @@
       if (locs.length) {
         const collapsed = collapsedParents.has(r.cid);
         const shown = locs.filter(x => inList.has(x));
-        out.push({ r, g: { cls: ' pa-parent-row', hide: false, child: false,
+        // Collapsed (or nothing to expand): the Days cell speaks for the whole account.
+        let daysHtml = '';
+        if (collapsed || !shown.length) {
+          const fr = groupFreshestLoad(r.cid);
+          if (fr.date) daysHtml = daysCellHtml(fr.date, `Freshest load across ${customerNameOf(r.cid)} and its locations: ${fr.by === r.cid ? 'HQ' : locationTitleOf(fr.by)}`)
+            + `<div class="pa-bestof">best of ${locs.length + 1} locations</div>`;
+        }
+        const od = overdueLocationsOf(r.cid);
+        out.push({ r, g: { cls: ' pa-parent-row', hide: false, child: false, daysHtml,
+          dot: od.length ? `<span class="pa-od-dot" title="Overdue follow-up at ${escapeAttr(od.map(locationTitleOf).join(', '))}" aria-label="A location is overdue"></span>` : '',
           expand: shown.length ? `<button class="pa-expand" title="${collapsed ? 'Show' : 'Hide'} locations" aria-expanded="${!collapsed}" onclick="toggleParentRows('${escapeAttr(r.cid)}')">${collapsed ? '&#9654;' : '&#9660;'}</button>` : '',
           badge: `<div class="pa-badgeline"><span class="pa-badge">Parent · ${locs.length} location${locs.length === 1 ? '' : 's'}</span></div>` } });
-        shown.forEach(x => out.push({ r: byCid.get(x), g: { cls: ' pa-child', hide: collapsed, child: true, expand: '',
+        shown.forEach(x => out.push({ r: byCid.get(x), g: { cls: ' pa-child', hide: collapsed, child: true, grouped: true, expand: '',
           badge: `<div class="pa-badgeline"><span class="pa-badge loc" title="Location of ${escapeAttr(customerNameOf(r.cid))}">Location</span></div>` } }));
       } else if (pid) {
         out.push({ r, g: { cls: '', hide: false, child: true, expand: '',
@@ -3689,7 +3745,7 @@
       const s2 = st.get(m);
       const nameHtml = m === pid
         ? `<span class="cust-name">Headquarters</span> <span class="pa-mini">(this account)</span>`
-        : `<span class="cust-name cust-name-link" onclick="openCustomerDetail('${safe}')" title="Open this location">${escapeHtml(locationLabelOf(m))}</span>`;
+        : `<span class="cust-name cust-name-link" onclick="openCustomerDetail('${safe}')" title="Open this location">${escapeHtml(locationTitleOf(m))}</span>`;
       return `<tr class="${m === pid ? 'pa-self' : ''}">
         <td><div class="nm-line">${nameHtml}</div><div class="id-line" title="${escapeAttr(fullAddressOf(m))}">${idCityLine(m)}${loadCountByCustomer[m] ? ' · ' + loadCountByCustomer[m] + ' loads' : ''}</div></td>
         <td>${m === pid ? '<span class="pa-mini">See below</span>' : contact ? escapeHtml(contact) : '<span class="pa-mini">No contact</span>'}</td>
@@ -3698,7 +3754,7 @@
         <td>${note.last_touched ? escapeHtml(formatDateMDY(note.last_touched)) : '—'}</td>
         <td>${note.next_touch_date ? escapeHtml(formatDateMDY(note.next_touch_date)) : '—'}</td>
         <td><div class="pa-statuses" title="${escapeAttr(s2.tags.map(t => t[1]).join(' · '))}"><span class="pa-status ${s2.tags[0][0]}">${s2.tags[0][1]}</span></div></td>
-        <td><div class="pa-actions"><button class="btn btn-log" onclick="openLogCall('${safe}')">Log call</button>${m === pid ? '' : `<button class="refresh-btn" onclick="unlinkLocation('${safe}')">Unlink</button>`}</div></td>
+        <td><div class="pa-actions"><button class="btn btn-log" onclick="openLogCall('${safe}')">Log call</button>${m === pid ? '' : `<div class="act" id="pa-act-${leadDomId(m)}"><button class="act-btn" title="More" aria-label="More for this location" onclick="toggleActMenu(event, 'pa-act-${leadDomId(m)}')">···</button><div class="act-menu">${locationMenuItemsHtml(m)}</div></div>`}</div></td>
       </tr>`;
     };
     return `<div class="pa-section" id="pa-section">
@@ -3711,7 +3767,146 @@
           <th style="width:9%">Last contact</th><th style="width:9%">Next call</th><th style="width:12%">Status</th><th style="width:10%"></th></tr></thead>
         <tbody>${members.map(rowHtml).join('')}</tbody>
       </table></div>
+      ${possibleLocationsHtml(pid)}
     </div>`;
+  }
+
+  function locationMenuItemsHtml(cid) {
+    const safe = escapeAttr(cid);
+    return `<button onclick="closeActMenus(); openLinkDialog('${safe}', 'move')">Move to another parent…</button>
+      <button onclick="closeActMenus(); promoteLocation('${safe}')">Make this its own parent</button>
+      <button class="danger" onclick="closeActMenus(); unlinkLocation('${safe}')">Unlink</button>`;
+  }
+
+  // ----- Possible locations (suggestions only; nothing links until someone ticks and presses the button) -----
+  const SUGGEST_STOP = new Set('INC LLC CO CORP CORPORATION COMPANY LTD LP LLP THE OF AND DBA SITE SITES JOBSITE JOB HEADQUARTERS HQ CORPORATE BILLING'.split(' '));
+  const GENERIC_EMAIL = new Set('gmail.com yahoo.com hotmail.com aol.com outlook.com comcast.net att.net bellsouth.net sbcglobal.net msn.com icloud.com live.com me.com charter.net windstream.net verizon.net cox.net earthlink.net ymail.com mail.com'.split(' '));
+  function nameRootWords(name) {
+    let s = String(name || '').toUpperCase().replace(/&/g, ' AND ').replace(/\./g, '');
+    s = s.split(/\s-\s*|\s*-\s/)[0].replace(/[^A-Z0-9 ]/g, ' ');
+    return s.split(/\s+/).filter(w => w && !SUGGEST_STOP.has(w));
+  }
+  function emailDomainsOf(cid) {
+    const c = customers.find(x => x.id === cid) || {};
+    const out = new Set();
+    const add = v => String(v || '').toLowerCase().replace(/[\w.+-]+@([\w-]+(?:\.[\w-]+)+)/g, (m, d) => { if (!GENERIC_EMAIL.has(d)) out.add(d); return m; });
+    ['email1', 'email2', 'email3', 'email4'].forEach(k => add(c[k]));
+    (contactsByCustomer[cid] || []).forEach(ct => add(ct.email));
+    return out;
+  }
+  function sameCompanyName(p, w) {
+    if (!p.length || !w.length) return false;
+    if (p.length === 1 || w.length === 1) return p[0] === w[0] && p[0].length >= 4;
+    return p[0] === w[0] && p[1] === w[1];
+  }
+  function dismissedSuggestions(pid) {
+    try { return new Set((JSON.parse(localStorage.getItem('crmDismissedSuggest') || '{}'))[pid] || []); } catch (e) { return new Set(); }
+  }
+  function suggestedLocationsFor(pid) {
+    const pc = customers.find(x => x.id === pid);
+    if (!pc) return [];
+    const pw = nameRootWords(pc.name);
+    const pDom = emailDomainsOf(pid);
+    const dismissed = dismissedSuggestions(pid);
+    const out = [];
+    customers.forEach(c => {
+      if (!validLocationFor(c.id, pid) || dismissed.has(c.id) || isDead(c.id)) return;
+      const byName = sameCompanyName(pw, nameRootWords(c.name));
+      let byDomain = false;
+      if (!byName && pDom.size) { for (const d of emailDomainsOf(c.id)) if (pDom.has(d)) { byDomain = true; break; } }
+      if (byName || byDomain) out.push({ cid: c.id, byName, loads: loadCountByCustomer[c.id] || 0 });
+    });
+    out.sort((a, b) => (b.loads - a.loads) || String(customerNameOf(a.cid)).localeCompare(String(customerNameOf(b.cid))));
+    return out;
+  }
+  let suggestShowAll = {};
+  function possibleLocationsHtml(pid) {
+    const all = suggestedLocationsFor(pid);
+    if (!all.length) return '';
+    const shipped = all.filter(x => x.loads > 0);
+    const rest = all.filter(x => !x.loads);
+    const showRest = suggestShowAll[pid] || !shipped.length;
+    const list = showRest ? shipped.concat(rest) : shipped;
+    const rowH = x => {
+      const last = loadsByCustomer[x.cid];
+      return `<label class="pa-sugg-row"><input type="checkbox" data-sugg="${escapeAttr(x.cid)}" ${x.loads ? 'checked' : ''} onchange="updateSuggestCount('${escapeAttr(pid)}')" />
+        <div style="flex:1; min-width:0"><span class="cust-name">${escapeHtml(customerNameOf(x.cid))}</span><span class="id-line">${idCityLine(x.cid)}${last ? ' · last load ' + escapeHtml(formatDateMDY(last)) : ''}${x.byName ? '' : ' · same email domain'}</span></div></label>`;
+    };
+    const nChecked = shipped.length;
+    return `<div class="pa-sugg" id="pa-sugg">
+      <div class="pa-sugg-hd"><h3>Possible locations<span class="pa-mini">${all.length} found with the same company name or email</span></h3>
+        <button class="pa-quiet-link" onclick="dismissSuggestions('${escapeAttr(pid)}')">Not these</button></div>
+      ${list.map(rowH).join('')}
+      <div class="pa-sugg-ft"><button class="btn btn-primary" id="pa-sugg-go" onclick="linkSelectedSuggestions('${escapeAttr(pid)}')" ${nChecked ? '' : 'disabled'}>Link ${nChecked} selected</button>
+        ${rest.length && !showRest ? `<button class="pa-quiet-link" onclick="suggestShowAll['${escapeAttr(pid)}'] = true; renderCustomerPage()">Show ${rest.length} more with no loads</button>` : ''}</div>
+    </div>`;
+  }
+  function updateSuggestCount() {
+    const n = document.querySelectorAll('#pa-sugg input[data-sugg]:checked').length;
+    const b = document.getElementById('pa-sugg-go');
+    if (b) { b.textContent = `Link ${n} selected`; b.disabled = !n; }
+  }
+  function dismissSuggestions(pid) {
+    try {
+      const all = JSON.parse(localStorage.getItem('crmDismissedSuggest') || '{}');
+      const ids = [...document.querySelectorAll('#pa-sugg input[data-sugg]')].map(i => i.dataset.sugg);
+      all[pid] = [...new Set([...(all[pid] || []), ...ids])];
+      localStorage.setItem('crmDismissedSuggest', JSON.stringify(all));
+    } catch (e) {}
+    renderCustomerPage();
+  }
+  async function linkSelectedSuggestions(pid) {
+    const ids = [...document.querySelectorAll('#pa-sugg input[data-sugg]:checked')].map(i => i.dataset.sugg);
+    if (!ids.length) return;
+    const b = document.getElementById('pa-sugg-go');
+    if (b) { b.disabled = true; b.textContent = 'Linking…'; }
+    let done = 0; const failed = [];
+    for (const cid of ids) {
+      try {
+        const res = await fetch(`${endpoint}/parent-links`, { method: 'POST', headers: jsonHeaders(),
+          body: JSON.stringify({ customer_id: cid, parent_id: pid, location_label: guessLocationLabel(cid), linked_by: linkerName() }) });
+        const d = await res.json().catch(() => ({}));
+        if (!res.ok) throw new Error(d.error || 'link failed');
+        parentLinks[String(cid)] = d; done++;
+      } catch (e) { failed.push(customerNameOf(cid)); }
+    }
+    afterParentLinkChange();
+    showToast(failed.length ? `Linked ${done}. Couldn't link: ${failed.join(', ')}.` : `Linked ${done} location${done === 1 ? '' : 's'} to ${customerNameOf(pid)}.`);
+  }
+  // For the quiet hint on an unlinked customer's page: an existing parent that lists it.
+  function suggestedParentFor(cid) {
+    if (parentOf(cid) || isParentAccount(cid)) return null;
+    const parents = [...new Set(Object.values(parentLinks).map(l => String(l.parent_id)))];
+    return parents.find(p => suggestedLocationsFor(p).some(x => x.cid === cid && x.byName)) || null;
+  }
+  async function quickLinkToParent(cid, pid) {
+    try {
+      const res = await fetch(`${endpoint}/parent-links`, { method: 'POST', headers: jsonHeaders(),
+        body: JSON.stringify({ customer_id: cid, parent_id: pid, location_label: guessLocationLabel(cid), linked_by: linkerName() }) });
+      const d = await res.json().catch(() => ({}));
+      if (!res.ok) throw new Error(d.error || 'link failed');
+      parentLinks[String(cid)] = d;
+      afterParentLinkChange();
+      showToast(`${locationTitleOf(cid)} is now a location of ${customerNameOf(pid)}.`);
+    } catch (e) { alert("Couldn't link: " + e.message); }
+  }
+  async function promoteLocation(cid) {
+    const pid = parentOf(cid);
+    if (!pid) return;
+    const sibs = locationsOf(pid).filter(x => x !== cid).length;
+    if (!await askConfirm(`Make ${customerNameOf(cid)} the parent?\n\n${customerNameOf(pid)}${sibs ? ` and its other ${sibs} location${sibs === 1 ? '' : 's'}` : ''} will show under ${customerNameOf(cid)} instead. Contacts, reps, notes and loads don't change.`, 'Make parent')) return;
+    try {
+      const res = await fetch(`${endpoint}/parent-links/${encodeURIComponent(cid)}/promote`, { method: 'POST', headers: jsonHeaders(),
+        body: JSON.stringify({ old_parent_label: guessLocationLabel(pid), linked_by: linkerName() }) });
+      const d = await res.json().catch(() => ({}));
+      if (!res.ok) throw new Error(d.error || 'failed');
+      delete parentLinks[String(cid)];
+      Object.values(parentLinks).forEach(l => { if (String(l.parent_id) === String(pid)) l.parent_id = cid; });
+      parentLinks[String(pid)] = { customer_id: pid, parent_id: cid, location_label: guessLocationLabel(pid), source: 'manual' };
+      (d.locations || []).forEach(l => { parentLinks[String(l.customer_id)] = l; });
+      afterParentLinkChange();
+      showToast(`${customerNameOf(cid)} is now the parent account.`);
+    } catch (e) { alert("Couldn't change the parent: " + e.message); }
   }
 
   async function unlinkLocation(cid) {
@@ -3758,8 +3953,10 @@
   function openLinkDialog(cid, mode) {
     closeActMenus();
     linkState = { cid, mode: mode || 'toParent', selected: null };
-    const toParent = linkState.mode === 'toParent';
-    document.getElementById('link-parent-title').textContent = toParent ? 'Link to parent account' : 'Link a location';
+    const toParent = linkState.mode !== 'addLocation';
+    const moving = linkState.mode === 'move';
+    document.getElementById('link-parent-title').textContent = moving ? 'Move to another parent' : toParent ? 'Link to parent account' : 'Link a location';
+    document.getElementById('link-ok').textContent = moving ? 'Move' : 'Link to parent';
     document.getElementById('link-parent-sub').textContent = toParent
       ? 'This customer will show as a location under the parent. It keeps its own contact, rep, next call date, calls and load history. Nothing is grouped automatically.'
       : 'The customer you pick will show as a location under this account. It keeps its own contact, rep, next call date, calls and load history.';
@@ -3783,8 +3980,8 @@
     if (!linkState) return;
     const q = document.getElementById('link-search').value.trim().toUpperCase();
     const out = document.getElementById('link-results');
-    const toParent = linkState.mode === 'toParent';
-    const ok = c => toParent ? validParentFor(c.id, linkState.cid) : validLocationFor(c.id, linkState.cid);
+    const toParent = linkState.mode !== 'addLocation';
+    const ok = c => toParent ? (validParentFor(c.id, linkState.cid) && c.id !== parentOf(linkState.cid)) : validLocationFor(c.id, linkState.cid);
     let matches = q.length < 2 ? [] : customers.filter(c => ok(c) && ((c.name || '').toUpperCase().includes(q) || String(c.id || '').includes(q)));
     // Existing parents first, then by loads.
     matches.sort((a, b) => (isParentAccount(b.id) - isParentAccount(a.id)) || ((loadCountByCustomer[b.id] || 0) - (loadCountByCustomer[a.id] || 0)));
@@ -3813,7 +4010,7 @@
   }
   function renderLinkNote() {
     if (!linkState) return;
-    const toParent = linkState.mode === 'toParent';
+    const toParent = linkState.mode !== 'addLocation';
     const child = toParent ? linkState.cid : linkState.selected;
     const parent = toParent ? linkState.selected : linkState.cid;
     const label = document.getElementById('link-label').value.trim() || (child ? customerNameOf(child) : 'This location');
@@ -3823,7 +4020,7 @@
   }
   async function confirmLinkDialog() {
     if (!linkState) return;
-    const toParent = linkState.mode === 'toParent';
+    const toParent = linkState.mode !== 'addLocation';
     const child = toParent ? linkState.cid : linkState.selected;
     const parent = toParent ? linkState.selected : linkState.cid;
     const err = document.getElementById('link-error');
@@ -3831,9 +4028,10 @@
     const ok = document.getElementById('link-ok');
     ok.disabled = true;
     try {
-      const res = await fetch(`${endpoint}/parent-links`, {
+      const moving = linkState.mode === 'move';
+      const res = await fetch(moving ? `${endpoint}/parent-links/${encodeURIComponent(child)}/move` : `${endpoint}/parent-links`, {
         method: 'POST', headers: jsonHeaders(),
-        body: JSON.stringify({ customer_id: child, parent_id: parent, location_label: document.getElementById('link-label').value.trim(), linked_by: deadMover() }),
+        body: JSON.stringify({ customer_id: child, parent_id: parent, location_label: document.getElementById('link-label').value.trim(), linked_by: linkerName() }),
       });
       const d = await res.json().catch(() => ({}));
       if (!res.ok) throw new Error(d.error || 'link failed');
@@ -3875,7 +4073,10 @@
       return;
     }
 
-    body.innerHTML = groupRosterRows(rows).map(({ r, g }) => {
+    const grouped = groupRosterRows(rows);
+    const expAll = document.getElementById('pa-expall');
+    if (expAll) expAll.style.display = grouped.some(x => x.g.expand) ? '' : 'none';
+    body.innerHTML = grouped.map(({ r, g }) => {
       const c = r.c;
       const cid = c.id;
       const safe = escapeAttr(cid);
@@ -3933,16 +4134,17 @@
         r.isService ? `<button class="danger" onclick="closeActMenus(); removeFromServiceList('${safe}', customerNameOf('${safe}'))">Remove from my list</button>` : '',
         (r.isSales && customerAssignments[cid] && customerAssignments[cid].assigned_rep)
           ? `<button class="danger" onclick="closeActMenus(); releaseCustomerOverride('${safe}', customerNameOf('${safe}'))">Release assignment</button>` : '',
+        parentOf(cid) ? locationMenuItemsHtml(cid) : '',
       ].join('');
 
       return `<tr class="${rowClass}${g.cls}" data-service-cid="${safe}" data-kind="${r.kind}"${g.hide ? ' style="display:none"' : ''}>
         <td>
-          <div class="nm-line">${g.expand}<span class="cust-name cust-name-link" onclick="openCustomerDetail('${safe}')" title="${escapeAttr(c.name || '')} — open customer">${escapeHtml((g.child ? locationLabelOf(cid) : displayName(c.name)) || "—")}</span></div>${g.badge}
-          <div class="id-line" title="${escapeAttr(fullAddressOf(cid))}">${idCityLine(cid)}</div>
+          <div class="nm-line">${g.expand}<span class="cust-name cust-name-link" onclick="openCustomerDetail('${safe}')" title="${escapeAttr(c.name || '')} — open customer">${escapeHtml((g.child ? locationTitleOf(cid) : displayName(c.name)) || "—")}</span>${g.dot || ''}</div>${g.badge}
+          <div class="id-line" title="${escapeAttr(fullAddressOf(cid))}">${g.grouped ? escapeHtml(cid) : idCityLine(cid)}</div>
           <input type="hidden" value="${escapeAttr(note.last_touched || '')}" data-service-field="last_touched" />
         </td>
         <td>${contactHtml}</td>
-        <td>${daysHtml}</td>
+        <td>${g.daysHtml || daysHtml}</td>
         <td><input type="date" value="${escapeAttr(note.next_touch_date || '')}" onchange="scheduleServiceSave('${safe}')" data-service-field="next_touch_date" title="Next call" class="dt" required />${pushedNextCallHintHtml(cid, note.next_touch_date)}</td>
         <td><input type="text" value="${escapeAttr(note.next_action || '')}" placeholder="—" title="${escapeAttr(note.next_action || '')}" onchange="scheduleServiceSave('${safe}')" data-service-field="next_action" /></td>
         <td>${commissionHtml}</td>
@@ -5120,7 +5322,10 @@
     const myParent = parentOf(cid);
     const myLocs = locationsOf(cid);
     if (myParent) {
-      who.push(`Location of <span class="cust-name-link" onclick="openCustomerDetail('${escapeAttr(myParent)}')">${escapeHtml(customerNameOf(myParent))}</span>${parentLinks[cid].location_label ? ' as “' + escapeHtml(locationLabelOf(cid)) + '”' : ''} <button class="btn-link" onclick="unlinkLocation('${safe}')">Unlink</button>`);
+      who.push(`Location of <span class="cust-name-link" onclick="openCustomerDetail('${escapeAttr(myParent)}')">${escapeHtml(customerNameOf(myParent))}</span>${parentLinks[cid].location_label ? ' as “' + escapeHtml(locationTitleOf(cid)) + '”' : ''} <button class="btn-link" onclick="openLinkDialog('${safe}', 'move')">Move</button> <button class="btn-link" onclick="unlinkLocation('${safe}')">Unlink</button>`);
+    } else if (!myLocs.length) {
+      const sp = suggestedParentFor(cid);
+      if (sp) who.push(`<span class="pa-mini">Looks like a location of <span class="cust-name-link" onclick="openCustomerDetail('${escapeAttr(sp)}')">${escapeHtml(customerNameOf(sp))}</span></span> <button class="btn-link" onclick="quickLinkToParent('${safe}', '${escapeAttr(sp)}')">Link as location</button>`);
     }
 
     // Where it stands (same fields as the My Customers row)
