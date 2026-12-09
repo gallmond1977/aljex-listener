@@ -412,6 +412,27 @@ def _record_status(data):
     return str((inner or data).get("status", "")).strip().upper()
 
 
+# Fields that never leave the server. Aljex sends a customer web-portal
+# password ("passwd") on every customer record; the CRM pages never need it,
+# so it is stored as received but stripped from anything sent to a browser.
+SENSITIVE_RECORD_FIELDS = {"passwd", "password"}
+
+
+def _scrub_sensitive(value):
+    """A copy of value with every SENSITIVE_RECORD_FIELDS key removed, at any depth."""
+    if isinstance(value, dict):
+        return {k: _scrub_sensitive(v) for k, v in value.items()
+                if str(k).strip().lower() not in SENSITIVE_RECORD_FIELDS}
+    if isinstance(value, list):
+        return [_scrub_sensitive(v) for v in value]
+    return value
+
+
+# DELETE /records/... exists to clear a spot or load whose Aljex delete never
+# arrived. Nothing else (customers, salesreps, ...) can be deleted through it.
+DELETABLE_RECORD_TABLES = {"spots", "loads"}
+
+
 @app.route("/records/<table_name>", methods=["GET"])
 @requires_auth
 def view_records(table_name):
@@ -479,7 +500,7 @@ def view_records(table_name):
 
     results = []
     for r in rows:
-        data = json.loads(r["data_json"])
+        data = _scrub_sensitive(json.loads(r["data_json"]))
         if status_list and _record_status(data) not in status_list:
             continue
         results.append(
@@ -521,7 +542,7 @@ def get_record_by_id(table_name, record_id):
             "table_name": row["table_name"],
             "record_id": row["record_id"],
             "action": row["action"],
-            "data": json.loads(row["data_json"]),
+            "data": _scrub_sensitive(json.loads(row["data_json"])),
             "received_at": row["received_at"],
         }
     )
@@ -535,7 +556,11 @@ def delete_record_by_id(table_name, record_id):
     For cleaning up a record whose Aljex delete never reached (or never
     matched) this listener - most visibly a spot that keeps showing as OPEN
     in loads/open-loads.json after it was deleted in Aljex.
+    Only spots and loads can be removed this way.
     """
+    if table_name not in DELETABLE_RECORD_TABLES:
+        return jsonify({"error": "records in this table can't be deleted here",
+                        "table": table_name}), 403
     conn = get_db()
     deleted = conn.execute(
         "DELETE FROM aljex_records WHERE table_name = ? AND record_id = ?",
@@ -570,7 +595,7 @@ def view_sync_events():
                 "raw_action": r["raw_action"],
                 "action": r["action"],
                 "record_id": r["record_id"],
-                "fields": json.loads(r["fields_json"] or "{}"),
+                "fields": _scrub_sensitive(json.loads(r["fields_json"] or "{}")),
                 "received_at": r["received_at"],
             }
             for r in rows

@@ -1262,6 +1262,31 @@
   .pa-fixed { border: 1.5px solid var(--line); border-radius: 8px; background: var(--surface-2); padding: .55rem .7rem; }
   #link-parent-modal input[type=text] { width: 100%; background: var(--surface-2); border: 1.5px solid var(--line); color: var(--chalk);
     border-radius: 6px; padding: 8px 10px; font-family: 'Inter', sans-serif; font-size: 1rem; }
+  /* ---- Dec 8 fixes: narrow screens, A+ size ---- */
+  .tab-row { overflow-x: auto; overflow-y: hidden; flex-wrap: nowrap; scrollbar-width: thin; -webkit-overflow-scrolling: touch; }
+  .tab-row .tab-btn { white-space: nowrap; flex: 0 0 auto; }
+  .roster, .pa-table-wrap { max-width: 100%; overflow-x: auto; -webkit-overflow-scrolling: touch; }
+  #customer-page, .tab-panel { min-width: 0; max-width: 100%; }
+  @media (max-width: 700px) {
+    .head-row { flex-wrap: wrap; gap: 10px; }
+    .head-row > div { max-width: 100%; }
+    .leads-row { flex-wrap: wrap; }
+    .roster table, .pa-table-wrap table { min-width: 760px; }
+  }
+  input[type=date] { min-width: 8.9em; }
+  .cp-grid > *, .cp-fields > *, .cp-contact-grid > * { min-width: 0; }
+  .cp-box input, .cp-box textarea, .cp-box select { max-width: 100%; box-sizing: border-box; }
+  @media (max-width: 700px) {
+    .cp-box input[type=date] { min-width: 0; width: 100%; }
+    .cp-fields { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    .pa-stats { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    .day-item, .day-item.team { grid-template-columns: minmax(0, 1fr); gap: 6px; }
+    .cust-hero { flex-wrap: wrap; gap: 8px; }
+    .cust-hero > div { min-width: 0; }
+  }
+  .gs-more { font-size: .85rem; color: var(--chalk-dim); padding: .55rem 1rem; border-top: 1px solid var(--line); }
+  .modal-warn { background: var(--brand-blue-dim); border-left: 3px solid var(--warn-amber); padding: 8px 10px; border-radius: 6px; font-size: .9rem; margin: 6px 0 10px; }
+  .show-more-row td { text-align: center; padding: 12px; }
 </style>
 </head>
 <body>
@@ -1381,7 +1406,7 @@
     <div class="tab-panel" id="tab-panel-unassigned">
       <div class="leads-row">
         <input type="text" id="unassigned-search" placeholder="Search by customer name or city..."
-               oninput="renderUnassigned()"
+               oninput="resetUnassignedAndRender()"
                style="flex:1; max-width:420px; background:var(--surface-2); border:1px solid var(--line); color:var(--chalk); border-radius:4px; padding:8px 10px; font-family:'Inter',sans-serif; font-size:0.994rem;" />
         <button class="refresh-btn" onclick="loadAll()">Refresh</button>
       </div>
@@ -1402,12 +1427,12 @@
       <div class="leads-row" style="flex-wrap:wrap;">
         <div class="who">
           <label for="unassigned-state-filter">State</label>
-          <select id="unassigned-state-filter" onchange="renderUnassigned()">
+          <select id="unassigned-state-filter" onchange="resetUnassignedAndRender()">
             <option value="all">All states</option>
           </select>
         </div>
         <label class="unassigned-toggle">
-          <input type="checkbox" id="unassigned-include-locations" onchange="renderUnassigned()" />
+          <input type="checkbox" id="unassigned-include-locations" onchange="resetUnassignedAndRender()" />
           Include new delivery locations
         </label>
       </div>
@@ -1673,6 +1698,7 @@
     <div class="modal-box" role="dialog" aria-labelledby="dead-modal-title" style="max-width:560px;">
       <h2 id="dead-modal-title">Move to Dead Customers?</h2>
       <p class="modal-sub" id="dead-modal-sub"></p>
+      <p class="modal-warn" id="dead-modal-parent" style="display:none;"></p>
       <div class="modal-field"><label class="field-label" for="dead-mover">Moved by <span class="req-mark">(required)</span></label>
         <select id="dead-mover" class="pick"></select></div>
       <div class="modal-field"><span class="field-label">Reason (optional)</span>
@@ -1692,6 +1718,7 @@
     <div class="modal-box" role="dialog" aria-labelledby="rare-modal-title" style="max-width:520px;">
       <h2 id="rare-modal-title">Move to Rarely Ships?</h2>
       <p class="modal-sub" id="rare-modal-sub"></p>
+      <p class="modal-warn" id="rare-modal-parent" style="display:none;"></p>
       <div class="modal-field"><label class="field-label" for="rare-mover">Moved by <span class="req-mark">(required)</span></label>
         <select id="rare-mover" class="pick"></select></div>
       <div class="modal-field"><label class="field-label" for="rare-note">Note (optional)</label>
@@ -1828,6 +1855,8 @@
       return;
     }
     authHeader = "Basic " + btoa(user + ":" + pass);
+    const goBtn = document.querySelector('#gate .go-btn');
+    if (goBtn) { goBtn.disabled = true; goBtn.textContent = 'Connecting…'; }
 
     try {
       await loadAll();
@@ -1843,6 +1872,8 @@
         ? "Couldn't connect. Check the username and password."
         : "Couldn't load data — " + (e.message || 'unknown error') + ". Your login may be fine; the server may be down or still redeploying.";
       errEl.style.display = 'block';
+    } finally {
+      if (goBtn) { goBtn.disabled = false; goBtn.textContent = 'Connect'; }
     }
   }
 
@@ -2204,10 +2235,12 @@
   // name alphabetically.
   function rememberWhoami(name) {
     if (!name) return;
+    try { localStorage.setItem('crmWhoami', name); } catch (err) {}
     try { sessionStorage.setItem('crmWhoami', name); } catch (err) {}
   }
 
   function storedWhoami() {
+    try { const v = localStorage.getItem('crmWhoami'); if (v) return v; } catch (err) {}
     try { return sessionStorage.getItem('crmWhoami') || ''; } catch (err) { return ''; }
   }
 
@@ -2935,6 +2968,9 @@
   // NOT touch Sales Reps, which only reflects Aljex's own Sales Rep field.
   // -----------------------------------------------------------------
   const UNASSIGNED_DISPLAY_LIMIT = 200;
+  let unassignedShowLimit = UNASSIGNED_DISPLAY_LIMIT;
+  function resetUnassignedAndRender() { unassignedShowLimit = UNASSIGNED_DISPLAY_LIMIT; renderUnassigned(); }
+  function showMoreUnassigned() { unassignedShowLimit += UNASSIGNED_DISPLAY_LIMIT; renderUnassigned(); }
 
   function isClaimedAsCustomerLead(customerId) {
     const s = leadsStatusByKey[customerLeadKey(customerId)];
@@ -3028,12 +3064,13 @@
     if (all.length === 0) {
       noteEl.textContent = "Nothing unassigned right now — every customer and lead has an owner.";
     } else if (!q) {
-      noteEl.textContent = `${all.length} unassigned, most recent load first. Showing the first ${Math.min(UNASSIGNED_DISPLAY_LIMIT, all.length)} — filter by state or search by name or city to narrow this down.`;
+      noteEl.textContent = `${all.length} unassigned, most recent load first. Showing ${Math.min(unassignedShowLimit, filtered.length)} of ${filtered.length}${filtered.length > unassignedShowLimit ? ' — use Show more at the bottom, or filter by state or search to narrow it down' : ''}.`;
     } else {
       noteEl.textContent = `${filtered.length} match${filtered.length === 1 ? '' : 'es'} for "${searchEl.value}".`;
     }
 
-    const shown = filtered.slice(0, UNASSIGNED_DISPLAY_LIMIT);
+    const shown = filtered.slice(0, unassignedShowLimit);
+    const moreLeft = filtered.length - shown.length;
     const body = document.getElementById('unassigned-body');
 
     updateBulkAssignBar();
@@ -3082,7 +3119,8 @@
           <div class="lead-save-state" id="assign-save-${domId}"></div>
         </td>
       </tr>`;
-    }).join("");
+    }).join("") + (moreLeft > 0
+      ? `<tr class="show-more-row"><td colspan="6"><button class="btn" onclick="showMoreUnassigned()">Show ${Math.min(UNASSIGNED_DISPLAY_LIMIT, moreLeft)} more (${moreLeft} not shown yet)</button></td></tr>` : '');
   }
 
   // Rebuilt from whatever is in the pool rather than a fixed list, so a
@@ -4577,16 +4615,31 @@
   // hidden from the lists on purpose, but a rep looking one up by name
   // should still find it and be told where it went.
   // -----------------------------------------------------------------
+  const GLOBAL_SEARCH_LIMIT = 12;
+  // Best matches first: exact number, parent accounts, names that start
+  // with the search, names with a word that starts with it, then the rest.
+  function rankCustomerMatches(list, q) {
+    const score = c => {
+      const id = String(c.id || ''), name = (c.name || '').toUpperCase();
+      if (id === q) return 0;
+      let s = name.startsWith(q) ? 2 : new RegExp('(^|[^A-Z0-9])' + q.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')).test(name) ? 3 : id.startsWith(q) ? 3 : 5;
+      if (isParentAccount(c.id)) s -= 1.5;
+      return s;
+    };
+    return list.map(c => [score(c), c]).sort((a, b) => a[0] - b[0] || (a[1].name || '').localeCompare(b[1].name || '')).map(x => x[1]);
+  }
   function renderGlobalSearch() {
     const box = document.getElementById('global-search');
     const out = document.getElementById('global-search-results');
     if (!box || !out) return;
     const q = box.value.trim().toUpperCase();
+    if (q.length === 1) { out.innerHTML = `<div class="gs-none">Type at least 2 letters or numbers.</div>`; return; }
     if (q.length < 2) { out.innerHTML = ''; return; }
 
-    const matches = customers.filter(c =>
+    const allMatches = rankCustomerMatches(customers.filter(c =>
       (c.name || '').toUpperCase().includes(q) || String(c.id || '').includes(q)
-    ).slice(0, 12);
+    ), q);
+    const matches = allMatches.slice(0, GLOBAL_SEARCH_LIMIT);
 
     if (matches.length === 0) {
       out.innerHTML = `<div class="gs-none">No customer matches that.</div>`;
@@ -4606,7 +4659,8 @@
         <span class="gs-name">${escapeHtml(displayName(c.name) || c.id)}</span>
         <span class="gs-meta">${escapeHtml(meta)}</span>
       </div>`;
-    }).join("");
+    }).join("") + (allMatches.length > matches.length
+      ? `<div class="gs-more">Showing ${matches.length} of ${allMatches.length} matches. Type more of the name to narrow it down.</div>` : '');
   }
 
   function formatNoteStamp(iso) {
@@ -4621,14 +4675,17 @@
     const container = document.getElementById('service-search-results');
     if (!q) { container.innerHTML = ''; return; }
 
-    const matches = customers.filter(c =>
+    const allMatches = rankCustomerMatches(customers.filter(c =>
       !hiddenCustomers[c.id] &&
       ((c.name || '').toUpperCase().includes(q) || String(c.id || '').includes(q))
-    ).slice(0, 8);
+    ), q);
+    const matches = allMatches.slice(0, 8);
     if (matches.length === 0) {
       container.innerHTML = `<div class="empty-note">No customers found.</div>`;
       return;
     }
+    const moreNote = allMatches.length > matches.length
+      ? `<div class="gs-more">Showing ${matches.length} of ${allMatches.length}. Type more of the name to narrow it down.</div>` : '';
 
     const repOptions = getServiceRepNames()
       .map(name => `<option value="${escapeAttr(name)}">${escapeAttr(name)}</option>`)
@@ -4651,7 +4708,7 @@
           <button class="refresh-btn" onclick="assignServiceCustomer('${escapeAttr(c.id)}', 'assign-service-${domId}')">Assign</button>
         </div>
       </div>`;
-    }).join("");
+    }).join("") + moreNote;
   }
 
   async function assignServiceCustomer(customerId, selectDomId) {
@@ -5061,7 +5118,14 @@
   }
   const undoableCalls = {}; // entry id -> what to put back
 
+  // Accounts opened from another account's page (parent -> location), so
+  // Back walks back through them before leaving the customer page.
+  let customerBackStack = [];
   function openCustomerDetail(cid, opts) {
+    if (!(opts && opts.fromBack)) {
+      if (currentTab === 'customer' && customerPageCid && String(customerPageCid) !== String(cid)) customerBackStack.push(customerPageCid);
+      else if (currentTab !== 'customer') customerBackStack = [];
+    }
     if (customerPageCid !== cid) customerLoadsAll = false;
     customerPageCid = cid;
     customerPageOpenAdd = !!(opts && opts.addContact);
@@ -5214,11 +5278,22 @@
     fillWhoSelect('dead-mover');
     const city = cityStateOf(cid);
     document.getElementById('dead-modal-sub').textContent = `${customerNameOf(cid)} · ${cid}${city ? ' · ' + city : ''}`;
+    showParentMoveNote('dead-modal-parent', cid, 'Dead Customers');
     document.getElementById('dead-reason-other').value = '';
     document.getElementById('dead-modal-error').style.display = 'none';
     document.getElementById('dead-modal-ok').disabled = false;
     renderDeadReasonChoices();
     document.getElementById('dead-modal').classList.add('open');
+  }
+  // A parent account moves on its own: its locations are separate customers.
+  function showParentMoveNote(elId, cid, where) {
+    const el = document.getElementById(elId);
+    if (!el) return;
+    const locs = isParentAccount(cid) ? locationsOf(cid) : [];
+    el.style.display = locs.length ? 'block' : 'none';
+    el.textContent = locs.length
+      ? `This is a parent account. Only the parent moves to ${where}. Its ${locs.length} location${locs.length === 1 ? '' : 's'} (${locs.slice(0, 4).map(locationLabelOf).join(', ')}${locs.length > 4 ? ' +' + (locs.length - 4) : ''}) stay where they are. Move each one from its own page if needed.`
+      : '';
   }
   function closeMoveToDead() { document.getElementById('dead-modal').classList.remove('open'); }
   function pickDeadReason(r) { moveToDeadState.reason = moveToDeadState.reason === r ? '' : r; renderDeadReasonChoices(); }
@@ -5315,6 +5390,7 @@
     moveToRareState = { cid };
     const city = cityStateOf(cid);
     document.getElementById('rare-modal-sub').textContent = `${customerNameOf(cid)} · ${cid}${city ? ' · ' + city : ''}`;
+    showParentMoveNote('rare-modal-parent', cid, 'Rarely Ships');
     document.getElementById('rare-note').value = '';
     fillWhoSelect('rare-mover');
     document.getElementById('rare-modal-error').style.display = 'none';
@@ -5374,6 +5450,7 @@
   }
 
   function closeCustomerDetail() {
+    if (customerBackStack.length) { openCustomerDetail(customerBackStack.pop(), { fromBack: true }); return; }
     switchTab(previousTab && previousTab !== 'customer' ? previousTab : 'day');
   }
 
@@ -5382,7 +5459,8 @@
     const cid = customerPageCid;
     if (!el || !cid) return;
     const c = customers.find(x => x.id === cid);
-    const back = `<button class="back-link" onclick="closeCustomerDetail()">← Back</button>`;
+    const backTo = customerBackStack.length ? customerNameOf(customerBackStack[customerBackStack.length - 1]) : '';
+    const back = `<button class="back-link" onclick="closeCustomerDetail()">← Back${backTo ? ' to ' + escapeHtml(displayName(backTo)) : ''}</button>`;
     if (!c) {
       el.innerHTML = back + `<p class="empty">Customer ${escapeHtml(cid)} isn't in the Aljex customer list.</p>`;
       return;
@@ -5595,11 +5673,12 @@
     document.getElementById('log-call-title').textContent = `Log a call — ${c ? displayName(c.name) : cid}`;
     const who = realPerson();
     const cur = workingNoteFor(cid);
-    document.getElementById('log-call-sub').textContent =
-      (who ? `Saved as ${titleName(who)} · ` : '') + cid + (cur.next_touch_date ? ` · next call now ${formatDateMDY(cur.next_touch_date)}` : '');
-    // Only ask who is calling when we can't tell.
+    document.getElementById('log-call-sub').innerHTML =
+      (who ? `Saved as ${escapeHtml(titleName(who))} <button type="button" class="btn-link" onclick="showLogCallWho()">Change</button> · ` : '') +
+      escapeHtml(cid) + (cur.next_touch_date ? ` · next call now ${formatDateMDY(cur.next_touch_date)}` : '');
+    // Only ask who is calling when we can't tell (Change opens it anyway).
     document.getElementById('log-call-who-field').style.display = who ? 'none' : 'block';
-    if (!who) fillWhoSelect('log-call-who');
+    fillWhoSelect('log-call-who');
     document.getElementById('log-call-note').value = '';
     document.getElementById('log-call-date').value = '';
     document.getElementById('log-call-date').min = todayISO();
@@ -5608,6 +5687,11 @@
     renderLogCallChoices();
     document.getElementById('log-call-modal').classList.add('open');
     setTimeout(() => document.getElementById('log-call-note').focus(), 0);
+  }
+  function showLogCallWho() {
+    document.getElementById('log-call-who-field').style.display = 'block';
+    const sel = document.getElementById('log-call-who');
+    if (sel) sel.focus();
   }
   function setLogCallWhen(days) {
     document.getElementById('log-call-date').value = isoFromToday(days);
@@ -5646,12 +5730,11 @@
       err.style.display = 'block';
       return;
     }
-    let loggedBy = realPerson();
-    if (!loggedBy) {
-      loggedBy = (document.getElementById('log-call-who') || {}).value || '';
-      if (!loggedBy) { err.textContent = 'Pick your name so the call shows who made it.'; err.style.display = 'block'; return; }
-      rememberWhoami(loggedBy);
-    }
+    const whoField = document.getElementById('log-call-who-field');
+    const picked = whoField && whoField.style.display !== 'none' ? ((document.getElementById('log-call-who') || {}).value || '') : '';
+    const loggedBy = picked || realPerson();
+    if (!loggedBy) { err.textContent = 'Pick your name so the call shows who made it.'; err.style.display = 'block'; return; }
+    if (picked) rememberWhoami(picked);
     const btn = document.getElementById('log-call-save');
     btn.disabled = true;
 
