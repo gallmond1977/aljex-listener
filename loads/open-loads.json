@@ -86,23 +86,6 @@
     "lane": "BELCAMP MD-KALAMAZOO MI"
   },
   {
-    "pro": "51716",
-    "status": "OPEN",
-    "pu_date": "2026-12-09",
-    "pu_city": "ELLAVILLE",
-    "pu_state": "GA",
-    "pu_hours": "0800-1500",
-    "del_date": "2026-12-10",
-    "del_city": "NIXA",
-    "del_state": "MO",
-    "del_hours": "0800-1200",
-    "equipment": "Reefer",
-    "weight_lbs": 42500,
-    "carrier_rate": 1550,
-    "updated_at": "2026-12-09T13:03:50.911732+00:00",
-    "lane": "ELLAVILLE GA-NIXA MO"
-  },
-  {
     "pro": "51718",
     "status": "OPEN",
     "pu_date": "2026-12-09",
