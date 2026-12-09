@@ -206,40 +206,6 @@
     "lane": "COLUMBUS GA-STEVENS PA"
   },
   {
-    "pro": "51724",
-    "status": "OPEN",
-    "pu_date": "2026-12-10",
-    "pu_city": "MOUNT STERLING",
-    "pu_state": "KY",
-    "pu_hours": "",
-    "del_date": "",
-    "del_city": "JOLIET",
-    "del_state": "IL",
-    "del_hours": "",
-    "equipment": "Van",
-    "weight_lbs": 12480,
-    "carrier_rate": null,
-    "updated_at": "2026-12-09T15:22:43.441883+00:00",
-    "lane": "MOUNT STERLING KY-JOLIET IL"
-  },
-  {
-    "pro": "51725",
-    "status": "OPEN",
-    "pu_date": "2026-12-10",
-    "pu_city": "MOUNT STERLING",
-    "pu_state": "KY",
-    "pu_hours": "",
-    "del_date": "2026-12-10",
-    "del_city": "JOLIET",
-    "del_state": "IL",
-    "del_hours": "",
-    "equipment": "Van",
-    "weight_lbs": 12480,
-    "carrier_rate": null,
-    "updated_at": "2026-12-09T15:23:59.881234+00:00",
-    "lane": "MOUNT STERLING KY-JOLIET IL"
-  },
-  {
     "pro": "51727",
     "status": "OPEN",
     "pu_date": "2026-12-10",
@@ -288,7 +254,7 @@
     "equipment": "Van",
     "weight_lbs": 38000,
     "carrier_rate": 2550,
-    "updated_at": "2026-12-09T15:49:32.752782+00:00",
+    "updated_at": "2026-12-09T15:53:41.799374+00:00",
     "lane": "TORONTO ON-BALL GROUND GA"
   },
   {
@@ -324,6 +290,40 @@
     "carrier_rate": 3800,
     "updated_at": "2026-12-08T15:44:10.765293+00:00",
     "lane": "WINCHESTER KY-UXBRIDGE MA"
+  },
+  {
+    "pro": "51724",
+    "status": "OPEN",
+    "pu_date": "2026-12-11",
+    "pu_city": "MOUNT STERLING",
+    "pu_state": "KY",
+    "pu_hours": "",
+    "del_date": "2026-12-11",
+    "del_city": "JOLIET",
+    "del_state": "IL",
+    "del_hours": "2130",
+    "equipment": "Van",
+    "weight_lbs": 12480,
+    "carrier_rate": null,
+    "updated_at": "2026-12-09T15:51:38.316282+00:00",
+    "lane": "MOUNT STERLING KY-JOLIET IL"
+  },
+  {
+    "pro": "51725",
+    "status": "OPEN",
+    "pu_date": "2026-12-11",
+    "pu_city": "MOUNT STERLING",
+    "pu_state": "KY",
+    "pu_hours": "",
+    "del_date": "2026-12-11",
+    "del_city": "JOLIET",
+    "del_state": "IL",
+    "del_hours": "2130",
+    "equipment": "Van",
+    "weight_lbs": 12480,
+    "carrier_rate": null,
+    "updated_at": "2026-12-09T15:53:09.231865+00:00",
+    "lane": "MOUNT STERLING KY-JOLIET IL"
   },
   {
     "pro": "51391",
@@ -837,7 +837,7 @@
   },
   {
     "pro": "51701",
-    "status": "PICKUP",
+    "status": "LOADED",
     "pu_date": "2026-12-09",
     "pu_city": "MOUNT STERLING",
     "pu_state": "KY",
@@ -849,7 +849,7 @@
     "equipment": "Van",
     "weight_lbs": 12480,
     "carrier_rate": 1100,
-    "updated_at": "2026-12-09T13:55:25.113919+00:00",
+    "updated_at": "2026-12-09T15:51:10.097215+00:00",
     "lane": "MOUNT STERLING KY-JOLIET IL"
   },
   {
