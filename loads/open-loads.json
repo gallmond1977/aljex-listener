@@ -99,7 +99,7 @@
     "equipment": "Reefer",
     "weight_lbs": 42500,
     "carrier_rate": 1550,
-    "updated_at": "2026-12-08T20:45:11.923090+00:00",
+    "updated_at": "2026-12-09T13:03:50.911732+00:00",
     "lane": "ELLAVILLE GA-NIXA MO"
   },
   {
@@ -196,7 +196,7 @@
     "pu_date": "2026-12-10",
     "pu_city": "RICHMOND",
     "pu_state": "VA",
-    "pu_hours": "0800-1400",
+    "pu_hours": "0800-1200",
     "del_date": "2026-12-11",
     "del_city": "FISHERS ISLAND",
     "del_state": "NY",
@@ -204,7 +204,7 @@
     "equipment": "26' Straight Box Truck",
     "weight_lbs": 7700,
     "carrier_rate": 1300,
-    "updated_at": "2026-12-04T17:58:09.603137+00:00",
+    "updated_at": "2026-12-09T13:04:38.195268+00:00",
     "lane": "RICHMOND VA-FISHERS ISLAND NY"
   },
   {
@@ -315,7 +315,7 @@
     "pu_date": "2026-12-14",
     "pu_city": "RICHMOND",
     "pu_state": "VA",
-    "pu_hours": "0800-1400",
+    "pu_hours": "0800-1200",
     "del_date": "2026-12-15",
     "del_city": "FISHERS ISLAND",
     "del_state": "NY",
@@ -323,7 +323,7 @@
     "equipment": "26' Straight Box Truck",
     "weight_lbs": 8100,
     "carrier_rate": 1300,
-    "updated_at": "2026-12-04T17:54:56.143290+00:00",
+    "updated_at": "2026-12-09T13:04:51.776700+00:00",
     "lane": "RICHMOND VA-FISHERS ISLAND NY"
   },
   {
@@ -697,7 +697,7 @@
     "equipment": "Van",
     "weight_lbs": 44000,
     "carrier_rate": 850,
-    "updated_at": "2026-12-08T20:28:20.247535+00:00",
+    "updated_at": "2026-12-09T13:03:03.191615+00:00",
     "lane": "COLUMBIA SC-ATLANTA GA"
   }
 ]
