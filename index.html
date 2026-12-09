@@ -1307,10 +1307,6 @@
     .view-controls { gap: .45rem; max-width: 62%; }
     .view-controls .tag { display: none; }
   }
-  .day-stat .s { font-size: .78rem; color: var(--chalk-dim); margin-top: 2px; }
-  .tone-nl-15-59 { --sec: #8877bb; }
-  html[data-theme="dark"] .tone-nl-15-59 { --sec: #a99bd1; }
-  .day-stat.tone-nl-15-59 { border-left: 6px solid var(--sec); }
   .gs-more { font-size: .85rem; color: var(--chalk-dim); padding: .55rem 1rem; border-top: 1px solid var(--line); }
   .modal-warn { background: var(--brand-blue-dim); border-left: 3px solid var(--warn-amber); padding: 8px 10px; border-radius: 6px; font-size: .9rem; margin: 6px 0 10px; }
   .show-more-row td { text-align: center; padding: 12px; }
@@ -4609,15 +4605,6 @@
   }
 
   function noRecentSectionHtml(buckets, renderItem) {
-    if (dayView === 'nl-15-59') {
-      return dayViewBackHtml() + NO_RECENT_BUCKETS.filter(b => b.max !== Infinity).map(b => {
-        const items = buckets[b.id];
-        return `<div class="day-section" id="day-sec-quiet-${b.key}">
-      <div class="sec-hd tone-nl-${b.key}"><h2>No Loads ${b.label.replace('days', 'Days')} (${items.length})</h2></div>
-      <div class="day-card">${items.length ? items.map(renderItem).join('') : `<div class="day-empty">No customers in this range.</div>`}</div>
-    </div>`;
-      }).join('');
-    }
     const bucket = NO_RECENT_BUCKETS.find(b => 'nl-' + b.key === dayView) || NO_RECENT_BUCKETS[0];
     const items = buckets[bucket.id];
     return dayViewBackHtml() + `<div class="day-section" id="day-sec-quiet">
@@ -4683,15 +4670,11 @@
 
     const stat = (key, n, label, alert, sub) =>
       `<button class="day-stat tone-${key}${alert && n ? ' alert' : ''}${dayView === key ? ' selected' : ''}" aria-pressed="${dayView === key}" onclick="openDayView('${key}')"><div class="n">${n}</div><div class="l">${label}</div>${sub ? `<div class="s">${sub}</div>` : ''}</button>`;
-    const midBuckets = NO_RECENT_BUCKETS.filter(b => b.max !== Infinity);
-    const lastBucket = NO_RECENT_BUCKETS.find(b => b.max === Infinity);
-    const midCount = midBuckets.reduce((n, b) => n + noRecentBuckets[b.id].length, 0);
     const statsHtml = `<div class="day-stats">
       ${stat('due', due.length, 'Calls due', true)}
       ${stat('overdue', overdue.length, 'Overdue follow-ups', true)}
       ${stat('shipped', shipped.length, 'Shipped this week', false)}
-      ${stat('nl-15-59', midCount, 'No loads 15\u201359 days', false, midBuckets.map(b => `${b.label.replace(' days', '')}: ${noRecentBuckets[b.id].length}`).join(' · '))}
-      ${stat('nl-' + lastBucket.key, noRecentBuckets[lastBucket.id].length, 'No loads ' + lastBucket.label, false)}
+      ${NO_RECENT_BUCKETS.map(b => stat('nl-' + b.key, noRecentBuckets[b.id].length, 'No loads ' + b.label, false)).join('')}
       ${stat('back', backRows.length, 'Returning customers', false)}
     </div>`;
 
