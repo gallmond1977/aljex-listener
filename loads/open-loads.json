@@ -377,23 +377,6 @@
     "lane": "COLUMBUS GA-VAN WERT OH"
   },
   {
-    "pro": "50288",
-    "status": "OPEN",
-    "pu_date": "2026-12-18",
-    "pu_city": "LA PORTE",
-    "pu_state": "TX",
-    "pu_hours": "0800-1430",
-    "del_date": "2026-12-21",
-    "del_city": "PIEDMONT",
-    "del_state": "SC",
-    "del_hours": "0630-1300",
-    "equipment": "Van",
-    "weight_lbs": 41328,
-    "carrier_rate": 2700,
-    "updated_at": "2026-12-09T17:44:06.855034+00:00",
-    "lane": "LA PORTE TX-PIEDMONT SC"
-  },
-  {
     "pro": "51711",
     "status": "OPEN",
     "pu_date": "2027-01-04",
@@ -698,23 +681,6 @@
     "carrier_rate": 4000,
     "updated_at": "2026-12-09T01:56:00.483144+00:00",
     "lane": "WINCHESTER KY-UXBRIDGE MA"
-  },
-  {
-    "pro": "50287",
-    "status": "LOADED",
-    "pu_date": "2026-12-08",
-    "pu_city": "LA PORTE",
-    "pu_state": "TX",
-    "pu_hours": "0800-1430",
-    "del_date": "2026-12-10",
-    "del_city": "PIEDMONT",
-    "del_state": "SC",
-    "del_hours": "0630-1300",
-    "equipment": "Van",
-    "weight_lbs": 41328,
-    "carrier_rate": 2800,
-    "updated_at": "2026-12-09T12:54:10.662559+00:00",
-    "lane": "LA PORTE TX-PIEDMONT SC"
   },
   {
     "pro": "51685",
