@@ -66,7 +66,7 @@
     "equipment": "Van",
     "weight_lbs": 44000,
     "carrier_rate": 700,
-    "updated_at": "2026-12-02T17:13:45.361322+00:00",
+    "updated_at": "2026-12-09T20:49:22.234809+00:00",
     "lane": "CLAXTON GA-CHARLESTON SC"
   },
   {
@@ -83,7 +83,7 @@
     "equipment": "Van",
     "weight_lbs": 15000,
     "carrier_rate": 4200,
-    "updated_at": "2026-12-04T13:08:04.683769+00:00",
+    "updated_at": "2026-12-09T20:49:35.117275+00:00",
     "lane": "BELCAMP MD-EL PASO TX"
   },
   {
@@ -696,7 +696,7 @@
     "equipment": "Van",
     "weight_lbs": 15149,
     "carrier_rate": 2600,
-    "updated_at": "2026-12-09T19:42:04.001476+00:00",
+    "updated_at": "2026-12-09T20:47:29.555424+00:00",
     "lane": "WINCHESTER KY-BURLINGTON NJ"
   },
   {
@@ -713,7 +713,7 @@
     "equipment": "26' Straight Box Truck",
     "weight_lbs": 7700,
     "carrier_rate": 1300,
-    "updated_at": "2026-12-09T17:44:28.481875+00:00",
+    "updated_at": "2026-12-09T20:49:00.595924+00:00",
     "lane": "RICHMOND VA-FISHERS ISLAND NY"
   }
 ]
