@@ -47,8 +47,8 @@
     "del_hours": "0800-1600",
     "equipment": "Van",
     "weight_lbs": 44000,
-    "carrier_rate": null,
-    "updated_at": "2026-12-09T14:02:55.218893+00:00",
+    "carrier_rate": 900,
+    "updated_at": "2026-12-09T14:10:23.667854+00:00",
     "lane": "MONCURE NC-ATLANTA GA"
   },
   {
@@ -628,7 +628,7 @@
     "equipment": "Van",
     "weight_lbs": 44000,
     "carrier_rate": 900,
-    "updated_at": "2026-12-09T12:57:22.994203+00:00",
+    "updated_at": "2026-12-09T14:06:18.982550+00:00",
     "lane": "MONCURE NC-ATLANTA GA"
   },
   {
