@@ -1222,6 +1222,7 @@
   html[data-theme="dark"] .pa-badge { border-color: var(--line); }
   .pa-bestof { font-size: .76rem; color: var(--chalk-dim); opacity: .85; margin-top: 3px; }
   .pa-od-dot { display: inline-block; width: .55rem; height: .55rem; border-radius: 50%; background: var(--alert-red); flex: none; align-self: center; }
+  .cust-name .pa-od-dot { margin-left: .4rem; vertical-align: middle; position: relative; top: -1px; }
   .pa-expall { display: flex; align-items: center; gap: 6px; font-size: .88rem; color: var(--chalk-dim); }
   .pa-expall button { background: none; border: 0; padding: 0; color: var(--chalk-dim); font: inherit; text-decoration: underline; text-underline-offset: 2px; cursor: pointer; }
   .pa-sugg { margin-top: 14px; background: var(--surface); border: 1.5px solid var(--line); border-radius: 10px; box-shadow: var(--shadow); }
@@ -3825,7 +3826,7 @@
     if (!all.length) return '';
     const shipped = all.filter(x => x.loads > 0);
     const rest = all.filter(x => !x.loads);
-    const showRest = suggestShowAll[pid] || !shipped.length;
+    const showRest = !!suggestShowAll[pid];
     const list = showRest ? shipped.concat(rest) : shipped;
     const rowH = x => {
       const last = loadsByCustomer[x.cid];
@@ -3837,8 +3838,10 @@
       <div class="pa-sugg-hd"><h3>Possible locations<span class="pa-mini">${all.length} found with the same company name or email</span></h3>
         <button class="pa-quiet-link" onclick="dismissSuggestions('${escapeAttr(pid)}')">Not these</button></div>
       ${list.map(rowH).join('')}
+      ${!shipped.length && !showRest ? `<div class="pa-sugg-ft"><span class="pa-mini">None of them have shipped yet.</span>
+        <button class="pa-quiet-link" onclick="suggestShowAll['${escapeAttr(pid)}'] = true; renderCustomerPage()">Show them</button></div>` : `
       <div class="pa-sugg-ft"><button class="btn btn-primary" id="pa-sugg-go" onclick="linkSelectedSuggestions('${escapeAttr(pid)}')" ${nChecked ? '' : 'disabled'}>Link ${nChecked} selected</button>
-        ${rest.length && !showRest ? `<button class="pa-quiet-link" onclick="suggestShowAll['${escapeAttr(pid)}'] = true; renderCustomerPage()">Show ${rest.length} more with no loads</button>` : ''}</div>
+        ${rest.length && !showRest ? `<button class="pa-quiet-link" onclick="suggestShowAll['${escapeAttr(pid)}'] = true; renderCustomerPage()">Show ${rest.length} more with no loads</button>` : ''}</div>`}
     </div>`;
   }
   function updateSuggestCount() {
@@ -4139,7 +4142,7 @@
 
       return `<tr class="${rowClass}${g.cls}" data-service-cid="${safe}" data-kind="${r.kind}"${g.hide ? ' style="display:none"' : ''}>
         <td>
-          <div class="nm-line">${g.expand}<span class="cust-name cust-name-link" onclick="openCustomerDetail('${safe}')" title="${escapeAttr(c.name || '')} — open customer">${escapeHtml((g.child ? locationTitleOf(cid) : displayName(c.name)) || "—")}</span>${g.dot || ''}</div>${g.badge}
+          <div class="nm-line">${g.expand}<span class="cust-name cust-name-link" onclick="openCustomerDetail('${safe}')" title="${escapeAttr(c.name || '')} — open customer">${escapeHtml((g.child ? locationTitleOf(cid) : displayName(c.name)) || "—")}${g.dot || ''}</span></div>${g.badge}
           <div class="id-line" title="${escapeAttr(fullAddressOf(cid))}">${g.grouped ? escapeHtml(cid) : idCityLine(cid)}</div>
           <input type="hidden" value="${escapeAttr(note.last_touched || '')}" data-service-field="last_touched" />
         </td>
