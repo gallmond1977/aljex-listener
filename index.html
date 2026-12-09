@@ -337,6 +337,10 @@
   .pcol { flex: 1; min-width: 220px; }
   /* pcol-header / title / count restyled with the shared section headers below */
   .pcol-empty { font-size: 0.918rem; color: var(--chalk-dim); padding: 10px 4px; }
+  .rep-from-loads { font-size: 0.85rem; margin-top: 4px; color: var(--chalk-dim); line-height: 1.35; }
+  .rep-from-loads strong { color: var(--chalk); }
+  .rep-from-loads .rfl-one { white-space: nowrap; }
+  .rep-from-loads .rfl-or { color: var(--chalk-dim); margin: 0 2px; }
   .unassigned-toggle {
     display: flex; align-items: center; gap: 6px; font-size: 0.918rem;
     color: var(--chalk-dim); cursor: pointer;
@@ -1989,6 +1993,7 @@
     customers = custRes.map(r => r.data);
     salesreps = repRes.map(r => r.data);
     allLoads = loadRes.map(r => r.data);
+    loadRepIndex = null;
 
     loadsByCustomer = {};
     loadDetailsByCustomer = {};
@@ -2108,6 +2113,83 @@
     const override = customerAssignments[c.id];
     const raw = (override && override.assigned_rep) ? override.assigned_rep : (c.sales_rep || '');
     return resolveRepKey(raw);
+  }
+
+  // ---------------------------------------------------------------
+  // Rep shown in Aljex, read from the loads (Gene, 12/9/26)
+  // Aljex's customer record often has no Sales Rep, but every current
+  // load carries a Sales Rep and/or a Service Rep (srv_rep). This reads
+  // those two fields off the current loads and turns the Aljex user
+  // codes into people. It only SUGGESTS: nothing is saved until a person
+  // clicks Assign. To add or change a person, edit the map below.
+  // ---------------------------------------------------------------
+  const ALJEX_LOAD_REP_NAMES = {
+    MSTR4: 'CODY DAVLIN',
+    MSTR5: 'MELISSA HERFENDAL',
+    MSTR6: 'DANIEL G WEATHERS',
+    MSTR8: 'MITCHELL TUCKER',
+    MSTR9: 'BUD MEALOR',
+  };
+  // Codes that are real Aljex users but never get customers (MSTR7 = Jessica, accounting).
+  const ALJEX_NO_CUSTOMER_CODES = ['MSTR7'];
+  // A load counts as current when it is still moving, or is dated in the last 30 days (or later).
+  const LOAD_REP_ACTIVE_STATUSES = ['OPEN', 'COVERED', 'DISPATCHED', 'LOADED', 'PICKUP', 'CONSIGNEE', 'HOLD'];
+  const LOAD_REP_WINDOW_DAYS = 30;
+
+  // One Aljex code (e.g. MSTR5, MH, DGW) -> a person's name, or '' when the
+  // code is blank, unknown, accounting, or someone hidden from the CRM (Adam, etc.).
+  function personForAljexCode(code) {
+    const norm = String(code || '').trim().toUpperCase();
+    if (!norm || ALJEX_NO_CUSTOMER_CODES.includes(norm)) return '';
+    let name = ALJEX_LOAD_REP_NAMES[norm] || '';
+    if (!name) {
+      const rep = salesreps.find(r =>
+        String(r.salesrep_id || '').trim().toUpperCase() === norm ||
+        String(r.id || '').trim().toUpperCase() === norm);
+      name = rep ? String(rep.salesrep_name || '').trim() : '';
+    }
+    return (name && !isExcludedRep(name)) ? name : '';
+  }
+
+  // customer id -> { loads, reps: { NAME: number of current loads that name them } }
+  let loadRepIndex = null;
+  function getLoadRepIndex() {
+    if (loadRepIndex) return loadRepIndex;
+    const cutoff = new Date();
+    cutoff.setHours(0, 0, 0, 0);
+    cutoff.setDate(cutoff.getDate() - LOAD_REP_WINDOW_DAYS);
+    const idx = {};
+    allLoads.forEach(l => {
+      const cid = l.customer_id;
+      if (!cid) return;
+      const st = String(l.status || '').toUpperCase();
+      const d = parseLocalDate(l.pickup_date || l.delivery_date);
+      if (!(LOAD_REP_ACTIVE_STATUSES.includes(st) || (d && d >= cutoff))) return;
+      const people = new Set([personForAljexCode(l.sales_rep), personForAljexCode(l.srv_rep)].filter(Boolean));
+      const e = idx[cid] || (idx[cid] = { loads: 0, reps: {} });
+      e.loads++;
+      people.forEach(n => { e.reps[n] = (e.reps[n] || 0) + 1; });
+    });
+    loadRepIndex = idx;
+    return idx;
+  }
+
+  // The people Aljex names on this customer's current loads, most loads first.
+  function repsFromLoadsFor(cid) {
+    const e = getLoadRepIndex()[String(cid)];
+    if (!e) return [];
+    return Object.keys(e.reps).map(name => ({ name, n: e.reps[name] }))
+      .sort((a, b) => b.n - a.n || a.name.localeCompare(b.name));
+  }
+
+  // Small "Rep in Aljex (from loads)" line with one Assign button per person.
+  // Callers only use it for customers that have no sales rep in the CRM.
+  function repFromLoadsHtml(cid) {
+    const sug = repsFromLoadsFor(cid);
+    if (!sug.length) return '';
+    const multi = sug.length > 1;
+    const parts = sug.map(s => `<span class="rfl-one"><strong>${escapeHtml(titleName(s.name))}</strong>${multi ? ` (${s.n} load${s.n === 1 ? '' : 's'})` : ''} <button type="button" class="btn-link" onclick="assignSuggestedRep('${escapeAttr(String(cid))}', '${escapeAttr(s.name)}')">Assign</button></span>`);
+    return `<div class="rep-from-loads" data-rfl="${escapeAttr(String(cid))}">Rep in Aljex (from loads): ${parts.join(' <span class="rfl-or">or</span> ')}</div>`;
   }
 
   // Parses a plain "YYYY-MM-DD" date (what every date input in this tool
@@ -3171,7 +3253,7 @@
         ? `<span class="rep-pill" style="margin-left:6px;">New delivery location</span>`
         : '';
       const idLine = item.type === 'customer'
-        ? `<div class="cust-id">${escapeHtml(item.id)}</div>`
+        ? `<div class="cust-id">${escapeHtml(item.id)}</div>${repFromLoadsHtml(item.id)}`
         : '';
       const actionFn = item.type === 'customer' ? 'claimCustomerAsLead' : 'claimLead';
       const checked = unassignedSelection.has(selKey) ? 'checked' : '';
@@ -3367,6 +3449,29 @@
       populateServiceWhoamiSelect();
       renderServiceRoster();
       renderUnassigned();
+    } catch (e) {
+      alert("Couldn't save that assignment (" + e.message + ") — check your connection and try again.");
+    }
+  }
+
+  // One-click Assign from the "Rep in Aljex (from loads)" line. Always asks
+  // first, and only a person clicking it saves anything.
+  async function assignSuggestedRep(customerId, repName) {
+    const cust = customers.find(c => String(c.id) === String(customerId));
+    const custLabel = cust ? (cust.name || customerId) : customerId;
+    if (!await askConfirm(`Assign ${custLabel} to ${titleName(repName)}?\n\nThis only changes who it shows under here. Nothing in Aljex changes.`, 'Yes, assign')) return;
+    try {
+      const res = await fetch(endpoint + "/customer-assignments/" + encodeURIComponent(customerId), {
+        method: "POST",
+        headers: { "Authorization": authHeader, "Content-Type": "application/json" },
+        body: JSON.stringify({ assigned_rep: repName, assigned_by: "Gene" }),
+      });
+      if (!res.ok) throw new Error("save failed: " + res.status);
+      customerAssignments[customerId] = { customer_id: customerId, assigned_rep: repName };
+      populateServiceWhoamiSelect();
+      renderServiceRoster();
+      renderUnassigned();
+      if (currentTab === 'customer') renderCustomerPage();
     } catch (e) {
       alert("Couldn't save that assignment (" + e.message + ") — check your connection and try again.");
     }
@@ -4562,6 +4667,7 @@
         <td>
           <div class="nm-line">${g.expand}<span class="cust-name cust-name-link" onclick="openCustomerDetail('${safe}')" title="${escapeAttr(c.name || '')} — open customer">${escapeHtml((g.child ? locationTitleOf(cid) : displayName(c.name)) || "—")}${g.dot || ''}</span></div>${g.badge}
           <div class="id-line" title="${escapeAttr(fullAddressOf(cid))}">${g.grouped ? escapeHtml(cid) : idCityLine(cid)}</div>
+          ${r.isSales ? '' : repFromLoadsHtml(cid)}
           <input type="hidden" value="${escapeAttr(note.last_touched || '')}" data-service-field="last_touched" />
         </td>
         <td>${contactHtml}</td>
@@ -5802,6 +5908,7 @@
     if (svc && !sameName(svc, salesName)) who.push(`<strong>${escapeHtml(titleName(svc))}</strong> works it for operations`);
     else if (svc) who.push(`also on the operations list`);
     if (!who.length) who.push('Nobody is working this account yet.');
+    if (!salesName) { const rfl = repFromLoadsHtml(cid); if (rfl) who.push(rfl); }
     const myParent = parentOf(cid);
     const myLocs = locationsOf(cid);
     if (myParent) {
