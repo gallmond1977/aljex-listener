@@ -52,6 +52,23 @@
     "lane": "MONCURE NC-ATLANTA GA"
   },
   {
+    "pro": "51721",
+    "status": "OPEN",
+    "pu_date": "2026-12-09",
+    "pu_city": "MEMPHIS",
+    "pu_state": "TN",
+    "pu_hours": "",
+    "del_date": "2026-12-10",
+    "del_city": "SUMTER",
+    "del_state": "SC",
+    "del_hours": "",
+    "equipment": "Van",
+    "weight_lbs": 44000,
+    "carrier_rate": null,
+    "updated_at": "2026-12-09T14:44:45.554776+00:00",
+    "lane": "MEMPHIS TN-SUMTER SC"
+  },
+  {
     "pro": "8890480",
     "status": "OPEN",
     "spot": true,
@@ -68,24 +85,6 @@
     "carrier_rate": 3200,
     "updated_at": "2026-12-08T20:55:05.106751+00:00",
     "lane": "COOKEVILLE TN-OMAHA NE"
-  },
-  {
-    "pro": "8890485",
-    "status": "OPEN",
-    "spot": true,
-    "pu_date": "2026-12-09",
-    "pu_city": "MEMPHIS",
-    "pu_state": "TN",
-    "pu_hours": "",
-    "del_date": "2026-12-10",
-    "del_city": "SUMTER",
-    "del_state": "SC",
-    "del_hours": "",
-    "equipment": "Van Hazmat",
-    "weight_lbs": 41300,
-    "carrier_rate": 2800,
-    "updated_at": "2026-12-08T21:05:57.323285+00:00",
-    "lane": "MEMPHIS TN-SUMTER SC"
   },
   {
     "pro": "51566",
