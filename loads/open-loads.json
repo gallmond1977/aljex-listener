@@ -65,7 +65,7 @@
     "equipment": "Van",
     "weight_lbs": 11000,
     "carrier_rate": 1000,
-    "updated_at": "2026-12-08T21:58:17.360747+00:00",
+    "updated_at": "2026-12-09T13:09:57.523536+00:00",
     "lane": "MOUNT PLEASANT TN-TALLAPOOSA GA"
   },
   {
@@ -668,7 +668,7 @@
   },
   {
     "pro": "51684",
-    "status": "CONSIGNEE",
+    "status": "DELIVERED",
     "pu_date": "2026-12-08",
     "pu_city": "BUFFALO",
     "pu_state": "NY",
@@ -680,7 +680,7 @@
     "equipment": "Van",
     "weight_lbs": 13512,
     "carrier_rate": 1800,
-    "updated_at": "2026-12-09T01:11:27.048067+00:00",
+    "updated_at": "2026-12-09T13:08:48.384049+00:00",
     "lane": "BUFFALO NY-BELCAMP MD"
   },
   {
