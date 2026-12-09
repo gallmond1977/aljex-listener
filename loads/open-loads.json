@@ -78,11 +78,11 @@
     "del_date": "2026-12-11",
     "del_city": "FOUNTAIN",
     "del_state": "CO",
-    "del_hours": "CALL!",
+    "del_hours": "0700-1500",
     "equipment": "26' Straight Box Truck",
     "weight_lbs": 5000,
-    "carrier_rate": null,
-    "updated_at": "2026-12-09T14:54:59.571409+00:00",
+    "carrier_rate": 2500,
+    "updated_at": "2026-12-09T14:59:07.253520+00:00",
     "lane": "BELCAMP MD-FOUNTAIN CO"
   },
   {
