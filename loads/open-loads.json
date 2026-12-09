@@ -189,23 +189,6 @@
     "lane": "COLUMBUS GA-STEVENS PA"
   },
   {
-    "pro": "51727",
-    "status": "OPEN",
-    "pu_date": "2026-12-10",
-    "pu_city": "RICHMOND",
-    "pu_state": "VA",
-    "pu_hours": "0730-0800",
-    "del_date": "2026-12-10",
-    "del_city": "WEEMS",
-    "del_state": "VA",
-    "del_hours": "CALL!",
-    "equipment": "Sprinter Van",
-    "weight_lbs": 150,
-    "carrier_rate": 250,
-    "updated_at": "2026-12-09T15:56:36.981003+00:00",
-    "lane": "RICHMOND VA-WEEMS VA"
-  },
-  {
     "pro": "51728",
     "status": "OPEN",
     "pu_date": "2026-12-10",
@@ -837,7 +820,7 @@
   },
   {
     "pro": "51683",
-    "status": "PICKUP",
+    "status": "LOADED",
     "pu_date": "2026-12-09",
     "pu_city": "MONCURE",
     "pu_state": "NC",
@@ -849,7 +832,7 @@
     "equipment": "Van",
     "weight_lbs": 44000,
     "carrier_rate": 900,
-    "updated_at": "2026-12-09T15:32:03.664426+00:00",
+    "updated_at": "2026-12-09T16:22:03.713782+00:00",
     "lane": "MONCURE NC-ATLANTA GA"
   },
   {
@@ -883,7 +866,7 @@
     "equipment": "Van",
     "weight_lbs": 12480,
     "carrier_rate": 1100,
-    "updated_at": "2026-12-09T15:46:18.988521+00:00",
+    "updated_at": "2026-12-09T16:23:05.749257+00:00",
     "lane": "MOUNT STERLING KY-JOLIET IL"
   }
 ]
