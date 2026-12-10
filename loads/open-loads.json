@@ -697,12 +697,12 @@
     "equipment": "Van",
     "weight_lbs": 15149,
     "carrier_rate": 2600,
-    "updated_at": "2026-12-10T12:58:21.576847+00:00",
+    "updated_at": "2026-12-10T13:42:22.389885+00:00",
     "lane": "WINCHESTER KY-BURLINGTON NJ"
   },
   {
     "pro": "51649",
-    "status": "COVERED",
+    "status": "DISPATCHED",
     "pu_date": "2026-12-10",
     "pu_city": "RICHMOND",
     "pu_state": "VA",
@@ -714,7 +714,7 @@
     "equipment": "26' Straight Box Truck",
     "weight_lbs": 7700,
     "carrier_rate": 1300,
-    "updated_at": "2026-12-09T20:49:00.595924+00:00",
+    "updated_at": "2026-12-10T13:45:03.740371+00:00",
     "lane": "RICHMOND VA-FISHERS ISLAND NY"
   },
   {
