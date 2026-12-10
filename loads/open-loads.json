@@ -267,11 +267,11 @@
     "del_date": "2026-12-17",
     "del_city": "RIVERSIDE",
     "del_state": "CA",
-    "del_hours": "0200",
+    "del_hours": "0130",
     "equipment": "Van",
     "weight_lbs": 9114,
     "carrier_rate": null,
-    "updated_at": "2026-12-10T16:49:34.987663+00:00",
+    "updated_at": "2026-12-10T19:39:14.631057+00:00",
     "lane": "WINCHESTER KY-RIVERSIDE CA"
   },
   {
@@ -866,7 +866,7 @@
     "equipment": "Van",
     "weight_lbs": 44000,
     "carrier_rate": 900,
-    "updated_at": "2026-12-10T19:31:59.461167+00:00",
+    "updated_at": "2026-12-10T19:35:40.437325+00:00",
     "lane": "COLUMBIA SC-ATLANTA GA"
   }
 ]
