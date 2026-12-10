@@ -51,6 +51,23 @@
     "lane": "COLUMBIA SC-ATLANTA GA"
   },
   {
+    "pro": "51750",
+    "status": "OPEN",
+    "pu_date": "2026-12-10",
+    "pu_city": "BUENA VISTA",
+    "pu_state": "GA",
+    "pu_hours": "",
+    "del_date": "2026-12-11",
+    "del_city": "RALEIGH",
+    "del_state": "NC",
+    "del_hours": "0700-1500",
+    "equipment": "Van",
+    "weight_lbs": 43500,
+    "carrier_rate": 1500,
+    "updated_at": "2026-12-10T17:53:13.082690+00:00",
+    "lane": "BUENA VISTA GA-RALEIGH NC"
+  },
+  {
     "pro": "8890480",
     "status": "OPEN",
     "spot": true,
@@ -247,7 +264,7 @@
     "pu_date": "2026-12-14",
     "pu_city": "WINCHESTER",
     "pu_state": "KY",
-    "pu_hours": "",
+    "pu_hours": "0900-1130",
     "del_date": "2026-12-14",
     "del_city": "JOLIET",
     "del_state": "IL",
@@ -255,7 +272,7 @@
     "equipment": "Van",
     "weight_lbs": 11280,
     "carrier_rate": 1000,
-    "updated_at": "2026-12-10T17:49:40.808847+00:00",
+    "updated_at": "2026-12-10T17:51:58.194331+00:00",
     "lane": "WINCHESTER KY-JOLIET IL"
   },
   {
