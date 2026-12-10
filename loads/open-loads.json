@@ -259,23 +259,6 @@
     "lane": "RICHMOND VA-FISHERS ISLAND NY"
   },
   {
-    "pro": "51730",
-    "status": "OPEN",
-    "pu_date": "2026-12-14",
-    "pu_city": "WINCHESTER",
-    "pu_state": "KY",
-    "pu_hours": "1300-1500",
-    "del_date": "2026-12-15",
-    "del_city": "MOUNT STERLING",
-    "del_state": "IL",
-    "del_hours": "1430",
-    "equipment": "Van",
-    "weight_lbs": 9640,
-    "carrier_rate": 1900,
-    "updated_at": "2026-12-10T13:28:07.055550+00:00",
-    "lane": "WINCHESTER KY-MOUNT STERLING IL"
-  },
-  {
     "pro": "51733",
     "status": "OPEN",
     "pu_date": "2026-12-14",
@@ -325,6 +308,23 @@
     "carrier_rate": 2400,
     "updated_at": "2026-12-09T19:08:43.147834+00:00",
     "lane": "SOUTHAVEN MS-CHARLESTON SC"
+  },
+  {
+    "pro": "51738",
+    "status": "OPEN",
+    "pu_date": "2026-12-14",
+    "pu_city": "COLUMBUS",
+    "pu_state": "GA",
+    "pu_hours": "0900",
+    "del_date": "2026-12-14",
+    "del_city": "COLUMBUS",
+    "del_state": "GA",
+    "del_hours": "0800-1200",
+    "equipment": "Van",
+    "weight_lbs": 40000,
+    "carrier_rate": null,
+    "updated_at": "2026-12-10T13:40:20.087656+00:00",
+    "lane": "COLUMBUS GA-COLUMBUS GA"
   },
   {
     "pro": "51706",
@@ -563,6 +563,23 @@
     "carrier_rate": 4000,
     "updated_at": "2026-12-09T01:56:00.483144+00:00",
     "lane": "WINCHESTER KY-UXBRIDGE MA"
+  },
+  {
+    "pro": "51654",
+    "status": "RELEASED",
+    "pu_date": "2026-12-07",
+    "pu_city": "COLUMBUS",
+    "pu_state": "GA",
+    "pu_hours": "0900",
+    "del_date": "2026-12-07",
+    "del_city": "COLUMBUS",
+    "del_state": "GA",
+    "del_hours": "0800-1200",
+    "equipment": "Van",
+    "weight_lbs": 40000,
+    "carrier_rate": 250,
+    "updated_at": "2026-12-08T14:35:23.063364+00:00",
+    "lane": "COLUMBUS GA-COLUMBUS GA"
   },
   {
     "pro": "51673",
