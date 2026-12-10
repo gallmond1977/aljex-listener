@@ -121,21 +121,21 @@
     "lane": "OAKLAND TN-PHENIX CITY AL"
   },
   {
-    "pro": "51754",
+    "pro": "51756",
     "status": "OPEN",
     "pu_date": "2026-12-11",
-    "pu_city": "LAWRENCEVILLE",
-    "pu_state": "GA",
-    "pu_hours": "0800-1200",
-    "del_date": "2026-12-11",
-    "del_city": "ELBERTON",
-    "del_state": "GA",
-    "del_hours": "0700-1550",
-    "equipment": "Flatbed Hot Shot",
-    "weight_lbs": 4500,
-    "carrier_rate": 400,
-    "updated_at": "2026-12-10T19:05:09.416529+00:00",
-    "lane": "LAWRENCEVILLE GA-ELBERTON GA"
+    "pu_city": "BELCAMP",
+    "pu_state": "MD",
+    "pu_hours": "0800-1100",
+    "del_date": "2026-12-14",
+    "del_city": "CHEYENNE",
+    "del_state": "WY",
+    "del_hours": "0800-0900",
+    "equipment": "Van",
+    "weight_lbs": 35000,
+    "carrier_rate": null,
+    "updated_at": "2026-12-10T19:18:35.333848+00:00",
+    "lane": "BELCAMP MD-CHEYENNE WY"
   },
   {
     "pro": "8890489",
@@ -530,6 +530,23 @@
     "lane": "OAKLAND TN-PHENIX CITY AL"
   },
   {
+    "pro": "51634",
+    "status": "RELEASED",
+    "pu_date": "2026-12-01",
+    "pu_city": "BELCAMP",
+    "pu_state": "MD",
+    "pu_hours": "1200-1630",
+    "del_date": "2026-12-04",
+    "del_city": "CHEYENNE",
+    "del_state": "WY",
+    "del_hours": "0800-0900",
+    "equipment": "Van",
+    "weight_lbs": 20000,
+    "carrier_rate": 6000,
+    "updated_at": "2026-12-08T14:05:49.393856+00:00",
+    "lane": "BELCAMP MD-CHEYENNE WY"
+  },
+  {
     "pro": "51529",
     "status": "RELEASED",
     "pu_date": "2026-12-02",
@@ -783,5 +800,22 @@
     "carrier_rate": 900,
     "updated_at": "2026-12-10T17:57:24.195534+00:00",
     "lane": "COLUMBIA SC-ATLANTA GA"
+  },
+  {
+    "pro": "51739",
+    "status": "LOADED",
+    "pu_date": "2026-12-10",
+    "pu_city": "BELCAMP",
+    "pu_state": "MD",
+    "pu_hours": "1300-1500",
+    "del_date": "2026-12-14",
+    "del_city": "CHEYENNE",
+    "del_state": "WY",
+    "del_hours": "0800-0900",
+    "equipment": "Van",
+    "weight_lbs": 20000,
+    "carrier_rate": 6000,
+    "updated_at": "2026-12-10T18:49:53.175006+00:00",
+    "lane": "BELCAMP MD-CHEYENNE WY"
   }
 ]
