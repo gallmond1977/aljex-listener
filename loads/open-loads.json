@@ -301,14 +301,14 @@
     "pu_state": "KY",
     "pu_hours": "REQ",
     "del_date": "2026-12-17",
-    "del_city": "MORENO VALLEY",
+    "del_city": "RIVERSIDE",
     "del_state": "CA",
-    "del_hours": "APPT",
+    "del_hours": "0200",
     "equipment": "Van",
     "weight_lbs": 9114,
     "carrier_rate": null,
-    "updated_at": "2026-12-10T16:09:56.012139+00:00",
-    "lane": "WINCHESTER KY-MORENO VALLEY CA"
+    "updated_at": "2026-12-10T16:36:23.942074+00:00",
+    "lane": "WINCHESTER KY-RIVERSIDE CA"
   },
   {
     "pro": "51744",
@@ -635,7 +635,7 @@
   },
   {
     "pro": "51566",
-    "status": "COVERED",
+    "status": "DISPATCHED",
     "pu_date": "2026-12-10",
     "pu_city": "WINCHESTER",
     "pu_state": "KY",
@@ -647,7 +647,7 @@
     "equipment": "Van",
     "weight_lbs": 15149,
     "carrier_rate": 2600,
-    "updated_at": "2026-12-10T16:30:57.186556+00:00",
+    "updated_at": "2026-12-10T16:40:14.993561+00:00",
     "lane": "WINCHESTER KY-BURLINGTON NJ"
   },
   {
