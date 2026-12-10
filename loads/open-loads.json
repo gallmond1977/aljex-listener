@@ -139,6 +139,24 @@
     "lane": "COLUMBUS GA-BLUFFTON SC"
   },
   {
+    "pro": "8890490",
+    "status": "OPEN",
+    "spot": true,
+    "pu_date": "2026-12-11",
+    "pu_city": "SOUTH BOSTON",
+    "pu_state": "VA",
+    "pu_hours": "",
+    "del_date": "2026-12-11",
+    "del_city": "HALEYVILLE",
+    "del_state": "AL",
+    "del_hours": "",
+    "equipment": "Van",
+    "weight_lbs": 41864,
+    "carrier_rate": 1580,
+    "updated_at": "2026-12-10T21:00:19.252304+00:00",
+    "lane": "SOUTH BOSTON VA-HALEYVILLE AL"
+  },
+  {
     "pro": "51391",
     "status": "OPEN",
     "pu_date": "2026-12-14",
@@ -307,6 +325,23 @@
     "carrier_rate": 1800,
     "updated_at": "2026-12-10T20:27:51.706430+00:00",
     "lane": "BUFFALO NY-BELCAMP MD"
+  },
+  {
+    "pro": "51764",
+    "status": "OPEN",
+    "pu_date": "2026-12-14",
+    "pu_city": "WINDER",
+    "pu_state": "GA",
+    "pu_hours": "0800-1100",
+    "del_date": "2026-12-14",
+    "del_city": "CLIMAX",
+    "del_state": "GA",
+    "del_hours": "0800-1700",
+    "equipment": "Flatbed Hot Shot",
+    "weight_lbs": 1450,
+    "carrier_rate": 550,
+    "updated_at": "2026-12-10T21:00:14.155765+00:00",
+    "lane": "WINDER GA-CLIMAX GA"
   },
   {
     "pro": "51744",
