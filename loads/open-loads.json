@@ -17,23 +17,6 @@
     "lane": "MEMPHIS TN-SUMTER SC"
   },
   {
-    "pro": "51742",
-    "status": "OPEN",
-    "pu_date": "2026-12-10",
-    "pu_city": "COLUMBIA",
-    "pu_state": "SC",
-    "pu_hours": "0730-1530",
-    "del_date": "2026-12-10",
-    "del_city": "ATLANTA",
-    "del_state": "GA",
-    "del_hours": "0800-1600",
-    "equipment": "Van",
-    "weight_lbs": 44000,
-    "carrier_rate": 900,
-    "updated_at": "2026-12-10T15:33:38.762088+00:00",
-    "lane": "COLUMBIA SC-ATLANTA GA"
-  },
-  {
     "pro": "51743",
     "status": "OPEN",
     "pu_date": "2026-12-10",
@@ -87,6 +70,23 @@
     "lane": "TORONTO ON-BALL GROUND GA"
   },
   {
+    "pro": "51729",
+    "status": "OPEN",
+    "pu_date": "2026-12-11",
+    "pu_city": "PHENIX CITY",
+    "pu_state": "AL",
+    "pu_hours": "0800-1200",
+    "del_date": "2026-12-14",
+    "del_city": "ROCKLAND",
+    "del_state": "ME",
+    "del_hours": "1200-1400",
+    "equipment": "Van",
+    "weight_lbs": 40000,
+    "carrier_rate": 4200,
+    "updated_at": "2026-12-10T20:00:00.328823+00:00",
+    "lane": "PHENIX CITY AL-ROCKLAND ME"
+  },
+  {
     "pro": "51751",
     "status": "OPEN",
     "pu_date": "2026-12-11",
@@ -138,23 +138,6 @@
     "lane": "BELCAMP MD-ALBUQUERQUE NM"
   },
   {
-    "pro": "51759",
-    "status": "OPEN",
-    "pu_date": "2026-12-11",
-    "pu_city": "BELCAMP",
-    "pu_state": "MD",
-    "pu_hours": "0800-1100",
-    "del_date": "2026-12-11",
-    "del_city": "RICHMOND",
-    "del_state": "VA",
-    "del_hours": "0730-1500",
-    "equipment": "Sprinter Van",
-    "weight_lbs": 300,
-    "carrier_rate": null,
-    "updated_at": "2026-12-10T19:30:04.700072+00:00",
-    "lane": "BELCAMP MD-RICHMOND VA"
-  },
-  {
     "pro": "51760",
     "status": "OPEN",
     "pu_date": "2026-12-11",
@@ -168,7 +151,7 @@
     "equipment": "26' Straight Box Truck",
     "weight_lbs": 9000,
     "carrier_rate": 350,
-    "updated_at": "2026-12-10T19:54:11.365419+00:00",
+    "updated_at": "2026-12-10T19:58:50.306779+00:00",
     "lane": "COLUMBUS GA-ATLANTA GA"
   },
   {
@@ -734,6 +717,23 @@
     "lane": "COLUMBIA SC-ATLANTA GA"
   },
   {
+    "pro": "51655",
+    "status": "RELEASED",
+    "pu_date": "2026-12-04",
+    "pu_city": "PHENIX CITY",
+    "pu_state": "AL",
+    "pu_hours": "0800-1200",
+    "del_date": "2026-12-07",
+    "del_city": "ROCKLAND",
+    "del_state": "ME",
+    "del_hours": "1200-1400",
+    "equipment": "Van",
+    "weight_lbs": 40000,
+    "carrier_rate": 4200,
+    "updated_at": "2026-12-09T14:04:30.088579+00:00",
+    "lane": "PHENIX CITY AL-ROCKLAND ME"
+  },
+  {
     "pro": "51666",
     "status": "RELEASED",
     "pu_date": "2026-12-04",
@@ -901,6 +901,23 @@
     "weight_lbs": 44000,
     "carrier_rate": 900,
     "updated_at": "2026-12-10T19:35:40.437325+00:00",
+    "lane": "COLUMBIA SC-ATLANTA GA"
+  },
+  {
+    "pro": "51742",
+    "status": "COVERED",
+    "pu_date": "2026-12-11",
+    "pu_city": "COLUMBIA",
+    "pu_state": "SC",
+    "pu_hours": "0730-1530",
+    "del_date": "2026-12-14",
+    "del_city": "ATLANTA",
+    "del_state": "GA",
+    "del_hours": "0800-1600",
+    "equipment": "Flatbed",
+    "weight_lbs": 44000,
+    "carrier_rate": 900,
+    "updated_at": "2026-12-10T19:56:57.516552+00:00",
     "lane": "COLUMBIA SC-ATLANTA GA"
   }
 ]
