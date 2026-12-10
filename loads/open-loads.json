@@ -46,8 +46,8 @@
     "del_hours": "0800-0900",
     "equipment": "Van",
     "weight_lbs": 20000,
-    "carrier_rate": null,
-    "updated_at": "2026-12-10T13:55:15.537697+00:00",
+    "carrier_rate": 5700,
+    "updated_at": "2026-12-10T13:58:16.107376+00:00",
     "lane": "BELCAMP MD-CHEYENNE WY"
   },
   {
