@@ -53,23 +53,6 @@
     "lane": "MEMPHIS TN-SUMTER SC"
   },
   {
-    "pro": "51729",
-    "status": "OPEN",
-    "pu_date": "2026-12-11",
-    "pu_city": "PHENIX CITY",
-    "pu_state": "AL",
-    "pu_hours": "0800-1200",
-    "del_date": "2026-12-14",
-    "del_city": "ROCKLAND",
-    "del_state": "ME",
-    "del_hours": "1200-1400",
-    "equipment": "Van",
-    "weight_lbs": 40000,
-    "carrier_rate": 4200,
-    "updated_at": "2026-12-10T20:00:00.328823+00:00",
-    "lane": "PHENIX CITY AL-ROCKLAND ME"
-  },
-  {
     "pro": "51751",
     "status": "OPEN",
     "pu_date": "2026-12-11",
@@ -289,7 +272,7 @@
     "equipment": "Van",
     "weight_lbs": 43000,
     "carrier_rate": 1600,
-    "updated_at": "2026-12-10T21:39:59.474345+00:00",
+    "updated_at": "2026-12-10T21:42:52.724297+00:00",
     "lane": "SOUTH BOSTON VA-HALEYVILLE AL"
   },
   {
@@ -648,23 +631,6 @@
     "carrier_rate": 2100,
     "updated_at": "2026-12-09T13:59:33.768621+00:00",
     "lane": "OAKLAND TN-MONTICELLO IL"
-  },
-  {
-    "pro": "51655",
-    "status": "RELEASED",
-    "pu_date": "2026-12-04",
-    "pu_city": "PHENIX CITY",
-    "pu_state": "AL",
-    "pu_hours": "0800-1200",
-    "del_date": "2026-12-07",
-    "del_city": "ROCKLAND",
-    "del_state": "ME",
-    "del_hours": "1200-1400",
-    "equipment": "Van",
-    "weight_lbs": 40000,
-    "carrier_rate": 4200,
-    "updated_at": "2026-12-09T14:04:30.088579+00:00",
-    "lane": "PHENIX CITY AL-ROCKLAND ME"
   },
   {
     "pro": "51666",
