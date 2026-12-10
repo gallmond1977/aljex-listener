@@ -130,11 +130,11 @@
     "del_date": "2026-12-14",
     "del_city": "ALBUQUERQUE",
     "del_state": "NM",
-    "del_hours": "CALL!",
+    "del_hours": "0800",
     "equipment": "Van",
     "weight_lbs": 35000,
     "carrier_rate": 4700,
-    "updated_at": "2026-12-10T19:23:26.808259+00:00",
+    "updated_at": "2026-12-10T19:42:16.355512+00:00",
     "lane": "BELCAMP MD-ALBUQUERQUE NM"
   },
   {
@@ -820,7 +820,7 @@
   },
   {
     "pro": "51566",
-    "status": "PICKUP",
+    "status": "LOADED",
     "pu_date": "2026-12-10",
     "pu_city": "WINCHESTER",
     "pu_state": "KY",
@@ -832,7 +832,7 @@
     "equipment": "Van",
     "weight_lbs": 15149,
     "carrier_rate": 2600,
-    "updated_at": "2026-12-10T19:05:49.860356+00:00",
+    "updated_at": "2026-12-10T19:45:00.798520+00:00",
     "lane": "WINCHESTER KY-BURLINGTON NJ"
   },
   {
