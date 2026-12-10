@@ -191,23 +191,6 @@
     "lane": "MOUNT STERLING KY-JOLIET IL"
   },
   {
-    "pro": "51729",
-    "status": "OPEN",
-    "pu_date": "2026-12-11",
-    "pu_city": "PHENIX CITY",
-    "pu_state": "AL",
-    "pu_hours": "0800-1200",
-    "del_date": "2026-12-14",
-    "del_city": "ROCKLAND",
-    "del_state": "ME",
-    "del_hours": "1200-1400",
-    "equipment": "Van",
-    "weight_lbs": 40000,
-    "carrier_rate": 4200,
-    "updated_at": "2026-12-10T14:05:47.997211+00:00",
-    "lane": "PHENIX CITY AL-ROCKLAND ME"
-  },
-  {
     "pro": "51391",
     "status": "OPEN",
     "pu_date": "2026-12-14",
@@ -497,23 +480,6 @@
     "lane": "COLUMBIA SC-ATLANTA GA"
   },
   {
-    "pro": "51655",
-    "status": "RELEASED",
-    "pu_date": "2026-12-04",
-    "pu_city": "PHENIX CITY",
-    "pu_state": "AL",
-    "pu_hours": "0800-1200",
-    "del_date": "2026-12-07",
-    "del_city": "ROCKLAND",
-    "del_state": "ME",
-    "del_hours": "1200-1400",
-    "equipment": "Van",
-    "weight_lbs": 40000,
-    "carrier_rate": 4200,
-    "updated_at": "2026-12-09T14:04:30.088579+00:00",
-    "lane": "PHENIX CITY AL-ROCKLAND ME"
-  },
-  {
     "pro": "51642",
     "status": "RELEASED",
     "pu_date": "2026-12-07",
@@ -747,8 +713,8 @@
     "del_hours": "0700-1500",
     "equipment": "Flatbed w/ Tarps",
     "weight_lbs": 42000,
-    "carrier_rate": 3000,
-    "updated_at": "2026-12-10T14:15:35.224804+00:00",
+    "carrier_rate": 3200,
+    "updated_at": "2026-12-10T14:19:35.558291+00:00",
     "lane": "ALPHARETTA GA-BELCAMP MD"
   }
 ]
