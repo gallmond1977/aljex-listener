@@ -81,7 +81,7 @@
     "equipment": "Flatbed",
     "weight_lbs": 42000,
     "carrier_rate": 6000,
-    "updated_at": "2026-12-10T16:24:47.251099+00:00",
+    "updated_at": "2026-12-10T16:32:35.449158+00:00",
     "lane": "ROANOKE AL-CONCORD NH"
   },
   {
@@ -647,7 +647,7 @@
     "equipment": "Van",
     "weight_lbs": 15149,
     "carrier_rate": 2600,
-    "updated_at": "2026-12-10T16:28:17.740013+00:00",
+    "updated_at": "2026-12-10T16:30:57.186556+00:00",
     "lane": "WINCHESTER KY-BURLINGTON NJ"
   },
   {
