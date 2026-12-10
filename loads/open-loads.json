@@ -51,6 +51,23 @@
     "lane": "BELCAMP MD-CHEYENNE WY"
   },
   {
+    "pro": "51740",
+    "status": "OPEN",
+    "pu_date": "2026-12-10",
+    "pu_city": "RICHMOND",
+    "pu_state": "VA",
+    "pu_hours": "0900-1200",
+    "del_date": "2026-12-10",
+    "del_city": "FABER",
+    "del_state": "VA",
+    "del_hours": "0700-1200",
+    "equipment": "26' Straight Box Truck",
+    "weight_lbs": 5000,
+    "carrier_rate": 300,
+    "updated_at": "2026-12-10T14:50:20.594411+00:00",
+    "lane": "RICHMOND VA-FABER VA"
+  },
+  {
     "pro": "8890480",
     "status": "OPEN",
     "spot": true,
@@ -205,7 +222,7 @@
     "equipment": "Flatbed Hot Shot",
     "weight_lbs": 16000,
     "carrier_rate": 800,
-    "updated_at": "2026-12-10T14:45:14.755886+00:00",
+    "updated_at": "2026-12-10T14:50:14.947437+00:00",
     "lane": "COLUMBUS GA-BLUFFTON SC"
   },
   {
