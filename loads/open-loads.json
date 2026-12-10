@@ -155,6 +155,23 @@
     "lane": "BELCAMP MD-RICHMOND VA"
   },
   {
+    "pro": "51760",
+    "status": "OPEN",
+    "pu_date": "2026-12-11",
+    "pu_city": "COLUMBUS",
+    "pu_state": "GA",
+    "pu_hours": "0900",
+    "del_date": "2026-12-11",
+    "del_city": "ATLANTA",
+    "del_state": "GA",
+    "del_hours": "0800-1500",
+    "equipment": "26' Straight Box Truck",
+    "weight_lbs": 9000,
+    "carrier_rate": 350,
+    "updated_at": "2026-12-10T19:54:11.365419+00:00",
+    "lane": "COLUMBUS GA-ATLANTA GA"
+  },
+  {
     "pro": "8890489",
     "status": "OPEN",
     "spot": true,
@@ -732,6 +749,23 @@
     "carrier_rate": 2900,
     "updated_at": "2026-12-08T14:34:16.067906+00:00",
     "lane": "OAKLAND TN-SALISBURY NC"
+  },
+  {
+    "pro": "51669",
+    "status": "RELEASED",
+    "pu_date": "2026-12-04",
+    "pu_city": "COLUMBUS",
+    "pu_state": "GA",
+    "pu_hours": "0800-1000",
+    "del_date": "2026-12-04",
+    "del_city": "ATLANTA",
+    "del_state": "GA",
+    "del_hours": "0800-1500",
+    "equipment": "26' Straight Box Truck",
+    "weight_lbs": 9000,
+    "carrier_rate": 400,
+    "updated_at": "2026-12-07T12:27:33.076816+00:00",
+    "lane": "COLUMBUS GA-ATLANTA GA"
   },
   {
     "pro": "51642",
