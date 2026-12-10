@@ -122,23 +122,6 @@
     "lane": "OLD FORT NC-COLUMBUS GA"
   },
   {
-    "pro": "51749",
-    "status": "OPEN",
-    "pu_date": "2026-12-11",
-    "pu_city": "WINCHESTER",
-    "pu_state": "KY",
-    "pu_hours": "",
-    "del_date": "",
-    "del_city": "JOLIET",
-    "del_state": "IL",
-    "del_hours": "",
-    "equipment": "Van",
-    "weight_lbs": 11280,
-    "carrier_rate": null,
-    "updated_at": "2026-12-10T17:26:49.981453+00:00",
-    "lane": "WINCHESTER KY-JOLIET IL"
-  },
-  {
     "pro": "8890489",
     "status": "OPEN",
     "spot": true,
@@ -257,6 +240,23 @@
     "carrier_rate": null,
     "updated_at": "2026-12-10T16:49:34.987663+00:00",
     "lane": "WINCHESTER KY-RIVERSIDE CA"
+  },
+  {
+    "pro": "51749",
+    "status": "OPEN",
+    "pu_date": "2026-12-14",
+    "pu_city": "WINCHESTER",
+    "pu_state": "KY",
+    "pu_hours": "",
+    "del_date": "2026-12-14",
+    "del_city": "JOLIET",
+    "del_state": "IL",
+    "del_hours": "2130",
+    "equipment": "Van",
+    "weight_lbs": 11280,
+    "carrier_rate": 1000,
+    "updated_at": "2026-12-10T17:49:40.808847+00:00",
+    "lane": "WINCHESTER KY-JOLIET IL"
   },
   {
     "pro": "51744",
@@ -629,7 +629,7 @@
     "equipment": "Van",
     "weight_lbs": 15149,
     "carrier_rate": 2600,
-    "updated_at": "2026-12-10T17:35:03.810182+00:00",
+    "updated_at": "2026-12-10T17:48:44.257148+00:00",
     "lane": "WINCHESTER KY-BURLINGTON NJ"
   },
   {
