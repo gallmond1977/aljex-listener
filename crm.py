@@ -771,13 +771,27 @@ def modify_customer_contacts(customer_id):
 
     elif action == "delete":
         contact_id = body.get("contact_id")
+        _ensure_contact_deletions_table(conn)
+        row = conn.execute(
+            "SELECT * FROM customer_contacts WHERE id = ? AND customer_id = ?",
+            (contact_id, customer_id),
+        ).fetchone()
+        if row:
+            conn.execute(
+                """
+                INSERT INTO contact_deletions (customer_id, contact_id, name, phone, email, source, deleted_by, deleted_at)
+                VALUES (?, ?, ?, ?, ?, 'crm', ?, ?)
+                """,
+                (customer_id, row["id"], row["name"], row["phone"], row["email"],
+                 str(body.get("deleted_by", "")).strip()[:80], now),
+            )
         conn.execute(
             "DELETE FROM customer_contacts WHERE id = ? AND customer_id = ?",
             (contact_id, customer_id),
         )
         conn.commit()
         conn.close()
-        return jsonify({"status": "ok"})
+        return jsonify({"status": "ok", "deleted": 1 if row else 0})
 
     elif action == "make_primary":
         contact_id = body.get("contact_id")
@@ -792,6 +806,71 @@ def modify_customer_contacts(customer_id):
 
     conn.close()
     return jsonify({"error": "unknown action"}), 400
+
+
+def _ensure_contact_deletions_table(conn):
+    """Log of contacts deleted in the CRM (Gene, 12/10 12:35 PM: "I also need a
+    way to delete contacts if needed"). Keeps who deleted which contact and when,
+    and is what stops a deleted contact from coming back: the bulk import skips
+    a contact that matches a logged deletion, and the customer page hides the
+    read-only "From Aljex" contact when it matches one."""
+    conn.execute(
+        """
+        CREATE TABLE IF NOT EXISTS contact_deletions (
+            id INTEGER PRIMARY KEY AUTOINCREMENT,
+            customer_id TEXT NOT NULL,
+            contact_id INTEGER,
+            name TEXT,
+            phone TEXT,
+            email TEXT,
+            source TEXT,
+            deleted_by TEXT,
+            deleted_at TEXT
+        )
+        """
+    )
+
+
+def _contact_key(name, phone, email):
+    digits = "".join(ch for ch in str(phone or "") if ch.isdigit())
+    if len(digits) == 11 and digits.startswith("1"):
+        digits = digits[1:]
+    return (str(name or "").strip().upper(), digits, str(email or "").strip().lower())
+
+
+@crm_bp.route("/contact-deletions", methods=["GET"])
+@requires_auth
+def get_contact_deletions():
+    conn = get_db()
+    _ensure_contact_deletions_table(conn)
+    rows = conn.execute("SELECT * FROM contact_deletions ORDER BY id").fetchall()
+    conn.close()
+    return jsonify([dict(r) for r in rows])
+
+
+@crm_bp.route("/contact-deletions", methods=["POST"])
+@requires_auth
+def log_aljex_contact_deletion():
+    """Hides the read-only contact that comes from the Aljex customer record
+    (shown as "From Aljex" when the customer has no CRM contacts). Nothing in
+    Aljex changes. Body: {"customer_id", "name", "phone", "email", "deleted_by"}."""
+    body = request.get_json(force=True, silent=True) or {}
+    customer_id = str(body.get("customer_id", "")).strip()
+    if not customer_id:
+        return jsonify({"error": "customer_id is required"}), 400
+    conn = get_db()
+    _ensure_contact_deletions_table(conn)
+    conn.execute(
+        """
+        INSERT INTO contact_deletions (customer_id, contact_id, name, phone, email, source, deleted_by, deleted_at)
+        VALUES (?, NULL, ?, ?, ?, 'aljex', ?, ?)
+        """,
+        (customer_id, body.get("name", ""), body.get("phone", ""), body.get("email", ""),
+         str(body.get("deleted_by", "")).strip()[:80], datetime.now(timezone.utc).isoformat()),
+    )
+    conn.commit()
+    conn.close()
+    return jsonify({"status": "ok", "customer_id": customer_id})
 
 
 @crm_bp.route("/customer-contacts/<path:_subpath>", methods=["OPTIONS"])
@@ -876,7 +955,16 @@ def bulk_import_service_data():
         ).fetchone()["c"]
 
         if existing_count == 0:
+            _ensure_contact_deletions_table(conn)
+            deleted_keys = {
+                _contact_key(d["name"], d["phone"], d["email"])
+                for d in conn.execute(
+                    "SELECT name, phone, email FROM contact_deletions WHERE customer_id = ?", (customer_id,)
+                ).fetchall()
+            }
             for contact in rec.get("contacts", []):
+                if _contact_key(contact.get("name"), contact.get("phone"), contact.get("email")) in deleted_keys:
+                    continue  # deleted in the CRM on purpose; don't bring it back
                 conn.execute(
                     """
                     INSERT INTO customer_contacts (customer_id, name, phone, email, is_primary, updated_at)

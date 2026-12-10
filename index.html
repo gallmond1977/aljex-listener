@@ -1891,6 +1891,7 @@
   let serviceAssignments = {};
   let serviceNotesByCustomer = {};
   let contactsByCustomer = {};
+  let contactDeletionsByCustomer = {};
   // Parent accounts: location customer id -> { parent_id, location_label, ... }
   let parentLinks = {};
   let loadCountByCustomer = {};
@@ -2011,7 +2012,7 @@
   }
 
   async function loadAll() {
-    const [custRes, repRes, loadRes, notesRes, leadsStatusRes, assignRes, serviceAssignRes, serviceNotesRes, contactsRes, deletedLeadsRes, manualLeadsRes, leadQuotesRes, noteHistRes, deadRes, rareRes, parentLinksRes] = await Promise.all([
+    const [custRes, repRes, loadRes, notesRes, leadsStatusRes, assignRes, serviceAssignRes, serviceNotesRes, contactsRes, deletedLeadsRes, manualLeadsRes, leadQuotesRes, noteHistRes, deadRes, rareRes, parentLinksRes, contactDelRes] = await Promise.all([
       fetchJson("/records/customers?limit=all"),
       fetchJson("/records/salesreps?limit=all"),
       fetchJson("/records/loads?limit=all"),
@@ -2028,6 +2029,7 @@
       fetchJsonOptional("/dead-customers", []),
       fetchJsonOptional("/rarely-ships", []),
       fetchJsonOptional("/parent-links", []),
+      fetchJsonOptional("/contact-deletions", []),
     ]);
 
     customers = custRes.map(r => r.data);
@@ -2082,6 +2084,10 @@
     });
 
     deletedLeadKeys = new Set(deletedLeadsRes.map(d => d.lead_key));
+    contactDeletionsByCustomer = {};
+    (contactDelRes || []).forEach(d => {
+      (contactDeletionsByCustomer[String(d.customer_id)] = contactDeletionsByCustomer[String(d.customer_id)] || []).push(d);
+    });
     manualLeads = manualLeadsRes;
 
     parentLinks = {};
@@ -6074,6 +6080,7 @@
           </div>
           <div class="cp-contact-actions">
             ${ct.is_primary ? '<span class="chip also">Main contact</span>' : `<button class="btn-link" onclick="makeContactPrimary('${safe}', ${id})">Make main contact</button>`}
+            <button class="btn-link contact-delete" style="color:var(--alert-red)" onclick="deleteCustomerContact('${safe}', ${id})">Delete</button>
             
           </div>
           ${contactFollowupNote(ct)}
@@ -6081,8 +6088,9 @@
       }).join('');
     } else {
       const al = [c.contact1, formatPhone(c.phone1), c.email1].filter(Boolean);
-      contactsInner = al.length
-        ? `<div class="cp-contact"><div class="ct-name">${escapeHtml(c.contact1 || '—')}</div>${c.phone1 ? `<div class="ct-line">${phoneLinkHtml(c.phone1)}</div>` : ''}${c.email1 ? `<div class="ct-line">${emailLinkHtml(c.email1)}</div>` : ''}<div class="ct-sub">From Aljex</div></div>`
+      const aljexDeleted = aljexContactWasDeleted(cid, c);
+      contactsInner = al.length && !aljexDeleted
+        ? `<div class="cp-contact"><div class="ct-name">${escapeHtml(c.contact1 || '—')}</div>${c.phone1 ? `<div class="ct-line">${phoneLinkHtml(c.phone1)}</div>` : ''}${c.email1 ? `<div class="ct-line">${emailLinkHtml(c.email1)}</div>` : ''}<div class="ct-sub">From Aljex</div><div class="cp-contact-actions"><button class="btn-link contact-delete" style="color:var(--alert-red)" onclick="deleteAljexContact('${safe}')">Delete</button></div></div>`
         : `<p class="empty" style="padding:6px 0">No contacts yet.</p>`;
     }
     const contactsHtml = `<div class="cp-box">
@@ -6376,6 +6384,71 @@
     } catch (err) {}
     // Signed in earlier in this tab under the old session-only login.
     try { return sessionStorage.getItem('crmAuth') || null; } catch (err) { return null; }
+  }
+
+  // ---------------------------------------------------------------
+  // Delete a contact (Gene, 12/10 12:35 PM: "I also need a way to delete
+  // contacts if needed"). Deletes only that CRM contact, after a confirm.
+  // The server logs who deleted it and when (contact_deletions) and uses
+  // that log so the contact isn't brought back by the bulk import. The
+  // read-only "From Aljex" contact can be hidden the same way; nothing in
+  // Aljex changes.
+  // ---------------------------------------------------------------
+  function contactKeyOf(name, phone, email) {
+    let digits = String(phone || '').replace(/\D/g, '');
+    if (digits.length === 11 && digits.startsWith('1')) digits = digits.slice(1);
+    return [String(name || '').trim().toUpperCase(), digits, String(email || '').trim().toLowerCase()].join('|');
+  }
+  function aljexContactWasDeleted(cid, c) {
+    const list = contactDeletionsByCustomer[String(cid)] || [];
+    const key = contactKeyOf(c.contact1, c.phone1, c.email1);
+    return list.some(d => contactKeyOf(d.name, d.phone, d.email) === key);
+  }
+  function whoIsDeleting() {
+    const a = document.getElementById('service-whoami-select');
+    const b = document.getElementById('whoami-select');
+    return ((a && a.value) || (b && b.value) || '').trim();
+  }
+  function rememberContactDeletion(cid, d) {
+    const k = String(cid);
+    (contactDeletionsByCustomer[k] = contactDeletionsByCustomer[k] || []).push(d);
+  }
+  async function deleteCustomerContact(cid, contactId) {
+    const list = contactsByCustomer[cid] || [];
+    const ct = list.find(x => Number(x.id) === Number(contactId));
+    if (!ct) return;
+    const name = displayName(ct.name || '', true) || 'this contact';
+    if (!await askConfirm(`Delete contact ${name}?`, 'Delete')) return;
+    try {
+      const res = await fetch(endpoint + "/customer-contacts/" + encodeURIComponent(cid), {
+        method: "POST", headers: jsonHeaders(),
+        body: JSON.stringify({ action: "delete", contact_id: contactId, deleted_by: whoIsDeleting() }),
+      });
+      if (!res.ok) throw new Error("delete failed: " + res.status);
+      contactsByCustomer[cid] = list.filter(x => Number(x.id) !== Number(contactId));
+      rememberContactDeletion(cid, { customer_id: cid, contact_id: contactId, name: ct.name, phone: ct.phone, email: ct.email, source: 'crm' });
+      if (currentTab === 'customer') renderCustomerPage();
+      showToast(`Deleted contact ${name}.`);
+    } catch (e) {
+      showToast("Couldn't delete that contact. Try again.");
+    }
+  }
+  async function deleteAljexContact(cid) {
+    const c = customers.find(x => String(x.id) === String(cid)) || {};
+    const name = displayName(c.contact1 || '', true) || 'this contact';
+    if (!await askConfirm(`Delete contact ${name}?\n\nThis hides the contact that comes from Aljex on this page. Nothing in Aljex changes.`, 'Delete')) return;
+    try {
+      const res = await fetch(endpoint + "/contact-deletions", {
+        method: "POST", headers: jsonHeaders(),
+        body: JSON.stringify({ customer_id: cid, name: c.contact1 || '', phone: c.phone1 || '', email: c.email1 || '', deleted_by: whoIsDeleting() }),
+      });
+      if (!res.ok) throw new Error("delete failed: " + res.status);
+      rememberContactDeletion(cid, { customer_id: cid, name: c.contact1 || '', phone: c.phone1 || '', email: c.email1 || '', source: 'aljex' });
+      if (currentTab === 'customer') renderCustomerPage();
+      showToast(`Deleted contact ${name}.`);
+    } catch (e) {
+      showToast("Couldn't delete that contact. Try again.");
+    }
   }
 
   // Runs once on load: if this browser signed in within the last 12 hours,
