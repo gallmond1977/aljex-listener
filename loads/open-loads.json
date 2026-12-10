@@ -450,7 +450,7 @@
     "pu_date": "2026-12-18",
     "pu_city": "ATLANTA",
     "pu_state": "GA",
-    "pu_hours": "REQ",
+    "pu_hours": "0700",
     "del_date": "2026-12-18",
     "del_city": "DECATUR",
     "del_state": "GA",
@@ -458,7 +458,7 @@
     "equipment": "Reefer",
     "weight_lbs": 21300,
     "carrier_rate": 450,
-    "updated_at": "2026-12-10T19:29:23.486093+00:00",
+    "updated_at": "2026-12-10T19:46:04.313153+00:00",
     "lane": "ATLANTA GA-DECATUR GA"
   },
   {
@@ -467,7 +467,7 @@
     "pu_date": "2026-12-18",
     "pu_city": "ATLANTA",
     "pu_state": "GA",
-    "pu_hours": "REQ",
+    "pu_hours": "0730",
     "del_date": "2026-12-18",
     "del_city": "DECATUR",
     "del_state": "GA",
@@ -475,7 +475,7 @@
     "equipment": "Reefer",
     "weight_lbs": 21264,
     "carrier_rate": 450,
-    "updated_at": "2026-12-10T19:30:01.307528+00:00",
+    "updated_at": "2026-12-10T19:46:13.018555+00:00",
     "lane": "ATLANTA GA-DECATUR GA"
   },
   {
