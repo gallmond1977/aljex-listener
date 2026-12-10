@@ -101,7 +101,7 @@
     "equipment": "Flatbed",
     "weight_lbs": 42000,
     "carrier_rate": 6100,
-    "updated_at": "2026-12-09T21:04:01.411710+00:00",
+    "updated_at": "2026-12-10T14:43:13.065652+00:00",
     "lane": "ROANOKE AL-CONCORD NH"
   },
   {
@@ -119,7 +119,7 @@
     "equipment": "Flatbed",
     "weight_lbs": 42000,
     "carrier_rate": 7100,
-    "updated_at": "2026-12-09T21:04:36.997304+00:00",
+    "updated_at": "2026-12-10T14:43:15.370622+00:00",
     "lane": "ROANOKE AL-WATERVILLE ME"
   },
   {
@@ -189,6 +189,24 @@
     "carrier_rate": 1000,
     "updated_at": "2026-12-09T16:03:07.307934+00:00",
     "lane": "MOUNT STERLING KY-JOLIET IL"
+  },
+  {
+    "pro": "8890489",
+    "status": "OPEN",
+    "spot": true,
+    "pu_date": "2026-12-11",
+    "pu_city": "COLUMBUS",
+    "pu_state": "GA",
+    "pu_hours": "",
+    "del_date": "2026-12-12",
+    "del_city": "BLUFFTON",
+    "del_state": "SC",
+    "del_hours": "",
+    "equipment": "Flatbed Hot Shot",
+    "weight_lbs": 16000,
+    "carrier_rate": 800,
+    "updated_at": "2026-12-10T14:45:14.755886+00:00",
+    "lane": "COLUMBUS GA-BLUFFTON SC"
   },
   {
     "pro": "51391",
