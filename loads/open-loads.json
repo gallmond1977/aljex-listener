@@ -281,15 +281,15 @@
     "pu_date": "2026-12-14",
     "pu_city": "WINCHESTER",
     "pu_state": "KY",
-    "pu_hours": "",
+    "pu_hours": "1300-1500",
     "del_date": "2026-12-15",
     "del_city": "MOUNT STERLING",
     "del_state": "IL",
     "del_hours": "1430",
     "equipment": "Van",
     "weight_lbs": 9640,
-    "carrier_rate": null,
-    "updated_at": "2026-12-10T13:21:51.471969+00:00",
+    "carrier_rate": 1900,
+    "updated_at": "2026-12-10T13:28:07.055550+00:00",
     "lane": "WINCHESTER KY-MOUNT STERLING IL"
   },
   {
