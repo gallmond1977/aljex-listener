@@ -81,7 +81,7 @@
     "equipment": "Flatbed",
     "weight_lbs": 42000,
     "carrier_rate": 6000,
-    "updated_at": "2026-12-10T16:40:40.722365+00:00",
+    "updated_at": "2026-12-10T16:47:25.632086+00:00",
     "lane": "ROANOKE AL-CONCORD NH"
   },
   {
@@ -243,23 +243,6 @@
     "lane": "RICHMOND VA-FISHERS ISLAND NY"
   },
   {
-    "pro": "51734",
-    "status": "OPEN",
-    "pu_date": "2026-12-14",
-    "pu_city": "ALPHARETTA",
-    "pu_state": "GA",
-    "pu_hours": "1200-1600",
-    "del_date": "2026-12-15",
-    "del_city": "BELCAMP",
-    "del_state": "MD",
-    "del_hours": "0700-1500",
-    "equipment": "Flatbed w/ Tarps",
-    "weight_lbs": 42000,
-    "carrier_rate": 3000,
-    "updated_at": "2026-12-09T18:48:01.349553+00:00",
-    "lane": "ALPHARETTA GA-BELCAMP MD"
-  },
-  {
     "pro": "51736",
     "status": "OPEN",
     "pu_date": "2026-12-14",
@@ -307,7 +290,7 @@
     "equipment": "Van",
     "weight_lbs": 9114,
     "carrier_rate": null,
-    "updated_at": "2026-12-10T16:36:23.942074+00:00",
+    "updated_at": "2026-12-10T16:49:34.987663+00:00",
     "lane": "WINCHESTER KY-RIVERSIDE CA"
   },
   {
@@ -566,57 +549,6 @@
     "lane": "COLUMBUS GA-COLUMBUS GA"
   },
   {
-    "pro": "51673",
-    "status": "DELIVERED",
-    "pu_date": "2026-12-07",
-    "pu_city": "ALPHARETTA",
-    "pu_state": "GA",
-    "pu_hours": "0900-1600",
-    "del_date": "2026-12-08",
-    "del_city": "BELCAMP",
-    "del_state": "MD",
-    "del_hours": "0700-1500",
-    "equipment": "Flatbed w/ Tarps",
-    "weight_lbs": 42000,
-    "carrier_rate": 3000,
-    "updated_at": "2026-12-08T18:59:00.075612+00:00",
-    "lane": "ALPHARETTA GA-BELCAMP MD"
-  },
-  {
-    "pro": "51679",
-    "status": "RELEASED",
-    "pu_date": "2026-12-07",
-    "pu_city": "ALPHARETTA",
-    "pu_state": "GA",
-    "pu_hours": "0900-1600",
-    "del_date": "2026-12-08",
-    "del_city": "BELCAMP",
-    "del_state": "MD",
-    "del_hours": "0700-1500",
-    "equipment": "Flatbed w/ Tarps",
-    "weight_lbs": 42000,
-    "carrier_rate": 3000,
-    "updated_at": "2026-12-08T15:20:48.394102+00:00",
-    "lane": "ALPHARETTA GA-BELCAMP MD"
-  },
-  {
-    "pro": "51674",
-    "status": "DELIVERED",
-    "pu_date": "2026-12-08",
-    "pu_city": "ALPHARETTA",
-    "pu_state": "GA",
-    "pu_hours": "0900-1600",
-    "del_date": "2026-12-09",
-    "del_city": "BELCAMP",
-    "del_state": "MD",
-    "del_hours": "0700-1500",
-    "equipment": "Flatbed w/ Tarps",
-    "weight_lbs": 42000,
-    "carrier_rate": 3000,
-    "updated_at": "2026-12-09T16:06:46.075848+00:00",
-    "lane": "ALPHARETTA GA-BELCAMP MD"
-  },
-  {
     "pro": "51709",
     "status": "DELIVERED",
     "pu_date": "2026-12-08",
@@ -666,39 +598,5 @@
     "carrier_rate": 1300,
     "updated_at": "2026-12-10T16:29:51.905329+00:00",
     "lane": "RICHMOND VA-FISHERS ISLAND NY"
-  },
-  {
-    "pro": "51732",
-    "status": "COVERED",
-    "pu_date": "2026-12-11",
-    "pu_city": "ALPHARETTA",
-    "pu_state": "GA",
-    "pu_hours": "0900-1600",
-    "del_date": "2026-12-14",
-    "del_city": "BELCAMP",
-    "del_state": "MD",
-    "del_hours": "0700-1500",
-    "equipment": "Flatbed w/ Tarps",
-    "weight_lbs": 42000,
-    "carrier_rate": 3000,
-    "updated_at": "2026-12-10T15:21:32.352331+00:00",
-    "lane": "ALPHARETTA GA-BELCAMP MD"
-  },
-  {
-    "pro": "51733",
-    "status": "COVERED",
-    "pu_date": "2026-12-14",
-    "pu_city": "ALPHARETTA",
-    "pu_state": "GA",
-    "pu_hours": "0900-1200",
-    "del_date": "2026-12-15",
-    "del_city": "BELCAMP",
-    "del_state": "MD",
-    "del_hours": "0700-1500",
-    "equipment": "Flatbed w/ Tarps",
-    "weight_lbs": 42000,
-    "carrier_rate": 3200,
-    "updated_at": "2026-12-10T15:00:33.899650+00:00",
-    "lane": "ALPHARETTA GA-BELCAMP MD"
   }
 ]
