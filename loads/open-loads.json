@@ -104,23 +104,6 @@
     "lane": "OAKLAND TN-PHENIX CITY AL"
   },
   {
-    "pro": "51756",
-    "status": "OPEN",
-    "pu_date": "2026-12-11",
-    "pu_city": "BELCAMP",
-    "pu_state": "MD",
-    "pu_hours": "0800-1100",
-    "del_date": "2026-12-14",
-    "del_city": "ALBUQUERQUE",
-    "del_state": "NM",
-    "del_hours": "0800",
-    "equipment": "Van",
-    "weight_lbs": 35000,
-    "carrier_rate": 5000,
-    "updated_at": "2026-12-10T20:20:36.947094+00:00",
-    "lane": "BELCAMP MD-ALBUQUERQUE NM"
-  },
-  {
     "pro": "51763",
     "status": "OPEN",
     "pu_date": "2026-12-11",
