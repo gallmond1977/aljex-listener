@@ -1,22 +1,5 @@
 [
   {
-    "pro": "51656",
-    "status": "OPEN",
-    "pu_date": "2026-12-10",
-    "pu_city": "CLAXTON",
-    "pu_state": "GA",
-    "pu_hours": "0800-1500",
-    "del_date": "2026-12-11",
-    "del_city": "CHARLESTON",
-    "del_state": "SC",
-    "del_hours": "0800-1400",
-    "equipment": "Van",
-    "weight_lbs": 44000,
-    "carrier_rate": 700,
-    "updated_at": "2026-12-09T20:49:22.234809+00:00",
-    "lane": "CLAXTON GA-CHARLESTON SC"
-  },
-  {
     "pro": "51665",
     "status": "OPEN",
     "pu_date": "2026-12-10",
