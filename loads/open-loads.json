@@ -34,23 +34,6 @@
     "lane": "MEMPHIS TN-SUMTER SC"
   },
   {
-    "pro": "51739",
-    "status": "OPEN",
-    "pu_date": "2026-12-10",
-    "pu_city": "BELCAMP",
-    "pu_state": "MD",
-    "pu_hours": "1300-1500",
-    "del_date": "2026-12-14",
-    "del_city": "CHEYENNE",
-    "del_state": "WY",
-    "del_hours": "0800-0900",
-    "equipment": "Van",
-    "weight_lbs": 20000,
-    "carrier_rate": 5700,
-    "updated_at": "2026-12-10T14:00:44.084272+00:00",
-    "lane": "BELCAMP MD-CHEYENNE WY"
-  },
-  {
     "pro": "51740",
     "status": "OPEN",
     "pu_date": "2026-12-10",
@@ -154,7 +137,7 @@
     "equipment": "Van",
     "weight_lbs": 41864,
     "carrier_rate": 1580,
-    "updated_at": "2026-12-10T14:53:06.457896+00:00",
+    "updated_at": "2026-12-10T15:02:56.437396+00:00",
     "lane": "SOUTH BOSTON VA-HALEYVILLE AL"
   },
   {
@@ -406,11 +389,11 @@
     "del_date": "",
     "del_city": "SPRINGDALE",
     "del_state": "AR",
-    "del_hours": "",
+    "del_hours": "NEEDED",
     "equipment": "26' Straight Box Truck",
     "weight_lbs": 4000,
     "carrier_rate": 1150,
-    "updated_at": "2026-12-09T20:52:30.647808+00:00",
+    "updated_at": "2026-12-10T15:02:18.453842+00:00",
     "lane": "MARIETTA GA-SPRINGDALE AR"
   },
   {
@@ -446,23 +429,6 @@
     "carrier_rate": 2950,
     "updated_at": "2026-12-04T12:29:44.856138+00:00",
     "lane": "WINCHESTER KY-BURLINGTON NJ"
-  },
-  {
-    "pro": "51634",
-    "status": "RELEASED",
-    "pu_date": "2026-12-01",
-    "pu_city": "BELCAMP",
-    "pu_state": "MD",
-    "pu_hours": "1200-1630",
-    "del_date": "2026-12-04",
-    "del_city": "CHEYENNE",
-    "del_state": "WY",
-    "del_hours": "0800-0900",
-    "equipment": "Van",
-    "weight_lbs": 20000,
-    "carrier_rate": 6000,
-    "updated_at": "2026-12-08T14:05:49.393856+00:00",
-    "lane": "BELCAMP MD-CHEYENNE WY"
   },
   {
     "pro": "51565",
@@ -767,7 +733,7 @@
     "equipment": "Flatbed w/ Tarps",
     "weight_lbs": 42000,
     "carrier_rate": 3200,
-    "updated_at": "2026-12-10T14:19:35.558291+00:00",
+    "updated_at": "2026-12-10T15:00:33.899650+00:00",
     "lane": "ALPHARETTA GA-BELCAMP MD"
   }
 ]
