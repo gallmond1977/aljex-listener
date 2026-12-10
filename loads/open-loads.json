@@ -68,6 +68,23 @@
     "lane": "COLUMBIA SC-ATLANTA GA"
   },
   {
+    "pro": "51745",
+    "status": "OPEN",
+    "pu_date": "2026-12-10",
+    "pu_city": "ROANOKE",
+    "pu_state": "AL",
+    "pu_hours": "0800-1430",
+    "del_date": "2026-12-14",
+    "del_city": "CONCORD",
+    "del_state": "NH",
+    "del_hours": "",
+    "equipment": "Flatbed",
+    "weight_lbs": 42000,
+    "carrier_rate": 6000,
+    "updated_at": "2026-12-10T16:10:45.270884+00:00",
+    "lane": "ROANOKE AL-CONCORD NH"
+  },
+  {
     "pro": "8890480",
     "status": "OPEN",
     "spot": true,
@@ -102,24 +119,6 @@
     "carrier_rate": 2550,
     "updated_at": "2026-12-09T21:04:51.169177+00:00",
     "lane": "TORONTO ON-BALL GROUND GA"
-  },
-  {
-    "pro": "8890487",
-    "status": "OPEN",
-    "spot": true,
-    "pu_date": "2026-12-10",
-    "pu_city": "ROANOKE",
-    "pu_state": "AL",
-    "pu_hours": "",
-    "del_date": "2026-12-11",
-    "del_city": "CONCORD",
-    "del_state": "NH",
-    "del_hours": "",
-    "equipment": "Flatbed",
-    "weight_lbs": 42000,
-    "carrier_rate": 6100,
-    "updated_at": "2026-12-10T14:43:13.065652+00:00",
-    "lane": "ROANOKE AL-CONCORD NH"
   },
   {
     "pro": "8890488",
@@ -310,6 +309,23 @@
     "carrier_rate": null,
     "updated_at": "2026-12-10T13:48:57.103881+00:00",
     "lane": "COLUMBUS GA-COLUMBUS GA"
+  },
+  {
+    "pro": "51746",
+    "status": "OPEN",
+    "pu_date": "2026-12-14",
+    "pu_city": "WINCHESTER",
+    "pu_state": "KY",
+    "pu_hours": "REQ",
+    "del_date": "2026-12-17",
+    "del_city": "MORENO VALLEY",
+    "del_state": "CA",
+    "del_hours": "APPT",
+    "equipment": "Van",
+    "weight_lbs": 9114,
+    "carrier_rate": null,
+    "updated_at": "2026-12-10T16:09:56.012139+00:00",
+    "lane": "WINCHESTER KY-MORENO VALLEY CA"
   },
   {
     "pro": "51744",
