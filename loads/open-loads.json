@@ -133,26 +133,9 @@
     "del_hours": "0800",
     "equipment": "Van",
     "weight_lbs": 35000,
-    "carrier_rate": 4700,
-    "updated_at": "2026-12-10T19:42:16.355512+00:00",
+    "carrier_rate": 4900,
+    "updated_at": "2026-12-10T20:05:55.809009+00:00",
     "lane": "BELCAMP MD-ALBUQUERQUE NM"
-  },
-  {
-    "pro": "51760",
-    "status": "OPEN",
-    "pu_date": "2026-12-11",
-    "pu_city": "COLUMBUS",
-    "pu_state": "GA",
-    "pu_hours": "0900",
-    "del_date": "2026-12-11",
-    "del_city": "ATLANTA",
-    "del_state": "GA",
-    "del_hours": "0800-1500",
-    "equipment": "26' Straight Box Truck",
-    "weight_lbs": 9000,
-    "carrier_rate": 350,
-    "updated_at": "2026-12-10T19:58:50.306779+00:00",
-    "lane": "COLUMBUS GA-ATLANTA GA"
   },
   {
     "pro": "8890489",
@@ -307,6 +290,23 @@
     "carrier_rate": 1600,
     "updated_at": "2026-12-10T19:05:31.700881+00:00",
     "lane": "SOUTH BOSTON VA-HALEYVILLE AL"
+  },
+  {
+    "pro": "51761",
+    "status": "OPEN",
+    "pu_date": "2026-12-14",
+    "pu_city": "BELCAMP",
+    "pu_state": "MD",
+    "pu_hours": "1300-1500",
+    "del_date": "2026-12-15",
+    "del_city": "ALPHARETTA",
+    "del_state": "GA",
+    "del_hours": "0800-1500",
+    "equipment": "26' Straight Box Truck",
+    "weight_lbs": 5000,
+    "carrier_rate": 1150,
+    "updated_at": "2026-12-10T20:10:08.423347+00:00",
+    "lane": "BELCAMP MD-ALPHARETTA GA"
   },
   {
     "pro": "51744",
@@ -749,23 +749,6 @@
     "carrier_rate": 2900,
     "updated_at": "2026-12-08T14:34:16.067906+00:00",
     "lane": "OAKLAND TN-SALISBURY NC"
-  },
-  {
-    "pro": "51669",
-    "status": "RELEASED",
-    "pu_date": "2026-12-04",
-    "pu_city": "COLUMBUS",
-    "pu_state": "GA",
-    "pu_hours": "0800-1000",
-    "del_date": "2026-12-04",
-    "del_city": "ATLANTA",
-    "del_state": "GA",
-    "del_hours": "0800-1500",
-    "equipment": "26' Straight Box Truck",
-    "weight_lbs": 9000,
-    "carrier_rate": 400,
-    "updated_at": "2026-12-07T12:27:33.076816+00:00",
-    "lane": "COLUMBUS GA-ATLANTA GA"
   },
   {
     "pro": "51642",
