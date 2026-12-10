@@ -122,6 +122,23 @@
     "lane": "OLD FORT NC-COLUMBUS GA"
   },
   {
+    "pro": "51751",
+    "status": "OPEN",
+    "pu_date": "2026-12-11",
+    "pu_city": "OAKLAND",
+    "pu_state": "TN",
+    "pu_hours": "1000-1500",
+    "del_date": "2026-12-14",
+    "del_city": "SALISBURY",
+    "del_state": "NC",
+    "del_hours": "0600-1100",
+    "equipment": "Van Hazmat",
+    "weight_lbs": 44900,
+    "carrier_rate": 2800,
+    "updated_at": "2026-12-10T18:25:13.493278+00:00",
+    "lane": "OAKLAND TN-SALISBURY NC"
+  },
+  {
     "pro": "8890489",
     "status": "OPEN",
     "spot": true,
@@ -412,6 +429,23 @@
     "lane": "WINCHESTER KY-BURLINGTON NJ"
   },
   {
+    "pro": "51512",
+    "status": "RELEASED",
+    "pu_date": "2026-11-30",
+    "pu_city": "OAKLAND",
+    "pu_state": "TN",
+    "pu_hours": "1000-1500",
+    "del_date": "2026-12-01",
+    "del_city": "SALISBURY",
+    "del_state": "NC",
+    "del_hours": "0600-1100",
+    "equipment": "Van Hazmat",
+    "weight_lbs": 44900,
+    "carrier_rate": 2900,
+    "updated_at": "2026-12-08T14:36:11.797575+00:00",
+    "lane": "OAKLAND TN-SALISBURY NC"
+  },
+  {
     "pro": "51594",
     "status": "RELEASED",
     "pu_date": "2026-11-30",
@@ -529,6 +563,23 @@
     "carrier_rate": 900,
     "updated_at": "2026-12-07T17:45:07.962060+00:00",
     "lane": "COLUMBIA SC-ATLANTA GA"
+  },
+  {
+    "pro": "51666",
+    "status": "RELEASED",
+    "pu_date": "2026-12-04",
+    "pu_city": "OAKLAND",
+    "pu_state": "TN",
+    "pu_hours": "1000-1500",
+    "del_date": "2026-12-07",
+    "del_city": "SALISBURY",
+    "del_state": "NC",
+    "del_hours": "0600-1100",
+    "equipment": "Van Hazmat",
+    "weight_lbs": 44940,
+    "carrier_rate": 2900,
+    "updated_at": "2026-12-08T14:34:16.067906+00:00",
+    "lane": "OAKLAND TN-SALISBURY NC"
   },
   {
     "pro": "51642",
