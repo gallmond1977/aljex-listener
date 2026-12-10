@@ -87,23 +87,6 @@
     "lane": "OAKLAND TN-PHENIX CITY AL"
   },
   {
-    "pro": "51763",
-    "status": "OPEN",
-    "pu_date": "2026-12-11",
-    "pu_city": "MACON",
-    "pu_state": "GA",
-    "pu_hours": "0800-1500",
-    "del_date": "2026-12-14",
-    "del_city": "MOUNT CRAWFORD",
-    "del_state": "VA",
-    "del_hours": "0800",
-    "equipment": "Flatbed Hot Shot",
-    "weight_lbs": 687,
-    "carrier_rate": 1300,
-    "updated_at": "2026-12-10T21:59:51.875049+00:00",
-    "lane": "MACON GA-MOUNT CRAWFORD VA"
-  },
-  {
     "pro": "8890489",
     "status": "OPEN",
     "spot": true,
@@ -736,7 +719,7 @@
   },
   {
     "pro": "51718",
-    "status": "DELIVERED",
+    "status": "RELEASED",
     "pu_date": "2026-12-09",
     "pu_city": "BUFFALO",
     "pu_state": "NY",
@@ -748,7 +731,7 @@
     "equipment": "Van",
     "weight_lbs": 11500,
     "carrier_rate": 2000,
-    "updated_at": "2026-12-10T19:07:48.043263+00:00",
+    "updated_at": "2026-12-10T22:01:24.693482+00:00",
     "lane": "BUFFALO NY-BELCAMP MD"
   },
   {
