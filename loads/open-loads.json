@@ -70,23 +70,6 @@
     "lane": "PHENIX CITY AL-ROCKLAND ME"
   },
   {
-    "pro": "51743",
-    "status": "OPEN",
-    "pu_date": "2026-12-11",
-    "pu_city": "COLUMBIA",
-    "pu_state": "SC",
-    "pu_hours": "0730-1530",
-    "del_date": "2026-12-11",
-    "del_city": "ATLANTA",
-    "del_state": "GA",
-    "del_hours": "0800-1600",
-    "equipment": "Van",
-    "weight_lbs": 44000,
-    "carrier_rate": 900,
-    "updated_at": "2026-12-10T20:02:03.353688+00:00",
-    "lane": "COLUMBIA SC-ATLANTA GA"
-  },
-  {
     "pro": "51751",
     "status": "OPEN",
     "pu_date": "2026-12-11",
@@ -615,23 +598,6 @@
     "lane": "WINCHESTER KY-BURLINGTON NJ"
   },
   {
-    "pro": "51626",
-    "status": "RELEASED",
-    "pu_date": "2026-12-03",
-    "pu_city": "COLUMBIA",
-    "pu_state": "SC",
-    "pu_hours": "0730-1530",
-    "del_date": "2026-12-04",
-    "del_city": "ATLANTA",
-    "del_state": "GA",
-    "del_hours": "0800-1600",
-    "equipment": "Van",
-    "weight_lbs": 44000,
-    "carrier_rate": 875,
-    "updated_at": "2026-12-04T16:36:20.633206+00:00",
-    "lane": "COLUMBIA SC-ATLANTA GA"
-  },
-  {
     "pro": "51636",
     "status": "RELEASED",
     "pu_date": "2026-12-03",
@@ -698,23 +664,6 @@
     "carrier_rate": 450,
     "updated_at": "2026-12-08T14:07:15.040245+00:00",
     "lane": "ATLANTA GA-DECATUR GA"
-  },
-  {
-    "pro": "51627",
-    "status": "RELEASED",
-    "pu_date": "2026-12-04",
-    "pu_city": "COLUMBIA",
-    "pu_state": "SC",
-    "pu_hours": "0730-1530",
-    "del_date": "2026-12-07",
-    "del_city": "ATLANTA",
-    "del_state": "GA",
-    "del_hours": "0800-1600",
-    "equipment": "Van",
-    "weight_lbs": 44000,
-    "carrier_rate": 900,
-    "updated_at": "2026-12-07T17:45:07.962060+00:00",
-    "lane": "COLUMBIA SC-ATLANTA GA"
   },
   {
     "pro": "51655",
@@ -802,23 +751,6 @@
     "lane": "COLUMBUS GA-COLUMBUS GA"
   },
   {
-    "pro": "51709",
-    "status": "DELIVERED",
-    "pu_date": "2026-12-08",
-    "pu_city": "COLUMBIA",
-    "pu_state": "SC",
-    "pu_hours": "0730-1530",
-    "del_date": "2026-12-09",
-    "del_city": "ATLANTA",
-    "del_state": "GA",
-    "del_hours": "0800-1600",
-    "equipment": "Van",
-    "weight_lbs": 44000,
-    "carrier_rate": 850,
-    "updated_at": "2026-12-09T19:44:49.176193+00:00",
-    "lane": "COLUMBIA SC-ATLANTA GA"
-  },
-  {
     "pro": "51530",
     "status": "RELEASED",
     "pu_date": "2026-12-09",
@@ -868,39 +800,5 @@
     "carrier_rate": 1300,
     "updated_at": "2026-12-10T16:29:51.905329+00:00",
     "lane": "RICHMOND VA-FISHERS ISLAND NY"
-  },
-  {
-    "pro": "51710",
-    "status": "PICKUP",
-    "pu_date": "2026-12-10",
-    "pu_city": "COLUMBIA",
-    "pu_state": "SC",
-    "pu_hours": "0730-1530",
-    "del_date": "2026-12-11",
-    "del_city": "ATLANTA",
-    "del_state": "GA",
-    "del_hours": "0800-1600",
-    "equipment": "Van",
-    "weight_lbs": 44000,
-    "carrier_rate": 900,
-    "updated_at": "2026-12-10T19:35:40.437325+00:00",
-    "lane": "COLUMBIA SC-ATLANTA GA"
-  },
-  {
-    "pro": "51742",
-    "status": "COVERED",
-    "pu_date": "2026-12-11",
-    "pu_city": "COLUMBIA",
-    "pu_state": "SC",
-    "pu_hours": "0730-1530",
-    "del_date": "2026-12-14",
-    "del_city": "ATLANTA",
-    "del_state": "GA",
-    "del_hours": "0800-1600",
-    "equipment": "Flatbed",
-    "weight_lbs": 44000,
-    "carrier_rate": 900,
-    "updated_at": "2026-12-10T19:56:57.516552+00:00",
-    "lane": "COLUMBIA SC-ATLANTA GA"
   }
 ]
