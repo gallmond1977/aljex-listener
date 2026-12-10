@@ -1,22 +1,5 @@
 [
   {
-    "pro": "51665",
-    "status": "OPEN",
-    "pu_date": "2026-12-10",
-    "pu_city": "BELCAMP",
-    "pu_state": "MD",
-    "pu_hours": "0700-1500",
-    "del_date": "2026-12-14",
-    "del_city": "EL PASO",
-    "del_state": "TX",
-    "del_hours": "0630-1500",
-    "equipment": "Van",
-    "weight_lbs": 15000,
-    "carrier_rate": 4500,
-    "updated_at": "2026-12-10T13:17:01.239977+00:00",
-    "lane": "BELCAMP MD-EL PASO TX"
-  },
-  {
     "pro": "51710",
     "status": "OPEN",
     "pu_date": "2026-12-10",
@@ -323,7 +306,7 @@
     "equipment": "Van",
     "weight_lbs": 40000,
     "carrier_rate": null,
-    "updated_at": "2026-12-10T13:40:20.087656+00:00",
+    "updated_at": "2026-12-10T13:48:57.103881+00:00",
     "lane": "COLUMBUS GA-COLUMBUS GA"
   },
   {
@@ -714,7 +697,7 @@
     "equipment": "26' Straight Box Truck",
     "weight_lbs": 7700,
     "carrier_rate": 1300,
-    "updated_at": "2026-12-10T13:45:03.740371+00:00",
+    "updated_at": "2026-12-10T13:45:22.819017+00:00",
     "lane": "RICHMOND VA-FISHERS ISLAND NY"
   },
   {
