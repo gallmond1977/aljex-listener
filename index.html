@@ -1341,6 +1341,11 @@
     border-left: 2px solid var(--line); border-bottom: 2px solid var(--line); }
   .pa-status.nonext { background: transparent; color: var(--chalk-dim); font-weight: 500; padding-left: 0; }
   .days-calm { color: var(--chalk-dim); font-weight: 500; white-space: nowrap; }
+  /* Old loads (60+ days): same stacked layout as recent rows, days on top and MM/DD/YY below, in a calm grey. */
+  .days-calm-badge { background: var(--surface-2); color: var(--chalk-dim); border: 1px solid var(--line); }
+  .days-cell .days-date { white-space: nowrap; }
+  /* Next follow-up action pill: wrap instead of clipping. */
+  .my-customers-table .act-chip { white-space: normal; overflow: visible; text-overflow: clip; overflow-wrap: anywhere; text-align: left; border-radius: 12px; }
   .pa-billto-note { font-size: .9rem; color: var(--chalk-dim); margin: .55rem 0 0; }
   .pa-expand { width: auto; height: auto; min-height: 1.6rem; gap: .35rem; padding: .15rem .55rem; white-space: nowrap; font-size: .8rem; font-weight: 600;
     border-color: #0a6e97; color: #0a6e97; background: var(--surface); border-radius: 999px; margin: 0 .4rem 0 0; }
@@ -3840,7 +3845,7 @@
   function daysCellHtml(dateStr, tip) {
     const days = daysSince(dateStr);
     if (days === null) return `<span class="days-none">No loads</span>`;
-    if (days >= 60) return `<span class="days-calm" title="${days} days since last load">Last load ${escapeHtml(formatDateMDY(dateStr).replace(/\/(\d{2})(\d{2})$/, '/$2'))}</span>`;
+    if (days >= 60) return `<span class="days-cell days-old" title="${days} days since last load"><span class="days-badge days-calm-badge">${days}</span><span class="days-date">${escapeHtml(formatDateMDY(dateStr).replace(/\/(\d{2})(\d{2})$/, '/$2'))}</span></span>`;
     const cls = days >= 30 ? "days-alert" : days >= 14 ? "days-warn" : "days-ok";
     return `<span class="days-cell" title="${escapeAttr(tip || '')}"><span class="days-badge ${cls}">${days}</span><span class="days-date">${escapeHtml(formatDateMDY(dateStr).replace(/\/(\d{2})(\d{2})$/, '/$2'))}</span></span>`;
   }
@@ -4005,7 +4010,7 @@
       const rep = repOfMember(m);
       const days = daysSince(loadsByCustomer[m]);
       const daysHtml = days === null ? '<span class="days-none">No loads</span>'
-        : days >= 60 ? `<span class="days-calm" title="${days} days since last load">Last load ${escapeHtml(formatDateMDY(loadsByCustomer[m]))}</span>`
+        : days >= 60 ? `<span class="days-cell days-old" title="${days} days since last load"><span class="days-badge days-calm-badge">${days}</span><span class="days-date">${escapeHtml(formatDateMDY(loadsByCustomer[m]).replace(/\/(\d{2})(\d{2})$/, '/$2'))}</span></span>`
         : `<span class="days-cell"><span class="days-badge ${days >= 30 ? 'days-alert' : days >= 14 ? 'days-warn' : 'days-ok'}">${days}</span><span class="days-date">${escapeHtml(formatDateMDY(loadsByCustomer[m]))}</span></span>`;
       const note = workingNoteFor(m);
       const s2 = st.get(m);
@@ -4684,7 +4689,7 @@
       if (days === null) {
         daysHtml = `<span class="days-none">No loads</span>`;
       } else if (days >= 60) {
-        daysHtml = `<span class="days-calm" title="${days} days since last load">Last load ${escapeHtml(formatDateMDY(loadsByCustomer[cid]).replace(/\/(\d{2})(\d{2})$/, '/$2'))}</span>`;
+        daysHtml = `<span class="days-cell days-old" title="${days} days since last load"><span class="days-badge days-calm-badge">${days}</span><span class="days-date">${escapeHtml(formatDateMDY(loadsByCustomer[cid]).replace(/\/(\d{2})(\d{2})$/, '/$2'))}</span></span>`;
       } else {
         const cls = days >= 30 ? "days-alert" : days >= 14 ? "days-warn" : "days-ok";
         const tip = loadDetail ? `Last load ${formatDateMDY(loadDetail.date)}${loadDetail.pro ? ' · Pro #' + loadDetail.pro : ''}` : '';
