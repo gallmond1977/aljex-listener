@@ -17,23 +17,6 @@
     "lane": "MEMPHIS TN-SUMTER SC"
   },
   {
-    "pro": "51743",
-    "status": "OPEN",
-    "pu_date": "2026-12-10",
-    "pu_city": "COLUMBIA",
-    "pu_state": "SC",
-    "pu_hours": "0730-1530",
-    "del_date": "2026-12-11",
-    "del_city": "ATLANTA",
-    "del_state": "GA",
-    "del_hours": "0800-1600",
-    "equipment": "Van",
-    "weight_lbs": 44000,
-    "carrier_rate": 900,
-    "updated_at": "2026-12-10T15:23:21.924509+00:00",
-    "lane": "COLUMBIA SC-ATLANTA GA"
-  },
-  {
     "pro": "8890480",
     "status": "OPEN",
     "spot": true,
@@ -85,6 +68,23 @@
     "carrier_rate": 4200,
     "updated_at": "2026-12-10T20:00:00.328823+00:00",
     "lane": "PHENIX CITY AL-ROCKLAND ME"
+  },
+  {
+    "pro": "51743",
+    "status": "OPEN",
+    "pu_date": "2026-12-11",
+    "pu_city": "COLUMBIA",
+    "pu_state": "SC",
+    "pu_hours": "0730-1530",
+    "del_date": "2026-12-11",
+    "del_city": "ATLANTA",
+    "del_state": "GA",
+    "del_hours": "0800-1600",
+    "equipment": "Van",
+    "weight_lbs": 44000,
+    "carrier_rate": 900,
+    "updated_at": "2026-12-10T20:02:03.353688+00:00",
+    "lane": "COLUMBIA SC-ATLANTA GA"
   },
   {
     "pro": "51751",
