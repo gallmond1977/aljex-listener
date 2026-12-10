@@ -81,7 +81,7 @@
     "equipment": "Flatbed",
     "weight_lbs": 42000,
     "carrier_rate": 6300,
-    "updated_at": "2026-12-10T17:24:55.297646+00:00",
+    "updated_at": "2026-12-10T17:28:04.766052+00:00",
     "lane": "ROANOKE AL-WATERVILLE ME"
   },
   {
@@ -154,6 +154,23 @@
     "carrier_rate": null,
     "updated_at": "2026-11-30T17:39:34.526315+00:00",
     "lane": "OLD FORT NC-COLUMBUS GA"
+  },
+  {
+    "pro": "51749",
+    "status": "OPEN",
+    "pu_date": "2026-12-11",
+    "pu_city": "WINCHESTER",
+    "pu_state": "KY",
+    "pu_hours": "",
+    "del_date": "",
+    "del_city": "JOLIET",
+    "del_state": "IL",
+    "del_hours": "",
+    "equipment": "Van",
+    "weight_lbs": 11280,
+    "carrier_rate": null,
+    "updated_at": "2026-12-10T17:26:49.981453+00:00",
+    "lane": "WINCHESTER KY-JOLIET IL"
   },
   {
     "pro": "8890489",
@@ -429,6 +446,40 @@
     "lane": "WINCHESTER KY-BURLINGTON NJ"
   },
   {
+    "pro": "51594",
+    "status": "RELEASED",
+    "pu_date": "2026-11-30",
+    "pu_city": "WINCHESTER",
+    "pu_state": "KY",
+    "pu_hours": "0900-1130",
+    "del_date": "2026-11-30",
+    "del_city": "JOLIET",
+    "del_state": "IL",
+    "del_hours": "2200",
+    "equipment": "Van",
+    "weight_lbs": 11280,
+    "carrier_rate": null,
+    "updated_at": "2026-12-09T14:01:45.328766+00:00",
+    "lane": "WINCHESTER KY-JOLIET IL"
+  },
+  {
+    "pro": "51529",
+    "status": "RELEASED",
+    "pu_date": "2026-12-02",
+    "pu_city": "WINCHESTER",
+    "pu_state": "KY",
+    "pu_hours": "0900-1130",
+    "del_date": "2026-12-03",
+    "del_city": "JOLIET",
+    "del_state": "IL",
+    "del_hours": "2100",
+    "equipment": "Van",
+    "weight_lbs": 14580,
+    "carrier_rate": 1100,
+    "updated_at": "2026-12-07T14:18:55.490175+00:00",
+    "lane": "WINCHESTER KY-JOLIET IL"
+  },
+  {
     "pro": "51565",
     "status": "RELEASED",
     "pu_date": "2026-12-02",
@@ -461,6 +512,23 @@
     "carrier_rate": 875,
     "updated_at": "2026-12-04T16:36:20.633206+00:00",
     "lane": "COLUMBIA SC-ATLANTA GA"
+  },
+  {
+    "pro": "51636",
+    "status": "RELEASED",
+    "pu_date": "2026-12-03",
+    "pu_city": "WINCHESTER",
+    "pu_state": "KY",
+    "pu_hours": "0900-1130",
+    "del_date": "2026-12-03",
+    "del_city": "JOLIET",
+    "del_state": "IL",
+    "del_hours": "2200",
+    "equipment": "Van",
+    "weight_lbs": 11280,
+    "carrier_rate": 1100,
+    "updated_at": "2026-12-08T14:39:54.453456+00:00",
+    "lane": "WINCHESTER KY-JOLIET IL"
   },
   {
     "pro": "51392",
@@ -563,6 +631,23 @@
     "carrier_rate": 850,
     "updated_at": "2026-12-09T19:44:49.176193+00:00",
     "lane": "COLUMBIA SC-ATLANTA GA"
+  },
+  {
+    "pro": "51530",
+    "status": "RELEASED",
+    "pu_date": "2026-12-09",
+    "pu_city": "WINCHESTER",
+    "pu_state": "KY",
+    "pu_hours": "0900-1130",
+    "del_date": "2026-12-09",
+    "del_city": "JOLIET",
+    "del_state": "IL",
+    "del_hours": "2130",
+    "equipment": "Van",
+    "weight_lbs": 14580,
+    "carrier_rate": 1200,
+    "updated_at": "2026-12-10T12:37:02.083356+00:00",
+    "lane": "WINCHESTER KY-JOLIET IL"
   },
   {
     "pro": "51566",
