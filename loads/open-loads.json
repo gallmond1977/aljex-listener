@@ -105,23 +105,6 @@
     "lane": "SOUTH BOSTON VA-HALEYVILLE AL"
   },
   {
-    "pro": "50924",
-    "status": "OPEN",
-    "pu_date": "2026-12-11",
-    "pu_city": "OLD FORT",
-    "pu_state": "NC",
-    "pu_hours": "NEEDS RDY",
-    "del_date": "2026-12-14",
-    "del_city": "COLUMBUS",
-    "del_state": "GA",
-    "del_hours": "NEEDED",
-    "equipment": "Van",
-    "weight_lbs": 41500,
-    "carrier_rate": null,
-    "updated_at": "2026-12-10T18:16:08.945872+00:00",
-    "lane": "OLD FORT NC-COLUMBUS GA"
-  },
-  {
     "pro": "51751",
     "status": "OPEN",
     "pu_date": "2026-12-11",
@@ -137,6 +120,23 @@
     "carrier_rate": 2800,
     "updated_at": "2026-12-10T18:25:47.125880+00:00",
     "lane": "OAKLAND TN-SALISBURY NC"
+  },
+  {
+    "pro": "51752",
+    "status": "OPEN",
+    "pu_date": "2026-12-11",
+    "pu_city": "OAKLAND",
+    "pu_state": "TN",
+    "pu_hours": "0800-1500",
+    "del_date": "2026-12-14",
+    "del_city": "PHENIX CITY",
+    "del_state": "AL",
+    "del_hours": "0600-1600",
+    "equipment": "Van Hazmat",
+    "weight_lbs": 44900,
+    "carrier_rate": 2300,
+    "updated_at": "2026-12-10T18:33:10.216010+00:00",
+    "lane": "OAKLAND TN-PHENIX CITY AL"
   },
   {
     "pro": "8890489",
@@ -361,6 +361,23 @@
     "lane": "MARIETTA GA-SAVANNAH GA"
   },
   {
+    "pro": "50924",
+    "status": "OPEN",
+    "pu_date": "2026-12-18",
+    "pu_city": "OLD FORT",
+    "pu_state": "NC",
+    "pu_hours": "NEEDS RDY",
+    "del_date": "2026-12-21",
+    "del_city": "COLUMBUS",
+    "del_state": "GA",
+    "del_hours": "NEEDED",
+    "equipment": "Van",
+    "weight_lbs": 41500,
+    "carrier_rate": null,
+    "updated_at": "2026-12-10T18:35:01.628670+00:00",
+    "lane": "OLD FORT NC-COLUMBUS GA"
+  },
+  {
     "pro": "51737",
     "status": "OPEN",
     "pu_date": "2026-12-18",
@@ -429,6 +446,23 @@
     "lane": "WINCHESTER KY-BURLINGTON NJ"
   },
   {
+    "pro": "51387",
+    "status": "RELEASED",
+    "pu_date": "2026-11-30",
+    "pu_city": "OAKLAND",
+    "pu_state": "TN",
+    "pu_hours": "0800-1400",
+    "del_date": "2026-12-01",
+    "del_city": "PHENIX CITY",
+    "del_state": "AL",
+    "del_hours": "0600-1000",
+    "equipment": "Van Hazmat",
+    "weight_lbs": 44900,
+    "carrier_rate": 2600,
+    "updated_at": "2026-12-09T14:08:11.980860+00:00",
+    "lane": "OAKLAND TN-PHENIX CITY AL"
+  },
+  {
     "pro": "51512",
     "status": "RELEASED",
     "pu_date": "2026-11-30",
@@ -461,6 +495,23 @@
     "carrier_rate": null,
     "updated_at": "2026-12-09T14:01:45.328766+00:00",
     "lane": "WINCHESTER KY-JOLIET IL"
+  },
+  {
+    "pro": "51388",
+    "status": "RELEASED",
+    "pu_date": "2026-12-01",
+    "pu_city": "OAKLAND",
+    "pu_state": "TN",
+    "pu_hours": "0800-1500",
+    "del_date": "2026-12-02",
+    "del_city": "PHENIX CITY",
+    "del_state": "AL",
+    "del_hours": "0600-1600",
+    "equipment": "Van Hazmat",
+    "weight_lbs": 44900,
+    "carrier_rate": 2500,
+    "updated_at": "2026-12-07T15:31:46.327757+00:00",
+    "lane": "OAKLAND TN-PHENIX CITY AL"
   },
   {
     "pro": "51529",
