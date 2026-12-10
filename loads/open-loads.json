@@ -1,5 +1,22 @@
 [
   {
+    "pro": "51566",
+    "status": "OPEN",
+    "pu_date": "2026-12-10",
+    "pu_city": "WINCHESTER",
+    "pu_state": "KY",
+    "pu_hours": "1300",
+    "del_date": "2026-12-11",
+    "del_city": "BURLINGTON",
+    "del_state": "NJ",
+    "del_hours": "0400",
+    "equipment": "Van",
+    "weight_lbs": 15149,
+    "carrier_rate": 2600,
+    "updated_at": "2026-12-10T17:17:38.310690+00:00",
+    "lane": "WINCHESTER KY-BURLINGTON NJ"
+  },
+  {
     "pro": "51710",
     "status": "OPEN",
     "pu_date": "2026-12-10",
@@ -68,21 +85,21 @@
     "lane": "COLUMBIA SC-ATLANTA GA"
   },
   {
-    "pro": "51745",
+    "pro": "51748",
     "status": "OPEN",
     "pu_date": "2026-12-10",
     "pu_city": "ROANOKE",
     "pu_state": "AL",
     "pu_hours": "0800-1430",
     "del_date": "2026-12-14",
-    "del_city": "CONCORD",
-    "del_state": "NH",
+    "del_city": "WATERVILLE",
+    "del_state": "ME",
     "del_hours": "0730-1430",
     "equipment": "Flatbed",
     "weight_lbs": 42000,
-    "carrier_rate": 6200,
-    "updated_at": "2026-12-10T17:01:32.830657+00:00",
-    "lane": "ROANOKE AL-CONCORD NH"
+    "carrier_rate": 6300,
+    "updated_at": "2026-12-10T17:20:19.600463+00:00",
+    "lane": "ROANOKE AL-WATERVILLE ME"
   },
   {
     "pro": "8890480",
@@ -119,24 +136,6 @@
     "carrier_rate": 2550,
     "updated_at": "2026-12-09T21:04:51.169177+00:00",
     "lane": "TORONTO ON-BALL GROUND GA"
-  },
-  {
-    "pro": "8890488",
-    "status": "OPEN",
-    "spot": true,
-    "pu_date": "2026-12-10",
-    "pu_city": "ROANOKE",
-    "pu_state": "AL",
-    "pu_hours": "",
-    "del_date": "2026-12-11",
-    "del_city": "WATERVILLE",
-    "del_state": "ME",
-    "del_hours": "",
-    "equipment": "Flatbed",
-    "weight_lbs": 42000,
-    "carrier_rate": 7100,
-    "updated_at": "2026-12-10T14:43:15.370622+00:00",
-    "lane": "ROANOKE AL-WATERVILLE ME"
   },
   {
     "pro": "8890490",
@@ -581,23 +580,6 @@
     "carrier_rate": 850,
     "updated_at": "2026-12-09T19:44:49.176193+00:00",
     "lane": "COLUMBIA SC-ATLANTA GA"
-  },
-  {
-    "pro": "51566",
-    "status": "DISPATCHED",
-    "pu_date": "2026-12-10",
-    "pu_city": "WINCHESTER",
-    "pu_state": "KY",
-    "pu_hours": "1300",
-    "del_date": "2026-12-11",
-    "del_city": "BURLINGTON",
-    "del_state": "NJ",
-    "del_hours": "0400",
-    "equipment": "Van",
-    "weight_lbs": 15149,
-    "carrier_rate": 2600,
-    "updated_at": "2026-12-10T16:40:14.993561+00:00",
-    "lane": "WINCHESTER KY-BURLINGTON NJ"
   },
   {
     "pro": "51649",
