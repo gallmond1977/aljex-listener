@@ -1,22 +1,5 @@
 [
   {
-    "pro": "51721",
-    "status": "OPEN",
-    "pu_date": "2026-12-10",
-    "pu_city": "MEMPHIS",
-    "pu_state": "TN",
-    "pu_hours": "0800-1600",
-    "del_date": "2026-12-11",
-    "del_city": "SUMTER",
-    "del_state": "SC",
-    "del_hours": "",
-    "equipment": "Van Hazmat",
-    "weight_lbs": 41330,
-    "carrier_rate": 3000,
-    "updated_at": "2026-12-10T21:12:34.936581+00:00",
-    "lane": "MEMPHIS TN-SUMTER SC"
-  },
-  {
     "pro": "8890480",
     "status": "OPEN",
     "spot": true,
@@ -51,6 +34,23 @@
     "carrier_rate": 2550,
     "updated_at": "2026-12-09T21:04:51.169177+00:00",
     "lane": "TORONTO ON-BALL GROUND GA"
+  },
+  {
+    "pro": "51721",
+    "status": "OPEN",
+    "pu_date": "2026-12-11",
+    "pu_city": "MEMPHIS",
+    "pu_state": "TN",
+    "pu_hours": "0800-1600",
+    "del_date": "2026-12-14",
+    "del_city": "SUMTER",
+    "del_state": "SC",
+    "del_hours": "",
+    "equipment": "Van Hazmat",
+    "weight_lbs": 41330,
+    "carrier_rate": 3000,
+    "updated_at": "2026-12-10T21:18:40.395777+00:00",
+    "lane": "MEMPHIS TN-SUMTER SC"
   },
   {
     "pro": "51729",
@@ -255,7 +255,7 @@
     "equipment": "Van",
     "weight_lbs": 9114,
     "carrier_rate": null,
-    "updated_at": "2026-12-10T19:39:14.631057+00:00",
+    "updated_at": "2026-12-10T21:16:13.673711+00:00",
     "lane": "WINCHESTER KY-RIVERSIDE CA"
   },
   {
@@ -289,7 +289,7 @@
     "equipment": "Van",
     "weight_lbs": 43000,
     "carrier_rate": 1600,
-    "updated_at": "2026-12-10T19:05:31.700881+00:00",
+    "updated_at": "2026-12-10T21:19:49.314383+00:00",
     "lane": "SOUTH BOSTON VA-HALEYVILLE AL"
   },
   {
@@ -476,7 +476,7 @@
     "equipment": "Van",
     "weight_lbs": 5820,
     "carrier_rate": null,
-    "updated_at": "2026-12-10T17:21:53.168722+00:00",
+    "updated_at": "2026-12-10T21:16:27.234623+00:00",
     "lane": "WINCHESTER KY-BREINIGSVILLE PA"
   },
   {
