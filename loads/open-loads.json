@@ -81,7 +81,7 @@
     "equipment": "Flatbed",
     "weight_lbs": 42000,
     "carrier_rate": 6200,
-    "updated_at": "2026-12-10T16:59:48.496794+00:00",
+    "updated_at": "2026-12-10T17:01:32.830657+00:00",
     "lane": "ROANOKE AL-CONCORD NH"
   },
   {
@@ -409,7 +409,7 @@
     "equipment": "Van",
     "weight_lbs": 5820,
     "carrier_rate": null,
-    "updated_at": "2026-12-10T16:53:01.998757+00:00",
+    "updated_at": "2026-12-10T17:03:24.411390+00:00",
     "lane": "WINCHESTER KY-BREINIGSVILLE PA"
   },
   {
