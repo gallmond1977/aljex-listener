@@ -51,23 +51,6 @@
     "lane": "COLUMBIA SC-ATLANTA GA"
   },
   {
-    "pro": "51748",
-    "status": "OPEN",
-    "pu_date": "2026-12-10",
-    "pu_city": "ROANOKE",
-    "pu_state": "AL",
-    "pu_hours": "0800-1430",
-    "del_date": "2026-12-14",
-    "del_city": "WATERVILLE",
-    "del_state": "ME",
-    "del_hours": "0730-1430",
-    "equipment": "Flatbed",
-    "weight_lbs": 42000,
-    "carrier_rate": 6300,
-    "updated_at": "2026-12-10T17:28:04.766052+00:00",
-    "lane": "ROANOKE AL-WATERVILLE ME"
-  },
-  {
     "pro": "8890480",
     "status": "OPEN",
     "spot": true,
