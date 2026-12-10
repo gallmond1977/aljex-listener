@@ -60,11 +60,11 @@
     "del_date": "2026-12-10",
     "del_city": "FABER",
     "del_state": "VA",
-    "del_hours": "0700-1200",
+    "del_hours": "0700-1500",
     "equipment": "26' Straight Box Truck",
     "weight_lbs": 5000,
     "carrier_rate": 300,
-    "updated_at": "2026-12-10T14:50:20.594411+00:00",
+    "updated_at": "2026-12-10T14:55:16.601910+00:00",
     "lane": "RICHMOND VA-FABER VA"
   },
   {
@@ -138,6 +138,24 @@
     "carrier_rate": 7100,
     "updated_at": "2026-12-10T14:43:15.370622+00:00",
     "lane": "ROANOKE AL-WATERVILLE ME"
+  },
+  {
+    "pro": "8890490",
+    "status": "OPEN",
+    "spot": true,
+    "pu_date": "2026-12-10",
+    "pu_city": "SOUTH BOSTON",
+    "pu_state": "VA",
+    "pu_hours": "",
+    "del_date": "2026-12-11",
+    "del_city": "HALEYVILLE",
+    "del_state": "AL",
+    "del_hours": "",
+    "equipment": "Van",
+    "weight_lbs": 41864,
+    "carrier_rate": 1580,
+    "updated_at": "2026-12-10T14:53:06.457896+00:00",
+    "lane": "SOUTH BOSTON VA-HALEYVILLE AL"
   },
   {
     "pro": "50924",
