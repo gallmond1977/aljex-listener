@@ -225,23 +225,6 @@
     "lane": "PHENIX CITY AL-ROCKLAND ME"
   },
   {
-    "pro": "51732",
-    "status": "OPEN",
-    "pu_date": "2026-12-11",
-    "pu_city": "ALPHARETTA",
-    "pu_state": "GA",
-    "pu_hours": "0900-1600",
-    "del_date": "2026-12-14",
-    "del_city": "BELCAMP",
-    "del_state": "MD",
-    "del_hours": "0700-1500",
-    "equipment": "Flatbed w/ Tarps",
-    "weight_lbs": 42000,
-    "carrier_rate": 3000,
-    "updated_at": "2026-12-09T18:41:53.502880+00:00",
-    "lane": "ALPHARETTA GA-BELCAMP MD"
-  },
-  {
     "pro": "51391",
     "status": "OPEN",
     "pu_date": "2026-12-14",
@@ -733,5 +716,22 @@
     "carrier_rate": 1300,
     "updated_at": "2026-12-09T20:49:00.595924+00:00",
     "lane": "RICHMOND VA-FISHERS ISLAND NY"
+  },
+  {
+    "pro": "51732",
+    "status": "COVERED",
+    "pu_date": "2026-12-11",
+    "pu_city": "ALPHARETTA",
+    "pu_state": "GA",
+    "pu_hours": "0900-1600",
+    "del_date": "2026-12-14",
+    "del_city": "BELCAMP",
+    "del_state": "MD",
+    "del_hours": "0700-1500",
+    "equipment": "Flatbed w/ Tarps",
+    "weight_lbs": 42000,
+    "carrier_rate": 3000,
+    "updated_at": "2026-12-10T13:13:55.283324+00:00",
+    "lane": "ALPHARETTA GA-BELCAMP MD"
   }
 ]
