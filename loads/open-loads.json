@@ -51,23 +51,6 @@
     "lane": "COLUMBIA SC-ATLANTA GA"
   },
   {
-    "pro": "51750",
-    "status": "OPEN",
-    "pu_date": "2026-12-10",
-    "pu_city": "BUENA VISTA",
-    "pu_state": "GA",
-    "pu_hours": "0730-1630",
-    "del_date": "2026-12-11",
-    "del_city": "RALEIGH",
-    "del_state": "NC",
-    "del_hours": "0700-1500",
-    "equipment": "Van",
-    "weight_lbs": 43500,
-    "carrier_rate": 1500,
-    "updated_at": "2026-12-10T18:03:14.806593+00:00",
-    "lane": "BUENA VISTA GA-RALEIGH NC"
-  },
-  {
     "pro": "8890480",
     "status": "OPEN",
     "spot": true,
