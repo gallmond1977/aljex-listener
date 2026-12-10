@@ -1,22 +1,5 @@
 [
   {
-    "pro": "51566",
-    "status": "OPEN",
-    "pu_date": "2026-12-10",
-    "pu_city": "WINCHESTER",
-    "pu_state": "KY",
-    "pu_hours": "1300",
-    "del_date": "2026-12-11",
-    "del_city": "BURLINGTON",
-    "del_state": "NJ",
-    "del_hours": "0400",
-    "equipment": "Van",
-    "weight_lbs": 15149,
-    "carrier_rate": 2600,
-    "updated_at": "2026-12-10T17:17:38.310690+00:00",
-    "lane": "WINCHESTER KY-BURLINGTON NJ"
-  },
-  {
     "pro": "51710",
     "status": "OPEN",
     "pu_date": "2026-12-10",
@@ -98,7 +81,7 @@
     "equipment": "Flatbed",
     "weight_lbs": 42000,
     "carrier_rate": 6300,
-    "updated_at": "2026-12-10T17:20:19.600463+00:00",
+    "updated_at": "2026-12-10T17:24:55.297646+00:00",
     "lane": "ROANOKE AL-WATERVILLE ME"
   },
   {
@@ -408,7 +391,7 @@
     "equipment": "Van",
     "weight_lbs": 5820,
     "carrier_rate": null,
-    "updated_at": "2026-12-10T17:03:24.411390+00:00",
+    "updated_at": "2026-12-10T17:21:53.168722+00:00",
     "lane": "WINCHESTER KY-BREINIGSVILLE PA"
   },
   {
@@ -580,6 +563,23 @@
     "carrier_rate": 850,
     "updated_at": "2026-12-09T19:44:49.176193+00:00",
     "lane": "COLUMBIA SC-ATLANTA GA"
+  },
+  {
+    "pro": "51566",
+    "status": "COVERED",
+    "pu_date": "2026-12-10",
+    "pu_city": "WINCHESTER",
+    "pu_state": "KY",
+    "pu_hours": "1300",
+    "del_date": "2026-12-11",
+    "del_city": "BURLINGTON",
+    "del_state": "NJ",
+    "del_hours": "0400",
+    "equipment": "Van",
+    "weight_lbs": 15149,
+    "carrier_rate": 2600,
+    "updated_at": "2026-12-10T17:24:24.426948+00:00",
+    "lane": "WINCHESTER KY-BURLINGTON NJ"
   },
   {
     "pro": "51649",
