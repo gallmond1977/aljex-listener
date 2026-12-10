@@ -34,6 +34,23 @@
     "lane": "MEMPHIS TN-SUMTER SC"
   },
   {
+    "pro": "51739",
+    "status": "OPEN",
+    "pu_date": "2026-12-10",
+    "pu_city": "BELCAMP",
+    "pu_state": "MD",
+    "pu_hours": "1300-1500",
+    "del_date": "2026-12-14",
+    "del_city": "CHEYENNE",
+    "del_state": "WY",
+    "del_hours": "0800-0900",
+    "equipment": "Van",
+    "weight_lbs": 20000,
+    "carrier_rate": null,
+    "updated_at": "2026-12-10T13:55:15.537697+00:00",
+    "lane": "BELCAMP MD-CHEYENNE WY"
+  },
+  {
     "pro": "8890480",
     "status": "OPEN",
     "spot": true,
@@ -410,6 +427,23 @@
     "carrier_rate": 2950,
     "updated_at": "2026-12-04T12:29:44.856138+00:00",
     "lane": "WINCHESTER KY-BURLINGTON NJ"
+  },
+  {
+    "pro": "51634",
+    "status": "RELEASED",
+    "pu_date": "2026-12-01",
+    "pu_city": "BELCAMP",
+    "pu_state": "MD",
+    "pu_hours": "1200-1630",
+    "del_date": "2026-12-04",
+    "del_city": "CHEYENNE",
+    "del_state": "WY",
+    "del_hours": "0800-0900",
+    "equipment": "Van",
+    "weight_lbs": 20000,
+    "carrier_rate": 6000,
+    "updated_at": "2026-12-08T14:05:49.393856+00:00",
+    "lane": "BELCAMP MD-CHEYENNE WY"
   },
   {
     "pro": "51565",
