@@ -14,6 +14,20 @@
       d.dataset.size = (z === 'sm' || z === 'lg') ? z : 'md';
     } catch (e) { d.dataset.theme = 'light'; d.dataset.size = 'md'; }
   })();
+  // Saved login (Gene, 12/10 12:30 PM: "When I click refresh, it logs me out").
+  // Runs before the page is drawn: if this browser has a saved login that is
+  // still good, hide the login screen straight away and show "Signing you
+  // back in" while the data loads, instead of showing the login form for the
+  // few seconds it takes to load. Same key and format as saveAuth below.
+  (function () {
+    try {
+      var raw = localStorage.getItem('crmAuth');
+      var ok = false;
+      if (raw) { var v = JSON.parse(raw); ok = !!(v && v.h && v.exp > Date.now()); }
+      if (!ok) { try { ok = !!sessionStorage.getItem('crmAuth'); } catch (e) {} }
+      if (ok) document.documentElement.classList.add('crm-restoring');
+    } catch (e) {}
+  })();
 </script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -137,6 +151,12 @@
   .gate-note { color: var(--chalk-dim); font-size: 0.841rem; margin: 0.9rem 0 0; line-height: 1.4; }
 
   #app-view { display: none; }
+  /* Saved login is being restored: no login form flash while the data loads. */
+  html.crm-restoring #gate { display: none; }
+  #restore-status { display: none; max-width: 360px; margin: 3rem auto; text-align: center; color: var(--chalk-dim); font-size: 0.95rem; }
+  html.crm-restoring #restore-status { display: block; }
+  #restore-status .restore-actions { display: none; margin-top: 0.9rem; gap: 8px; justify-content: center; }
+  html.crm-restore-failed #restore-status .restore-actions { display: flex; }
 
   .tab-row { display: flex; gap: 0; margin-bottom: 1.5rem; border-bottom: 1px solid var(--line); }
   .tab-btn {
@@ -1448,6 +1468,14 @@
     <button class="go-btn" onclick="connect()">Connect</button>
     <p class="gate-error" id="gate-error">Couldn't connect. Check the username and password.</p>
     <p class="gate-note">This uses the same login you gave Aljex for Live Sync. It stays signed in on this computer for 12 hours, so a refresh won't sign you out.</p>
+  </div>
+
+  <div id="restore-status" role="status" aria-live="polite">
+    <div id="restore-msg">Signing you back in…</div>
+    <div class="restore-actions">
+      <button type="button" class="btn" onclick="retryRestore()">Try again</button>
+      <button type="button" class="btn" onclick="showLoginFromRestore()">Sign in again</button>
+    </div>
   </div>
 
   <div id="app-view">
@@ -6352,22 +6380,60 @@
 
   // Runs once on load: if this browser signed in within the last 12 hours,
   // go straight to the app. A stored header that the server now rejects
-  // (password changed) is forgotten and the login screen shows. If the data
-  // just fails to load (server down or redeploying), the saved login is kept
-  // so the next refresh can try again.
-  (async function restoreSession() {
+  // (password changed) is forgotten and the login screen shows.
+  //
+  // Gene, 12/10 12:30 PM: "When I click refresh, it logs me out". The saved
+  // login was kept, but the login form was on screen for the ~4 seconds the
+  // data takes to load after a reload (longer on a phone), and if the server
+  // was redeploying or the phone's connection hiccuped, the load failed and
+  // the login form stayed. Now:
+  //  - the head script hides the login form before the page is drawn when a
+  //    good saved login exists, and shows "Signing you back in" instead;
+  //  - a failed load that is NOT a 401 (server redeploying, offline, timeout)
+  //    keeps the saved login and retries by itself, then offers Try again;
+  //  - only a real 401 forgets the saved login and shows the login form.
+  const RESTORE_RETRY_DELAYS_MS = [1500, 3000, 6000, 10000];
+  function setRestoreMessage(text, failed) {
+    const msg = document.getElementById('restore-msg');
+    if (msg) msg.textContent = text;
+    document.documentElement.classList.toggle('crm-restore-failed', !!failed);
+  }
+  function finishRestore() {
+    document.documentElement.classList.remove('crm-restoring', 'crm-restore-failed');
+    document.getElementById('gate').style.display = 'none';
+    showAppView();
+  }
+  function showLoginFromRestore() {
+    document.documentElement.classList.remove('crm-restoring', 'crm-restore-failed');
+  }
+  async function restoreSession(attempt) {
+    attempt = attempt || 0;
     const saved = readSavedAuth();
-    if (!saved) return;
+    if (!saved) { showLoginFromRestore(); return; }
+    document.documentElement.classList.add('crm-restoring');
+    setRestoreMessage(attempt ? 'Still signing you back in…' : 'Signing you back in…', false);
     authHeader = saved;
     try {
       await loadAll();
-      document.getElementById('gate').style.display = 'none';
-      showAppView();
+      finishRestore();
     } catch (e) {
-      authHeader = "";
-      if (e && e.status === 401) clearSavedAuth();
+      if (e && e.status === 401) {
+        authHeader = "";
+        clearSavedAuth();
+        showLoginFromRestore();
+        return;
+      }
+      authHeader = saved;
+      if (attempt < RESTORE_RETRY_DELAYS_MS.length) {
+        setRestoreMessage('The CRM is taking a moment to respond (it may be updating). Retrying…', false);
+        setTimeout(() => restoreSession(attempt + 1), RESTORE_RETRY_DELAYS_MS[attempt]);
+      } else {
+        setRestoreMessage("Couldn't load the CRM right now. You're still signed in on this device.", true);
+      }
     }
-  })();
+  }
+  function retryRestore() { restoreSession(0); }
+  restoreSession(0);
 </script>
 </body>
 </html>
