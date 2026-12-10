@@ -396,6 +396,23 @@
     "lane": "MARIETTA GA-SPRINGDALE AR"
   },
   {
+    "pro": "51747",
+    "status": "OPEN",
+    "pu_date": "2026-12-18",
+    "pu_city": "WINCHESTER",
+    "pu_state": "KY",
+    "pu_hours": "NEEDED",
+    "del_date": "2026-12-21",
+    "del_city": "BREINIGSVILLE",
+    "del_state": "PA",
+    "del_hours": "REQ",
+    "equipment": "Van",
+    "weight_lbs": 5820,
+    "carrier_rate": null,
+    "updated_at": "2026-12-10T16:53:01.998757+00:00",
+    "lane": "WINCHESTER KY-BREINIGSVILLE PA"
+  },
+  {
     "pro": "51711",
     "status": "OPEN",
     "pu_date": "2027-01-04",
