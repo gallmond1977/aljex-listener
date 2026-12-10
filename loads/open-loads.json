@@ -380,6 +380,23 @@
     "lane": "COLUMBUS GA-VAN WERT OH"
   },
   {
+    "pro": "51741",
+    "status": "OPEN",
+    "pu_date": "2026-12-17",
+    "pu_city": "MARIETTA",
+    "pu_state": "GA",
+    "pu_hours": "1300",
+    "del_date": "2026-12-18",
+    "del_city": "SAVANNAH",
+    "del_state": "GA",
+    "del_hours": "0800",
+    "equipment": "26' Straight Box Truck",
+    "weight_lbs": 4000,
+    "carrier_rate": 500,
+    "updated_at": "2026-12-10T15:06:41.990714+00:00",
+    "lane": "MARIETTA GA-SAVANNAH GA"
+  },
+  {
     "pro": "51737",
     "status": "OPEN",
     "pu_date": "2026-12-18",
