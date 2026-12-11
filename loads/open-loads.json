@@ -52,23 +52,6 @@
     "lane": "ROCHELLE IL-DE PERE WI"
   },
   {
-    "pro": "51650",
-    "status": "OPEN",
-    "pu_date": "2026-12-14",
-    "pu_city": "RICHMOND",
-    "pu_state": "VA",
-    "pu_hours": "0800-1200",
-    "del_date": "2026-12-15",
-    "del_city": "FISHERS ISLAND",
-    "del_state": "NY",
-    "del_hours": "0700-1200",
-    "equipment": "26' Straight Box Truck",
-    "weight_lbs": 8100,
-    "carrier_rate": 1300,
-    "updated_at": "2026-12-11T17:15:34.804091+00:00",
-    "lane": "RICHMOND VA-FISHERS ISLAND NY"
-  },
-  {
     "pro": "51736",
     "status": "OPEN",
     "pu_date": "2026-12-14",
@@ -544,22 +527,5 @@
     "carrier_rate": 2600,
     "updated_at": "2026-12-11T12:51:52.462588+00:00",
     "lane": "WINCHESTER KY-BURLINGTON NJ"
-  },
-  {
-    "pro": "51649",
-    "status": "DELIVERED",
-    "pu_date": "2026-12-10",
-    "pu_city": "RICHMOND",
-    "pu_state": "VA",
-    "pu_hours": "0800-1200",
-    "del_date": "2026-12-11",
-    "del_city": "FISHERS ISLAND",
-    "del_state": "NY",
-    "del_hours": "0700-0900",
-    "equipment": "26' Straight Box Truck",
-    "weight_lbs": 7700,
-    "carrier_rate": 1300,
-    "updated_at": "2026-12-11T17:17:52.656315+00:00",
-    "lane": "RICHMOND VA-FISHERS ISLAND NY"
   }
 ]
