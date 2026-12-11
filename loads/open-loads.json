@@ -188,6 +188,23 @@
     "lane": "WADESBORO NC-ATLANTA GA"
   },
   {
+    "pro": "51771",
+    "status": "OPEN",
+    "pu_date": "2026-12-14",
+    "pu_city": "LAGRANGE",
+    "pu_state": "GA",
+    "pu_hours": "0800-1200",
+    "del_date": "2026-12-14",
+    "del_city": "BIRMINGHAM",
+    "del_state": "AL",
+    "del_hours": "0800-1600",
+    "equipment": "Van",
+    "weight_lbs": 9000,
+    "carrier_rate": null,
+    "updated_at": "2026-12-11T17:43:34.737651+00:00",
+    "lane": "LAGRANGE GA-BIRMINGHAM AL"
+  },
+  {
     "pro": "8890492",
     "status": "OPEN",
     "spot": true,
@@ -374,6 +391,23 @@
     "carrier_rate": null,
     "updated_at": "2026-12-10T21:16:27.234623+00:00",
     "lane": "WINCHESTER KY-BREINIGSVILLE PA"
+  },
+  {
+    "pro": "51772",
+    "status": "OPEN",
+    "pu_date": "2026-12-18",
+    "pu_city": "WINCHESTER",
+    "pu_state": "KY",
+    "pu_hours": "REQ",
+    "del_date": "2026-12-21",
+    "del_city": "RIVERSIDE",
+    "del_state": "CA",
+    "del_hours": "",
+    "equipment": "Van",
+    "weight_lbs": 9881,
+    "carrier_rate": null,
+    "updated_at": "2026-12-11T17:45:13.517086+00:00",
+    "lane": "WINCHESTER KY-RIVERSIDE CA"
   },
   {
     "pro": "51711",
