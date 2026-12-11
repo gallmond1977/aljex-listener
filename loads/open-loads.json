@@ -150,7 +150,7 @@
     "equipment": "Van",
     "weight_lbs": 43440,
     "carrier_rate": 2000,
-    "updated_at": "2026-12-11T19:19:32.139944+00:00",
+    "updated_at": "2026-12-11T19:41:32.199602+00:00",
     "lane": "DALLAS TX-CALHOUN GA"
   },
   {
@@ -398,15 +398,15 @@
     "pu_date": "2026-12-18",
     "pu_city": "MOUNT STERLING",
     "pu_state": "KY",
-    "pu_hours": "",
+    "pu_hours": "NEEDED",
     "del_date": "2026-12-22",
     "del_city": "MIRA LOMA",
     "del_state": "CA",
-    "del_hours": "",
+    "del_hours": "REQ",
     "equipment": "Van",
     "weight_lbs": 9600,
     "carrier_rate": null,
-    "updated_at": "2026-12-11T19:38:16.544115+00:00",
+    "updated_at": "2026-12-11T19:42:11.715629+00:00",
     "lane": "MOUNT STERLING KY-MIRA LOMA CA"
   },
   {
