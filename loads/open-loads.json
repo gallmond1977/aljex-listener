@@ -30,8 +30,8 @@
     "del_hours": "0800",
     "equipment": "Reefer",
     "weight_lbs": 43500,
-    "carrier_rate": 1100,
-    "updated_at": "2026-12-02T14:15:48.724957+00:00",
+    "carrier_rate": 1200,
+    "updated_at": "2026-12-11T21:02:38.485091+00:00",
     "lane": "ROCHELLE IL-DE PERE WI"
   },
   {
@@ -103,23 +103,6 @@
     "lane": "ATHENS GA-SALISBURY NC"
   },
   {
-    "pro": "51774",
-    "status": "OPEN",
-    "pu_date": "2026-12-14",
-    "pu_city": "DALLAS",
-    "pu_state": "TX",
-    "pu_hours": "0830",
-    "del_date": "2026-12-15",
-    "del_city": "CALHOUN",
-    "del_state": "GA",
-    "del_hours": "0730-1430",
-    "equipment": "Van",
-    "weight_lbs": 43440,
-    "carrier_rate": 2000,
-    "updated_at": "2026-12-11T19:41:32.199602+00:00",
-    "lane": "DALLAS TX-CALHOUN GA"
-  },
-  {
     "pro": "51775",
     "status": "OPEN",
     "pu_date": "2026-12-14",
@@ -150,7 +133,7 @@
     "equipment": "Van",
     "weight_lbs": 41454,
     "carrier_rate": 1500,
-    "updated_at": "2026-12-11T20:58:49.771151+00:00",
+    "updated_at": "2026-12-11T21:03:52.554220+00:00",
     "lane": "AUBURN AL-MORRILTON AR"
   },
   {
@@ -167,7 +150,7 @@
     "equipment": "Van",
     "weight_lbs": 3800,
     "carrier_rate": 1350,
-    "updated_at": "2026-12-11T20:58:22.828384+00:00",
+    "updated_at": "2026-12-11T21:03:14.550783+00:00",
     "lane": "KITTANNING PA-PLAINFIELD IN"
   },
   {
