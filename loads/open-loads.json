@@ -18,6 +18,24 @@
     "lane": "TORONTO ON-BALL GROUND GA"
   },
   {
+    "pro": "8890491",
+    "status": "OPEN",
+    "spot": true,
+    "pu_date": "2026-12-11",
+    "pu_city": "CALHOUN",
+    "pu_state": "GA",
+    "pu_hours": "",
+    "del_date": "2026-12-14",
+    "del_city": "TAYLORVILLE",
+    "del_state": "IL",
+    "del_hours": "",
+    "equipment": "Reefer",
+    "weight_lbs": 22000,
+    "carrier_rate": 2000,
+    "updated_at": "2026-12-11T15:49:26.105008+00:00",
+    "lane": "CALHOUN GA-TAYLORVILLE IL"
+  },
+  {
     "pro": "51391",
     "status": "OPEN",
     "pu_date": "2026-12-14",
