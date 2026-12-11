@@ -58,14 +58,14 @@
     "pu_city": "OAKLAND",
     "pu_state": "TN",
     "pu_hours": "0800-1400",
-    "del_date": "2026-12-16",
+    "del_date": "2026-12-15",
     "del_city": "MONTICELLO",
     "del_state": "IL",
     "del_hours": "0800-0900",
     "equipment": "Van Hazmat",
     "weight_lbs": 44900,
     "carrier_rate": 2000,
-    "updated_at": "2026-12-11T16:28:39.083036+00:00",
+    "updated_at": "2026-12-11T17:20:05.800156+00:00",
     "lane": "OAKLAND TN-MONTICELLO IL"
   },
   {
@@ -580,7 +580,7 @@
   },
   {
     "pro": "51649",
-    "status": "CONSIGNEE",
+    "status": "DELIVERED",
     "pu_date": "2026-12-10",
     "pu_city": "RICHMOND",
     "pu_state": "VA",
@@ -592,7 +592,7 @@
     "equipment": "26' Straight Box Truck",
     "weight_lbs": 7700,
     "carrier_rate": 1300,
-    "updated_at": "2026-12-11T15:17:40.892278+00:00",
+    "updated_at": "2026-12-11T17:17:52.656315+00:00",
     "lane": "RICHMOND VA-FISHERS ISLAND NY"
   }
 ]
