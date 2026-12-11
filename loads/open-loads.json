@@ -116,8 +116,8 @@
     "del_hours": "0800-1200",
     "equipment": "Van",
     "weight_lbs": 40000,
-    "carrier_rate": null,
-    "updated_at": "2026-12-10T13:48:57.103881+00:00",
+    "carrier_rate": 250,
+    "updated_at": "2026-12-11T15:00:38.481569+00:00",
     "lane": "COLUMBUS GA-COLUMBUS GA"
   },
   {
