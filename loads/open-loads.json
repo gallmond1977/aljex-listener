@@ -35,6 +35,23 @@
     "lane": "CALHOUN GA-TAYLORVILLE IL"
   },
   {
+    "pro": "51768",
+    "status": "OPEN",
+    "pu_date": "2026-12-11",
+    "pu_city": "WADESBORO",
+    "pu_state": "NC",
+    "pu_hours": "0730-1630",
+    "del_date": "2026-12-14",
+    "del_city": "ATLANTA",
+    "del_state": "GA",
+    "del_hours": "0800-1600",
+    "equipment": "Van",
+    "weight_lbs": 44000,
+    "carrier_rate": 900,
+    "updated_at": "2026-12-11T16:10:02.447983+00:00",
+    "lane": "WADESBORO NC-ATLANTA GA"
+  },
+  {
     "pro": "51391",
     "status": "OPEN",
     "pu_date": "2026-12-14",
@@ -492,6 +509,23 @@
     "carrier_rate": 250,
     "updated_at": "2026-12-08T14:35:23.063364+00:00",
     "lane": "COLUMBUS GA-COLUMBUS GA"
+  },
+  {
+    "pro": "51688",
+    "status": "DELIVERED",
+    "pu_date": "2026-12-07",
+    "pu_city": "WADESBORO",
+    "pu_state": "NC",
+    "pu_hours": "0730-1630",
+    "del_date": "2026-12-08",
+    "del_city": "ATLANTA",
+    "del_state": "GA",
+    "del_hours": "0800-1600",
+    "equipment": "Van",
+    "weight_lbs": 44000,
+    "carrier_rate": 900,
+    "updated_at": "2026-12-08T19:10:27.163330+00:00",
+    "lane": "WADESBORO NC-ATLANTA GA"
   },
   {
     "pro": "51530",
