@@ -137,23 +137,6 @@
     "lane": "COLUMBUS GA-COLUMBUS GA"
   },
   {
-    "pro": "51746",
-    "status": "OPEN",
-    "pu_date": "2026-12-14",
-    "pu_city": "WINCHESTER",
-    "pu_state": "KY",
-    "pu_hours": "REQ",
-    "del_date": "2026-12-17",
-    "del_city": "RIVERSIDE",
-    "del_state": "CA",
-    "del_hours": "0130",
-    "equipment": "Van",
-    "weight_lbs": 9114,
-    "carrier_rate": 4200,
-    "updated_at": "2026-12-11T14:28:06.370368+00:00",
-    "lane": "WINCHESTER KY-RIVERSIDE CA"
-  },
-  {
     "pro": "51749",
     "status": "OPEN",
     "pu_date": "2026-12-14",
@@ -322,6 +305,23 @@
     "carrier_rate": 500,
     "updated_at": "2026-12-10T15:06:41.990714+00:00",
     "lane": "MARIETTA GA-SAVANNAH GA"
+  },
+  {
+    "pro": "51746",
+    "status": "OPEN",
+    "pu_date": "2026-12-17",
+    "pu_city": "WINCHESTER",
+    "pu_state": "KY",
+    "pu_hours": "REQ",
+    "del_date": "2026-12-21",
+    "del_city": "RIVERSIDE",
+    "del_state": "CA",
+    "del_hours": "0130",
+    "equipment": "Van",
+    "weight_lbs": 9114,
+    "carrier_rate": 4200,
+    "updated_at": "2026-12-11T16:50:29.945123+00:00",
+    "lane": "WINCHESTER KY-RIVERSIDE CA"
   },
   {
     "pro": "50924",
