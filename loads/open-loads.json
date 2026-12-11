@@ -321,7 +321,7 @@
     "equipment": "Van",
     "weight_lbs": 9114,
     "carrier_rate": 4200,
-    "updated_at": "2026-12-11T17:22:43.399513+00:00",
+    "updated_at": "2026-12-11T19:50:29.732558+00:00",
     "lane": "WINCHESTER KY-RIVERSIDE CA"
   },
   {
@@ -385,11 +385,11 @@
     "del_date": "2026-12-21",
     "del_city": "RIVERSIDE",
     "del_state": "CA",
-    "del_hours": "REQ",
+    "del_hours": "0400",
     "equipment": "Van",
     "weight_lbs": 9881,
-    "carrier_rate": null,
-    "updated_at": "2026-12-11T19:35:25.637156+00:00",
+    "carrier_rate": 4200,
+    "updated_at": "2026-12-11T19:50:15.716580+00:00",
     "lane": "WINCHESTER KY-RIVERSIDE CA"
   },
   {
