@@ -154,6 +154,23 @@
     "lane": "DALLAS TX-CALHOUN GA"
   },
   {
+    "pro": "51775",
+    "status": "OPEN",
+    "pu_date": "2026-12-14",
+    "pu_city": "GAINESVILLE",
+    "pu_state": "GA",
+    "pu_hours": "0800-1400",
+    "del_date": "2026-12-15",
+    "del_city": "AIKEN",
+    "del_state": "SC",
+    "del_hours": "0700-1600",
+    "equipment": "Van",
+    "weight_lbs": 15760,
+    "carrier_rate": null,
+    "updated_at": "2026-12-11T19:31:30.261163+00:00",
+    "lane": "GAINESVILLE GA-AIKEN SC"
+  },
+  {
     "pro": "8890492",
     "status": "OPEN",
     "spot": true,
