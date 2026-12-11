@@ -52,23 +52,6 @@
     "lane": "WADESBORO NC-ATLANTA GA"
   },
   {
-    "pro": "51391",
-    "status": "OPEN",
-    "pu_date": "2026-12-14",
-    "pu_city": "OAKLAND",
-    "pu_state": "TN",
-    "pu_hours": "0800-1400",
-    "del_date": "2026-12-15",
-    "del_city": "MONTICELLO",
-    "del_state": "IL",
-    "del_hours": "0800-0900",
-    "equipment": "Van Hazmat",
-    "weight_lbs": 44900,
-    "carrier_rate": 2000,
-    "updated_at": "2026-12-11T17:20:05.800156+00:00",
-    "lane": "OAKLAND TN-MONTICELLO IL"
-  },
-  {
     "pro": "51644",
     "status": "OPEN",
     "pu_date": "2026-12-14",
@@ -312,7 +295,7 @@
     "pu_date": "2026-12-17",
     "pu_city": "WINCHESTER",
     "pu_state": "KY",
-    "pu_hours": "REQ",
+    "pu_hours": "1300-1500",
     "del_date": "2026-12-21",
     "del_city": "RIVERSIDE",
     "del_state": "CA",
@@ -320,7 +303,7 @@
     "equipment": "Van",
     "weight_lbs": 9114,
     "carrier_rate": 4200,
-    "updated_at": "2026-12-11T17:06:06.493542+00:00",
+    "updated_at": "2026-12-11T17:22:43.399513+00:00",
     "lane": "WINCHESTER KY-RIVERSIDE CA"
   },
   {
@@ -458,23 +441,6 @@
     "carrier_rate": 1100,
     "updated_at": "2026-12-08T14:39:54.453456+00:00",
     "lane": "WINCHESTER KY-JOLIET IL"
-  },
-  {
-    "pro": "51392",
-    "status": "RELEASED",
-    "pu_date": "2026-12-04",
-    "pu_city": "OAKLAND",
-    "pu_state": "TN",
-    "pu_hours": "0800-1400",
-    "del_date": "2026-12-07",
-    "del_city": "MONTICELLO",
-    "del_state": "IL",
-    "del_hours": "0600-1400",
-    "equipment": "Van Hazmat",
-    "weight_lbs": 44900,
-    "carrier_rate": 2100,
-    "updated_at": "2026-12-09T13:59:33.768621+00:00",
-    "lane": "OAKLAND TN-MONTICELLO IL"
   },
   {
     "pro": "51642",
