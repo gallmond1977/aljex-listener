@@ -18,24 +18,6 @@
     "lane": "TORONTO ON-BALL GROUND GA"
   },
   {
-    "pro": "8890489",
-    "status": "OPEN",
-    "spot": true,
-    "pu_date": "2026-12-11",
-    "pu_city": "COLUMBUS",
-    "pu_state": "GA",
-    "pu_hours": "",
-    "del_date": "2026-12-12",
-    "del_city": "BLUFFTON",
-    "del_state": "SC",
-    "del_hours": "",
-    "equipment": "Flatbed Hot Shot",
-    "weight_lbs": 16000,
-    "carrier_rate": 800,
-    "updated_at": "2026-12-10T18:55:40.868063+00:00",
-    "lane": "COLUMBUS GA-BLUFFTON SC"
-  },
-  {
     "pro": "8890490",
     "status": "OPEN",
     "spot": true,
