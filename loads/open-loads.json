@@ -18,23 +18,6 @@
     "lane": "TORONTO ON-BALL GROUND GA"
   },
   {
-    "pro": "51768",
-    "status": "OPEN",
-    "pu_date": "2026-12-11",
-    "pu_city": "WADESBORO",
-    "pu_state": "NC",
-    "pu_hours": "0730-1630",
-    "del_date": "2026-12-14",
-    "del_city": "ATLANTA",
-    "del_state": "GA",
-    "del_hours": "0800-1600",
-    "equipment": "Van",
-    "weight_lbs": 44000,
-    "carrier_rate": 900,
-    "updated_at": "2026-12-11T17:29:15.865706+00:00",
-    "lane": "WADESBORO NC-ATLANTA GA"
-  },
-  {
     "pro": "51644",
     "status": "OPEN",
     "pu_date": "2026-12-14",
@@ -118,6 +101,23 @@
     "carrier_rate": 850,
     "updated_at": "2026-12-11T16:24:30.564466+00:00",
     "lane": "ATHENS GA-SALISBURY NC"
+  },
+  {
+    "pro": "51768",
+    "status": "OPEN",
+    "pu_date": "2026-12-14",
+    "pu_city": "WADESBORO",
+    "pu_state": "NC",
+    "pu_hours": "0730-1630",
+    "del_date": "2026-12-15",
+    "del_city": "ATLANTA",
+    "del_state": "GA",
+    "del_hours": "0800-1600",
+    "equipment": "Van",
+    "weight_lbs": 44000,
+    "carrier_rate": 900,
+    "updated_at": "2026-12-11T20:10:09.322723+00:00",
+    "lane": "WADESBORO NC-ATLANTA GA"
   },
   {
     "pro": "51769",
