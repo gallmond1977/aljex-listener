@@ -154,6 +154,23 @@
     "lane": "WADESBORO NC-ATLANTA GA"
   },
   {
+    "pro": "51774",
+    "status": "OPEN",
+    "pu_date": "2026-12-14",
+    "pu_city": "DALLAS",
+    "pu_state": "TX",
+    "pu_hours": "0830",
+    "del_date": "2026-12-15",
+    "del_city": "CALHOUN",
+    "del_state": "GA",
+    "del_hours": "0730-1430",
+    "equipment": "Van",
+    "weight_lbs": 43440,
+    "carrier_rate": 1800,
+    "updated_at": "2026-12-11T18:37:35.380116+00:00",
+    "lane": "DALLAS TX-CALHOUN GA"
+  },
+  {
     "pro": "8890492",
     "status": "OPEN",
     "spot": true,
@@ -221,6 +238,23 @@
     "carrier_rate": 300,
     "updated_at": "2026-12-11T16:31:26.063322+00:00",
     "lane": "RICHMOND VA-WASHINGTON DC"
+  },
+  {
+    "pro": "51773",
+    "status": "OPEN",
+    "pu_date": "2026-12-16",
+    "pu_city": "TULSA",
+    "pu_state": "OK",
+    "pu_hours": "",
+    "del_date": "2026-12-17",
+    "del_city": "TUSCALOOSA",
+    "del_state": "AL",
+    "del_hours": "",
+    "equipment": "Flatbed Hot Shot",
+    "weight_lbs": 650,
+    "carrier_rate": null,
+    "updated_at": "2026-12-11T18:39:44.939561+00:00",
+    "lane": "TULSA OK-TUSCALOOSA AL"
   },
   {
     "pro": "51708",
