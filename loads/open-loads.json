@@ -86,23 +86,6 @@
     "lane": "WINCHESTER KY-JOLIET IL"
   },
   {
-    "pro": "51761",
-    "status": "OPEN",
-    "pu_date": "2026-12-14",
-    "pu_city": "BELCAMP",
-    "pu_state": "MD",
-    "pu_hours": "1300-1500",
-    "del_date": "2026-12-15",
-    "del_city": "ALPHARETTA",
-    "del_state": "GA",
-    "del_hours": "0800-1500",
-    "equipment": "26' Straight Box Truck",
-    "weight_lbs": 5000,
-    "carrier_rate": 1150,
-    "updated_at": "2026-12-10T20:10:08.423347+00:00",
-    "lane": "BELCAMP MD-ALPHARETTA GA"
-  },
-  {
     "pro": "51764",
     "status": "OPEN",
     "pu_date": "2026-12-14",
@@ -245,15 +228,15 @@
     "pu_date": "2026-12-16",
     "pu_city": "TULSA",
     "pu_state": "OK",
-    "pu_hours": "",
+    "pu_hours": "0800-1600",
     "del_date": "2026-12-17",
     "del_city": "TUSCALOOSA",
     "del_state": "AL",
     "del_hours": "",
     "equipment": "Flatbed Hot Shot",
-    "weight_lbs": 650,
+    "weight_lbs": 2230,
     "carrier_rate": null,
-    "updated_at": "2026-12-11T18:41:07.877118+00:00",
+    "updated_at": "2026-12-11T18:49:53.335438+00:00",
     "lane": "TULSA OK-TUSCALOOSA AL"
   },
   {
