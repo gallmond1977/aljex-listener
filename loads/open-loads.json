@@ -133,8 +133,8 @@
     "del_hours": "0130",
     "equipment": "Van",
     "weight_lbs": 9114,
-    "carrier_rate": null,
-    "updated_at": "2026-12-11T14:25:00.067153+00:00",
+    "carrier_rate": 4200,
+    "updated_at": "2026-12-11T14:28:06.370368+00:00",
     "lane": "WINCHESTER KY-RIVERSIDE CA"
   },
   {
