@@ -48,7 +48,7 @@
     "equipment": "Van",
     "weight_lbs": 44000,
     "carrier_rate": 900,
-    "updated_at": "2026-12-11T16:17:21.965901+00:00",
+    "updated_at": "2026-12-11T16:29:13.600360+00:00",
     "lane": "WADESBORO NC-ATLANTA GA"
   },
   {
@@ -64,8 +64,8 @@
     "del_hours": "0800-0900",
     "equipment": "Van Hazmat",
     "weight_lbs": 44900,
-    "carrier_rate": null,
-    "updated_at": "2026-12-11T15:11:40.531376+00:00",
+    "carrier_rate": 2000,
+    "updated_at": "2026-12-11T16:28:39.083036+00:00",
     "lane": "OAKLAND TN-MONTICELLO IL"
   },
   {
@@ -254,6 +254,23 @@
     "carrier_rate": 2400,
     "updated_at": "2026-12-08T19:13:31.984521+00:00",
     "lane": "WINCHESTER KY-BURLINGTON NJ"
+  },
+  {
+    "pro": "51770",
+    "status": "OPEN",
+    "pu_date": "2026-12-16",
+    "pu_city": "RICHMOND",
+    "pu_state": "VA",
+    "pu_hours": "0700-0730",
+    "del_date": "2026-12-16",
+    "del_city": "WASHINGTON",
+    "del_state": "DC",
+    "del_hours": "CALL!",
+    "equipment": "26' Straight Box Truck",
+    "weight_lbs": 3300,
+    "carrier_rate": 300,
+    "updated_at": "2026-12-11T16:28:53.838649+00:00",
+    "lane": "RICHMOND VA-WASHINGTON DC"
   },
   {
     "pro": "51708",
