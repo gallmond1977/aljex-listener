@@ -18,21 +18,20 @@
     "lane": "TORONTO ON-BALL GROUND GA"
   },
   {
-    "pro": "8890491",
+    "pro": "51766",
     "status": "OPEN",
-    "spot": true,
     "pu_date": "2026-12-11",
     "pu_city": "CALHOUN",
     "pu_state": "GA",
-    "pu_hours": "",
+    "pu_hours": "0730-1400",
     "del_date": "2026-12-14",
     "del_city": "TAYLORVILLE",
     "del_state": "IL",
-    "del_hours": "",
+    "del_hours": "0700-1400",
     "equipment": "Reefer",
     "weight_lbs": 22000,
-    "carrier_rate": 2000,
-    "updated_at": "2026-12-11T15:49:26.105008+00:00",
+    "carrier_rate": 1800,
+    "updated_at": "2026-12-11T15:58:26.682098+00:00",
     "lane": "CALHOUN GA-TAYLORVILLE IL"
   },
   {
@@ -187,6 +186,23 @@
     "carrier_rate": 550,
     "updated_at": "2026-12-10T21:00:55.211254+00:00",
     "lane": "WINDER GA-CLIMAX GA"
+  },
+  {
+    "pro": "51767",
+    "status": "OPEN",
+    "pu_date": "2026-12-14",
+    "pu_city": "ATHENS",
+    "pu_state": "GA",
+    "pu_hours": "1P-2P RQ",
+    "del_date": "2026-12-15",
+    "del_city": "SALISBURY",
+    "del_state": "NC",
+    "del_hours": "0800-1000",
+    "equipment": "Van",
+    "weight_lbs": 28500,
+    "carrier_rate": null,
+    "updated_at": "2026-12-11T16:00:01.718300+00:00",
+    "lane": "ATHENS GA-SALISBURY NC"
   },
   {
     "pro": "51744",
