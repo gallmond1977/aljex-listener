@@ -18,24 +18,6 @@
     "lane": "TORONTO ON-BALL GROUND GA"
   },
   {
-    "pro": "8890490",
-    "status": "OPEN",
-    "spot": true,
-    "pu_date": "2026-12-11",
-    "pu_city": "SOUTH BOSTON",
-    "pu_state": "VA",
-    "pu_hours": "",
-    "del_date": "2026-12-11",
-    "del_city": "HALEYVILLE",
-    "del_state": "AL",
-    "del_hours": "",
-    "equipment": "Van",
-    "weight_lbs": 41864,
-    "carrier_rate": 1580,
-    "updated_at": "2026-12-10T21:00:19.252304+00:00",
-    "lane": "SOUTH BOSTON VA-HALEYVILLE AL"
-  },
-  {
     "pro": "51391",
     "status": "OPEN",
     "pu_date": "2026-12-14",
@@ -153,23 +135,6 @@
     "carrier_rate": 1000,
     "updated_at": "2026-12-10T19:10:25.216716+00:00",
     "lane": "WINCHESTER KY-JOLIET IL"
-  },
-  {
-    "pro": "51753",
-    "status": "OPEN",
-    "pu_date": "2026-12-14",
-    "pu_city": "SOUTH BOSTON",
-    "pu_state": "VA",
-    "pu_hours": "0800-1500",
-    "del_date": "2026-12-15",
-    "del_city": "HALEYVILLE",
-    "del_state": "AL",
-    "del_hours": "0730-0900",
-    "equipment": "Van",
-    "weight_lbs": 43000,
-    "carrier_rate": 1600,
-    "updated_at": "2026-12-10T21:46:52.974500+00:00",
-    "lane": "SOUTH BOSTON VA-HALEYVILLE AL"
   },
   {
     "pro": "51761",
