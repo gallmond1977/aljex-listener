@@ -18,23 +18,6 @@
     "lane": "TORONTO ON-BALL GROUND GA"
   },
   {
-    "pro": "51644",
-    "status": "OPEN",
-    "pu_date": "2026-12-14",
-    "pu_city": "ROCHELLE",
-    "pu_state": "IL",
-    "pu_hours": "1500",
-    "del_date": "2026-12-15",
-    "del_city": "DE PERE",
-    "del_state": "WI",
-    "del_hours": "0800",
-    "equipment": "Reefer",
-    "weight_lbs": 43500,
-    "carrier_rate": 1200,
-    "updated_at": "2026-12-11T21:02:38.485091+00:00",
-    "lane": "ROCHELLE IL-DE PERE WI"
-  },
-  {
     "pro": "51736",
     "status": "OPEN",
     "pu_date": "2026-12-14",
@@ -118,23 +101,6 @@
     "carrier_rate": 800,
     "updated_at": "2026-12-11T19:37:39.689446+00:00",
     "lane": "GAINESVILLE GA-AIKEN SC"
-  },
-  {
-    "pro": "51779",
-    "status": "OPEN",
-    "pu_date": "2026-12-14",
-    "pu_city": "AUBURN",
-    "pu_state": "AL",
-    "pu_hours": "0800-1500",
-    "del_date": "2026-12-15",
-    "del_city": "MORRILTON",
-    "del_state": "AR",
-    "del_hours": "0700-1600",
-    "equipment": "Van",
-    "weight_lbs": 41454,
-    "carrier_rate": 1500,
-    "updated_at": "2026-12-11T21:03:52.554220+00:00",
-    "lane": "AUBURN AL-MORRILTON AR"
   },
   {
     "pro": "51780",
