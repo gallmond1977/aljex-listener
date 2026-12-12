@@ -1,23 +1,5 @@
 [
   {
-    "pro": "8890486",
-    "status": "OPEN",
-    "spot": true,
-    "pu_date": "2026-12-10",
-    "pu_city": "TORONTO",
-    "pu_state": "ON",
-    "pu_hours": "",
-    "del_date": "2026-12-11",
-    "del_city": "BALL GROUND",
-    "del_state": "GA",
-    "del_hours": "",
-    "equipment": "Van",
-    "weight_lbs": 38000,
-    "carrier_rate": 2550,
-    "updated_at": "2026-12-09T21:04:51.169177+00:00",
-    "lane": "TORONTO ON-BALL GROUND GA"
-  },
-  {
     "pro": "51736",
     "status": "OPEN",
     "pu_date": "2026-12-14",
