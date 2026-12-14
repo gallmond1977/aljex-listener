@@ -80,8 +80,8 @@
     "del_hours": "0700-1400",
     "equipment": "Van",
     "weight_lbs": 3800,
-    "carrier_rate": 1350,
-    "updated_at": "2026-12-11T21:03:14.550783+00:00",
+    "carrier_rate": 1300,
+    "updated_at": "2026-12-14T13:00:21.968660+00:00",
     "lane": "KITTANNING PA-PLAINFIELD IN"
   },
   {
@@ -186,6 +186,23 @@
     "carrier_rate": null,
     "updated_at": "2026-12-11T19:27:25.535541+00:00",
     "lane": "TULSA OK-TUSCALOOSA AL"
+  },
+  {
+    "pro": "51787",
+    "status": "OPEN",
+    "pu_date": "2026-12-16",
+    "pu_city": "MONTEZUMA",
+    "pu_state": "GA",
+    "pu_hours": "REQ",
+    "del_date": "2026-12-17",
+    "del_city": "PORT SAINT LUCIE",
+    "del_state": "FL",
+    "del_hours": "0500",
+    "equipment": "Reefer",
+    "weight_lbs": 15600,
+    "carrier_rate": null,
+    "updated_at": "2026-12-14T13:00:22.357988+00:00",
+    "lane": "MONTEZUMA GA-PORT SAINT LUCIE FL"
   },
   {
     "pro": "51708",
@@ -426,6 +443,23 @@
     "lane": "WINCHESTER KY-UXBRIDGE MA"
   },
   {
+    "pro": "51786",
+    "status": "OPEN",
+    "pu_date": "2026-12-21",
+    "pu_city": "WINCHESTER",
+    "pu_state": "KY",
+    "pu_hours": "NEEDED",
+    "del_date": "2026-12-22",
+    "del_city": "BURLINGTON",
+    "del_state": "NJ",
+    "del_hours": "REQ",
+    "equipment": "Van",
+    "weight_lbs": 4140,
+    "carrier_rate": null,
+    "updated_at": "2026-12-14T12:56:21.618013+00:00",
+    "lane": "WINCHESTER KY-BURLINGTON NJ"
+  },
+  {
     "pro": "51711",
     "status": "OPEN",
     "pu_date": "2027-01-04",
@@ -492,6 +526,23 @@
     "carrier_rate": 3000,
     "updated_at": "2026-12-08T14:06:41.733623+00:00",
     "lane": "WINCHESTER KY-BURLINGTON NJ"
+  },
+  {
+    "pro": "51610",
+    "status": "RELEASED",
+    "pu_date": "2026-12-02",
+    "pu_city": "MONTEZUMA",
+    "pu_state": "GA",
+    "pu_hours": "1400",
+    "del_date": "2026-12-03",
+    "del_city": "PORT SAINT LUCIE",
+    "del_state": "FL",
+    "del_hours": "0500",
+    "equipment": "Reefer",
+    "weight_lbs": 19500,
+    "carrier_rate": 2500,
+    "updated_at": "2026-12-08T13:30:35.185541+00:00",
+    "lane": "MONTEZUMA GA-PORT SAINT LUCIE FL"
   },
   {
     "pro": "51636",
