@@ -85,23 +85,6 @@
     "lane": "WADESBORO NC-ATLANTA GA"
   },
   {
-    "pro": "51795",
-    "status": "OPEN",
-    "pu_date": "2026-12-15",
-    "pu_city": "ATHENS",
-    "pu_state": "AL",
-    "pu_hours": "0800-1100",
-    "del_date": "2026-12-15",
-    "del_city": "JONESBORO",
-    "del_state": "GA",
-    "del_hours": "0800-1700",
-    "equipment": "Flatbed Hot Shot",
-    "weight_lbs": 7600,
-    "carrier_rate": 800,
-    "updated_at": "2026-12-14T16:07:47.687717+00:00",
-    "lane": "ATHENS AL-JONESBORO GA"
-  },
-  {
     "pro": "51796",
     "status": "OPEN",
     "pu_date": "2026-12-15",
@@ -459,6 +442,23 @@
     "lane": "WINCHESTER KY-BURLINGTON NJ"
   },
   {
+    "pro": "51797",
+    "status": "OPEN",
+    "pu_date": "2026-12-22",
+    "pu_city": "WINCHESTER",
+    "pu_state": "KY",
+    "pu_hours": "1300-1500",
+    "del_date": "2026-12-23",
+    "del_city": "MOUNT STERLING",
+    "del_state": "IL",
+    "del_hours": "",
+    "equipment": "Van",
+    "weight_lbs": 12861,
+    "carrier_rate": null,
+    "updated_at": "2026-12-14T16:20:11.885814+00:00",
+    "lane": "WINCHESTER KY-MOUNT STERLING IL"
+  },
+  {
     "pro": "51711",
     "status": "OPEN",
     "pu_date": "2027-01-04",
@@ -647,7 +647,7 @@
   },
   {
     "pro": "51748",
-    "status": "LOADED",
+    "status": "CONSIGNEE",
     "pu_date": "2026-12-11",
     "pu_city": "ROANOKE",
     "pu_state": "AL",
@@ -659,7 +659,7 @@
     "equipment": "Flatbed",
     "weight_lbs": 42000,
     "carrier_rate": 6300,
-    "updated_at": "2026-12-14T13:59:09.501548+00:00",
+    "updated_at": "2026-12-14T16:20:11.536851+00:00",
     "lane": "ROANOKE AL-WATERVILLE ME"
   },
   {
@@ -680,6 +680,23 @@
     "lane": "RICHMOND VA-FISHERS ISLAND NY"
   },
   {
+    "pro": "51730",
+    "status": "DISPATCHED",
+    "pu_date": "2026-12-14",
+    "pu_city": "WINCHESTER",
+    "pu_state": "KY",
+    "pu_hours": "1300-1500",
+    "del_date": "2026-12-15",
+    "del_city": "MOUNT STERLING",
+    "del_state": "IL",
+    "del_hours": "1430",
+    "equipment": "Van",
+    "weight_lbs": 9640,
+    "carrier_rate": 2000,
+    "updated_at": "2026-12-14T14:41:01.830133+00:00",
+    "lane": "WINCHESTER KY-MOUNT STERLING IL"
+  },
+  {
     "pro": "51768",
     "status": "PICKUP",
     "pu_date": "2026-12-14",
@@ -698,7 +715,7 @@
   },
   {
     "pro": "51792",
-    "status": "COVERED",
+    "status": "DISPATCHED",
     "pu_date": "2026-12-14",
     "pu_city": "WADESBORO",
     "pu_state": "NC",
@@ -710,7 +727,7 @@
     "equipment": "Van",
     "weight_lbs": 44000,
     "carrier_rate": 900,
-    "updated_at": "2026-12-14T16:14:37.298139+00:00",
+    "updated_at": "2026-12-14T16:16:15.371591+00:00",
     "lane": "WADESBORO NC-ATLANTA GA"
   },
   {
