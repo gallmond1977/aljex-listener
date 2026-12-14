@@ -17,23 +17,6 @@
     "lane": "ROANOKE AL-WATERVILLE ME"
   },
   {
-    "pro": "51790",
-    "status": "OPEN",
-    "pu_date": "2026-12-14",
-    "pu_city": "ROANOKE",
-    "pu_state": "AL",
-    "pu_hours": "0800-1430",
-    "del_date": "2026-12-16",
-    "del_city": "CONCORD",
-    "del_state": "NH",
-    "del_hours": "0730-1430",
-    "equipment": "Flatbed",
-    "weight_lbs": 42500,
-    "carrier_rate": 5500,
-    "updated_at": "2026-12-14T15:01:26.502580+00:00",
-    "lane": "ROANOKE AL-CONCORD NH"
-  },
-  {
     "pro": "51744",
     "status": "OPEN",
     "pu_date": "2026-12-15",
@@ -542,23 +525,6 @@
     "carrier_rate": 4000,
     "updated_at": "2026-12-14T14:53:15.841048+00:00",
     "lane": "WINCHESTER KY-UXBRIDGE MA"
-  },
-  {
-    "pro": "51745",
-    "status": "LOADED",
-    "pu_date": "2026-12-11",
-    "pu_city": "ROANOKE",
-    "pu_state": "AL",
-    "pu_hours": "0800-1430",
-    "del_date": "2026-12-14",
-    "del_city": "CONCORD",
-    "del_state": "NH",
-    "del_hours": "0730-1430",
-    "equipment": "Flatbed",
-    "weight_lbs": 42500,
-    "carrier_rate": 6200,
-    "updated_at": "2026-12-14T13:59:07.655909+00:00",
-    "lane": "ROANOKE AL-CONCORD NH"
   },
   {
     "pro": "51748",
