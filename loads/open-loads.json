@@ -81,25 +81,8 @@
     "equipment": "Van",
     "weight_lbs": 15900,
     "carrier_rate": 3400,
-    "updated_at": "2026-12-14T19:57:51.114366+00:00",
+    "updated_at": "2026-12-14T20:04:20.054975+00:00",
     "lane": "LINDENHURST NY-ROANOKE AL"
-  },
-  {
-    "pro": "51706",
-    "status": "OPEN",
-    "pu_date": "2026-12-16",
-    "pu_city": "WINCHESTER",
-    "pu_state": "KY",
-    "pu_hours": "1300-1500",
-    "del_date": "2026-12-17",
-    "del_city": "BURLINGTON",
-    "del_state": "NJ",
-    "del_hours": "0400",
-    "equipment": "Van",
-    "weight_lbs": 5030,
-    "carrier_rate": 2400,
-    "updated_at": "2026-12-14T14:17:37.428607+00:00",
-    "lane": "WINCHESTER KY-BURLINGTON NJ"
   },
   {
     "pro": "51773",
@@ -763,5 +746,22 @@
     "carrier_rate": 900,
     "updated_at": "2026-12-14T16:36:36.124005+00:00",
     "lane": "WADESBORO NC-ATLANTA GA"
+  },
+  {
+    "pro": "51706",
+    "status": "COVERED",
+    "pu_date": "2026-12-16",
+    "pu_city": "WINCHESTER",
+    "pu_state": "KY",
+    "pu_hours": "1300-1500",
+    "del_date": "2026-12-17",
+    "del_city": "BURLINGTON",
+    "del_state": "NJ",
+    "del_hours": "0400",
+    "equipment": "Van",
+    "weight_lbs": 5030,
+    "carrier_rate": 2650,
+    "updated_at": "2026-12-14T20:04:38.654541+00:00",
+    "lane": "WINCHESTER KY-BURLINGTON NJ"
   }
 ]
