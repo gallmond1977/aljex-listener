@@ -43,11 +43,11 @@
     "del_date": "2026-12-15",
     "del_city": "MEMPHIS",
     "del_state": "TN",
-    "del_hours": "",
+    "del_hours": "0700-1500",
     "equipment": "Van",
     "weight_lbs": 20000,
     "carrier_rate": 2400,
-    "updated_at": "2026-12-14T16:34:58.161158+00:00",
+    "updated_at": "2026-12-14T17:13:28.152528+00:00",
     "lane": "BELCAMP MD-MEMPHIS TN"
   },
   {
@@ -715,7 +715,7 @@
   },
   {
     "pro": "51792",
-    "status": "DISPATCHED",
+    "status": "PICKUP",
     "pu_date": "2026-12-14",
     "pu_city": "WADESBORO",
     "pu_state": "NC",
@@ -727,7 +727,7 @@
     "equipment": "Van",
     "weight_lbs": 44000,
     "carrier_rate": 900,
-    "updated_at": "2026-12-14T16:16:15.371591+00:00",
+    "updated_at": "2026-12-14T17:12:33.425042+00:00",
     "lane": "WADESBORO NC-ATLANTA GA"
   },
   {
