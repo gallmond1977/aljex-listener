@@ -388,7 +388,24 @@
     "equipment": "Van",
     "weight_lbs": 3800,
     "carrier_rate": null,
-    "updated_at": "2026-12-14T12:45:34.883718+00:00",
+    "updated_at": "2026-12-14T12:46:42.962178+00:00",
+    "lane": "WINCHESTER KY-JACKSONVILLE FL"
+  },
+  {
+    "pro": "51784",
+    "status": "OPEN",
+    "pu_date": "2026-12-21",
+    "pu_city": "WINCHESTER",
+    "pu_state": "KY",
+    "pu_hours": "NEEDED",
+    "del_date": "2026-12-22",
+    "del_city": "JACKSONVILLE",
+    "del_state": "FL",
+    "del_hours": "REQ",
+    "equipment": "Van",
+    "weight_lbs": 12000,
+    "carrier_rate": null,
+    "updated_at": "2026-12-14T12:50:20.284086+00:00",
     "lane": "WINCHESTER KY-JACKSONVILLE FL"
   },
   {
