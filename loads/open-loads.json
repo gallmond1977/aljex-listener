@@ -215,9 +215,9 @@
     "del_state": "GA",
     "del_hours": "0730-1630",
     "equipment": "Van",
-    "weight_lbs": 43365,
+    "weight_lbs": 43000,
     "carrier_rate": 800,
-    "updated_at": "2026-12-14T19:44:47.497766+00:00",
+    "updated_at": "2026-12-14T19:49:58.920486+00:00",
     "lane": "CARTERSVILLE GA-MACON GA"
   },
   {
