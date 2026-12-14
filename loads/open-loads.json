@@ -1,22 +1,5 @@
 [
   {
-    "pro": "51794",
-    "status": "OPEN",
-    "pu_date": "2026-12-14",
-    "pu_city": "WADESBORO",
-    "pu_state": "NC",
-    "pu_hours": "0730-1630",
-    "del_date": "2026-12-15",
-    "del_city": "ATLANTA",
-    "del_state": "GA",
-    "del_hours": "0800-1600",
-    "equipment": "Van",
-    "weight_lbs": 44000,
-    "carrier_rate": 900,
-    "updated_at": "2026-12-14T20:27:12.700079+00:00",
-    "lane": "WADESBORO NC-ATLANTA GA"
-  },
-  {
     "pro": "51744",
     "status": "OPEN",
     "pu_date": "2026-12-15",
@@ -49,6 +32,23 @@
     "carrier_rate": 825,
     "updated_at": "2026-12-14T18:52:08.500483+00:00",
     "lane": "GAINESVILLE GA-AIKEN SC"
+  },
+  {
+    "pro": "51794",
+    "status": "OPEN",
+    "pu_date": "2026-12-15",
+    "pu_city": "WADESBORO",
+    "pu_state": "NC",
+    "pu_hours": "0730-1630",
+    "del_date": "2026-12-16",
+    "del_city": "ATLANTA",
+    "del_state": "GA",
+    "del_hours": "0800-1600",
+    "equipment": "Van",
+    "weight_lbs": 44000,
+    "carrier_rate": 900,
+    "updated_at": "2026-12-14T20:52:05.961995+00:00",
+    "lane": "WADESBORO NC-ATLANTA GA"
   },
   {
     "pro": "51796",
@@ -421,7 +421,7 @@
     "equipment": "Van",
     "weight_lbs": 2170,
     "carrier_rate": 1600,
-    "updated_at": "2026-12-14T20:13:52.432304+00:00",
+    "updated_at": "2026-12-14T20:54:39.903335+00:00",
     "lane": "WINCHESTER KY-MOUNT STERLING IL"
   },
   {
@@ -642,7 +642,7 @@
     "equipment": "Van",
     "weight_lbs": 10742,
     "carrier_rate": 4000,
-    "updated_at": "2026-12-14T20:22:35.472989+00:00",
+    "updated_at": "2026-12-14T20:52:45.247424+00:00",
     "lane": "WINCHESTER KY-UXBRIDGE MA"
   },
   {
