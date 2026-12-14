@@ -30,7 +30,7 @@
     "equipment": "Flatbed Hot Shot",
     "weight_lbs": 1450,
     "carrier_rate": 650,
-    "updated_at": "2026-12-14T13:47:07.955811+00:00",
+    "updated_at": "2026-12-14T14:06:22.448673+00:00",
     "lane": "WINDER GA-CLIMAX GA"
   },
   {
@@ -47,8 +47,25 @@
     "equipment": "Flatbed",
     "weight_lbs": 42000,
     "carrier_rate": 5600,
-    "updated_at": "2026-12-14T14:04:53.911410+00:00",
+    "updated_at": "2026-12-14T14:05:16.772697+00:00",
     "lane": "ROANOKE AL-WATERVILLE ME"
+  },
+  {
+    "pro": "51790",
+    "status": "OPEN",
+    "pu_date": "2026-12-14",
+    "pu_city": "ROANOKE",
+    "pu_state": "AL",
+    "pu_hours": "0800-1430",
+    "del_date": "2026-12-16",
+    "del_city": "CONCORD",
+    "del_state": "NH",
+    "del_hours": "0730-1430",
+    "equipment": "Flatbed",
+    "weight_lbs": 42500,
+    "carrier_rate": 5000,
+    "updated_at": "2026-12-14T14:07:39.142088+00:00",
+    "lane": "ROANOKE AL-CONCORD NH"
   },
   {
     "pro": "51744",
@@ -610,6 +627,23 @@
     "carrier_rate": 4000,
     "updated_at": "2026-12-11T20:45:13.743353+00:00",
     "lane": "WINCHESTER KY-UXBRIDGE MA"
+  },
+  {
+    "pro": "51745",
+    "status": "LOADED",
+    "pu_date": "2026-12-11",
+    "pu_city": "ROANOKE",
+    "pu_state": "AL",
+    "pu_hours": "0800-1430",
+    "del_date": "2026-12-14",
+    "del_city": "CONCORD",
+    "del_state": "NH",
+    "del_hours": "0730-1430",
+    "equipment": "Flatbed",
+    "weight_lbs": 42500,
+    "carrier_rate": 6200,
+    "updated_at": "2026-12-14T13:59:07.655909+00:00",
+    "lane": "ROANOKE AL-CONCORD NH"
   },
   {
     "pro": "51748",
