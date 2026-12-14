@@ -85,23 +85,6 @@
     "lane": "WINCHESTER KY-BURLINGTON NJ"
   },
   {
-    "pro": "51770",
-    "status": "OPEN",
-    "pu_date": "2026-12-16",
-    "pu_city": "RICHMOND",
-    "pu_state": "VA",
-    "pu_hours": "0700-0730",
-    "del_date": "2026-12-16",
-    "del_city": "WASHINGTON",
-    "del_state": "DC",
-    "del_hours": "CALL!",
-    "equipment": "26' Straight Box Truck",
-    "weight_lbs": 3300,
-    "carrier_rate": 300,
-    "updated_at": "2026-12-11T16:31:26.063322+00:00",
-    "lane": "RICHMOND VA-WASHINGTON DC"
-  },
-  {
     "pro": "51773",
     "status": "OPEN",
     "pu_date": "2026-12-16",
@@ -166,7 +149,7 @@
     "equipment": "Van",
     "weight_lbs": 4735,
     "carrier_rate": 2900,
-    "updated_at": "2026-12-09T12:45:53.669641+00:00",
+    "updated_at": "2026-12-14T19:18:06.338649+00:00",
     "lane": "WINCHESTER KY-JACKSONVILLE FL"
   },
   {
