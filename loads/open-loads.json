@@ -85,6 +85,23 @@
     "lane": "BUENA VISTA GA-BRENTWOOD TN"
   },
   {
+    "pro": "51806",
+    "status": "OPEN",
+    "pu_date": "2026-12-15",
+    "pu_city": "ROANOKE",
+    "pu_state": "AL",
+    "pu_hours": "0800-1430",
+    "del_date": "2026-12-17",
+    "del_city": "WATERVILLE",
+    "del_state": "ME",
+    "del_hours": "0730-1430",
+    "equipment": "Flatbed",
+    "weight_lbs": 42000,
+    "carrier_rate": 6000,
+    "updated_at": "2026-12-14T22:28:34.618935+00:00",
+    "lane": "ROANOKE AL-WATERVILLE ME"
+  },
+  {
     "pro": "51773",
     "status": "OPEN",
     "pu_date": "2026-12-16",
@@ -663,6 +680,23 @@
     "lane": "WINCHESTER KY-UXBRIDGE MA"
   },
   {
+    "pro": "51748",
+    "status": "DELIVERED",
+    "pu_date": "2026-12-11",
+    "pu_city": "ROANOKE",
+    "pu_state": "AL",
+    "pu_hours": "0800-1430",
+    "del_date": "2026-12-14",
+    "del_city": "WATERVILLE",
+    "del_state": "ME",
+    "del_hours": "0730-1430",
+    "equipment": "Flatbed",
+    "weight_lbs": 42000,
+    "carrier_rate": 6300,
+    "updated_at": "2026-12-14T17:54:38.428745+00:00",
+    "lane": "ROANOKE AL-WATERVILLE ME"
+  },
+  {
     "pro": "51650",
     "status": "DELIVERED",
     "pu_date": "2026-12-14",
@@ -712,6 +746,23 @@
     "carrier_rate": 900,
     "updated_at": "2026-12-14T17:37:32.973391+00:00",
     "lane": "WADESBORO NC-ATLANTA GA"
+  },
+  {
+    "pro": "51789",
+    "status": "PICKUP",
+    "pu_date": "2026-12-14",
+    "pu_city": "ROANOKE",
+    "pu_state": "AL",
+    "pu_hours": "0800-1430",
+    "del_date": "2026-12-16",
+    "del_city": "WATERVILLE",
+    "del_state": "ME",
+    "del_hours": "0730-1430",
+    "equipment": "Flatbed",
+    "weight_lbs": 42000,
+    "carrier_rate": 6000,
+    "updated_at": "2026-12-14T19:27:18.822389+00:00",
+    "lane": "ROANOKE AL-WATERVILLE ME"
   },
   {
     "pro": "51792",
