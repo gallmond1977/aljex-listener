@@ -1,22 +1,5 @@
 [
   {
-    "pro": "51749",
-    "status": "OPEN",
-    "pu_date": "2026-12-14",
-    "pu_city": "WINCHESTER",
-    "pu_state": "KY",
-    "pu_hours": "0900-1100",
-    "del_date": "2026-12-14",
-    "del_city": "JOLIET",
-    "del_state": "IL",
-    "del_hours": "2130",
-    "equipment": "Van",
-    "weight_lbs": 11280,
-    "carrier_rate": 1100,
-    "updated_at": "2026-12-14T14:16:21.196806+00:00",
-    "lane": "WINCHESTER KY-JOLIET IL"
-  },
-  {
     "pro": "51789",
     "status": "OPEN",
     "pu_date": "2026-12-14",
@@ -425,23 +408,6 @@
     "lane": "BENSENVILLE IL-ALPHARETTA GA"
   },
   {
-    "pro": "51594",
-    "status": "RELEASED",
-    "pu_date": "2026-11-30",
-    "pu_city": "WINCHESTER",
-    "pu_state": "KY",
-    "pu_hours": "0900-1130",
-    "del_date": "2026-11-30",
-    "del_city": "JOLIET",
-    "del_state": "IL",
-    "del_hours": "2200",
-    "equipment": "Van",
-    "weight_lbs": 11280,
-    "carrier_rate": null,
-    "updated_at": "2026-12-09T14:01:45.328766+00:00",
-    "lane": "WINCHESTER KY-JOLIET IL"
-  },
-  {
     "pro": "51565",
     "status": "RELEASED",
     "pu_date": "2026-12-02",
@@ -474,23 +440,6 @@
     "carrier_rate": 2500,
     "updated_at": "2026-12-08T13:30:35.185541+00:00",
     "lane": "MONTEZUMA GA-PORT SAINT LUCIE FL"
-  },
-  {
-    "pro": "51636",
-    "status": "RELEASED",
-    "pu_date": "2026-12-03",
-    "pu_city": "WINCHESTER",
-    "pu_state": "KY",
-    "pu_hours": "0900-1130",
-    "del_date": "2026-12-03",
-    "del_city": "JOLIET",
-    "del_state": "IL",
-    "del_hours": "2200",
-    "equipment": "Van",
-    "weight_lbs": 11280,
-    "carrier_rate": 1100,
-    "updated_at": "2026-12-08T14:39:54.453456+00:00",
-    "lane": "WINCHESTER KY-JOLIET IL"
   },
   {
     "pro": "51642",
@@ -559,23 +508,6 @@
     "carrier_rate": 4300,
     "updated_at": "2026-12-14T14:20:30.354222+00:00",
     "lane": "MOUNT STERLING KY-MIRA LOMA CA"
-  },
-  {
-    "pro": "51530",
-    "status": "RELEASED",
-    "pu_date": "2026-12-09",
-    "pu_city": "WINCHESTER",
-    "pu_state": "KY",
-    "pu_hours": "0900-1130",
-    "del_date": "2026-12-09",
-    "del_city": "JOLIET",
-    "del_state": "IL",
-    "del_hours": "2130",
-    "equipment": "Van",
-    "weight_lbs": 14580,
-    "carrier_rate": 1200,
-    "updated_at": "2026-12-10T12:37:02.083356+00:00",
-    "lane": "WINCHESTER KY-JOLIET IL"
   },
   {
     "pro": "51566",
