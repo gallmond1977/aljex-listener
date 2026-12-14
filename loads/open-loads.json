@@ -51,23 +51,6 @@
     "lane": "WINDER GA-CLIMAX GA"
   },
   {
-    "pro": "51775",
-    "status": "OPEN",
-    "pu_date": "2026-12-14",
-    "pu_city": "GAINESVILLE",
-    "pu_state": "GA",
-    "pu_hours": "0800-1500",
-    "del_date": "2026-12-15",
-    "del_city": "AIKEN",
-    "del_state": "SC",
-    "del_hours": "0800",
-    "equipment": "Van",
-    "weight_lbs": 10235,
-    "carrier_rate": 800,
-    "updated_at": "2026-12-11T19:37:39.689446+00:00",
-    "lane": "GAINESVILLE GA-AIKEN SC"
-  },
-  {
     "pro": "51780",
     "status": "OPEN",
     "pu_date": "2026-12-14",
