@@ -183,7 +183,7 @@
     "equipment": "Van",
     "weight_lbs": 11500,
     "carrier_rate": 1500,
-    "updated_at": "2026-12-14T19:04:42.922063+00:00",
+    "updated_at": "2026-12-14T19:05:17.639775+00:00",
     "lane": "COLUMBUS GA-VAN WERT OH"
   },
   {
@@ -681,7 +681,7 @@
   },
   {
     "pro": "51792",
-    "status": "PICKUP",
+    "status": "LOADED",
     "pu_date": "2026-12-14",
     "pu_city": "WADESBORO",
     "pu_state": "NC",
@@ -693,7 +693,7 @@
     "equipment": "Van",
     "weight_lbs": 44000,
     "carrier_rate": 900,
-    "updated_at": "2026-12-14T17:12:33.425042+00:00",
+    "updated_at": "2026-12-14T19:06:54.995128+00:00",
     "lane": "WADESBORO NC-ATLANTA GA"
   },
   {
