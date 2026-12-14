@@ -68,6 +68,23 @@
     "lane": "WADESBORO NC-ATLANTA GA"
   },
   {
+    "pro": "51805",
+    "status": "OPEN",
+    "pu_date": "2026-12-15",
+    "pu_city": "BUENA VISTA",
+    "pu_state": "GA",
+    "pu_hours": "1030-1500",
+    "del_date": "2026-12-16",
+    "del_city": "BRENTWOOD",
+    "del_state": "TN",
+    "del_hours": "0630-0900",
+    "equipment": "Van",
+    "weight_lbs": 43500,
+    "carrier_rate": 1200,
+    "updated_at": "2026-12-14T21:40:26.499461+00:00",
+    "lane": "BUENA VISTA GA-BRENTWOOD TN"
+  },
+  {
     "pro": "51773",
     "status": "OPEN",
     "pu_date": "2026-12-16",
