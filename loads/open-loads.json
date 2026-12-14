@@ -46,8 +46,8 @@
     "del_hours": "0700-1500",
     "equipment": "Van",
     "weight_lbs": 20000,
-    "carrier_rate": 2400,
-    "updated_at": "2026-12-14T17:13:28.152528+00:00",
+    "carrier_rate": 2300,
+    "updated_at": "2026-12-14T17:17:47.875938+00:00",
     "lane": "BELCAMP MD-MEMPHIS TN"
   },
   {
@@ -353,7 +353,7 @@
     "equipment": "Van",
     "weight_lbs": 12000,
     "carrier_rate": null,
-    "updated_at": "2026-12-14T12:38:49.242886+00:00",
+    "updated_at": "2026-12-14T17:19:30.382846+00:00",
     "lane": "WINCHESTER KY-BURLINGTON NJ"
   },
   {
