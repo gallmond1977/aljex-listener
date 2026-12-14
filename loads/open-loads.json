@@ -451,11 +451,11 @@
     "del_date": "2026-12-23",
     "del_city": "MOUNT STERLING",
     "del_state": "IL",
-    "del_hours": "",
+    "del_hours": "0700",
     "equipment": "Van",
     "weight_lbs": 12861,
-    "carrier_rate": null,
-    "updated_at": "2026-12-14T16:20:11.885814+00:00",
+    "carrier_rate": 1600,
+    "updated_at": "2026-12-14T16:23:34.528712+00:00",
     "lane": "WINCHESTER KY-MOUNT STERLING IL"
   },
   {
