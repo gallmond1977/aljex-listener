@@ -13,7 +13,7 @@
     "equipment": "Flatbed",
     "weight_lbs": 42000,
     "carrier_rate": 6000,
-    "updated_at": "2026-12-14T16:11:19.277374+00:00",
+    "updated_at": "2026-12-14T17:45:19.951879+00:00",
     "lane": "ROANOKE AL-WATERVILLE ME"
   },
   {
@@ -166,7 +166,7 @@
     "equipment": "Reefer",
     "weight_lbs": 15600,
     "carrier_rate": 2000,
-    "updated_at": "2026-12-14T17:39:43.255339+00:00",
+    "updated_at": "2026-12-14T17:42:55.070656+00:00",
     "lane": "MONTEZUMA GA-PORT SAINT LUCIE FL"
   },
   {
