@@ -17,23 +17,6 @@
     "lane": "WADESBORO NC-ATLANTA GA"
   },
   {
-    "pro": "51800",
-    "status": "OPEN",
-    "pu_date": "2026-12-14",
-    "pu_city": "ROANOKE",
-    "pu_state": "AL",
-    "pu_hours": "0800-1500",
-    "del_date": "2026-12-16",
-    "del_city": "CONCORD",
-    "del_state": "NH",
-    "del_hours": "0730-1430",
-    "equipment": "Flatbed",
-    "weight_lbs": 42500,
-    "carrier_rate": 5600,
-    "updated_at": "2026-12-14T18:10:24.749443+00:00",
-    "lane": "ROANOKE AL-CONCORD NH"
-  },
-  {
     "pro": "51744",
     "status": "OPEN",
     "pu_date": "2026-12-15",
@@ -196,11 +179,11 @@
     "del_date": "2026-12-18",
     "del_city": "VAN WERT",
     "del_state": "OH",
-    "del_hours": "CALL!",
+    "del_hours": "0800-1500",
     "equipment": "Van",
     "weight_lbs": 11500,
     "carrier_rate": 1500,
-    "updated_at": "2026-12-11T13:05:54.659136+00:00",
+    "updated_at": "2026-12-14T19:04:42.922063+00:00",
     "lane": "COLUMBUS GA-VAN WERT OH"
   },
   {
@@ -646,23 +629,6 @@
     "lane": "WINCHESTER KY-UXBRIDGE MA"
   },
   {
-    "pro": "51745",
-    "status": "LOADED",
-    "pu_date": "2026-12-11",
-    "pu_city": "ROANOKE",
-    "pu_state": "AL",
-    "pu_hours": "0800-1430",
-    "del_date": "2026-12-14",
-    "del_city": "CONCORD",
-    "del_state": "NH",
-    "del_hours": "0730-1430",
-    "equipment": "Flatbed",
-    "weight_lbs": 42500,
-    "carrier_rate": 6200,
-    "updated_at": "2026-12-14T13:59:07.655909+00:00",
-    "lane": "ROANOKE AL-CONCORD NH"
-  },
-  {
     "pro": "51650",
     "status": "LOADED",
     "pu_date": "2026-12-14",
@@ -712,23 +678,6 @@
     "carrier_rate": 900,
     "updated_at": "2026-12-14T17:37:32.973391+00:00",
     "lane": "WADESBORO NC-ATLANTA GA"
-  },
-  {
-    "pro": "51790",
-    "status": "DISPATCHED",
-    "pu_date": "2026-12-14",
-    "pu_city": "ROANOKE",
-    "pu_state": "AL",
-    "pu_hours": "0800-1430",
-    "del_date": "2026-12-16",
-    "del_city": "CONCORD",
-    "del_state": "NH",
-    "del_hours": "0730-1430",
-    "equipment": "Flatbed",
-    "weight_lbs": 42500,
-    "carrier_rate": 5700,
-    "updated_at": "2026-12-14T18:14:49.055934+00:00",
-    "lane": "ROANOKE AL-CONCORD NH"
   },
   {
     "pro": "51792",
