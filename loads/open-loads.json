@@ -13,25 +13,8 @@
     "equipment": "Flatbed",
     "weight_lbs": 42000,
     "carrier_rate": 6000,
-    "updated_at": "2026-12-14T16:10:05.280449+00:00",
+    "updated_at": "2026-12-14T16:11:19.277374+00:00",
     "lane": "ROANOKE AL-WATERVILLE ME"
-  },
-  {
-    "pro": "51792",
-    "status": "OPEN",
-    "pu_date": "2026-12-14",
-    "pu_city": "WADESBORO",
-    "pu_state": "NC",
-    "pu_hours": "0730-1630",
-    "del_date": "2026-12-15",
-    "del_city": "ATLANTA",
-    "del_state": "GA",
-    "del_hours": "0800-1600",
-    "equipment": "Van",
-    "weight_lbs": 44000,
-    "carrier_rate": 900,
-    "updated_at": "2026-12-14T15:51:26.623703+00:00",
-    "lane": "WADESBORO NC-ATLANTA GA"
   },
   {
     "pro": "51794",
@@ -711,6 +694,23 @@
     "weight_lbs": 44000,
     "carrier_rate": 900,
     "updated_at": "2026-12-14T15:44:07.382102+00:00",
+    "lane": "WADESBORO NC-ATLANTA GA"
+  },
+  {
+    "pro": "51792",
+    "status": "COVERED",
+    "pu_date": "2026-12-14",
+    "pu_city": "WADESBORO",
+    "pu_state": "NC",
+    "pu_hours": "0730-1630",
+    "del_date": "2026-12-15",
+    "del_city": "ATLANTA",
+    "del_state": "GA",
+    "del_hours": "0800-1600",
+    "equipment": "Van",
+    "weight_lbs": 44000,
+    "carrier_rate": 900,
+    "updated_at": "2026-12-14T16:14:37.298139+00:00",
     "lane": "WADESBORO NC-ATLANTA GA"
   },
   {
