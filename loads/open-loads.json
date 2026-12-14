@@ -73,7 +73,7 @@
     "pu_date": "2026-12-15",
     "pu_city": "LINDENHURST",
     "pu_state": "NY",
-    "pu_hours": "0930-1130",
+    "pu_hours": "0900-1500",
     "del_date": "2026-12-17",
     "del_city": "ROANOKE",
     "del_state": "AL",
@@ -81,7 +81,7 @@
     "equipment": "Van",
     "weight_lbs": 15900,
     "carrier_rate": 3400,
-    "updated_at": "2026-12-14T20:09:56.226220+00:00",
+    "updated_at": "2026-12-14T20:14:23.295387+00:00",
     "lane": "LINDENHURST NY-ROANOKE AL"
   },
   {
@@ -209,7 +209,7 @@
     "pu_date": "2026-12-17",
     "pu_city": "CARTERSVILLE",
     "pu_state": "GA",
-    "pu_hours": "0630-1500",
+    "pu_hours": "1400",
     "del_date": "2026-12-17",
     "del_city": "MACON",
     "del_state": "GA",
@@ -217,7 +217,7 @@
     "equipment": "Van",
     "weight_lbs": 43000,
     "carrier_rate": 800,
-    "updated_at": "2026-12-14T19:49:58.920486+00:00",
+    "updated_at": "2026-12-14T20:15:10.352870+00:00",
     "lane": "CARTERSVILLE GA-MACON GA"
   },
   {
@@ -421,7 +421,7 @@
     "equipment": "Van",
     "weight_lbs": 2170,
     "carrier_rate": 1600,
-    "updated_at": "2026-12-14T19:50:36.933256+00:00",
+    "updated_at": "2026-12-14T20:13:52.432304+00:00",
     "lane": "WINCHESTER KY-MOUNT STERLING IL"
   },
   {
@@ -761,7 +761,7 @@
     "equipment": "Van",
     "weight_lbs": 5030,
     "carrier_rate": 2650,
-    "updated_at": "2026-12-14T20:07:17.781602+00:00",
+    "updated_at": "2026-12-14T20:11:34.731234+00:00",
     "lane": "WINCHESTER KY-BURLINGTON NJ"
   }
 ]
