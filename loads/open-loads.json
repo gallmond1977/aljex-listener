@@ -34,7 +34,7 @@
     "lane": "WADESBORO NC-ATLANTA GA"
   },
   {
-    "pro": "51793",
+    "pro": "51794",
     "status": "OPEN",
     "pu_date": "2026-12-14",
     "pu_city": "WADESBORO",
@@ -46,8 +46,8 @@
     "del_hours": "0800-1600",
     "equipment": "Van",
     "weight_lbs": 44000,
-    "carrier_rate": 900,
-    "updated_at": "2026-12-14T15:54:28.813056+00:00",
+    "carrier_rate": null,
+    "updated_at": "2026-12-14T15:59:42.229856+00:00",
     "lane": "WADESBORO NC-ATLANTA GA"
   },
   {
@@ -83,6 +83,40 @@
     "carrier_rate": 825,
     "updated_at": "2026-12-14T14:14:17.849176+00:00",
     "lane": "GAINESVILLE GA-AIKEN SC"
+  },
+  {
+    "pro": "51793",
+    "status": "OPEN",
+    "pu_date": "2026-12-15",
+    "pu_city": "WADESBORO",
+    "pu_state": "NC",
+    "pu_hours": "0730-1630",
+    "del_date": "2026-12-16",
+    "del_city": "ATLANTA",
+    "del_state": "GA",
+    "del_hours": "0800-1600",
+    "equipment": "Van",
+    "weight_lbs": 44000,
+    "carrier_rate": 900,
+    "updated_at": "2026-12-14T15:58:48.096351+00:00",
+    "lane": "WADESBORO NC-ATLANTA GA"
+  },
+  {
+    "pro": "51795",
+    "status": "OPEN",
+    "pu_date": "2026-12-15",
+    "pu_city": "ATHENS",
+    "pu_state": "AL",
+    "pu_hours": "0800-1100",
+    "del_date": "2026-12-15",
+    "del_city": "JONESBORO",
+    "del_state": "GA",
+    "del_hours": "0800-1700",
+    "equipment": "Flatbed Hot Shot",
+    "weight_lbs": 7600,
+    "carrier_rate": 800,
+    "updated_at": "2026-12-14T15:58:04.236563+00:00",
+    "lane": "ATHENS AL-JONESBORO GA"
   },
   {
     "pro": "51706",
