@@ -68,6 +68,23 @@
     "lane": "WADESBORO NC-ATLANTA GA"
   },
   {
+    "pro": "51803",
+    "status": "OPEN",
+    "pu_date": "2026-12-15",
+    "pu_city": "LINDENHURST",
+    "pu_state": "NY",
+    "pu_hours": "0930-1130",
+    "del_date": "",
+    "del_city": "ROANOKE",
+    "del_state": "AL",
+    "del_hours": "0600-1400",
+    "equipment": "Van",
+    "weight_lbs": 3200,
+    "carrier_rate": 3400,
+    "updated_at": "2026-12-14T19:55:20.079834+00:00",
+    "lane": "LINDENHURST NY-ROANOKE AL"
+  },
+  {
     "pro": "51706",
     "status": "OPEN",
     "pu_date": "2026-12-16",
@@ -115,7 +132,7 @@
     "equipment": "Reefer",
     "weight_lbs": 15600,
     "carrier_rate": 2000,
-    "updated_at": "2026-12-14T17:42:55.070656+00:00",
+    "updated_at": "2026-12-14T19:53:32.914369+00:00",
     "lane": "MONTEZUMA GA-PORT SAINT LUCIE FL"
   },
   {
@@ -421,7 +438,7 @@
     "equipment": "Van",
     "weight_lbs": 2170,
     "carrier_rate": 1600,
-    "updated_at": "2026-12-14T19:42:10.345752+00:00",
+    "updated_at": "2026-12-14T19:50:36.933256+00:00",
     "lane": "WINCHESTER KY-MOUNT STERLING IL"
   },
   {
