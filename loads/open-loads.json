@@ -1,22 +1,5 @@
 [
   {
-    "pro": "51789",
-    "status": "OPEN",
-    "pu_date": "2026-12-14",
-    "pu_city": "ROANOKE",
-    "pu_state": "AL",
-    "pu_hours": "0800-1430",
-    "del_date": "2026-12-16",
-    "del_city": "WATERVILLE",
-    "del_state": "ME",
-    "del_hours": "0730-1430",
-    "equipment": "Flatbed",
-    "weight_lbs": 42000,
-    "carrier_rate": 6000,
-    "updated_at": "2026-12-14T17:45:19.951879+00:00",
-    "lane": "ROANOKE AL-WATERVILLE ME"
-  },
-  {
     "pro": "51794",
     "status": "OPEN",
     "pu_date": "2026-12-14",
@@ -644,23 +627,6 @@
     "carrier_rate": 4000,
     "updated_at": "2026-12-14T14:53:15.841048+00:00",
     "lane": "WINCHESTER KY-UXBRIDGE MA"
-  },
-  {
-    "pro": "51748",
-    "status": "CONSIGNEE",
-    "pu_date": "2026-12-11",
-    "pu_city": "ROANOKE",
-    "pu_state": "AL",
-    "pu_hours": "0800-1430",
-    "del_date": "2026-12-14",
-    "del_city": "WATERVILLE",
-    "del_state": "ME",
-    "del_hours": "0730-1430",
-    "equipment": "Flatbed",
-    "weight_lbs": 42000,
-    "carrier_rate": 6300,
-    "updated_at": "2026-12-14T16:20:11.536851+00:00",
-    "lane": "ROANOKE AL-WATERVILLE ME"
   },
   {
     "pro": "51650",
