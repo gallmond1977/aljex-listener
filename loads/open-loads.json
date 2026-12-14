@@ -81,7 +81,7 @@
     "equipment": "Van",
     "weight_lbs": 15900,
     "carrier_rate": 3400,
-    "updated_at": "2026-12-14T20:04:20.054975+00:00",
+    "updated_at": "2026-12-14T20:09:56.226220+00:00",
     "lane": "LINDENHURST NY-ROANOKE AL"
   },
   {
@@ -528,7 +528,7 @@
   },
   {
     "pro": "51645",
-    "status": "DELIVERED",
+    "status": "RELEASED",
     "pu_date": "2026-12-07",
     "pu_city": "WINCHESTER",
     "pu_state": "KY",
@@ -540,7 +540,7 @@
     "equipment": "Van",
     "weight_lbs": 13078,
     "carrier_rate": 4000,
-    "updated_at": "2026-12-09T01:56:00.483144+00:00",
+    "updated_at": "2026-12-14T20:08:45.879365+00:00",
     "lane": "WINCHESTER KY-UXBRIDGE MA"
   },
   {
@@ -761,7 +761,7 @@
     "equipment": "Van",
     "weight_lbs": 5030,
     "carrier_rate": 2650,
-    "updated_at": "2026-12-14T20:04:38.654541+00:00",
+    "updated_at": "2026-12-14T20:07:17.781602+00:00",
     "lane": "WINCHESTER KY-BURLINGTON NJ"
   }
 ]
