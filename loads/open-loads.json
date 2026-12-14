@@ -34,6 +34,23 @@
     "lane": "WADESBORO NC-ATLANTA GA"
   },
   {
+    "pro": "51798",
+    "status": "OPEN",
+    "pu_date": "2026-12-14",
+    "pu_city": "BELCAMP",
+    "pu_state": "MD",
+    "pu_hours": "1400-1600",
+    "del_date": "2026-12-15",
+    "del_city": "MEMPHIS",
+    "del_state": "TN",
+    "del_hours": "",
+    "equipment": "Van",
+    "weight_lbs": 20000,
+    "carrier_rate": null,
+    "updated_at": "2026-12-14T16:29:19.260342+00:00",
+    "lane": "BELCAMP MD-MEMPHIS TN"
+  },
+  {
     "pro": "51744",
     "status": "OPEN",
     "pu_date": "2026-12-15",
@@ -455,7 +472,7 @@
     "equipment": "Van",
     "weight_lbs": 12861,
     "carrier_rate": 1600,
-    "updated_at": "2026-12-14T16:23:34.528712+00:00",
+    "updated_at": "2026-12-14T16:25:44.323154+00:00",
     "lane": "WINCHESTER KY-MOUNT STERLING IL"
   },
   {
