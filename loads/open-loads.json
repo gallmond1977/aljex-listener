@@ -132,25 +132,8 @@
     "equipment": "26' Straight Box Truck",
     "weight_lbs": 8100,
     "carrier_rate": 1300,
-    "updated_at": "2026-12-14T15:33:00.452657+00:00",
+    "updated_at": "2026-12-14T19:28:55.242864+00:00",
     "lane": "RICHMOND VA-FISHERS ISLAND NY"
-  },
-  {
-    "pro": "51708",
-    "status": "OPEN",
-    "pu_date": "2026-12-17",
-    "pu_city": "WINCHESTER",
-    "pu_state": "KY",
-    "pu_hours": "1300",
-    "del_date": "2026-12-18",
-    "del_city": "JACKSONVILLE",
-    "del_state": "FL",
-    "del_hours": "1000",
-    "equipment": "Van",
-    "weight_lbs": 4735,
-    "carrier_rate": 2900,
-    "updated_at": "2026-12-14T19:18:06.338649+00:00",
-    "lane": "WINCHESTER KY-JACKSONVILLE FL"
   },
   {
     "pro": "51720",
@@ -166,7 +149,7 @@
     "equipment": "Van",
     "weight_lbs": 11500,
     "carrier_rate": 1500,
-    "updated_at": "2026-12-14T19:05:17.639775+00:00",
+    "updated_at": "2026-12-14T19:29:47.930110+00:00",
     "lane": "COLUMBUS GA-VAN WERT OH"
   },
   {
@@ -336,7 +319,7 @@
     "equipment": "Van",
     "weight_lbs": 3800,
     "carrier_rate": null,
-    "updated_at": "2026-12-14T12:46:42.962178+00:00",
+    "updated_at": "2026-12-14T19:29:05.219617+00:00",
     "lane": "WINCHESTER KY-JACKSONVILLE FL"
   },
   {
@@ -353,7 +336,7 @@
     "equipment": "Van",
     "weight_lbs": 12000,
     "carrier_rate": null,
-    "updated_at": "2026-12-14T12:50:20.284086+00:00",
+    "updated_at": "2026-12-14T19:30:41.603608+00:00",
     "lane": "WINCHESTER KY-JACKSONVILLE FL"
   },
   {
@@ -370,7 +353,7 @@
     "equipment": "Van",
     "weight_lbs": 12000,
     "carrier_rate": null,
-    "updated_at": "2026-12-14T17:27:42.708669+00:00",
+    "updated_at": "2026-12-14T19:27:17.879375+00:00",
     "lane": "WINCHESTER KY-UXBRIDGE MA"
   },
   {
@@ -712,5 +695,22 @@
     "carrier_rate": 900,
     "updated_at": "2026-12-14T16:36:36.124005+00:00",
     "lane": "WADESBORO NC-ATLANTA GA"
+  },
+  {
+    "pro": "51708",
+    "status": "COVERED",
+    "pu_date": "2026-12-17",
+    "pu_city": "WINCHESTER",
+    "pu_state": "KY",
+    "pu_hours": "1300",
+    "del_date": "2026-12-18",
+    "del_city": "JACKSONVILLE",
+    "del_state": "FL",
+    "del_hours": "1000",
+    "equipment": "Van",
+    "weight_lbs": 4735,
+    "carrier_rate": 3000,
+    "updated_at": "2026-12-14T19:29:11.076244+00:00",
+    "lane": "WINCHESTER KY-JACKSONVILLE FL"
   }
 ]
