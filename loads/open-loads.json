@@ -590,8 +590,8 @@
     "del_hours": "0700-1200",
     "equipment": "26' Straight Box Truck",
     "weight_lbs": 8100,
-    "carrier_rate": 150,
-    "updated_at": "2026-12-14T15:34:53.881740+00:00",
+    "carrier_rate": null,
+    "updated_at": "2026-12-14T15:35:57.969924+00:00",
     "lane": "RICHMOND VA-FISHERS ISLAND NY"
   }
 ]
