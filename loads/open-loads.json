@@ -630,19 +630,19 @@
   },
   {
     "pro": "51650",
-    "status": "LOADED",
+    "status": "DELIVERED",
     "pu_date": "2026-12-14",
     "pu_city": "RICHMOND",
     "pu_state": "VA",
     "pu_hours": "0800-1200",
-    "del_date": "2026-12-15",
+    "del_date": "2026-12-14",
     "del_city": "FISHERS ISLAND",
     "del_state": "NY",
     "del_hours": "0700-1200",
     "equipment": "26' Straight Box Truck",
     "weight_lbs": 8100,
     "carrier_rate": null,
-    "updated_at": "2026-12-14T15:35:57.969924+00:00",
+    "updated_at": "2026-12-14T19:10:49.302730+00:00",
     "lane": "RICHMOND VA-FISHERS ISLAND NY"
   },
   {
@@ -659,7 +659,7 @@
     "equipment": "Van",
     "weight_lbs": 9640,
     "carrier_rate": 2000,
-    "updated_at": "2026-12-14T18:15:40.242669+00:00",
+    "updated_at": "2026-12-14T19:12:34.131152+00:00",
     "lane": "WINCHESTER KY-MOUNT STERLING IL"
   },
   {
