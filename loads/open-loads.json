@@ -34,22 +34,21 @@
     "lane": "WINDER GA-CLIMAX GA"
   },
   {
-    "pro": "8890492",
+    "pro": "51789",
     "status": "OPEN",
-    "spot": true,
     "pu_date": "2026-12-14",
-    "pu_city": "LAGRANGE",
-    "pu_state": "GA",
-    "pu_hours": "",
-    "del_date": "2026-12-14",
-    "del_city": "BIRMINGHAM",
-    "del_state": "AL",
-    "del_hours": "",
-    "equipment": "Van",
-    "weight_lbs": 35000,
-    "carrier_rate": 950,
-    "updated_at": "2026-12-11T17:29:54.546924+00:00",
-    "lane": "LAGRANGE GA-BIRMINGHAM AL"
+    "pu_city": "ROANOKE",
+    "pu_state": "AL",
+    "pu_hours": "0800-1430",
+    "del_date": "2026-12-16",
+    "del_city": "WATERVILLE",
+    "del_state": "ME",
+    "del_hours": "0730-1430",
+    "equipment": "Flatbed",
+    "weight_lbs": 42000,
+    "carrier_rate": null,
+    "updated_at": "2026-12-14T14:00:21.663138+00:00",
+    "lane": "ROANOKE AL-WATERVILLE ME"
   },
   {
     "pro": "51744",
@@ -611,5 +610,22 @@
     "carrier_rate": 4000,
     "updated_at": "2026-12-11T20:45:13.743353+00:00",
     "lane": "WINCHESTER KY-UXBRIDGE MA"
+  },
+  {
+    "pro": "51748",
+    "status": "LOADED",
+    "pu_date": "2026-12-11",
+    "pu_city": "ROANOKE",
+    "pu_state": "AL",
+    "pu_hours": "0800-1430",
+    "del_date": "2026-12-14",
+    "del_city": "WATERVILLE",
+    "del_state": "ME",
+    "del_hours": "0730-1430",
+    "equipment": "Flatbed",
+    "weight_lbs": 42000,
+    "carrier_rate": 6300,
+    "updated_at": "2026-12-14T13:59:09.501548+00:00",
+    "lane": "ROANOKE AL-WATERVILLE ME"
   }
 ]
