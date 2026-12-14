@@ -46,8 +46,8 @@
     "del_hours": "0800-1700",
     "equipment": "Flatbed Hot Shot",
     "weight_lbs": 1450,
-    "carrier_rate": 550,
-    "updated_at": "2026-12-10T21:00:55.211254+00:00",
+    "carrier_rate": 600,
+    "updated_at": "2026-12-14T12:52:20.428798+00:00",
     "lane": "WINDER GA-CLIMAX GA"
   },
   {
@@ -409,6 +409,23 @@
     "lane": "WINCHESTER KY-JACKSONVILLE FL"
   },
   {
+    "pro": "51785",
+    "status": "OPEN",
+    "pu_date": "2026-12-21",
+    "pu_city": "WINCHESTER",
+    "pu_state": "KY",
+    "pu_hours": "NEEDED",
+    "del_date": "",
+    "del_city": "UXBRIDGE",
+    "del_state": "MA",
+    "del_hours": "REQ",
+    "equipment": "Van",
+    "weight_lbs": 12000,
+    "carrier_rate": null,
+    "updated_at": "2026-12-14T12:53:18.368034+00:00",
+    "lane": "WINCHESTER KY-UXBRIDGE MA"
+  },
+  {
     "pro": "51711",
     "status": "OPEN",
     "pu_date": "2027-01-04",
@@ -677,7 +694,7 @@
     "equipment": "Flatbed w/ Tarps",
     "weight_lbs": 42000,
     "carrier_rate": 3000,
-    "updated_at": "2026-12-14T11:23:15.464862+00:00",
+    "updated_at": "2026-12-14T12:53:57.234252+00:00",
     "lane": "ALPHARETTA GA-BELCAMP MD"
   },
   {
