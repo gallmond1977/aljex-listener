@@ -46,8 +46,8 @@
     "del_hours": "0730-1430",
     "equipment": "Flatbed",
     "weight_lbs": 42000,
-    "carrier_rate": null,
-    "updated_at": "2026-12-14T14:00:21.663138+00:00",
+    "carrier_rate": 5600,
+    "updated_at": "2026-12-14T14:04:53.911410+00:00",
     "lane": "ROANOKE AL-WATERVILLE ME"
   },
   {
