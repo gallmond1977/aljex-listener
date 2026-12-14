@@ -12,8 +12,8 @@
     "del_hours": "2130",
     "equipment": "Van",
     "weight_lbs": 11280,
-    "carrier_rate": 1000,
-    "updated_at": "2026-12-10T19:10:25.216716+00:00",
+    "carrier_rate": 1100,
+    "updated_at": "2026-12-14T14:16:21.196806+00:00",
     "lane": "WINCHESTER KY-JOLIET IL"
   },
   {
@@ -47,7 +47,7 @@
     "equipment": "Flatbed",
     "weight_lbs": 42500,
     "carrier_rate": 5000,
-    "updated_at": "2026-12-14T14:07:39.142088+00:00",
+    "updated_at": "2026-12-14T14:17:34.675646+00:00",
     "lane": "ROANOKE AL-CONCORD NH"
   },
   {
@@ -98,7 +98,7 @@
     "equipment": "Van",
     "weight_lbs": 5030,
     "carrier_rate": 2400,
-    "updated_at": "2026-12-08T19:13:31.984521+00:00",
+    "updated_at": "2026-12-14T14:17:37.428607+00:00",
     "lane": "WINCHESTER KY-BURLINGTON NJ"
   },
   {
@@ -439,23 +439,6 @@
     "weight_lbs": 11280,
     "carrier_rate": null,
     "updated_at": "2026-12-09T14:01:45.328766+00:00",
-    "lane": "WINCHESTER KY-JOLIET IL"
-  },
-  {
-    "pro": "51529",
-    "status": "RELEASED",
-    "pu_date": "2026-12-02",
-    "pu_city": "WINCHESTER",
-    "pu_state": "KY",
-    "pu_hours": "0900-1130",
-    "del_date": "2026-12-03",
-    "del_city": "JOLIET",
-    "del_state": "IL",
-    "del_hours": "2100",
-    "equipment": "Van",
-    "weight_lbs": 14580,
-    "carrier_rate": 1100,
-    "updated_at": "2026-12-07T14:18:55.490175+00:00",
     "lane": "WINCHESTER KY-JOLIET IL"
   },
   {
