@@ -68,23 +68,6 @@
     "lane": "WADESBORO NC-ATLANTA GA"
   },
   {
-    "pro": "51803",
-    "status": "OPEN",
-    "pu_date": "2026-12-15",
-    "pu_city": "LINDENHURST",
-    "pu_state": "NY",
-    "pu_hours": "0900-1500",
-    "del_date": "2026-12-17",
-    "del_city": "ROANOKE",
-    "del_state": "AL",
-    "del_hours": "0600-1400",
-    "equipment": "Van",
-    "weight_lbs": 15900,
-    "carrier_rate": 3400,
-    "updated_at": "2026-12-14T20:21:23.951060+00:00",
-    "lane": "LINDENHURST NY-ROANOKE AL"
-  },
-  {
     "pro": "51773",
     "status": "OPEN",
     "pu_date": "2026-12-16",
