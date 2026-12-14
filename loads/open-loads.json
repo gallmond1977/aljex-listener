@@ -204,6 +204,23 @@
     "lane": "WINCHESTER KY-RIVERSIDE CA"
   },
   {
+    "pro": "51802",
+    "status": "OPEN",
+    "pu_date": "2026-12-17",
+    "pu_city": "CARTERSVILLE",
+    "pu_state": "GA",
+    "pu_hours": "0630-1500",
+    "del_date": "2026-12-17",
+    "del_city": "MACON",
+    "del_state": "GA",
+    "del_hours": "0730-1630",
+    "equipment": "Van",
+    "weight_lbs": 43365,
+    "carrier_rate": 800,
+    "updated_at": "2026-12-14T19:44:47.497766+00:00",
+    "lane": "CARTERSVILLE GA-MACON GA"
+  },
+  {
     "pro": "50924",
     "status": "OPEN",
     "pu_date": "2026-12-18",
@@ -403,8 +420,8 @@
     "del_hours": "0800",
     "equipment": "Van",
     "weight_lbs": 2170,
-    "carrier_rate": null,
-    "updated_at": "2026-12-14T19:34:36.247501+00:00",
+    "carrier_rate": 1600,
+    "updated_at": "2026-12-14T19:42:10.345752+00:00",
     "lane": "WINCHESTER KY-MOUNT STERLING IL"
   },
   {
@@ -559,6 +576,23 @@
     "carrier_rate": 4300,
     "updated_at": "2026-12-14T14:20:30.354222+00:00",
     "lane": "MOUNT STERLING KY-MIRA LOMA CA"
+  },
+  {
+    "pro": "51689",
+    "status": "RELEASED",
+    "pu_date": "2026-12-08",
+    "pu_city": "CARTERSVILLE",
+    "pu_state": "GA",
+    "pu_hours": "0630-1500",
+    "del_date": "2026-12-08",
+    "del_city": "MACON",
+    "del_state": "GA",
+    "del_hours": "0730-1630",
+    "equipment": "Van",
+    "weight_lbs": 43365,
+    "carrier_rate": 900,
+    "updated_at": "2026-12-10T17:26:59.199884+00:00",
+    "lane": "CARTERSVILLE GA-MACON GA"
   },
   {
     "pro": "51566",
