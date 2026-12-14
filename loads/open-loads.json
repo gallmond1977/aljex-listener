@@ -119,6 +119,23 @@
     "lane": "MONTEZUMA GA-PORT SAINT LUCIE FL"
   },
   {
+    "pro": "51791",
+    "status": "OPEN",
+    "pu_date": "2026-12-16",
+    "pu_city": "RICHMOND",
+    "pu_state": "VA",
+    "pu_hours": "0800-1200",
+    "del_date": "2026-12-17",
+    "del_city": "FISHERS ISLAND",
+    "del_state": "NY",
+    "del_hours": "0700-1200",
+    "equipment": "26' Straight Box Truck",
+    "weight_lbs": 8100,
+    "carrier_rate": 1300,
+    "updated_at": "2026-12-14T15:33:00.452657+00:00",
+    "lane": "RICHMOND VA-FISHERS ISLAND NY"
+  },
+  {
     "pro": "51708",
     "status": "OPEN",
     "pu_date": "2026-12-17",
@@ -510,6 +527,23 @@
     "lane": "WINCHESTER KY-BURLINGTON NJ"
   },
   {
+    "pro": "51649",
+    "status": "RELEASED",
+    "pu_date": "2026-12-10",
+    "pu_city": "RICHMOND",
+    "pu_state": "VA",
+    "pu_hours": "0800-1200",
+    "del_date": "2026-12-11",
+    "del_city": "FISHERS ISLAND",
+    "del_state": "NY",
+    "del_hours": "0700-0900",
+    "equipment": "26' Straight Box Truck",
+    "weight_lbs": 7700,
+    "carrier_rate": 1300,
+    "updated_at": "2026-12-14T14:36:25.516248+00:00",
+    "lane": "RICHMOND VA-FISHERS ISLAND NY"
+  },
+  {
     "pro": "51705",
     "status": "LOADED",
     "pu_date": "2026-12-11",
@@ -542,5 +576,22 @@
     "carrier_rate": 6300,
     "updated_at": "2026-12-14T13:59:09.501548+00:00",
     "lane": "ROANOKE AL-WATERVILLE ME"
+  },
+  {
+    "pro": "51650",
+    "status": "LOADED",
+    "pu_date": "2026-12-14",
+    "pu_city": "RICHMOND",
+    "pu_state": "VA",
+    "pu_hours": "0800-1200",
+    "del_date": "2026-12-15",
+    "del_city": "FISHERS ISLAND",
+    "del_state": "NY",
+    "del_hours": "0700-1200",
+    "equipment": "26' Straight Box Truck",
+    "weight_lbs": 8100,
+    "carrier_rate": 150,
+    "updated_at": "2026-12-14T15:34:53.881740+00:00",
+    "lane": "RICHMOND VA-FISHERS ISLAND NY"
   }
 ]
