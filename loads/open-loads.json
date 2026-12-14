@@ -17,23 +17,6 @@
     "lane": "WADESBORO NC-ATLANTA GA"
   },
   {
-    "pro": "51799",
-    "status": "OPEN",
-    "pu_date": "2026-12-14",
-    "pu_city": "MACON",
-    "pu_state": "GA",
-    "pu_hours": "1500-1700",
-    "del_date": "2026-12-15",
-    "del_city": "MORRISVILLE",
-    "del_state": "NC",
-    "del_hours": "0800",
-    "equipment": "Flatbed Hot Shot",
-    "weight_lbs": 8700,
-    "carrier_rate": 950,
-    "updated_at": "2026-12-14T18:18:48.351272+00:00",
-    "lane": "MACON GA-MORRISVILLE NC"
-  },
-  {
     "pro": "51800",
     "status": "OPEN",
     "pu_date": "2026-12-14",
