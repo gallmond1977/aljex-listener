@@ -358,6 +358,40 @@
     "lane": "WINCHESTER KY-BURLINGTON NJ"
   },
   {
+    "pro": "51782",
+    "status": "OPEN",
+    "pu_date": "2026-12-21",
+    "pu_city": "WINCHESTER",
+    "pu_state": "KY",
+    "pu_hours": "NEEDED",
+    "del_date": "2026-12-22",
+    "del_city": "UXBRIDGE",
+    "del_state": "MA",
+    "del_hours": "REQ",
+    "equipment": "Van",
+    "weight_lbs": 4000,
+    "carrier_rate": null,
+    "updated_at": "2026-12-14T12:41:45.269791+00:00",
+    "lane": "WINCHESTER KY-UXBRIDGE MA"
+  },
+  {
+    "pro": "51783",
+    "status": "OPEN",
+    "pu_date": "2026-12-21",
+    "pu_city": "WINCHESTER",
+    "pu_state": "KY",
+    "pu_hours": "NEEDED",
+    "del_date": "2026-12-22",
+    "del_city": "JACKSONVILLE",
+    "del_state": "FL",
+    "del_hours": "REQ",
+    "equipment": "Van",
+    "weight_lbs": 3800,
+    "carrier_rate": null,
+    "updated_at": "2026-12-14T12:45:34.883718+00:00",
+    "lane": "WINCHESTER KY-JACKSONVILLE FL"
+  },
+  {
     "pro": "51711",
     "status": "OPEN",
     "pu_date": "2027-01-04",
@@ -477,6 +511,23 @@
     "lane": "WINCHESTER KY-BURLINGTON NJ"
   },
   {
+    "pro": "51645",
+    "status": "DELIVERED",
+    "pu_date": "2026-12-07",
+    "pu_city": "WINCHESTER",
+    "pu_state": "KY",
+    "pu_hours": "1200-1400",
+    "del_date": "2026-12-08",
+    "del_city": "UXBRIDGE",
+    "del_state": "MA",
+    "del_hours": "1900",
+    "equipment": "Van",
+    "weight_lbs": 13078,
+    "carrier_rate": 4000,
+    "updated_at": "2026-12-09T01:56:00.483144+00:00",
+    "lane": "WINCHESTER KY-UXBRIDGE MA"
+  },
+  {
     "pro": "51673",
     "status": "DELIVERED",
     "pu_date": "2026-12-07",
@@ -577,6 +628,23 @@
     "carrier_rate": 2600,
     "updated_at": "2026-12-11T12:51:52.462588+00:00",
     "lane": "WINCHESTER KY-BURLINGTON NJ"
+  },
+  {
+    "pro": "51705",
+    "status": "LOADED",
+    "pu_date": "2026-12-11",
+    "pu_city": "WINCHESTER",
+    "pu_state": "KY",
+    "pu_hours": "1300-1500",
+    "del_date": "2026-12-14",
+    "del_city": "UXBRIDGE",
+    "del_state": "MA",
+    "del_hours": "1700",
+    "equipment": "Van",
+    "weight_lbs": 10742,
+    "carrier_rate": 4000,
+    "updated_at": "2026-12-11T20:45:13.743353+00:00",
+    "lane": "WINCHESTER KY-UXBRIDGE MA"
   },
   {
     "pro": "51732",
