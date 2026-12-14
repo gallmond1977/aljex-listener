@@ -12,8 +12,8 @@
     "del_hours": "0730-1430",
     "equipment": "Flatbed",
     "weight_lbs": 42000,
-    "carrier_rate": 5600,
-    "updated_at": "2026-12-14T14:42:42.831591+00:00",
+    "carrier_rate": 6000,
+    "updated_at": "2026-12-14T16:10:05.280449+00:00",
     "lane": "ROANOKE AL-WATERVILLE ME"
   },
   {
@@ -115,7 +115,7 @@
     "equipment": "Flatbed Hot Shot",
     "weight_lbs": 7600,
     "carrier_rate": 800,
-    "updated_at": "2026-12-14T15:58:04.236563+00:00",
+    "updated_at": "2026-12-14T16:07:47.687717+00:00",
     "lane": "ATHENS AL-JONESBORO GA"
   },
   {
