@@ -217,7 +217,7 @@
     "equipment": "Van",
     "weight_lbs": 9114,
     "carrier_rate": 4200,
-    "updated_at": "2026-12-11T19:50:29.732558+00:00",
+    "updated_at": "2026-12-14T14:20:34.773127+00:00",
     "lane": "WINCHESTER KY-RIVERSIDE CA"
   },
   {
@@ -268,7 +268,7 @@
     "equipment": "Van",
     "weight_lbs": 5820,
     "carrier_rate": null,
-    "updated_at": "2026-12-11T19:07:16.211749+00:00",
+    "updated_at": "2026-12-14T14:22:30.132517+00:00",
     "lane": "WINCHESTER KY-BREINIGSVILLE PA"
   },
   {
@@ -295,14 +295,14 @@
     "pu_city": "MOUNT STERLING",
     "pu_state": "KY",
     "pu_hours": "NEEDED",
-    "del_date": "2026-12-22",
+    "del_date": "2026-12-21",
     "del_city": "MIRA LOMA",
     "del_state": "CA",
-    "del_hours": "REQ",
+    "del_hours": "1130",
     "equipment": "Van",
     "weight_lbs": 9600,
     "carrier_rate": null,
-    "updated_at": "2026-12-11T19:51:08.724042+00:00",
+    "updated_at": "2026-12-14T14:25:10.379032+00:00",
     "lane": "MOUNT STERLING KY-MIRA LOMA CA"
   },
   {
@@ -545,7 +545,7 @@
   },
   {
     "pro": "51640",
-    "status": "DELIVERED",
+    "status": "RELEASED",
     "pu_date": "2026-12-08",
     "pu_city": "MOUNT STERLING",
     "pu_state": "KY",
@@ -557,7 +557,7 @@
     "equipment": "Van",
     "weight_lbs": 9600,
     "carrier_rate": 4300,
-    "updated_at": "2026-12-10T15:22:09.683501+00:00",
+    "updated_at": "2026-12-14T14:20:30.354222+00:00",
     "lane": "MOUNT STERLING KY-MIRA LOMA CA"
   },
   {
