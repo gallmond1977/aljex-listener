@@ -17,23 +17,6 @@
     "lane": "WINCHESTER KY-JOLIET IL"
   },
   {
-    "pro": "51764",
-    "status": "OPEN",
-    "pu_date": "2026-12-14",
-    "pu_city": "WINDER",
-    "pu_state": "GA",
-    "pu_hours": "0800-1100",
-    "del_date": "2026-12-14",
-    "del_city": "CLIMAX",
-    "del_state": "GA",
-    "del_hours": "0800-1700",
-    "equipment": "Flatbed Hot Shot",
-    "weight_lbs": 1450,
-    "carrier_rate": 650,
-    "updated_at": "2026-12-14T14:06:22.448673+00:00",
-    "lane": "WINDER GA-CLIMAX GA"
-  },
-  {
     "pro": "51789",
     "status": "OPEN",
     "pu_date": "2026-12-14",
@@ -83,6 +66,23 @@
     "carrier_rate": 1940,
     "updated_at": "2026-12-14T13:45:33.044440+00:00",
     "lane": "JACKSONVILLE TX-MACON GA"
+  },
+  {
+    "pro": "51775",
+    "status": "OPEN",
+    "pu_date": "2026-12-15",
+    "pu_city": "GAINESVILLE",
+    "pu_state": "GA",
+    "pu_hours": "0800-1500",
+    "del_date": "2026-12-16",
+    "del_city": "AIKEN",
+    "del_state": "SC",
+    "del_hours": "0800",
+    "equipment": "Van",
+    "weight_lbs": 10235,
+    "carrier_rate": 825,
+    "updated_at": "2026-12-14T14:14:17.849176+00:00",
+    "lane": "GAINESVILLE GA-AIKEN SC"
   },
   {
     "pro": "51706",
