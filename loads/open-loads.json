@@ -563,7 +563,7 @@
   },
   {
     "pro": "51732",
-    "status": "LOADED",
+    "status": "CONSIGNEE",
     "pu_date": "2026-12-11",
     "pu_city": "ALPHARETTA",
     "pu_state": "GA",
@@ -575,7 +575,7 @@
     "equipment": "Flatbed w/ Tarps",
     "weight_lbs": 42000,
     "carrier_rate": 3000,
-    "updated_at": "2026-12-11T19:52:01.908857+00:00",
+    "updated_at": "2026-12-14T11:23:15.464862+00:00",
     "lane": "ALPHARETTA GA-BELCAMP MD"
   },
   {
