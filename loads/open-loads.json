@@ -74,14 +74,14 @@
     "pu_city": "LINDENHURST",
     "pu_state": "NY",
     "pu_hours": "0930-1130",
-    "del_date": "",
+    "del_date": "2026-12-17",
     "del_city": "ROANOKE",
     "del_state": "AL",
     "del_hours": "0600-1400",
     "equipment": "Van",
-    "weight_lbs": 3200,
+    "weight_lbs": 15900,
     "carrier_rate": 3400,
-    "updated_at": "2026-12-14T19:55:20.079834+00:00",
+    "updated_at": "2026-12-14T19:57:51.114366+00:00",
     "lane": "LINDENHURST NY-ROANOKE AL"
   },
   {
