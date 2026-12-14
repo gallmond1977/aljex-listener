@@ -294,15 +294,15 @@
     "pu_date": "2026-12-18",
     "pu_city": "MOUNT STERLING",
     "pu_state": "KY",
-    "pu_hours": "NEEDED",
+    "pu_hours": "REQ",
     "del_date": "2026-12-21",
     "del_city": "MIRA LOMA",
     "del_state": "CA",
     "del_hours": "1130",
     "equipment": "Van",
     "weight_lbs": 9600,
-    "carrier_rate": null,
-    "updated_at": "2026-12-14T14:25:10.379032+00:00",
+    "carrier_rate": 4200,
+    "updated_at": "2026-12-14T14:27:50.833933+00:00",
     "lane": "MOUNT STERLING KY-MIRA LOMA CA"
   },
   {
