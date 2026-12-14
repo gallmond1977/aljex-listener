@@ -260,7 +260,7 @@
     "pu_date": "2026-12-18",
     "pu_city": "WINCHESTER",
     "pu_state": "KY",
-    "pu_hours": "REQ",
+    "pu_hours": "1300-1500",
     "del_date": "2026-12-21",
     "del_city": "RIVERSIDE",
     "del_state": "CA",
@@ -268,7 +268,7 @@
     "equipment": "Van",
     "weight_lbs": 9881,
     "carrier_rate": 4200,
-    "updated_at": "2026-12-11T19:50:15.716580+00:00",
+    "updated_at": "2026-12-14T14:47:23.960339+00:00",
     "lane": "WINCHESTER KY-RIVERSIDE CA"
   },
   {
