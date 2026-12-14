@@ -46,8 +46,8 @@
     "del_hours": "0800-1600",
     "equipment": "Van",
     "weight_lbs": 44500,
-    "carrier_rate": 1940,
-    "updated_at": "2026-12-14T13:45:33.044440+00:00",
+    "carrier_rate": 2000,
+    "updated_at": "2026-12-14T18:53:47.639694+00:00",
     "lane": "JACKSONVILLE TX-MACON GA"
   },
   {
@@ -64,7 +64,7 @@
     "equipment": "Van",
     "weight_lbs": 10235,
     "carrier_rate": 825,
-    "updated_at": "2026-12-14T14:14:17.849176+00:00",
+    "updated_at": "2026-12-14T18:52:08.500483+00:00",
     "lane": "GAINESVILLE GA-AIKEN SC"
   },
   {
