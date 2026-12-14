@@ -46,8 +46,8 @@
     "del_hours": "",
     "equipment": "Van",
     "weight_lbs": 20000,
-    "carrier_rate": null,
-    "updated_at": "2026-12-14T16:29:19.260342+00:00",
+    "carrier_rate": 2400,
+    "updated_at": "2026-12-14T16:34:58.161158+00:00",
     "lane": "BELCAMP MD-MEMPHIS TN"
   },
   {
@@ -83,23 +83,6 @@
     "carrier_rate": 825,
     "updated_at": "2026-12-14T14:14:17.849176+00:00",
     "lane": "GAINESVILLE GA-AIKEN SC"
-  },
-  {
-    "pro": "51793",
-    "status": "OPEN",
-    "pu_date": "2026-12-15",
-    "pu_city": "WADESBORO",
-    "pu_state": "NC",
-    "pu_hours": "0730-1630",
-    "del_date": "2026-12-16",
-    "del_city": "ATLANTA",
-    "del_state": "GA",
-    "del_hours": "0800-1600",
-    "equipment": "Van",
-    "weight_lbs": 44000,
-    "carrier_rate": 900,
-    "updated_at": "2026-12-14T15:58:48.096351+00:00",
-    "lane": "WADESBORO NC-ATLANTA GA"
   },
   {
     "pro": "51796",
@@ -727,7 +710,7 @@
     "equipment": "Van",
     "weight_lbs": 44000,
     "carrier_rate": 900,
-    "updated_at": "2026-12-14T15:44:07.382102+00:00",
+    "updated_at": "2026-12-14T16:31:53.824271+00:00",
     "lane": "WADESBORO NC-ATLANTA GA"
   },
   {
@@ -762,6 +745,23 @@
     "weight_lbs": 44000,
     "carrier_rate": 900,
     "updated_at": "2026-12-11T20:59:35.535500+00:00",
+    "lane": "WADESBORO NC-ATLANTA GA"
+  },
+  {
+    "pro": "51793",
+    "status": "COVERED",
+    "pu_date": "2026-12-15",
+    "pu_city": "WADESBORO",
+    "pu_state": "NC",
+    "pu_hours": "0730-1630",
+    "del_date": "2026-12-16",
+    "del_city": "ATLANTA",
+    "del_state": "GA",
+    "del_hours": "0800-1600",
+    "equipment": "Van",
+    "weight_lbs": 44000,
+    "carrier_rate": 900,
+    "updated_at": "2026-12-14T16:35:11.140127+00:00",
     "lane": "WADESBORO NC-ATLANTA GA"
   }
 ]
