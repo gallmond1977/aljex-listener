@@ -47,7 +47,7 @@
     "equipment": "Van",
     "weight_lbs": 4070,
     "carrier_rate": 1600,
-    "updated_at": "2026-12-15T16:33:17.752745+00:00",
+    "updated_at": "2026-12-15T16:36:01.089144+00:00",
     "lane": "JACKSONVILLE FL-HOUSTON TX"
   },
   {
@@ -465,15 +465,15 @@
     "pu_date": "2026-12-29",
     "pu_city": "WINCHESTER",
     "pu_state": "KY",
-    "pu_hours": "",
+    "pu_hours": "1300-1500",
     "del_date": "2026-12-30",
     "del_city": "MOUNT STERLING",
     "del_state": "IL",
-    "del_hours": "",
+    "del_hours": "0800",
     "equipment": "Van",
     "weight_lbs": 15070,
     "carrier_rate": null,
-    "updated_at": "2026-12-15T16:34:56.502061+00:00",
+    "updated_at": "2026-12-15T16:39:27.642084+00:00",
     "lane": "WINCHESTER KY-MOUNT STERLING IL"
   },
   {
