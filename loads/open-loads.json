@@ -150,7 +150,7 @@
     "equipment": "Van",
     "weight_lbs": 33600,
     "carrier_rate": 1100,
-    "updated_at": "2026-12-15T18:32:20.051520+00:00",
+    "updated_at": "2026-12-15T18:57:58.298400+00:00",
     "lane": "MONTGOMERY AL-WAYCROSS GA"
   },
   {
@@ -187,6 +187,24 @@
     "carrier_rate": 1000,
     "updated_at": "2026-12-15T18:13:53.770290+00:00",
     "lane": "MONTGOMERY AL-WAYCROSS GA"
+  },
+  {
+    "pro": "8890496",
+    "status": "OPEN",
+    "spot": true,
+    "pu_date": "2026-12-16",
+    "pu_city": "JACKSONVILLE",
+    "pu_state": "FL",
+    "pu_hours": "",
+    "del_date": "2026-12-18",
+    "del_city": "PUEBLO",
+    "del_state": "CO",
+    "del_hours": "",
+    "equipment": "Van",
+    "weight_lbs": 3200,
+    "carrier_rate": 4000,
+    "updated_at": "2026-12-15T18:56:00.478708+00:00",
+    "lane": "JACKSONVILLE FL-PUEBLO CO"
   },
   {
     "pro": "51708",
