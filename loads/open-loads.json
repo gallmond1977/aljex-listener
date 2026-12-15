@@ -81,7 +81,7 @@
     "equipment": "26' Straight Box Truck",
     "weight_lbs": 3250,
     "carrier_rate": 650,
-    "updated_at": "2026-12-15T14:44:09.549845+00:00",
+    "updated_at": "2026-12-15T14:49:33.147958+00:00",
     "lane": "KITTANNING PA-READING PA"
   },
   {
@@ -447,15 +447,15 @@
     "pu_date": "2026-12-21",
     "pu_city": "WINCHESTER",
     "pu_state": "KY",
-    "pu_hours": "NEEDED",
+    "pu_hours": "",
     "del_date": "2026-12-22",
     "del_city": "JACKSONVILLE",
     "del_state": "FL",
-    "del_hours": "REQ",
+    "del_hours": "2100",
     "equipment": "Van",
     "weight_lbs": 12000,
-    "carrier_rate": null,
-    "updated_at": "2026-12-14T19:30:41.603608+00:00",
+    "carrier_rate": 2900,
+    "updated_at": "2026-12-15T14:48:12.043116+00:00",
     "lane": "WINCHESTER KY-JACKSONVILLE FL"
   },
   {
