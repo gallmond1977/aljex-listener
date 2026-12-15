@@ -81,7 +81,7 @@
     "equipment": "Reefer",
     "weight_lbs": 43500,
     "carrier_rate": 1100,
-    "updated_at": "2026-12-15T13:26:04.073776+00:00",
+    "updated_at": "2026-12-15T13:47:11.262918+00:00",
     "lane": "ROCHELLE IL-DE PERE WI"
   },
   {
@@ -100,23 +100,6 @@
     "carrier_rate": 5800,
     "updated_at": "2026-12-15T13:35:57.165908+00:00",
     "lane": "ROANOKE AL-CONCORD NH"
-  },
-  {
-    "pro": "51809",
-    "status": "OPEN",
-    "pu_date": "2026-12-15",
-    "pu_city": "ROANOKE",
-    "pu_state": "AL",
-    "pu_hours": "0800-1430",
-    "del_date": "2026-12-17",
-    "del_city": "WATERVILLE",
-    "del_state": "ME",
-    "del_hours": "0730-1430",
-    "equipment": "Flatbed",
-    "weight_lbs": 42000,
-    "carrier_rate": 6000,
-    "updated_at": "2026-12-15T13:40:46.595777+00:00",
-    "lane": "ROANOKE AL-WATERVILLE ME"
   },
   {
     "pro": "51773",
@@ -168,6 +151,40 @@
     "carrier_rate": 1300,
     "updated_at": "2026-12-14T19:28:55.242864+00:00",
     "lane": "RICHMOND VA-FISHERS ISLAND NY"
+  },
+  {
+    "pro": "51809",
+    "status": "OPEN",
+    "pu_date": "2026-12-16",
+    "pu_city": "ROANOKE",
+    "pu_state": "AL",
+    "pu_hours": "0800-1430",
+    "del_date": "2026-12-18",
+    "del_city": "WATERVILLE",
+    "del_state": "ME",
+    "del_hours": "0730-1430",
+    "equipment": "Flatbed",
+    "weight_lbs": 42000,
+    "carrier_rate": 6000,
+    "updated_at": "2026-12-15T13:49:07.770208+00:00",
+    "lane": "ROANOKE AL-WATERVILLE ME"
+  },
+  {
+    "pro": "51810",
+    "status": "OPEN",
+    "pu_date": "2026-12-16",
+    "pu_city": "COLUMBUS",
+    "pu_state": "GA",
+    "pu_hours": "0630-1000",
+    "del_date": "2026-12-16",
+    "del_city": "COLUMBUS",
+    "del_state": "GA",
+    "del_hours": "0800-1800",
+    "equipment": "26' Straight Box Truck",
+    "weight_lbs": 6500,
+    "carrier_rate": 600,
+    "updated_at": "2026-12-15T13:50:07.995684+00:00",
+    "lane": "COLUMBUS GA-COLUMBUS GA"
   },
   {
     "pro": "51708",
@@ -578,6 +595,23 @@
     "lane": "WINCHESTER KY-UXBRIDGE MA"
   },
   {
+    "pro": "51654",
+    "status": "RELEASED",
+    "pu_date": "2026-12-07",
+    "pu_city": "COLUMBUS",
+    "pu_state": "GA",
+    "pu_hours": "0900",
+    "del_date": "2026-12-07",
+    "del_city": "COLUMBUS",
+    "del_state": "GA",
+    "del_hours": "0800-1200",
+    "equipment": "Van",
+    "weight_lbs": 40000,
+    "carrier_rate": 250,
+    "updated_at": "2026-12-08T14:35:23.063364+00:00",
+    "lane": "COLUMBUS GA-COLUMBUS GA"
+  },
+  {
     "pro": "51688",
     "status": "DELIVERED",
     "pu_date": "2026-12-07",
@@ -763,6 +797,23 @@
     "carrier_rate": 2000,
     "updated_at": "2026-12-14T19:12:34.131152+00:00",
     "lane": "WINCHESTER KY-MOUNT STERLING IL"
+  },
+  {
+    "pro": "51738",
+    "status": "RELEASED",
+    "pu_date": "2026-12-14",
+    "pu_city": "COLUMBUS",
+    "pu_state": "GA",
+    "pu_hours": "0900",
+    "del_date": "2026-12-14",
+    "del_city": "COLUMBUS",
+    "del_state": "GA",
+    "del_hours": "0800-1200",
+    "equipment": "Van",
+    "weight_lbs": 40000,
+    "carrier_rate": 300,
+    "updated_at": "2026-12-14T14:49:04.008934+00:00",
+    "lane": "COLUMBUS GA-COLUMBUS GA"
   },
   {
     "pro": "51768",
