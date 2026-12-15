@@ -114,8 +114,8 @@
     "del_hours": "0800",
     "equipment": "Reefer",
     "weight_lbs": 43500,
-    "carrier_rate": null,
-    "updated_at": "2026-12-15T13:00:12.230020+00:00",
+    "carrier_rate": 1100,
+    "updated_at": "2026-12-15T13:00:54.653206+00:00",
     "lane": "ROCHELLE IL-DE PERE WI"
   },
   {
@@ -345,7 +345,7 @@
     "pu_date": "2026-12-18",
     "pu_city": "WINCHESTER",
     "pu_state": "KY",
-    "pu_hours": "NEEDED",
+    "pu_hours": "1300-1400",
     "del_date": "2026-12-21",
     "del_city": "UXBRIDGE",
     "del_state": "MA",
@@ -353,7 +353,7 @@
     "equipment": "Van",
     "weight_lbs": 4000,
     "carrier_rate": 3800,
-    "updated_at": "2026-12-15T12:53:26.079551+00:00",
+    "updated_at": "2026-12-15T13:01:26.101672+00:00",
     "lane": "WINCHESTER KY-UXBRIDGE MA"
   },
   {
@@ -829,7 +829,7 @@
     "equipment": "Van",
     "weight_lbs": 44000,
     "carrier_rate": 900,
-    "updated_at": "2026-12-11T20:59:35.535500+00:00",
+    "updated_at": "2026-12-15T13:05:22.914386+00:00",
     "lane": "WADESBORO NC-ATLANTA GA"
   },
   {
