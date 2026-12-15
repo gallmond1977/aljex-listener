@@ -1,5 +1,22 @@
 [
   {
+    "pro": "51706",
+    "status": "OPEN",
+    "pu_date": "2026-12-16",
+    "pu_city": "WINCHESTER",
+    "pu_state": "KY",
+    "pu_hours": "1300-1500",
+    "del_date": "2026-12-17",
+    "del_city": "BURLINGTON",
+    "del_state": "NJ",
+    "del_hours": "0400",
+    "equipment": "Van",
+    "weight_lbs": 5030,
+    "carrier_rate": 2500,
+    "updated_at": "2026-12-15T21:13:38.599489+00:00",
+    "lane": "WINCHESTER KY-BURLINGTON NJ"
+  },
+  {
     "pro": "51744",
     "status": "OPEN",
     "pu_date": "2026-12-16",
@@ -222,6 +239,24 @@
     "carrier_rate": 3600,
     "updated_at": "2026-12-15T20:26:49.790703+00:00",
     "lane": "JACKSONVILLE TX-MARTINSBURG WV"
+  },
+  {
+    "pro": "8890498",
+    "status": "OPEN",
+    "spot": true,
+    "pu_date": "2026-12-16",
+    "pu_city": "CENTRAL",
+    "pu_state": "SC",
+    "pu_hours": "",
+    "del_date": "2026-12-17",
+    "del_city": "BELMONT",
+    "del_state": "NC",
+    "del_hours": "",
+    "equipment": "Van",
+    "weight_lbs": 40000,
+    "carrier_rate": 650,
+    "updated_at": "2026-12-15T21:14:21.592262+00:00",
+    "lane": "CENTRAL SC-BELMONT NC"
   },
   {
     "pro": "51708",
@@ -970,23 +1005,6 @@
     "carrier_rate": 5800,
     "updated_at": "2026-12-15T19:42:15.857081+00:00",
     "lane": "ROANOKE AL-WATERVILLE ME"
-  },
-  {
-    "pro": "51706",
-    "status": "COVERED",
-    "pu_date": "2026-12-16",
-    "pu_city": "WINCHESTER",
-    "pu_state": "KY",
-    "pu_hours": "1300-1500",
-    "del_date": "2026-12-17",
-    "del_city": "BURLINGTON",
-    "del_state": "NJ",
-    "del_hours": "0400",
-    "equipment": "Van",
-    "weight_lbs": 5030,
-    "carrier_rate": 2650,
-    "updated_at": "2026-12-14T20:11:34.731234+00:00",
-    "lane": "WINCHESTER KY-BURLINGTON NJ"
   },
   {
     "pro": "51793",
