@@ -12,8 +12,8 @@
     "del_hours": "0800-1600",
     "equipment": "Van",
     "weight_lbs": 44500,
-    "carrier_rate": 2145,
-    "updated_at": "2026-12-15T13:56:02.652662+00:00",
+    "carrier_rate": 2245,
+    "updated_at": "2026-12-15T17:09:44.991974+00:00",
     "lane": "JACKSONVILLE TX-MACON GA"
   },
   {
@@ -733,7 +733,7 @@
   },
   {
     "pro": "51762",
-    "status": "CONSIGNEE",
+    "status": "RELEASED",
     "pu_date": "2026-12-14",
     "pu_city": "BUFFALO",
     "pu_state": "NY",
@@ -745,7 +745,7 @@
     "equipment": "Van",
     "weight_lbs": 14455,
     "carrier_rate": 1800,
-    "updated_at": "2026-12-15T13:36:01.893962+00:00",
+    "updated_at": "2026-12-15T17:09:07.226480+00:00",
     "lane": "BUFFALO NY-BELCAMP MD"
   },
   {
