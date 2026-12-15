@@ -85,6 +85,40 @@
     "lane": "ROCHELLE IL-DE PERE WI"
   },
   {
+    "pro": "51808",
+    "status": "OPEN",
+    "pu_date": "2026-12-15",
+    "pu_city": "ROANOKE",
+    "pu_state": "AL",
+    "pu_hours": "0800-1500",
+    "del_date": "2026-12-17",
+    "del_city": "CONCORD",
+    "del_state": "NH",
+    "del_hours": "0730-1430",
+    "equipment": "Flatbed",
+    "weight_lbs": 42500,
+    "carrier_rate": 5800,
+    "updated_at": "2026-12-15T13:35:57.165908+00:00",
+    "lane": "ROANOKE AL-CONCORD NH"
+  },
+  {
+    "pro": "51809",
+    "status": "OPEN",
+    "pu_date": "2026-12-15",
+    "pu_city": "ROANOKE",
+    "pu_state": "AL",
+    "pu_hours": "0800-1430",
+    "del_date": "2026-12-17",
+    "del_city": "WATERVILLE",
+    "del_state": "ME",
+    "del_hours": "0730-1430",
+    "equipment": "Flatbed",
+    "weight_lbs": 42000,
+    "carrier_rate": 6000,
+    "updated_at": "2026-12-15T13:39:53.808781+00:00",
+    "lane": "ROANOKE AL-WATERVILLE ME"
+  },
+  {
     "pro": "51773",
     "status": "OPEN",
     "pu_date": "2026-12-16",
@@ -134,23 +168,6 @@
     "carrier_rate": 1300,
     "updated_at": "2026-12-14T19:28:55.242864+00:00",
     "lane": "RICHMOND VA-FISHERS ISLAND NY"
-  },
-  {
-    "pro": "51808",
-    "status": "OPEN",
-    "pu_date": "2026-12-16",
-    "pu_city": "ROANOKE",
-    "pu_state": "AL",
-    "pu_hours": "0800-1500",
-    "del_date": "",
-    "del_city": "CONCORD",
-    "del_state": "NH",
-    "del_hours": "0730-1430",
-    "equipment": "Flatbed",
-    "weight_lbs": 42500,
-    "carrier_rate": 5800,
-    "updated_at": "2026-12-15T13:35:12.948914+00:00",
-    "lane": "ROANOKE AL-CONCORD NH"
   },
   {
     "pro": "51708",
@@ -846,7 +863,7 @@
     "equipment": "Van",
     "weight_lbs": 44000,
     "carrier_rate": 900,
-    "updated_at": "2026-12-15T13:20:39.669748+00:00",
+    "updated_at": "2026-12-15T13:38:04.607872+00:00",
     "lane": "WADESBORO NC-ATLANTA GA"
   },
   {
