@@ -51,23 +51,6 @@
     "lane": "ROANOKE AL-CONCORD NH"
   },
   {
-    "pro": "51811",
-    "status": "OPEN",
-    "pu_date": "2026-12-15",
-    "pu_city": "BUFFALO",
-    "pu_state": "NY",
-    "pu_hours": "1300-1500",
-    "del_date": "2026-12-16",
-    "del_city": "BELCAMP",
-    "del_state": "MD",
-    "del_hours": "0700-1500",
-    "equipment": "26' Straight Box Truck",
-    "weight_lbs": 4375,
-    "carrier_rate": 750,
-    "updated_at": "2026-12-15T14:22:28.724736+00:00",
-    "lane": "BUFFALO NY-BELCAMP MD"
-  },
-  {
     "pro": "51773",
     "status": "OPEN",
     "pu_date": "2026-12-16",
@@ -778,7 +761,7 @@
     "equipment": "Van",
     "weight_lbs": 9640,
     "carrier_rate": 2000,
-    "updated_at": "2026-12-14T19:12:34.131152+00:00",
+    "updated_at": "2026-12-15T15:19:58.077364+00:00",
     "lane": "WINCHESTER KY-MOUNT STERLING IL"
   },
   {
@@ -950,6 +933,23 @@
     "carrier_rate": 5800,
     "updated_at": "2026-12-15T15:02:27.162754+00:00",
     "lane": "ROANOKE AL-WATERVILLE ME"
+  },
+  {
+    "pro": "51811",
+    "status": "COVERED",
+    "pu_date": "2026-12-15",
+    "pu_city": "BUFFALO",
+    "pu_state": "NY",
+    "pu_hours": "1300-1500",
+    "del_date": "2026-12-16",
+    "del_city": "BELCAMP",
+    "del_state": "MD",
+    "del_hours": "0700-1500",
+    "equipment": "26' Straight Box Truck",
+    "weight_lbs": 4375,
+    "carrier_rate": 800,
+    "updated_at": "2026-12-15T15:17:46.339537+00:00",
+    "lane": "BUFFALO NY-BELCAMP MD"
   },
   {
     "pro": "51706",
