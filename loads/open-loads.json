@@ -187,23 +187,6 @@
     "lane": "COLUMBUS GA-VAN WERT OH"
   },
   {
-    "pro": "51741",
-    "status": "OPEN",
-    "pu_date": "2026-12-17",
-    "pu_city": "MARIETTA",
-    "pu_state": "GA",
-    "pu_hours": "1300",
-    "del_date": "2026-12-18",
-    "del_city": "SAVANNAH",
-    "del_state": "GA",
-    "del_hours": "0800",
-    "equipment": "26' Straight Box Truck",
-    "weight_lbs": 4000,
-    "carrier_rate": 500,
-    "updated_at": "2026-12-10T15:06:41.990714+00:00",
-    "lane": "MARIETTA GA-SAVANNAH GA"
-  },
-  {
     "pro": "51746",
     "status": "OPEN",
     "pu_date": "2026-12-17",
@@ -270,6 +253,23 @@
     "carrier_rate": 1150,
     "updated_at": "2026-12-10T15:02:18.453842+00:00",
     "lane": "MARIETTA GA-SPRINGDALE AR"
+  },
+  {
+    "pro": "51741",
+    "status": "OPEN",
+    "pu_date": "2026-12-18",
+    "pu_city": "MARIETTA",
+    "pu_state": "GA",
+    "pu_hours": "1400",
+    "del_date": "2026-12-19",
+    "del_city": "SAVANNAH",
+    "del_state": "GA",
+    "del_hours": "0800",
+    "equipment": "26' Straight Box Truck",
+    "weight_lbs": 4000,
+    "carrier_rate": 500,
+    "updated_at": "2026-12-15T15:27:09.822809+00:00",
+    "lane": "MARIETTA GA-SAVANNAH GA"
   },
   {
     "pro": "51747",
@@ -940,7 +940,7 @@
     "pu_date": "2026-12-15",
     "pu_city": "BUFFALO",
     "pu_state": "NY",
-    "pu_hours": "1300-1500",
+    "pu_hours": "1430-1500",
     "del_date": "2026-12-16",
     "del_city": "BELCAMP",
     "del_state": "MD",
@@ -948,7 +948,7 @@
     "equipment": "26' Straight Box Truck",
     "weight_lbs": 4375,
     "carrier_rate": 800,
-    "updated_at": "2026-12-15T15:23:37.851313+00:00",
+    "updated_at": "2026-12-15T15:28:46.220543+00:00",
     "lane": "BUFFALO NY-BELCAMP MD"
   },
   {
