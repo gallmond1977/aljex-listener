@@ -17,23 +17,6 @@
     "lane": "JACKSONVILLE TX-MACON GA"
   },
   {
-    "pro": "51775",
-    "status": "OPEN",
-    "pu_date": "2026-12-15",
-    "pu_city": "GAINESVILLE",
-    "pu_state": "GA",
-    "pu_hours": "0800-1500",
-    "del_date": "2026-12-16",
-    "del_city": "AIKEN",
-    "del_state": "SC",
-    "del_hours": "0800",
-    "equipment": "Van",
-    "weight_lbs": 10235,
-    "carrier_rate": 825,
-    "updated_at": "2026-12-14T18:52:08.500483+00:00",
-    "lane": "GAINESVILLE GA-AIKEN SC"
-  },
-  {
     "pro": "51794",
     "status": "OPEN",
     "pu_date": "2026-12-15",
@@ -66,23 +49,6 @@
     "carrier_rate": 900,
     "updated_at": "2026-12-14T16:01:48.072125+00:00",
     "lane": "WADESBORO NC-ATLANTA GA"
-  },
-  {
-    "pro": "51805",
-    "status": "OPEN",
-    "pu_date": "2026-12-15",
-    "pu_city": "BUENA VISTA",
-    "pu_state": "GA",
-    "pu_hours": "1030-1500",
-    "del_date": "2026-12-16",
-    "del_city": "BRENTWOOD",
-    "del_state": "TN",
-    "del_hours": "0630-0900",
-    "equipment": "Van",
-    "weight_lbs": 43500,
-    "carrier_rate": 1200,
-    "updated_at": "2026-12-15T13:13:33.958032+00:00",
-    "lane": "BUENA VISTA GA-BRENTWOOD TN"
   },
   {
     "pro": "51806",
@@ -168,6 +134,23 @@
     "carrier_rate": 1300,
     "updated_at": "2026-12-14T19:28:55.242864+00:00",
     "lane": "RICHMOND VA-FISHERS ISLAND NY"
+  },
+  {
+    "pro": "51808",
+    "status": "OPEN",
+    "pu_date": "2026-12-16",
+    "pu_city": "ROANOKE",
+    "pu_state": "AL",
+    "pu_hours": "0800-1500",
+    "del_date": "",
+    "del_city": "CONCORD",
+    "del_state": "NH",
+    "del_hours": "0730-1430",
+    "equipment": "Flatbed",
+    "weight_lbs": 42500,
+    "carrier_rate": 5800,
+    "updated_at": "2026-12-15T13:35:12.948914+00:00",
+    "lane": "ROANOKE AL-CONCORD NH"
   },
   {
     "pro": "51708",
@@ -527,23 +510,6 @@
     "lane": "WINCHESTER KY-BURLINGTON NJ"
   },
   {
-    "pro": "51610",
-    "status": "RELEASED",
-    "pu_date": "2026-12-02",
-    "pu_city": "MONTEZUMA",
-    "pu_state": "GA",
-    "pu_hours": "1400",
-    "del_date": "2026-12-03",
-    "del_city": "PORT SAINT LUCIE",
-    "del_state": "FL",
-    "del_hours": "0500",
-    "equipment": "Reefer",
-    "weight_lbs": 19500,
-    "carrier_rate": 2500,
-    "updated_at": "2026-12-08T13:30:35.185541+00:00",
-    "lane": "MONTEZUMA GA-PORT SAINT LUCIE FL"
-  },
-  {
     "pro": "51642",
     "status": "RELEASED",
     "pu_date": "2026-12-07",
@@ -697,6 +663,23 @@
     "lane": "WINCHESTER KY-UXBRIDGE MA"
   },
   {
+    "pro": "51745",
+    "status": "CONSIGNEE",
+    "pu_date": "2026-12-11",
+    "pu_city": "ROANOKE",
+    "pu_state": "AL",
+    "pu_hours": "0800-1430",
+    "del_date": "2026-12-14",
+    "del_city": "CONCORD",
+    "del_state": "NH",
+    "del_hours": "0730-1430",
+    "equipment": "Flatbed",
+    "weight_lbs": 42500,
+    "carrier_rate": 6200,
+    "updated_at": "2026-12-14T19:25:44.965670+00:00",
+    "lane": "ROANOKE AL-CONCORD NH"
+  },
+  {
     "pro": "51748",
     "status": "DELIVERED",
     "pu_date": "2026-12-11",
@@ -799,6 +782,23 @@
     "lane": "ROANOKE AL-WATERVILLE ME"
   },
   {
+    "pro": "51790",
+    "status": "LOADED",
+    "pu_date": "2026-12-14",
+    "pu_city": "ROANOKE",
+    "pu_state": "AL",
+    "pu_hours": "0800-1430",
+    "del_date": "2026-12-16",
+    "del_city": "CONCORD",
+    "del_state": "NH",
+    "del_hours": "0730-1430",
+    "equipment": "Flatbed",
+    "weight_lbs": 42500,
+    "carrier_rate": 5700,
+    "updated_at": "2026-12-15T13:31:47.308580+00:00",
+    "lane": "ROANOKE AL-CONCORD NH"
+  },
+  {
     "pro": "51792",
     "status": "CONSIGNEE",
     "pu_date": "2026-12-14",
@@ -829,7 +829,7 @@
     "equipment": "Van",
     "weight_lbs": 44000,
     "carrier_rate": 900,
-    "updated_at": "2026-12-15T13:14:06.446957+00:00",
+    "updated_at": "2026-12-15T13:32:46.921776+00:00",
     "lane": "WADESBORO NC-ATLANTA GA"
   },
   {
@@ -848,6 +848,23 @@
     "carrier_rate": 900,
     "updated_at": "2026-12-15T13:20:39.669748+00:00",
     "lane": "WADESBORO NC-ATLANTA GA"
+  },
+  {
+    "pro": "51800",
+    "status": "PICKUP",
+    "pu_date": "2026-12-15",
+    "pu_city": "ROANOKE",
+    "pu_state": "AL",
+    "pu_hours": "0800-1500",
+    "del_date": "2026-12-17",
+    "del_city": "CONCORD",
+    "del_state": "NH",
+    "del_hours": "0730-1430",
+    "equipment": "Flatbed",
+    "weight_lbs": 42500,
+    "carrier_rate": 6000,
+    "updated_at": "2026-12-15T13:20:06.193801+00:00",
+    "lane": "ROANOKE AL-CONCORD NH"
   },
   {
     "pro": "51706",
