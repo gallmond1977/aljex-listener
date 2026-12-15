@@ -112,11 +112,11 @@
     "del_date": "2026-12-17",
     "del_city": "BELCAMP",
     "del_state": "MD",
-    "del_hours": "0700-1000",
+    "del_hours": "0700-0900",
     "equipment": "Van",
     "weight_lbs": 18124,
     "carrier_rate": 1800,
-    "updated_at": "2026-12-15T14:26:57.140445+00:00",
+    "updated_at": "2026-12-15T18:26:33.553993+00:00",
     "lane": "BUFFALO NY-BELCAMP MD"
   },
   {
@@ -236,7 +236,7 @@
     "equipment": "26' Straight Box Truck",
     "weight_lbs": 1500,
     "carrier_rate": 300,
-    "updated_at": "2026-12-15T18:05:03.464711+00:00",
+    "updated_at": "2026-12-15T18:28:53.025418+00:00",
     "lane": "RICHMOND VA-KESWICK VA"
   },
   {
