@@ -648,23 +648,6 @@
     "lane": "WINCHESTER KY-UXBRIDGE MA"
   },
   {
-    "pro": "51688",
-    "status": "DELIVERED",
-    "pu_date": "2026-12-07",
-    "pu_city": "WADESBORO",
-    "pu_state": "NC",
-    "pu_hours": "0730-1630",
-    "del_date": "2026-12-08",
-    "del_city": "ATLANTA",
-    "del_state": "GA",
-    "del_hours": "0800-1600",
-    "equipment": "Van",
-    "weight_lbs": 44000,
-    "carrier_rate": 900,
-    "updated_at": "2026-12-08T19:10:27.163330+00:00",
-    "lane": "WADESBORO NC-ATLANTA GA"
-  },
-  {
     "pro": "51640",
     "status": "RELEASED",
     "pu_date": "2026-12-08",
@@ -899,7 +882,7 @@
     "equipment": "Flatbed",
     "weight_lbs": 42000,
     "carrier_rate": 5800,
-    "updated_at": "2026-12-15T17:13:36.064371+00:00",
+    "updated_at": "2026-12-15T19:13:03.491326+00:00",
     "lane": "ROANOKE AL-WATERVILLE ME"
   },
   {
