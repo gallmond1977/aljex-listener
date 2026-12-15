@@ -103,23 +103,6 @@
     "lane": "ROANOKE AL-WATERVILLE ME"
   },
   {
-    "pro": "51810",
-    "status": "OPEN",
-    "pu_date": "2026-12-16",
-    "pu_city": "COLUMBUS",
-    "pu_state": "GA",
-    "pu_hours": "0630-1000",
-    "del_date": "2026-12-16",
-    "del_city": "COLUMBUS",
-    "del_state": "GA",
-    "del_hours": "0800-1800",
-    "equipment": "26' Straight Box Truck",
-    "weight_lbs": 6500,
-    "carrier_rate": 600,
-    "updated_at": "2026-12-15T13:50:30.453991+00:00",
-    "lane": "COLUMBUS GA-COLUMBUS GA"
-  },
-  {
     "pro": "51812",
     "status": "OPEN",
     "pu_date": "2026-12-16",
@@ -765,23 +748,6 @@
     "carrier_rate": 2000,
     "updated_at": "2026-12-15T18:11:47.277980+00:00",
     "lane": "WINCHESTER KY-MOUNT STERLING IL"
-  },
-  {
-    "pro": "51738",
-    "status": "RELEASED",
-    "pu_date": "2026-12-14",
-    "pu_city": "COLUMBUS",
-    "pu_state": "GA",
-    "pu_hours": "0900",
-    "del_date": "2026-12-14",
-    "del_city": "COLUMBUS",
-    "del_state": "GA",
-    "del_hours": "0800-1200",
-    "equipment": "Van",
-    "weight_lbs": 40000,
-    "carrier_rate": 300,
-    "updated_at": "2026-12-14T14:49:04.008934+00:00",
-    "lane": "COLUMBUS GA-COLUMBUS GA"
   },
   {
     "pro": "51762",
