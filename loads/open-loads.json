@@ -240,6 +240,23 @@
     "lane": "CARTERSVILLE GA-MACON GA"
   },
   {
+    "pro": "51818",
+    "status": "OPEN",
+    "pu_date": "2026-12-17",
+    "pu_city": "RICHMOND",
+    "pu_state": "VA",
+    "pu_hours": "0700-0730",
+    "del_date": "2026-12-17",
+    "del_city": "KESWICK",
+    "del_state": "VA",
+    "del_hours": "CALL!",
+    "equipment": "26' Straight Box Truck",
+    "weight_lbs": 1500,
+    "carrier_rate": 300,
+    "updated_at": "2026-12-15T18:05:03.464711+00:00",
+    "lane": "RICHMOND VA-KESWICK VA"
+  },
+  {
     "pro": "50924",
     "status": "OPEN",
     "pu_date": "2026-12-18",
