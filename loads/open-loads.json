@@ -47,7 +47,7 @@
     "equipment": "Flatbed Hot Shot",
     "weight_lbs": 2230,
     "carrier_rate": null,
-    "updated_at": "2026-12-15T19:20:29.098178+00:00",
+    "updated_at": "2026-12-15T19:28:49.328691+00:00",
     "lane": "TULSA OK-TUSCALOOSA AL"
   },
   {
@@ -64,7 +64,7 @@
     "equipment": "Reefer",
     "weight_lbs": 15600,
     "carrier_rate": 2000,
-    "updated_at": "2026-12-14T19:53:32.914369+00:00",
+    "updated_at": "2026-12-15T19:28:37.726395+00:00",
     "lane": "MONTEZUMA GA-PORT SAINT LUCIE FL"
   },
   {
@@ -153,6 +153,23 @@
     "lane": "JACKSON MS-MACON GA"
   },
   {
+    "pro": "51823",
+    "status": "OPEN",
+    "pu_date": "2026-12-16",
+    "pu_city": "JACKSONVILLE",
+    "pu_state": "FL",
+    "pu_hours": "0700-1600",
+    "del_date": "2026-12-18",
+    "del_city": "PUEBLO",
+    "del_state": "CO",
+    "del_hours": "0700-1600",
+    "equipment": "Van",
+    "weight_lbs": 3200,
+    "carrier_rate": 4000,
+    "updated_at": "2026-12-15T19:27:32.701508+00:00",
+    "lane": "JACKSONVILLE FL-PUEBLO CO"
+  },
+  {
     "pro": "8890495",
     "status": "OPEN",
     "spot": true,
@@ -185,7 +202,7 @@
     "equipment": "Van",
     "weight_lbs": 3200,
     "carrier_rate": 4000,
-    "updated_at": "2026-12-15T19:19:55.311413+00:00",
+    "updated_at": "2026-12-15T19:28:19.157501+00:00",
     "lane": "JACKSONVILLE FL-PUEBLO CO"
   },
   {
