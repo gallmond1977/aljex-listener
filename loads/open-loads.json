@@ -86,23 +86,6 @@
     "lane": "MONTEZUMA GA-PORT SAINT LUCIE FL"
   },
   {
-    "pro": "51791",
-    "status": "OPEN",
-    "pu_date": "2026-12-16",
-    "pu_city": "RICHMOND",
-    "pu_state": "VA",
-    "pu_hours": "0800-1200",
-    "del_date": "2026-12-17",
-    "del_city": "FISHERS ISLAND",
-    "del_state": "NY",
-    "del_hours": "0700-1200",
-    "equipment": "26' Straight Box Truck",
-    "weight_lbs": 8100,
-    "carrier_rate": 1300,
-    "updated_at": "2026-12-14T19:28:55.242864+00:00",
-    "lane": "RICHMOND VA-FISHERS ISLAND NY"
-  },
-  {
     "pro": "51809",
     "status": "OPEN",
     "pu_date": "2026-12-16",
@@ -414,7 +397,7 @@
     "pu_date": "2026-12-21",
     "pu_city": "WINCHESTER",
     "pu_state": "KY",
-    "pu_hours": "1300-1500",
+    "pu_hours": "1330-1430",
     "del_date": "2026-12-22",
     "del_city": "BURLINGTON",
     "del_state": "NJ",
@@ -422,7 +405,7 @@
     "equipment": "Van",
     "weight_lbs": 4140,
     "carrier_rate": 2400,
-    "updated_at": "2026-12-15T15:58:42.472557+00:00",
+    "updated_at": "2026-12-15T16:23:16.439579+00:00",
     "lane": "WINCHESTER KY-BURLINGTON NJ"
   },
   {
@@ -647,23 +630,6 @@
     "lane": "WINCHESTER KY-BURLINGTON NJ"
   },
   {
-    "pro": "51649",
-    "status": "RELEASED",
-    "pu_date": "2026-12-10",
-    "pu_city": "RICHMOND",
-    "pu_state": "VA",
-    "pu_hours": "0800-1200",
-    "del_date": "2026-12-11",
-    "del_city": "FISHERS ISLAND",
-    "del_state": "NY",
-    "del_hours": "0700-0900",
-    "equipment": "26' Straight Box Truck",
-    "weight_lbs": 7700,
-    "carrier_rate": 1300,
-    "updated_at": "2026-12-14T14:36:25.516248+00:00",
-    "lane": "RICHMOND VA-FISHERS ISLAND NY"
-  },
-  {
     "pro": "51705",
     "status": "DELIVERED",
     "pu_date": "2026-12-11",
@@ -696,23 +662,6 @@
     "carrier_rate": 6300,
     "updated_at": "2026-12-14T17:54:38.428745+00:00",
     "lane": "ROANOKE AL-WATERVILLE ME"
-  },
-  {
-    "pro": "51650",
-    "status": "DELIVERED",
-    "pu_date": "2026-12-14",
-    "pu_city": "RICHMOND",
-    "pu_state": "VA",
-    "pu_hours": "0800-1200",
-    "del_date": "2026-12-14",
-    "del_city": "FISHERS ISLAND",
-    "del_state": "NY",
-    "del_hours": "0700-1200",
-    "equipment": "26' Straight Box Truck",
-    "weight_lbs": 8100,
-    "carrier_rate": null,
-    "updated_at": "2026-12-15T12:47:40.336821+00:00",
-    "lane": "RICHMOND VA-FISHERS ISLAND NY"
   },
   {
     "pro": "51730",
