@@ -46,8 +46,8 @@
     "del_hours": "0500",
     "equipment": "Reefer",
     "weight_lbs": 15600,
-    "carrier_rate": 2000,
-    "updated_at": "2026-12-15T19:28:37.726395+00:00",
+    "carrier_rate": 2300,
+    "updated_at": "2026-12-15T21:00:22.550006+00:00",
     "lane": "MONTEZUMA GA-PORT SAINT LUCIE FL"
   },
   {
@@ -475,7 +475,7 @@
     "equipment": "Van",
     "weight_lbs": 11280,
     "carrier_rate": 1000,
-    "updated_at": "2026-12-15T20:54:17.716579+00:00",
+    "updated_at": "2026-12-15T20:56:49.223742+00:00",
     "lane": "WINCHESTER KY-JOLIET IL"
   },
   {
