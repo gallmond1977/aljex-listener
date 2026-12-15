@@ -39,7 +39,7 @@
     "pu_date": "2026-12-16",
     "pu_city": "TULSA",
     "pu_state": "OK",
-    "pu_hours": "0800-1600",
+    "pu_hours": "0800-1630",
     "del_date": "2026-12-17",
     "del_city": "TUSCALOOSA",
     "del_state": "AL",
@@ -47,7 +47,7 @@
     "equipment": "Flatbed Hot Shot",
     "weight_lbs": 2230,
     "carrier_rate": null,
-    "updated_at": "2026-12-15T19:17:15.954369+00:00",
+    "updated_at": "2026-12-15T19:20:29.098178+00:00",
     "lane": "TULSA OK-TUSCALOOSA AL"
   },
   {
@@ -870,7 +870,7 @@
   },
   {
     "pro": "51806",
-    "status": "DISPATCHED",
+    "status": "PICKUP",
     "pu_date": "2026-12-15",
     "pu_city": "ROANOKE",
     "pu_state": "AL",
@@ -882,7 +882,7 @@
     "equipment": "Flatbed",
     "weight_lbs": 42000,
     "carrier_rate": 5800,
-    "updated_at": "2026-12-15T19:13:03.491326+00:00",
+    "updated_at": "2026-12-15T19:25:14.868400+00:00",
     "lane": "ROANOKE AL-WATERVILLE ME"
   },
   {
