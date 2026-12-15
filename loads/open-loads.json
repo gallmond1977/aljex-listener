@@ -68,6 +68,24 @@
     "lane": "ROANOKE AL-CONCORD NH"
   },
   {
+    "pro": "8890493",
+    "status": "OPEN",
+    "spot": true,
+    "pu_date": "2026-12-15",
+    "pu_city": "KITTANNING",
+    "pu_state": "PA",
+    "pu_hours": "",
+    "del_date": "2026-12-16",
+    "del_city": "READING",
+    "del_state": "PA",
+    "del_hours": "",
+    "equipment": "26' Straight Box Truck",
+    "weight_lbs": 3250,
+    "carrier_rate": 600,
+    "updated_at": "2026-12-15T14:19:42.442517+00:00",
+    "lane": "KITTANNING PA-READING PA"
+  },
+  {
     "pro": "51773",
     "status": "OPEN",
     "pu_date": "2026-12-16",
@@ -379,7 +397,7 @@
     "pu_date": "2026-12-21",
     "pu_city": "WINCHESTER",
     "pu_state": "KY",
-    "pu_hours": "1300-1500",
+    "pu_hours": "1300-1400",
     "del_date": "2026-12-22",
     "del_city": "JACKSONVILLE",
     "del_state": "FL",
@@ -387,7 +405,7 @@
     "equipment": "Van",
     "weight_lbs": 3800,
     "carrier_rate": 2900,
-    "updated_at": "2026-12-15T14:14:51.213985+00:00",
+    "updated_at": "2026-12-15T14:20:21.734273+00:00",
     "lane": "WINCHESTER KY-JACKSONVILLE FL"
   },
   {
@@ -834,7 +852,7 @@
   },
   {
     "pro": "51769",
-    "status": "PICKUP",
+    "status": "LOADED",
     "pu_date": "2026-12-15",
     "pu_city": "WADESBORO",
     "pu_state": "NC",
@@ -846,7 +864,7 @@
     "equipment": "Van",
     "weight_lbs": 44000,
     "carrier_rate": 900,
-    "updated_at": "2026-12-15T13:56:29.270465+00:00",
+    "updated_at": "2026-12-15T14:16:31.534012+00:00",
     "lane": "WADESBORO NC-ATLANTA GA"
   },
   {
