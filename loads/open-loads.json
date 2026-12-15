@@ -168,7 +168,7 @@
     "equipment": "Van",
     "weight_lbs": 33600,
     "carrier_rate": 1000,
-    "updated_at": "2026-12-15T17:55:57.522639+00:00",
+    "updated_at": "2026-12-15T18:13:53.770290+00:00",
     "lane": "MONTGOMERY AL-WAYCROSS GA"
   },
   {
@@ -751,7 +751,7 @@
   },
   {
     "pro": "51730",
-    "status": "LOADED",
+    "status": "CONSIGNEE",
     "pu_date": "2026-12-14",
     "pu_city": "WINCHESTER",
     "pu_state": "KY",
@@ -763,7 +763,7 @@
     "equipment": "Van",
     "weight_lbs": 9640,
     "carrier_rate": 2000,
-    "updated_at": "2026-12-15T17:04:46.236526+00:00",
+    "updated_at": "2026-12-15T18:11:47.277980+00:00",
     "lane": "WINCHESTER KY-MOUNT STERLING IL"
   },
   {
