@@ -136,23 +136,6 @@
     "lane": "JACKSON MS-MACON GA"
   },
   {
-    "pro": "51823",
-    "status": "OPEN",
-    "pu_date": "2026-12-16",
-    "pu_city": "JACKSONVILLE",
-    "pu_state": "FL",
-    "pu_hours": "0700-1600",
-    "del_date": "2026-12-18",
-    "del_city": "PUEBLO",
-    "del_state": "CO",
-    "del_hours": "0800-1600",
-    "equipment": "Van",
-    "weight_lbs": 3200,
-    "carrier_rate": 4000,
-    "updated_at": "2026-12-15T19:30:13.539395+00:00",
-    "lane": "JACKSONVILLE FL-PUEBLO CO"
-  },
-  {
     "pro": "51824",
     "status": "OPEN",
     "pu_date": "2026-12-16",
@@ -236,8 +219,8 @@
     "del_hours": "",
     "equipment": "Van",
     "weight_lbs": 41000,
-    "carrier_rate": null,
-    "updated_at": "2026-12-15T20:19:44.892653+00:00",
+    "carrier_rate": 3600,
+    "updated_at": "2026-12-15T20:26:49.790703+00:00",
     "lane": "JACKSONVILLE TX-MARTINSBURG WV"
   },
   {
