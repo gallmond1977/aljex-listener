@@ -149,7 +149,7 @@
     "equipment": "Van",
     "weight_lbs": 42900,
     "carrier_rate": 800,
-    "updated_at": "2026-12-15T19:44:34.209236+00:00",
+    "updated_at": "2026-12-15T20:43:19.999854+00:00",
     "lane": "VILLA RICA GA-FORT VALLEY GA"
   },
   {
@@ -382,15 +382,15 @@
     "pu_date": "2026-12-18",
     "pu_city": "WINCHESTER",
     "pu_state": "KY",
-    "pu_hours": "NEEDED",
+    "pu_hours": "",
     "del_date": "2026-12-21",
     "del_city": "BREINIGSVILLE",
     "del_state": "PA",
-    "del_hours": "REQ",
+    "del_hours": "0000",
     "equipment": "Van",
     "weight_lbs": 5820,
     "carrier_rate": null,
-    "updated_at": "2026-12-14T14:22:30.132517+00:00",
+    "updated_at": "2026-12-15T20:43:53.112143+00:00",
     "lane": "WINCHESTER KY-BREINIGSVILLE PA"
   },
   {
