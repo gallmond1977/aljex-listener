@@ -352,8 +352,8 @@
     "del_hours": "0900",
     "equipment": "Van",
     "weight_lbs": 4000,
-    "carrier_rate": null,
-    "updated_at": "2026-12-15T12:49:24.109850+00:00",
+    "carrier_rate": 3800,
+    "updated_at": "2026-12-15T12:53:26.079551+00:00",
     "lane": "WINCHESTER KY-UXBRIDGE MA"
   },
   {
@@ -715,19 +715,19 @@
   },
   {
     "pro": "51644",
-    "status": "LOADED",
+    "status": "DELIVERED",
     "pu_date": "2026-12-14",
     "pu_city": "ROCHELLE",
     "pu_state": "IL",
     "pu_hours": "1500",
-    "del_date": "2026-12-15",
+    "del_date": "2026-12-14",
     "del_city": "DE PERE",
     "del_state": "WI",
     "del_hours": "0800",
     "equipment": "Reefer",
     "weight_lbs": 43500,
-    "carrier_rate": 1200,
-    "updated_at": "2026-12-15T12:48:50.463594+00:00",
+    "carrier_rate": 150,
+    "updated_at": "2026-12-15T12:51:50.609945+00:00",
     "lane": "ROCHELLE IL-DE PERE WI"
   },
   {
