@@ -153,23 +153,6 @@
     "lane": "JACKSON MS-MACON GA"
   },
   {
-    "pro": "51824",
-    "status": "OPEN",
-    "pu_date": "2026-12-16",
-    "pu_city": "VILLA RICA",
-    "pu_state": "GA",
-    "pu_hours": "0800-1500",
-    "del_date": "2026-12-17",
-    "del_city": "FORT VALLEY",
-    "del_state": "GA",
-    "del_hours": "0800-1600",
-    "equipment": "Van",
-    "weight_lbs": 42900,
-    "carrier_rate": 800,
-    "updated_at": "2026-12-15T20:43:19.999854+00:00",
-    "lane": "VILLA RICA GA-FORT VALLEY GA"
-  },
-  {
     "pro": "51825",
     "status": "OPEN",
     "pu_date": "2026-12-16",
