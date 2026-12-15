@@ -115,7 +115,7 @@
     "equipment": "Reefer",
     "weight_lbs": 43500,
     "carrier_rate": null,
-    "updated_at": "2026-12-15T12:49:01.918593+00:00",
+    "updated_at": "2026-12-15T13:00:12.230020+00:00",
     "lane": "ROCHELLE IL-DE PERE WI"
   },
   {
@@ -795,7 +795,7 @@
     "equipment": "Flatbed",
     "weight_lbs": 42000,
     "carrier_rate": 6000,
-    "updated_at": "2026-12-15T01:17:30.132755+00:00",
+    "updated_at": "2026-12-15T12:57:53.564381+00:00",
     "lane": "ROANOKE AL-WATERVILLE ME"
   },
   {
