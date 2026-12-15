@@ -382,15 +382,15 @@
     "pu_date": "2026-12-18",
     "pu_city": "WINCHESTER",
     "pu_state": "KY",
-    "pu_hours": "",
+    "pu_hours": "1300-1500",
     "del_date": "2026-12-21",
     "del_city": "BREINIGSVILLE",
     "del_state": "PA",
     "del_hours": "0000",
     "equipment": "Van",
     "weight_lbs": 5820,
-    "carrier_rate": null,
-    "updated_at": "2026-12-15T20:43:53.112143+00:00",
+    "carrier_rate": 2400,
+    "updated_at": "2026-12-15T20:48:30.096366+00:00",
     "lane": "WINCHESTER KY-BREINIGSVILLE PA"
   },
   {
