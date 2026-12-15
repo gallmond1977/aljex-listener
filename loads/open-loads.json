@@ -34,6 +34,23 @@
     "lane": "WADESBORO NC-ATLANTA GA"
   },
   {
+    "pro": "51820",
+    "status": "OPEN",
+    "pu_date": "2026-12-15",
+    "pu_city": "OAKLAND",
+    "pu_state": "TN",
+    "pu_hours": "1000-1500",
+    "del_date": "2026-12-16",
+    "del_city": "SALISBURY",
+    "del_state": "NC",
+    "del_hours": "0600-1100",
+    "equipment": "Van Hazmat",
+    "weight_lbs": 44900,
+    "carrier_rate": null,
+    "updated_at": "2026-12-15T18:35:00.775333+00:00",
+    "lane": "OAKLAND TN-SALISBURY NC"
+  },
+  {
     "pro": "8890494",
     "status": "OPEN",
     "spot": true,
@@ -135,6 +152,23 @@
     "carrier_rate": 650,
     "updated_at": "2026-12-15T17:56:49.740866+00:00",
     "lane": "KITTANNING PA-READING PA"
+  },
+  {
+    "pro": "51819",
+    "status": "OPEN",
+    "pu_date": "2026-12-16",
+    "pu_city": "MONTGOMERY",
+    "pu_state": "AL",
+    "pu_hours": "1500",
+    "del_date": "",
+    "del_city": "WAYCROSS",
+    "del_state": "GA",
+    "del_hours": "0800-1430",
+    "equipment": "Van",
+    "weight_lbs": 33600,
+    "carrier_rate": 1100,
+    "updated_at": "2026-12-15T18:32:20.051520+00:00",
+    "lane": "MONTGOMERY AL-WAYCROSS GA"
   },
   {
     "pro": "8890495",
@@ -731,6 +765,23 @@
     "carrier_rate": 6300,
     "updated_at": "2026-12-15T17:47:46.049494+00:00",
     "lane": "ROANOKE AL-WATERVILLE ME"
+  },
+  {
+    "pro": "51751",
+    "status": "RELEASED",
+    "pu_date": "2026-12-11",
+    "pu_city": "OAKLAND",
+    "pu_state": "TN",
+    "pu_hours": "1000-1500",
+    "del_date": "2026-12-14",
+    "del_city": "SALISBURY",
+    "del_state": "NC",
+    "del_hours": "0600-1100",
+    "equipment": "Van Hazmat",
+    "weight_lbs": 44900,
+    "carrier_rate": 3000,
+    "updated_at": "2026-12-14T15:12:35.449774+00:00",
+    "lane": "OAKLAND TN-SALISBURY NC"
   },
   {
     "pro": "51730",
