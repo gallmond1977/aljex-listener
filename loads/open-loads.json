@@ -68,21 +68,20 @@
     "lane": "BUFFALO NY-BELCAMP MD"
   },
   {
-    "pro": "8890493",
+    "pro": "51813",
     "status": "OPEN",
-    "spot": true,
     "pu_date": "2026-12-15",
     "pu_city": "KITTANNING",
     "pu_state": "PA",
-    "pu_hours": "",
+    "pu_hours": "1000-1400",
     "del_date": "2026-12-16",
     "del_city": "READING",
     "del_state": "PA",
-    "del_hours": "",
+    "del_hours": "0900",
     "equipment": "26' Straight Box Truck",
     "weight_lbs": 3250,
-    "carrier_rate": 600,
-    "updated_at": "2026-12-15T14:19:42.442517+00:00",
+    "carrier_rate": 650,
+    "updated_at": "2026-12-15T14:44:09.549845+00:00",
     "lane": "KITTANNING PA-READING PA"
   },
   {
