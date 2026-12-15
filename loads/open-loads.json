@@ -380,7 +380,7 @@
     "pu_date": "2026-12-18",
     "pu_city": "WINCHESTER",
     "pu_state": "KY",
-    "pu_hours": "1300-1500",
+    "pu_hours": "1330-1430",
     "del_date": "2026-12-21",
     "del_city": "UXBRIDGE",
     "del_state": "MA",
@@ -388,7 +388,7 @@
     "equipment": "Van",
     "weight_lbs": 12000,
     "carrier_rate": 3800,
-    "updated_at": "2026-12-15T14:23:51.514031+00:00",
+    "updated_at": "2026-12-15T14:35:25.562123+00:00",
     "lane": "WINCHESTER KY-UXBRIDGE MA"
   },
   {
@@ -577,23 +577,6 @@
     "carrier_rate": 4000,
     "updated_at": "2026-12-14T20:08:45.879365+00:00",
     "lane": "WINCHESTER KY-UXBRIDGE MA"
-  },
-  {
-    "pro": "51654",
-    "status": "RELEASED",
-    "pu_date": "2026-12-07",
-    "pu_city": "COLUMBUS",
-    "pu_state": "GA",
-    "pu_hours": "0900",
-    "del_date": "2026-12-07",
-    "del_city": "COLUMBUS",
-    "del_state": "GA",
-    "del_hours": "0800-1200",
-    "equipment": "Van",
-    "weight_lbs": 40000,
-    "carrier_rate": 250,
-    "updated_at": "2026-12-08T14:35:23.063364+00:00",
-    "lane": "COLUMBUS GA-COLUMBUS GA"
   },
   {
     "pro": "51688",
