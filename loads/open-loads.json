@@ -47,7 +47,7 @@
     "equipment": "Flatbed Hot Shot",
     "weight_lbs": 2230,
     "carrier_rate": null,
-    "updated_at": "2026-12-11T19:27:25.535541+00:00",
+    "updated_at": "2026-12-15T19:17:15.954369+00:00",
     "lane": "TULSA OK-TUSCALOOSA AL"
   },
   {
@@ -185,7 +185,7 @@
     "equipment": "Van",
     "weight_lbs": 3200,
     "carrier_rate": 4000,
-    "updated_at": "2026-12-15T18:56:00.478708+00:00",
+    "updated_at": "2026-12-15T19:19:55.311413+00:00",
     "lane": "JACKSONVILLE FL-PUEBLO CO"
   },
   {
@@ -768,7 +768,7 @@
   },
   {
     "pro": "51730",
-    "status": "CONSIGNEE",
+    "status": "DELIVERED",
     "pu_date": "2026-12-14",
     "pu_city": "WINCHESTER",
     "pu_state": "KY",
@@ -780,7 +780,7 @@
     "equipment": "Van",
     "weight_lbs": 9640,
     "carrier_rate": 2000,
-    "updated_at": "2026-12-15T18:11:47.277980+00:00",
+    "updated_at": "2026-12-15T19:17:48.553667+00:00",
     "lane": "WINCHESTER KY-MOUNT STERLING IL"
   },
   {
