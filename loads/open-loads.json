@@ -283,11 +283,11 @@
     "del_date": "2026-12-18",
     "del_city": "MIDLOTHIAN",
     "del_state": "TX",
-    "del_hours": "0800-1500",
+    "del_hours": "0800-1400",
     "equipment": "Van Hazmat",
     "weight_lbs": 44900,
     "carrier_rate": 2000,
-    "updated_at": "2026-12-15T18:49:52.860762+00:00",
+    "updated_at": "2026-12-15T18:53:15.354234+00:00",
     "lane": "OAKLAND TN-MIDLOTHIAN TX"
   },
   {
