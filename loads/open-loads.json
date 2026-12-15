@@ -34,6 +34,24 @@
     "lane": "WADESBORO NC-ATLANTA GA"
   },
   {
+    "pro": "8890494",
+    "status": "OPEN",
+    "spot": true,
+    "pu_date": "2026-12-15",
+    "pu_city": "JACKSON",
+    "pu_state": "MS",
+    "pu_hours": "",
+    "del_date": "2026-12-16",
+    "del_city": "MACON",
+    "del_state": "GA",
+    "del_hours": "",
+    "equipment": "Van",
+    "weight_lbs": 38000,
+    "carrier_rate": 1500,
+    "updated_at": "2026-12-15T16:19:02.850401+00:00",
+    "lane": "JACKSON MS-MACON GA"
+  },
+  {
     "pro": "51773",
     "status": "OPEN",
     "pu_date": "2026-12-16",
