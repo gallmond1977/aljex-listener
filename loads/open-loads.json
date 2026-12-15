@@ -119,23 +119,6 @@
     "lane": "MONTGOMERY AL-WAYCROSS GA"
   },
   {
-    "pro": "51820",
-    "status": "OPEN",
-    "pu_date": "2026-12-16",
-    "pu_city": "OAKLAND",
-    "pu_state": "TN",
-    "pu_hours": "1000-1500",
-    "del_date": "2026-12-17",
-    "del_city": "SALISBURY",
-    "del_state": "NC",
-    "del_hours": "0600-1100",
-    "equipment": "Van Hazmat",
-    "weight_lbs": 44900,
-    "carrier_rate": 3000,
-    "updated_at": "2026-12-15T20:14:55.484633+00:00",
-    "lane": "OAKLAND TN-SALISBURY NC"
-  },
-  {
     "pro": "51822",
     "status": "OPEN",
     "pu_date": "2026-12-16",
@@ -148,8 +131,8 @@
     "del_hours": "0800-1630",
     "equipment": "Van",
     "weight_lbs": 35000,
-    "carrier_rate": 1450,
-    "updated_at": "2026-12-15T20:15:14.163927+00:00",
+    "carrier_rate": 1500,
+    "updated_at": "2026-12-15T20:16:47.853365+00:00",
     "lane": "JACKSON MS-MACON GA"
   },
   {
@@ -238,6 +221,24 @@
     "carrier_rate": 4000,
     "updated_at": "2026-12-15T19:28:19.157501+00:00",
     "lane": "JACKSONVILLE FL-PUEBLO CO"
+  },
+  {
+    "pro": "8890497",
+    "status": "OPEN",
+    "spot": true,
+    "pu_date": "2026-12-16",
+    "pu_city": "JACKSONVILLE",
+    "pu_state": "TX",
+    "pu_hours": "",
+    "del_date": "2026-12-17",
+    "del_city": "MARTINSBURG",
+    "del_state": "WV",
+    "del_hours": "",
+    "equipment": "Van",
+    "weight_lbs": 41000,
+    "carrier_rate": null,
+    "updated_at": "2026-12-15T20:19:44.892653+00:00",
+    "lane": "JACKSONVILLE TX-MARTINSBURG WV"
   },
   {
     "pro": "51708",
@@ -799,23 +800,6 @@
     "carrier_rate": 6300,
     "updated_at": "2026-12-15T17:47:46.049494+00:00",
     "lane": "ROANOKE AL-WATERVILLE ME"
-  },
-  {
-    "pro": "51751",
-    "status": "RELEASED",
-    "pu_date": "2026-12-11",
-    "pu_city": "OAKLAND",
-    "pu_state": "TN",
-    "pu_hours": "1000-1500",
-    "del_date": "2026-12-14",
-    "del_city": "SALISBURY",
-    "del_state": "NC",
-    "del_hours": "0600-1100",
-    "equipment": "Van Hazmat",
-    "weight_lbs": 44900,
-    "carrier_rate": 3000,
-    "updated_at": "2026-12-14T15:12:35.449774+00:00",
-    "lane": "OAKLAND TN-SALISBURY NC"
   },
   {
     "pro": "51730",
