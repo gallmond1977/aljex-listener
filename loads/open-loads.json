@@ -699,7 +699,7 @@
   },
   {
     "pro": "51748",
-    "status": "DELIVERED",
+    "status": "RELEASED",
     "pu_date": "2026-12-11",
     "pu_city": "ROANOKE",
     "pu_state": "AL",
@@ -711,7 +711,7 @@
     "equipment": "Flatbed",
     "weight_lbs": 42000,
     "carrier_rate": 6300,
-    "updated_at": "2026-12-14T17:54:38.428745+00:00",
+    "updated_at": "2026-12-15T17:47:46.049494+00:00",
     "lane": "ROANOKE AL-WATERVILLE ME"
   },
   {
