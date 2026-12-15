@@ -766,7 +766,7 @@
   },
   {
     "pro": "51792",
-    "status": "LOADED",
+    "status": "CONSIGNEE",
     "pu_date": "2026-12-14",
     "pu_city": "WADESBORO",
     "pu_state": "NC",
@@ -778,7 +778,7 @@
     "equipment": "Van",
     "weight_lbs": 44000,
     "carrier_rate": 900,
-    "updated_at": "2026-12-14T19:06:54.995128+00:00",
+    "updated_at": "2026-12-15T12:35:31.260150+00:00",
     "lane": "WADESBORO NC-ATLANTA GA"
   },
   {
