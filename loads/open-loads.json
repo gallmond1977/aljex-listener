@@ -39,7 +39,7 @@
     "pu_date": "2026-12-15",
     "pu_city": "JACKSONVILLE",
     "pu_state": "FL",
-    "pu_hours": "1200-1600",
+    "pu_hours": "1300-1600",
     "del_date": "2026-12-16",
     "del_city": "HOUSTON",
     "del_state": "TX",
@@ -47,7 +47,7 @@
     "equipment": "Van",
     "weight_lbs": 4070,
     "carrier_rate": 1600,
-    "updated_at": "2026-12-15T16:29:35.339397+00:00",
+    "updated_at": "2026-12-15T16:33:17.752745+00:00",
     "lane": "JACKSONVILLE FL-HOUSTON TX"
   },
   {
@@ -457,6 +457,23 @@
     "weight_lbs": 12861,
     "carrier_rate": 1600,
     "updated_at": "2026-12-14T16:25:44.323154+00:00",
+    "lane": "WINCHESTER KY-MOUNT STERLING IL"
+  },
+  {
+    "pro": "51815",
+    "status": "OPEN",
+    "pu_date": "2026-12-29",
+    "pu_city": "WINCHESTER",
+    "pu_state": "KY",
+    "pu_hours": "",
+    "del_date": "2026-12-30",
+    "del_city": "MOUNT STERLING",
+    "del_state": "IL",
+    "del_hours": "",
+    "equipment": "Van",
+    "weight_lbs": 15070,
+    "carrier_rate": null,
+    "updated_at": "2026-12-15T16:34:56.502061+00:00",
     "lane": "WINCHESTER KY-MOUNT STERLING IL"
   },
   {
