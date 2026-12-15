@@ -108,14 +108,14 @@
     "pu_city": "MONTGOMERY",
     "pu_state": "AL",
     "pu_hours": "1500",
-    "del_date": "",
+    "del_date": "2026-12-17",
     "del_city": "WAYCROSS",
     "del_state": "GA",
     "del_hours": "0800-1430",
     "equipment": "Van",
     "weight_lbs": 33600,
     "carrier_rate": 1100,
-    "updated_at": "2026-12-15T18:57:58.298400+00:00",
+    "updated_at": "2026-12-15T19:35:06.453527+00:00",
     "lane": "MONTGOMERY AL-WAYCROSS GA"
   },
   {
@@ -162,11 +162,11 @@
     "del_date": "2026-12-18",
     "del_city": "PUEBLO",
     "del_state": "CO",
-    "del_hours": "0700-1600",
+    "del_hours": "0800-1600",
     "equipment": "Van",
     "weight_lbs": 3200,
     "carrier_rate": 4000,
-    "updated_at": "2026-12-15T19:27:32.701508+00:00",
+    "updated_at": "2026-12-15T19:30:13.539395+00:00",
     "lane": "JACKSONVILLE FL-PUEBLO CO"
   },
   {
