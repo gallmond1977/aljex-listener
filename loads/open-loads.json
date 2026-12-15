@@ -34,23 +34,6 @@
     "lane": "WADESBORO NC-ATLANTA GA"
   },
   {
-    "pro": "51820",
-    "status": "OPEN",
-    "pu_date": "2026-12-15",
-    "pu_city": "OAKLAND",
-    "pu_state": "TN",
-    "pu_hours": "1000-1500",
-    "del_date": "2026-12-16",
-    "del_city": "SALISBURY",
-    "del_state": "NC",
-    "del_hours": "0600-1100",
-    "equipment": "Van Hazmat",
-    "weight_lbs": 44900,
-    "carrier_rate": null,
-    "updated_at": "2026-12-15T18:36:30.394359+00:00",
-    "lane": "OAKLAND TN-SALISBURY NC"
-  },
-  {
     "pro": "8890494",
     "status": "OPEN",
     "spot": true,
@@ -169,6 +152,23 @@
     "carrier_rate": 1100,
     "updated_at": "2026-12-15T18:32:20.051520+00:00",
     "lane": "MONTGOMERY AL-WAYCROSS GA"
+  },
+  {
+    "pro": "51820",
+    "status": "OPEN",
+    "pu_date": "2026-12-16",
+    "pu_city": "OAKLAND",
+    "pu_state": "TN",
+    "pu_hours": "1000-1500",
+    "del_date": "2026-12-17",
+    "del_city": "SALISBURY",
+    "del_state": "NC",
+    "del_hours": "0600-1100",
+    "equipment": "Van Hazmat",
+    "weight_lbs": 44900,
+    "carrier_rate": 3000,
+    "updated_at": "2026-12-15T18:44:42.804940+00:00",
+    "lane": "OAKLAND TN-SALISBURY NC"
   },
   {
     "pro": "8890495",
