@@ -171,6 +171,23 @@
     "lane": "COLUMBUS GA-COLUMBUS GA"
   },
   {
+    "pro": "51812",
+    "status": "OPEN",
+    "pu_date": "2026-12-16",
+    "pu_city": "BUFFALO",
+    "pu_state": "NY",
+    "pu_hours": "1300-1500",
+    "del_date": "2026-12-17",
+    "del_city": "BELCAMP",
+    "del_state": "MD",
+    "del_hours": "0700-1000",
+    "equipment": "Van",
+    "weight_lbs": 18124,
+    "carrier_rate": 1800,
+    "updated_at": "2026-12-15T14:26:57.140445+00:00",
+    "lane": "BUFFALO NY-BELCAMP MD"
+  },
+  {
     "pro": "51708",
     "status": "OPEN",
     "pu_date": "2026-12-17",
