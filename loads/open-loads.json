@@ -17,23 +17,6 @@
     "lane": "JACKSONVILLE TX-MACON GA"
   },
   {
-    "pro": "51794",
-    "status": "OPEN",
-    "pu_date": "2026-12-15",
-    "pu_city": "WADESBORO",
-    "pu_state": "NC",
-    "pu_hours": "0730-1630",
-    "del_date": "2026-12-16",
-    "del_city": "ATLANTA",
-    "del_state": "GA",
-    "del_hours": "0800-1600",
-    "equipment": "Van",
-    "weight_lbs": 44000,
-    "carrier_rate": 900,
-    "updated_at": "2026-12-14T20:52:05.961995+00:00",
-    "lane": "WADESBORO NC-ATLANTA GA"
-  },
-  {
     "pro": "51796",
     "status": "OPEN",
     "pu_date": "2026-12-15",
@@ -81,7 +64,7 @@
     "equipment": "Reefer",
     "weight_lbs": 43500,
     "carrier_rate": 1100,
-    "updated_at": "2026-12-15T13:47:11.262918+00:00",
+    "updated_at": "2026-12-15T14:09:31.995211+00:00",
     "lane": "ROCHELLE IL-DE PERE WI"
   },
   {
@@ -527,23 +510,6 @@
     "lane": "BENSENVILLE IL-ALPHARETTA GA"
   },
   {
-    "pro": "51565",
-    "status": "RELEASED",
-    "pu_date": "2026-12-02",
-    "pu_city": "WINCHESTER",
-    "pu_state": "KY",
-    "pu_hours": "1300",
-    "del_date": "2026-12-03",
-    "del_city": "BURLINGTON",
-    "del_state": "NJ",
-    "del_hours": "1500",
-    "equipment": "Van",
-    "weight_lbs": 12015,
-    "carrier_rate": 3000,
-    "updated_at": "2026-12-08T14:06:41.733623+00:00",
-    "lane": "WINCHESTER KY-BURLINGTON NJ"
-  },
-  {
     "pro": "51642",
     "status": "RELEASED",
     "pu_date": "2026-12-07",
@@ -898,6 +864,23 @@
     "weight_lbs": 44000,
     "carrier_rate": 900,
     "updated_at": "2026-12-15T13:56:29.270465+00:00",
+    "lane": "WADESBORO NC-ATLANTA GA"
+  },
+  {
+    "pro": "51794",
+    "status": "DISPATCHED",
+    "pu_date": "2026-12-15",
+    "pu_city": "WADESBORO",
+    "pu_state": "NC",
+    "pu_hours": "0730-1630",
+    "del_date": "2026-12-16",
+    "del_city": "ATLANTA",
+    "del_state": "GA",
+    "del_hours": "0800-1600",
+    "equipment": "Van",
+    "weight_lbs": 44000,
+    "carrier_rate": 900,
+    "updated_at": "2026-12-15T14:09:47.564916+00:00",
     "lane": "WADESBORO NC-ATLANTA GA"
   },
   {
