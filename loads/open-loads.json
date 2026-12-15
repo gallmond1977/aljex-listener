@@ -34,23 +34,6 @@
     "lane": "WADESBORO NC-ATLANTA GA"
   },
   {
-    "pro": "51808",
-    "status": "OPEN",
-    "pu_date": "2026-12-15",
-    "pu_city": "ROANOKE",
-    "pu_state": "AL",
-    "pu_hours": "0800-1400",
-    "del_date": "2026-12-17",
-    "del_city": "CONCORD",
-    "del_state": "NH",
-    "del_hours": "0730-1430",
-    "equipment": "Flatbed",
-    "weight_lbs": 42500,
-    "carrier_rate": 6000,
-    "updated_at": "2026-12-15T15:34:14.719289+00:00",
-    "lane": "ROANOKE AL-CONCORD NH"
-  },
-  {
     "pro": "51773",
     "status": "OPEN",
     "pu_date": "2026-12-16",
@@ -697,23 +680,6 @@
     "lane": "WINCHESTER KY-UXBRIDGE MA"
   },
   {
-    "pro": "51745",
-    "status": "CONSIGNEE",
-    "pu_date": "2026-12-11",
-    "pu_city": "ROANOKE",
-    "pu_state": "AL",
-    "pu_hours": "0800-1430",
-    "del_date": "2026-12-14",
-    "del_city": "CONCORD",
-    "del_state": "NH",
-    "del_hours": "0730-1430",
-    "equipment": "Flatbed",
-    "weight_lbs": 42500,
-    "carrier_rate": 6200,
-    "updated_at": "2026-12-14T19:25:44.965670+00:00",
-    "lane": "ROANOKE AL-CONCORD NH"
-  },
-  {
     "pro": "51748",
     "status": "DELIVERED",
     "pu_date": "2026-12-11",
@@ -833,23 +799,6 @@
     "lane": "ROANOKE AL-WATERVILLE ME"
   },
   {
-    "pro": "51790",
-    "status": "LOADED",
-    "pu_date": "2026-12-14",
-    "pu_city": "ROANOKE",
-    "pu_state": "AL",
-    "pu_hours": "0800-1430",
-    "del_date": "2026-12-16",
-    "del_city": "CONCORD",
-    "del_state": "NH",
-    "del_hours": "0730-1430",
-    "equipment": "Flatbed",
-    "weight_lbs": 42500,
-    "carrier_rate": 5700,
-    "updated_at": "2026-12-15T13:31:47.308580+00:00",
-    "lane": "ROANOKE AL-CONCORD NH"
-  },
-  {
     "pro": "51792",
     "status": "RELEASED",
     "pu_date": "2026-12-14",
@@ -899,23 +848,6 @@
     "carrier_rate": 900,
     "updated_at": "2026-12-15T14:09:47.564916+00:00",
     "lane": "WADESBORO NC-ATLANTA GA"
-  },
-  {
-    "pro": "51800",
-    "status": "PICKUP",
-    "pu_date": "2026-12-15",
-    "pu_city": "ROANOKE",
-    "pu_state": "AL",
-    "pu_hours": "0800-1500",
-    "del_date": "2026-12-17",
-    "del_city": "CONCORD",
-    "del_state": "NH",
-    "del_hours": "0730-1430",
-    "equipment": "Flatbed",
-    "weight_lbs": 42500,
-    "carrier_rate": 6000,
-    "updated_at": "2026-12-15T13:40:55.665349+00:00",
-    "lane": "ROANOKE AL-CONCORD NH"
   },
   {
     "pro": "51806",
