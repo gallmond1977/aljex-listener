@@ -68,23 +68,6 @@
     "lane": "BUFFALO NY-BELCAMP MD"
   },
   {
-    "pro": "51813",
-    "status": "OPEN",
-    "pu_date": "2026-12-15",
-    "pu_city": "KITTANNING",
-    "pu_state": "PA",
-    "pu_hours": "1000-1400",
-    "del_date": "2026-12-16",
-    "del_city": "READING",
-    "del_state": "PA",
-    "del_hours": "0900",
-    "equipment": "26' Straight Box Truck",
-    "weight_lbs": 3250,
-    "carrier_rate": 650,
-    "updated_at": "2026-12-15T14:49:33.147958+00:00",
-    "lane": "KITTANNING PA-READING PA"
-  },
-  {
     "pro": "51773",
     "status": "OPEN",
     "pu_date": "2026-12-16",
@@ -525,6 +508,23 @@
     "carrier_rate": 2700,
     "updated_at": "2026-12-08T15:36:47.820424+00:00",
     "lane": "BENSENVILLE IL-ALPHARETTA GA"
+  },
+  {
+    "pro": "51813",
+    "status": "OPEN",
+    "pu_date": "2027-01-04",
+    "pu_city": "KITTANNING",
+    "pu_state": "PA",
+    "pu_hours": "1000-1400",
+    "del_date": "2027-01-05",
+    "del_city": "READING",
+    "del_state": "PA",
+    "del_hours": "0900",
+    "equipment": "26' Straight Box Truck",
+    "weight_lbs": 3250,
+    "carrier_rate": 650,
+    "updated_at": "2026-12-15T14:58:21.932962+00:00",
+    "lane": "KITTANNING PA-READING PA"
   },
   {
     "pro": "51642",
