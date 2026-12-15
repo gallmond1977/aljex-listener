@@ -34,23 +34,6 @@
     "lane": "WADESBORO NC-ATLANTA GA"
   },
   {
-    "pro": "51807",
-    "status": "OPEN",
-    "pu_date": "2026-12-15",
-    "pu_city": "ROCHELLE",
-    "pu_state": "IL",
-    "pu_hours": "1500",
-    "del_date": "2026-12-16",
-    "del_city": "DE PERE",
-    "del_state": "WI",
-    "del_hours": "0800",
-    "equipment": "Reefer",
-    "weight_lbs": 43500,
-    "carrier_rate": 1100,
-    "updated_at": "2026-12-15T14:10:50.388493+00:00",
-    "lane": "ROCHELLE IL-DE PERE WI"
-  },
-  {
     "pro": "51808",
     "status": "OPEN",
     "pu_date": "2026-12-15",
@@ -66,6 +49,23 @@
     "carrier_rate": 5800,
     "updated_at": "2026-12-15T14:02:12.511043+00:00",
     "lane": "ROANOKE AL-CONCORD NH"
+  },
+  {
+    "pro": "51811",
+    "status": "OPEN",
+    "pu_date": "2026-12-15",
+    "pu_city": "BUFFALO",
+    "pu_state": "NY",
+    "pu_hours": "1300-1500",
+    "del_date": "2026-12-16",
+    "del_city": "BELCAMP",
+    "del_state": "MD",
+    "del_hours": "0700-1500",
+    "equipment": "26' Straight Box Truck",
+    "weight_lbs": 4375,
+    "carrier_rate": 750,
+    "updated_at": "2026-12-15T14:22:28.724736+00:00",
+    "lane": "BUFFALO NY-BELCAMP MD"
   },
   {
     "pro": "8890493",
@@ -358,6 +358,23 @@
     "lane": "WINCHESTER KY-UXBRIDGE MA"
   },
   {
+    "pro": "51785",
+    "status": "OPEN",
+    "pu_date": "2026-12-18",
+    "pu_city": "WINCHESTER",
+    "pu_state": "KY",
+    "pu_hours": "1300-1500",
+    "del_date": "2026-12-21",
+    "del_city": "UXBRIDGE",
+    "del_state": "MA",
+    "del_hours": "1600",
+    "equipment": "Van",
+    "weight_lbs": 12000,
+    "carrier_rate": 3800,
+    "updated_at": "2026-12-15T14:23:51.514031+00:00",
+    "lane": "WINCHESTER KY-UXBRIDGE MA"
+  },
+  {
     "pro": "51804",
     "status": "OPEN",
     "pu_date": "2026-12-18",
@@ -424,23 +441,6 @@
     "carrier_rate": null,
     "updated_at": "2026-12-14T19:30:41.603608+00:00",
     "lane": "WINCHESTER KY-JACKSONVILLE FL"
-  },
-  {
-    "pro": "51785",
-    "status": "OPEN",
-    "pu_date": "2026-12-21",
-    "pu_city": "WINCHESTER",
-    "pu_state": "KY",
-    "pu_hours": "NEEDED",
-    "del_date": "",
-    "del_city": "UXBRIDGE",
-    "del_state": "MA",
-    "del_hours": "REQ",
-    "equipment": "Van",
-    "weight_lbs": 12000,
-    "carrier_rate": null,
-    "updated_at": "2026-12-15T12:45:35.773878+00:00",
-    "lane": "WINCHESTER KY-UXBRIDGE MA"
   },
   {
     "pro": "51786",
@@ -613,6 +613,23 @@
     "lane": "MOUNT STERLING KY-MIRA LOMA CA"
   },
   {
+    "pro": "51684",
+    "status": "RELEASED",
+    "pu_date": "2026-12-08",
+    "pu_city": "BUFFALO",
+    "pu_state": "NY",
+    "pu_hours": "1000-1400",
+    "del_date": "2026-12-09",
+    "del_city": "BELCAMP",
+    "del_state": "MD",
+    "del_hours": "0700-0800",
+    "equipment": "Van",
+    "weight_lbs": 13512,
+    "carrier_rate": 1800,
+    "updated_at": "2026-12-09T21:00:30.269055+00:00",
+    "lane": "BUFFALO NY-BELCAMP MD"
+  },
+  {
     "pro": "51689",
     "status": "RELEASED",
     "pu_date": "2026-12-08",
@@ -628,6 +645,23 @@
     "carrier_rate": 900,
     "updated_at": "2026-12-10T17:26:59.199884+00:00",
     "lane": "CARTERSVILLE GA-MACON GA"
+  },
+  {
+    "pro": "51718",
+    "status": "RELEASED",
+    "pu_date": "2026-12-09",
+    "pu_city": "BUFFALO",
+    "pu_state": "NY",
+    "pu_hours": "0900-1200",
+    "del_date": "2026-12-10",
+    "del_city": "BELCAMP",
+    "del_state": "MD",
+    "del_hours": "0700-0800",
+    "equipment": "Van",
+    "weight_lbs": 11500,
+    "carrier_rate": 2000,
+    "updated_at": "2026-12-10T22:01:24.693482+00:00",
+    "lane": "BUFFALO NY-BELCAMP MD"
   },
   {
     "pro": "51566",
@@ -715,23 +749,6 @@
     "lane": "ROANOKE AL-WATERVILLE ME"
   },
   {
-    "pro": "51644",
-    "status": "DELIVERED",
-    "pu_date": "2026-12-14",
-    "pu_city": "ROCHELLE",
-    "pu_state": "IL",
-    "pu_hours": "1500",
-    "del_date": "2026-12-14",
-    "del_city": "DE PERE",
-    "del_state": "WI",
-    "del_hours": "0800",
-    "equipment": "Reefer",
-    "weight_lbs": 43500,
-    "carrier_rate": 150,
-    "updated_at": "2026-12-15T13:25:58.578609+00:00",
-    "lane": "ROCHELLE IL-DE PERE WI"
-  },
-  {
     "pro": "51650",
     "status": "DELIVERED",
     "pu_date": "2026-12-14",
@@ -781,6 +798,23 @@
     "carrier_rate": 300,
     "updated_at": "2026-12-14T14:49:04.008934+00:00",
     "lane": "COLUMBUS GA-COLUMBUS GA"
+  },
+  {
+    "pro": "51762",
+    "status": "CONSIGNEE",
+    "pu_date": "2026-12-14",
+    "pu_city": "BUFFALO",
+    "pu_state": "NY",
+    "pu_hours": "1000-1400",
+    "del_date": "2026-12-15",
+    "del_city": "BELCAMP",
+    "del_state": "MD",
+    "del_hours": "0700-1500",
+    "equipment": "Van",
+    "weight_lbs": 14455,
+    "carrier_rate": 1800,
+    "updated_at": "2026-12-15T13:36:01.893962+00:00",
+    "lane": "BUFFALO NY-BELCAMP MD"
   },
   {
     "pro": "51768",
