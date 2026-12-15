@@ -936,7 +936,7 @@
   },
   {
     "pro": "51811",
-    "status": "COVERED",
+    "status": "DISPATCHED",
     "pu_date": "2026-12-15",
     "pu_city": "BUFFALO",
     "pu_state": "NY",
@@ -948,7 +948,7 @@
     "equipment": "26' Straight Box Truck",
     "weight_lbs": 4375,
     "carrier_rate": 800,
-    "updated_at": "2026-12-15T15:17:46.339537+00:00",
+    "updated_at": "2026-12-15T15:23:37.851313+00:00",
     "lane": "BUFFALO NY-BELCAMP MD"
   },
   {
