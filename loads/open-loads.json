@@ -47,7 +47,7 @@
     "equipment": "Flatbed Hot Shot",
     "weight_lbs": 2230,
     "carrier_rate": null,
-    "updated_at": "2026-12-15T19:28:49.328691+00:00",
+    "updated_at": "2026-12-15T19:38:57.206768+00:00",
     "lane": "TULSA OK-TUSCALOOSA AL"
   },
   {
@@ -168,6 +168,23 @@
     "carrier_rate": 4000,
     "updated_at": "2026-12-15T19:30:13.539395+00:00",
     "lane": "JACKSONVILLE FL-PUEBLO CO"
+  },
+  {
+    "pro": "51824",
+    "status": "OPEN",
+    "pu_date": "2026-12-16",
+    "pu_city": "VILLA RICA",
+    "pu_state": "GA",
+    "pu_hours": "0800-1500",
+    "del_date": "2026-12-17",
+    "del_city": "FORT VALLEY",
+    "del_state": "GA",
+    "del_hours": "0800-1600",
+    "equipment": "Van",
+    "weight_lbs": 42900,
+    "carrier_rate": null,
+    "updated_at": "2026-12-15T19:38:16.222839+00:00",
+    "lane": "VILLA RICA GA-FORT VALLEY GA"
   },
   {
     "pro": "8890495",
@@ -853,7 +870,7 @@
   },
   {
     "pro": "51769",
-    "status": "LOADED",
+    "status": "CONSIGNEE",
     "pu_date": "2026-12-15",
     "pu_city": "WADESBORO",
     "pu_state": "NC",
@@ -865,7 +882,7 @@
     "equipment": "Van",
     "weight_lbs": 44000,
     "carrier_rate": 900,
-    "updated_at": "2026-12-15T14:16:31.534012+00:00",
+    "updated_at": "2026-12-15T19:36:58.491544+00:00",
     "lane": "WADESBORO NC-ATLANTA GA"
   },
   {
