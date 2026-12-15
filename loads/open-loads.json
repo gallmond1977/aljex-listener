@@ -477,6 +477,23 @@
     "lane": "WINCHESTER KY-MOUNT STERLING IL"
   },
   {
+    "pro": "51816",
+    "status": "OPEN",
+    "pu_date": "2026-12-29",
+    "pu_city": "WINCHESTER",
+    "pu_state": "KY",
+    "pu_hours": "1300-1500",
+    "del_date": "2026-12-30",
+    "del_city": "MOUNT STERLING",
+    "del_state": "IL",
+    "del_hours": "0800",
+    "equipment": "Van",
+    "weight_lbs": 11192,
+    "carrier_rate": null,
+    "updated_at": "2026-12-15T16:43:01.818719+00:00",
+    "lane": "WINCHESTER KY-MOUNT STERLING IL"
+  },
+  {
     "pro": "51711",
     "status": "OPEN",
     "pu_date": "2027-01-04",
