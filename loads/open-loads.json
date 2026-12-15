@@ -12,8 +12,8 @@
     "del_hours": "0800-1600",
     "equipment": "Van",
     "weight_lbs": 44500,
-    "carrier_rate": 2000,
-    "updated_at": "2026-12-14T18:53:47.639694+00:00",
+    "carrier_rate": 2145,
+    "updated_at": "2026-12-15T13:56:02.652662+00:00",
     "lane": "JACKSONVILLE TX-MACON GA"
   },
   {
@@ -151,6 +151,23 @@
     "carrier_rate": 1300,
     "updated_at": "2026-12-14T19:28:55.242864+00:00",
     "lane": "RICHMOND VA-FISHERS ISLAND NY"
+  },
+  {
+    "pro": "51793",
+    "status": "OPEN",
+    "pu_date": "2026-12-16",
+    "pu_city": "WADESBORO",
+    "pu_state": "NC",
+    "pu_hours": "0730-1630",
+    "del_date": "2026-12-17",
+    "del_city": "ATLANTA",
+    "del_state": "GA",
+    "del_hours": "0800-1600",
+    "equipment": "Van",
+    "weight_lbs": 44000,
+    "carrier_rate": 900,
+    "updated_at": "2026-12-15T13:59:42.892898+00:00",
+    "lane": "WADESBORO NC-ATLANTA GA"
   },
   {
     "pro": "51809",
@@ -897,24 +914,7 @@
     "equipment": "Van",
     "weight_lbs": 44000,
     "carrier_rate": 900,
-    "updated_at": "2026-12-15T13:32:46.921776+00:00",
-    "lane": "WADESBORO NC-ATLANTA GA"
-  },
-  {
-    "pro": "51793",
-    "status": "COVERED",
-    "pu_date": "2026-12-15",
-    "pu_city": "WADESBORO",
-    "pu_state": "NC",
-    "pu_hours": "0730-1630",
-    "del_date": "2026-12-16",
-    "del_city": "ATLANTA",
-    "del_state": "GA",
-    "del_hours": "0800-1600",
-    "equipment": "Van",
-    "weight_lbs": 44000,
-    "carrier_rate": 900,
-    "updated_at": "2026-12-15T13:52:46.494044+00:00",
+    "updated_at": "2026-12-15T13:56:29.270465+00:00",
     "lane": "WADESBORO NC-ATLANTA GA"
   },
   {
