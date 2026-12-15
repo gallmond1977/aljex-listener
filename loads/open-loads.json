@@ -34,6 +34,23 @@
     "lane": "WADESBORO NC-ATLANTA GA"
   },
   {
+    "pro": "51814",
+    "status": "OPEN",
+    "pu_date": "2026-12-15",
+    "pu_city": "JACKSONVILLE",
+    "pu_state": "FL",
+    "pu_hours": "1200-1600",
+    "del_date": "2026-12-16",
+    "del_city": "HOUSTON",
+    "del_state": "TX",
+    "del_hours": "0700-1600",
+    "equipment": "Van",
+    "weight_lbs": 4070,
+    "carrier_rate": 1600,
+    "updated_at": "2026-12-15T16:29:35.339397+00:00",
+    "lane": "JACKSONVILLE FL-HOUSTON TX"
+  },
+  {
     "pro": "8890494",
     "status": "OPEN",
     "spot": true,
