@@ -115,7 +115,7 @@
     "equipment": "Flatbed",
     "weight_lbs": 42000,
     "carrier_rate": 6000,
-    "updated_at": "2026-12-15T13:39:53.808781+00:00",
+    "updated_at": "2026-12-15T13:40:46.595777+00:00",
     "lane": "ROANOKE AL-WATERVILLE ME"
   },
   {
@@ -863,7 +863,7 @@
     "equipment": "Van",
     "weight_lbs": 44000,
     "carrier_rate": 900,
-    "updated_at": "2026-12-15T13:38:04.607872+00:00",
+    "updated_at": "2026-12-15T13:41:15.110585+00:00",
     "lane": "WADESBORO NC-ATLANTA GA"
   },
   {
@@ -880,7 +880,7 @@
     "equipment": "Flatbed",
     "weight_lbs": 42500,
     "carrier_rate": 6000,
-    "updated_at": "2026-12-15T13:20:06.193801+00:00",
+    "updated_at": "2026-12-15T13:40:55.665349+00:00",
     "lane": "ROANOKE AL-CONCORD NH"
   },
   {
