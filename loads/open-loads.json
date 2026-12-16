@@ -34,23 +34,6 @@
     "lane": "ROANOKE AL-WATERVILLE ME"
   },
   {
-    "pro": "51813",
-    "status": "OPEN",
-    "pu_date": "2026-12-16",
-    "pu_city": "KITTANNING",
-    "pu_state": "PA",
-    "pu_hours": "1000-1400",
-    "del_date": "2026-12-17",
-    "del_city": "READING",
-    "del_state": "PA",
-    "del_hours": "0900",
-    "equipment": "26' Straight Box Truck",
-    "weight_lbs": 3250,
-    "carrier_rate": 650,
-    "updated_at": "2026-12-16T13:43:49.873505+00:00",
-    "lane": "KITTANNING PA-READING PA"
-  },
-  {
     "pro": "51825",
     "status": "OPEN",
     "pu_date": "2026-12-16",
@@ -205,21 +188,21 @@
     "lane": "OAKLAND TN-MIDLOTHIAN TX"
   },
   {
-    "pro": "51827",
+    "pro": "51831",
     "status": "OPEN",
     "pu_date": "2026-12-17",
-    "pu_city": "VILLA RICA",
-    "pu_state": "GA",
-    "pu_hours": "0800-1500",
+    "pu_city": "HOUSTON",
+    "pu_state": "TX",
+    "pu_hours": "1200",
     "del_date": "2026-12-18",
-    "del_city": "STEVENS",
-    "del_state": "PA",
-    "del_hours": "0700-1300",
-    "equipment": "Van",
-    "weight_lbs": 42840,
-    "carrier_rate": 2100,
-    "updated_at": "2026-12-16T12:52:03.476128+00:00",
-    "lane": "VILLA RICA GA-STEVENS PA"
+    "del_city": "SANFORD",
+    "del_state": "FL",
+    "del_hours": "0700",
+    "equipment": "26' Straight Box Truck",
+    "weight_lbs": 7000,
+    "carrier_rate": 1800,
+    "updated_at": "2026-12-16T14:25:40.945036+00:00",
+    "lane": "HOUSTON TX-SANFORD FL"
   },
   {
     "pro": "50924",
@@ -745,7 +728,7 @@
     "equipment": "Flatbed",
     "weight_lbs": 42000,
     "carrier_rate": 6000,
-    "updated_at": "2026-12-15T12:57:53.564381+00:00",
+    "updated_at": "2026-12-16T14:28:25.301858+00:00",
     "lane": "ROANOKE AL-WATERVILLE ME"
   },
   {
