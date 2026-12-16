@@ -158,23 +158,6 @@
     "lane": "DEMOPOLIS AL-CASSVILLE MO"
   },
   {
-    "pro": "51831",
-    "status": "OPEN",
-    "pu_date": "2026-12-17",
-    "pu_city": "HOUSTON",
-    "pu_state": "TX",
-    "pu_hours": "1200",
-    "del_date": "2026-12-18",
-    "del_city": "SANFORD",
-    "del_state": "FL",
-    "del_hours": "1000",
-    "equipment": "26' Straight Box Truck",
-    "weight_lbs": 7000,
-    "carrier_rate": 1800,
-    "updated_at": "2026-12-16T21:20:22.201180+00:00",
-    "lane": "HOUSTON TX-SANFORD FL"
-  },
-  {
     "pro": "51839",
     "status": "OPEN",
     "pu_date": "2026-12-17",
@@ -239,7 +222,7 @@
     "equipment": "Van",
     "weight_lbs": 43000,
     "carrier_rate": 1550,
-    "updated_at": "2026-12-16T21:44:57.789571+00:00",
+    "updated_at": "2026-12-16T21:49:02.742286+00:00",
     "lane": "MACON GA-JACKSON MS"
   },
   {
@@ -651,23 +634,6 @@
     "lane": "OAKLAND TN-MIDLOTHIAN TX"
   },
   {
-    "pro": "51692",
-    "status": "RELEASED",
-    "pu_date": "2026-12-08",
-    "pu_city": "HOUSTON",
-    "pu_state": "TX",
-    "pu_hours": "1230",
-    "del_date": "2026-12-09",
-    "del_city": "SANFORD",
-    "del_state": "FL",
-    "del_hours": "0700",
-    "equipment": "26' Straight Box Truck",
-    "weight_lbs": 7000,
-    "carrier_rate": 1800,
-    "updated_at": "2026-12-14T14:23:19.907069+00:00",
-    "lane": "HOUSTON TX-SANFORD FL"
-  },
-  {
     "pro": "51530",
     "status": "RELEASED",
     "pu_date": "2026-12-09",
@@ -904,23 +870,6 @@
     "carrier_rate": 900,
     "updated_at": "2026-12-16T16:13:01.094239+00:00",
     "lane": "WADESBORO NC-ATLANTA GA"
-  },
-  {
-    "pro": "51830",
-    "status": "LOADED",
-    "pu_date": "2026-12-16",
-    "pu_city": "HOUSTON",
-    "pu_state": "TX",
-    "pu_hours": "1200",
-    "del_date": "2026-12-18",
-    "del_city": "SANFORD",
-    "del_state": "FL",
-    "del_hours": "0700",
-    "equipment": "26' Straight Box Truck",
-    "weight_lbs": 7000,
-    "carrier_rate": 1800,
-    "updated_at": "2026-12-16T20:25:32.238416+00:00",
-    "lane": "HOUSTON TX-SANFORD FL"
   },
   {
     "pro": "51708",
