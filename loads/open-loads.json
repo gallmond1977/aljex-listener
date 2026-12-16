@@ -12,8 +12,8 @@
     "del_hours": "NEEDED",
     "equipment": "Van",
     "weight_lbs": 41500,
-    "carrier_rate": null,
-    "updated_at": "2026-12-16T18:12:11.297423+00:00",
+    "carrier_rate": 1600,
+    "updated_at": "2026-12-16T18:30:43.198339+00:00",
     "lane": "OLD FORT NC-COLUMBUS GA"
   },
   {
@@ -222,7 +222,7 @@
     "equipment": "Van",
     "weight_lbs": 43446,
     "carrier_rate": 1500,
-    "updated_at": "2026-12-16T18:29:18.839434+00:00",
+    "updated_at": "2026-12-16T18:33:25.615257+00:00",
     "lane": "DEMOPOLIS AL-CASSVILLE MO"
   },
   {
