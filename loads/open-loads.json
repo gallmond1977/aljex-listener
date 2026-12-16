@@ -51,23 +51,6 @@
     "lane": "ROANOKE AL-CONCORD NH"
   },
   {
-    "pro": "51837",
-    "status": "OPEN",
-    "pu_date": "2026-12-16",
-    "pu_city": "COLUMBUS",
-    "pu_state": "GA",
-    "pu_hours": "0800-1500",
-    "del_date": "2026-12-17",
-    "del_city": "SPRINGBORO",
-    "del_state": "OH",
-    "del_hours": "0800-1500",
-    "equipment": "Reefer",
-    "weight_lbs": 35665,
-    "carrier_rate": 1650,
-    "updated_at": "2026-12-16T16:15:30.733294+00:00",
-    "lane": "COLUMBUS GA-SPRINGBORO OH"
-  },
-  {
     "pro": "51838",
     "status": "OPEN",
     "pu_date": "2026-12-16",
