@@ -198,15 +198,33 @@
     "pu_city": "MC WILLIAMS",
     "pu_state": "AL",
     "pu_hours": "",
-    "del_date": "2026-12-16",
+    "del_date": "2026-12-17",
     "del_city": "GAINESVILLE",
     "del_state": "GA",
     "del_hours": "",
     "equipment": "Van",
     "weight_lbs": 42000,
     "carrier_rate": 900,
-    "updated_at": "2026-12-16T16:29:12.859971+00:00",
+    "updated_at": "2026-12-16T16:30:24.624262+00:00",
     "lane": "MC WILLIAMS AL-GAINESVILLE GA"
+  },
+  {
+    "pro": "8890503",
+    "status": "OPEN",
+    "spot": true,
+    "pu_date": "2026-12-16",
+    "pu_city": "COLUMBUS",
+    "pu_state": "GA",
+    "pu_hours": "",
+    "del_date": "2026-12-17",
+    "del_city": "CITY OF INDUSTRY",
+    "del_state": "CA",
+    "del_hours": "",
+    "equipment": "Van",
+    "weight_lbs": 42000,
+    "carrier_rate": 3500,
+    "updated_at": "2026-12-16T16:33:19.745094+00:00",
+    "lane": "COLUMBUS GA-CITY OF INDUSTRY CA"
   },
   {
     "pro": "51720",
@@ -1009,7 +1027,7 @@
   },
   {
     "pro": "51830",
-    "status": "DISPATCHED",
+    "status": "PICKUP",
     "pu_date": "2026-12-16",
     "pu_city": "HOUSTON",
     "pu_state": "TX",
@@ -1021,7 +1039,7 @@
     "equipment": "26' Straight Box Truck",
     "weight_lbs": 7000,
     "carrier_rate": 1800,
-    "updated_at": "2026-12-16T15:24:49.555522+00:00",
+    "updated_at": "2026-12-16T16:33:45.847241+00:00",
     "lane": "HOUSTON TX-SANFORD FL"
   },
   {
