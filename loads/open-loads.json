@@ -226,6 +226,23 @@
     "lane": "COLUMBUS GA-CHATTANOOGA TN"
   },
   {
+    "pro": "51849",
+    "status": "OPEN",
+    "pu_date": "2026-12-17",
+    "pu_city": "MACON",
+    "pu_state": "GA",
+    "pu_hours": "0800-1500",
+    "del_date": "2026-12-18",
+    "del_city": "JACKSON",
+    "del_state": "MS",
+    "del_hours": "0800-1630",
+    "equipment": "Van",
+    "weight_lbs": 42000,
+    "carrier_rate": null,
+    "updated_at": "2026-12-16T21:34:43.838249+00:00",
+    "lane": "MACON GA-JACKSON MS"
+  },
+  {
     "pro": "51737",
     "status": "OPEN",
     "pu_date": "2026-12-18",
