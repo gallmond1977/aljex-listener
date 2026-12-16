@@ -336,8 +336,8 @@
     "del_hours": "CALL!",
     "equipment": "Flatbed Hot Shot",
     "weight_lbs": 11300,
-    "carrier_rate": null,
-    "updated_at": "2026-12-16T15:05:25.036603+00:00",
+    "carrier_rate": 500,
+    "updated_at": "2026-12-16T15:07:00.673608+00:00",
     "lane": "RICHMOND VA-CHARLOTTESVILLE VA"
   },
   {
