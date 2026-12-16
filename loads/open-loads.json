@@ -29,8 +29,8 @@
     "del_hours": "0730-1630",
     "equipment": "Van",
     "weight_lbs": 43000,
-    "carrier_rate": 800,
-    "updated_at": "2026-12-16T15:17:25.357875+00:00",
+    "carrier_rate": 850,
+    "updated_at": "2026-12-16T15:25:55.120040+00:00",
     "lane": "CARTERSVILLE GA-MACON GA"
   },
   {
@@ -102,6 +102,42 @@
     "carrier_rate": 1800,
     "updated_at": "2026-12-16T15:25:21.519776+00:00",
     "lane": "CHARLESTON SC-BEDFORD OH"
+  },
+  {
+    "pro": "8890500",
+    "status": "OPEN",
+    "spot": true,
+    "pu_date": "2026-12-16",
+    "pu_city": "CHARLESTON",
+    "pu_state": "SC",
+    "pu_hours": "",
+    "del_date": "2026-12-17",
+    "del_city": "LOXLEY",
+    "del_state": "AL",
+    "del_hours": "",
+    "equipment": "Van",
+    "weight_lbs": 44000,
+    "carrier_rate": 1800,
+    "updated_at": "2026-12-16T15:26:56.145491+00:00",
+    "lane": "CHARLESTON SC-LOXLEY AL"
+  },
+  {
+    "pro": "8890501",
+    "status": "OPEN",
+    "spot": true,
+    "pu_date": "2026-12-16",
+    "pu_city": "CHARLESTON",
+    "pu_state": "SC",
+    "pu_hours": "",
+    "del_date": "2026-12-17",
+    "del_city": "RIVERTON",
+    "del_state": "IL",
+    "del_hours": "",
+    "equipment": "Van",
+    "weight_lbs": 44000,
+    "carrier_rate": 2000,
+    "updated_at": "2026-12-16T15:27:54.329924+00:00",
+    "lane": "CHARLESTON SC-RIVERTON IL"
   },
   {
     "pro": "51708",
