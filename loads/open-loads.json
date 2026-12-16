@@ -17,23 +17,6 @@
     "lane": "ROANOKE AL-WATERVILLE ME"
   },
   {
-    "pro": "51823",
-    "status": "OPEN",
-    "pu_date": "2026-12-16",
-    "pu_city": "JACKSONVILLE",
-    "pu_state": "FL",
-    "pu_hours": "0700-1600",
-    "del_date": "2026-12-18",
-    "del_city": "PUEBLO",
-    "del_state": "CO",
-    "del_hours": "0800-1600",
-    "equipment": "Van",
-    "weight_lbs": 3200,
-    "carrier_rate": 4200,
-    "updated_at": "2026-12-16T17:28:40.989697+00:00",
-    "lane": "JACKSONVILLE FL-PUEBLO CO"
-  },
-  {
     "pro": "51832",
     "status": "OPEN",
     "pu_date": "2026-12-16",
