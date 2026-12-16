@@ -154,8 +154,25 @@
     "equipment": "Flatbed",
     "weight_lbs": 42000,
     "carrier_rate": 6400,
-    "updated_at": "2026-12-16T20:13:59.922314+00:00",
+    "updated_at": "2026-12-16T20:28:17.213862+00:00",
     "lane": "ROANOKE AL-WATERVILLE ME"
+  },
+  {
+    "pro": "51821",
+    "status": "OPEN",
+    "pu_date": "2026-12-17",
+    "pu_city": "OAKLAND",
+    "pu_state": "TN",
+    "pu_hours": "0800-1500",
+    "del_date": "2026-12-18",
+    "del_city": "MIDLOTHIAN",
+    "del_state": "TX",
+    "del_hours": "0800-1400",
+    "equipment": "Van Hazmat",
+    "weight_lbs": 44900,
+    "carrier_rate": 2200,
+    "updated_at": "2026-12-16T20:30:23.150737+00:00",
+    "lane": "OAKLAND TN-MIDLOTHIAN TX"
   },
   {
     "pro": "51825",
@@ -192,21 +209,38 @@
     "lane": "HOUSTON TX-SANFORD FL"
   },
   {
-    "pro": "51845",
+    "pro": "51847",
     "status": "OPEN",
     "pu_date": "2026-12-17",
-    "pu_city": "RALEIGH",
-    "pu_state": "NC",
-    "pu_hours": "0800",
+    "pu_city": "COLUMBUS",
+    "pu_state": "GA",
+    "pu_hours": "0800-1500",
     "del_date": "2026-12-17",
-    "del_city": "WINSTON SALEM",
-    "del_state": "NC",
-    "del_hours": "0800-1500",
-    "equipment": "Van",
-    "weight_lbs": 6422,
+    "del_city": "CHATTANOOGA",
+    "del_state": "TN",
+    "del_hours": "0800-1700",
+    "equipment": "Flatbed Hot Shot",
+    "weight_lbs": 12500,
     "carrier_rate": 600,
-    "updated_at": "2026-12-16T19:55:30.370715+00:00",
-    "lane": "RALEIGH NC-WINSTON SALEM NC"
+    "updated_at": "2026-12-16T20:28:01.380805+00:00",
+    "lane": "COLUMBUS GA-CHATTANOOGA TN"
+  },
+  {
+    "pro": "51848",
+    "status": "OPEN",
+    "pu_date": "2026-12-17",
+    "pu_city": "ROANOKE",
+    "pu_state": "AL",
+    "pu_hours": "0800-1400",
+    "del_date": "2026-12-21",
+    "del_city": "WATERVILLE",
+    "del_state": "ME",
+    "del_hours": "0730-1430",
+    "equipment": "Flatbed",
+    "weight_lbs": 35000,
+    "carrier_rate": 6400,
+    "updated_at": "2026-12-16T20:28:01.772911+00:00",
+    "lane": "ROANOKE AL-WATERVILLE ME"
   },
   {
     "pro": "51737",
@@ -549,23 +583,6 @@
     "lane": "BENSENVILLE IL-ALPHARETTA GA"
   },
   {
-    "pro": "51660",
-    "status": "RELEASED",
-    "pu_date": "2026-12-03",
-    "pu_city": "RALEIGH",
-    "pu_state": "NC",
-    "pu_hours": "0800-1200",
-    "del_date": "2026-12-03",
-    "del_city": "WINSTON SALEM",
-    "del_state": "NC",
-    "del_hours": "0800-1500",
-    "equipment": "Van",
-    "weight_lbs": 7238,
-    "carrier_rate": 550,
-    "updated_at": "2026-12-14T14:22:57.358022+00:00",
-    "lane": "RALEIGH NC-WINSTON SALEM NC"
-  },
-  {
     "pro": "51645",
     "status": "RELEASED",
     "pu_date": "2026-12-07",
@@ -583,6 +600,23 @@
     "lane": "WINCHESTER KY-UXBRIDGE MA"
   },
   {
+    "pro": "51688",
+    "status": "RELEASED",
+    "pu_date": "2026-12-07",
+    "pu_city": "WADESBORO",
+    "pu_state": "NC",
+    "pu_hours": "0730-1630",
+    "del_date": "2026-12-08",
+    "del_city": "ATLANTA",
+    "del_state": "GA",
+    "del_hours": "0800-1600",
+    "equipment": "Van",
+    "weight_lbs": 44000,
+    "carrier_rate": 900,
+    "updated_at": "2026-12-16T20:26:56.261141+00:00",
+    "lane": "WADESBORO NC-ATLANTA GA"
+  },
+  {
     "pro": "51640",
     "status": "RELEASED",
     "pu_date": "2026-12-08",
@@ -598,6 +632,23 @@
     "carrier_rate": 4300,
     "updated_at": "2026-12-14T14:20:30.354222+00:00",
     "lane": "MOUNT STERLING KY-MIRA LOMA CA"
+  },
+  {
+    "pro": "51687",
+    "status": "RELEASED",
+    "pu_date": "2026-12-08",
+    "pu_city": "OAKLAND",
+    "pu_state": "TN",
+    "pu_hours": "0800-1500",
+    "del_date": "2026-12-09",
+    "del_city": "MIDLOTHIAN",
+    "del_state": "TX",
+    "del_hours": "0800-1500",
+    "equipment": "Van Hazmat",
+    "weight_lbs": 44900,
+    "carrier_rate": 2400,
+    "updated_at": "2026-12-10T17:27:55.047596+00:00",
+    "lane": "OAKLAND TN-MIDLOTHIAN TX"
   },
   {
     "pro": "51692",
@@ -649,23 +700,6 @@
     "carrier_rate": 2600,
     "updated_at": "2026-12-11T12:51:52.462588+00:00",
     "lane": "WINCHESTER KY-BURLINGTON NJ"
-  },
-  {
-    "pro": "51728",
-    "status": "RELEASED",
-    "pu_date": "2026-12-10",
-    "pu_city": "RALEIGH",
-    "pu_state": "NC",
-    "pu_hours": "0900",
-    "del_date": "2026-12-10",
-    "del_city": "WINSTON SALEM",
-    "del_state": "NC",
-    "del_hours": "0800-1500",
-    "equipment": "Van",
-    "weight_lbs": 6847,
-    "carrier_rate": 550,
-    "updated_at": "2026-12-14T13:32:29.807772+00:00",
-    "lane": "RALEIGH NC-WINSTON SALEM NC"
   },
   {
     "pro": "51705",
@@ -873,7 +907,7 @@
   },
   {
     "pro": "51830",
-    "status": "PICKUP",
+    "status": "LOADED",
     "pu_date": "2026-12-16",
     "pu_city": "HOUSTON",
     "pu_state": "TX",
@@ -885,7 +919,7 @@
     "equipment": "26' Straight Box Truck",
     "weight_lbs": 7000,
     "carrier_rate": 1800,
-    "updated_at": "2026-12-16T16:33:45.847241+00:00",
+    "updated_at": "2026-12-16T20:25:32.238416+00:00",
     "lane": "HOUSTON TX-SANFORD FL"
   },
   {
@@ -921,23 +955,6 @@
     "carrier_rate": 900,
     "updated_at": "2026-12-16T14:34:10.846836+00:00",
     "lane": "WADESBORO NC-ATLANTA GA"
-  },
-  {
-    "pro": "51846",
-    "status": "COVERED",
-    "pu_date": "2026-12-17",
-    "pu_city": "RALEIGH",
-    "pu_state": "NC",
-    "pu_hours": "0900",
-    "del_date": "2026-12-17",
-    "del_city": "WINSTON SALEM",
-    "del_state": "NC",
-    "del_hours": "0800-1500",
-    "equipment": "Van",
-    "weight_lbs": 6282,
-    "carrier_rate": 600,
-    "updated_at": "2026-12-16T20:07:20.766829+00:00",
-    "lane": "RALEIGH NC-WINSTON SALEM NC"
   },
   {
     "pro": "51782",
