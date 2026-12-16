@@ -51,23 +51,6 @@
     "lane": "ROANOKE AL-CONCORD NH"
   },
   {
-    "pro": "51838",
-    "status": "OPEN",
-    "pu_date": "2026-12-16",
-    "pu_city": "POSEN",
-    "pu_state": "IL",
-    "pu_hours": "0800-1400",
-    "del_date": "2026-12-17",
-    "del_city": "COLUMBUS",
-    "del_state": "GA",
-    "del_hours": "0800-1500",
-    "equipment": "Van",
-    "weight_lbs": 7800,
-    "carrier_rate": 3400,
-    "updated_at": "2026-12-16T17:05:13.100002+00:00",
-    "lane": "POSEN IL-COLUMBUS GA"
-  },
-  {
     "pro": "51839",
     "status": "OPEN",
     "pu_date": "2026-12-16",
@@ -100,23 +83,6 @@
     "carrier_rate": 900,
     "updated_at": "2026-12-16T16:17:18.532593+00:00",
     "lane": "WADESBORO NC-ATLANTA GA"
-  },
-  {
-    "pro": "51843",
-    "status": "OPEN",
-    "pu_date": "2026-12-16",
-    "pu_city": "MC WILLIAMS",
-    "pu_state": "AL",
-    "pu_hours": "0800-1430",
-    "del_date": "2026-12-17",
-    "del_city": "GAINESVILLE",
-    "del_state": "GA",
-    "del_hours": "0800",
-    "equipment": "Van",
-    "weight_lbs": 42000,
-    "carrier_rate": 1000,
-    "updated_at": "2026-12-16T17:07:09.165272+00:00",
-    "lane": "MC WILLIAMS AL-GAINESVILLE GA"
   },
   {
     "pro": "8890498",
@@ -258,23 +224,6 @@
     "carrier_rate": 1400,
     "updated_at": "2026-12-16T16:51:54.134816+00:00",
     "lane": "UNION CITY GA-MIAMI FL"
-  },
-  {
-    "pro": "51842",
-    "status": "OPEN",
-    "pu_date": "2026-12-17",
-    "pu_city": "CALHOUN",
-    "pu_state": "GA",
-    "pu_hours": "0800-1400",
-    "del_date": "2026-12-18",
-    "del_city": "LINCOLNTON",
-    "del_state": "NC",
-    "del_hours": "0700-1200",
-    "equipment": "Reefer",
-    "weight_lbs": 42000,
-    "carrier_rate": 1700,
-    "updated_at": "2026-12-16T17:19:05.271008+00:00",
-    "lane": "CALHOUN GA-LINCOLNTON NC"
   },
   {
     "pro": "50924",
