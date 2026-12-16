@@ -13,7 +13,7 @@
     "equipment": "Van",
     "weight_lbs": 44500,
     "carrier_rate": 2400,
-    "updated_at": "2026-12-16T14:54:15.993863+00:00",
+    "updated_at": "2026-12-16T14:55:32.474834+00:00",
     "lane": "JACKSONVILLE TX-MACON GA"
   },
   {
@@ -835,7 +835,7 @@
   },
   {
     "pro": "51777",
-    "status": "LOADED",
+    "status": "CONSIGNEE",
     "pu_date": "2026-12-15",
     "pu_city": "ALPHARETTA",
     "pu_state": "GA",
@@ -847,7 +847,7 @@
     "equipment": "Flatbed w/ Tarps",
     "weight_lbs": 43500,
     "carrier_rate": 3000,
-    "updated_at": "2026-12-15T18:24:00.701592+00:00",
+    "updated_at": "2026-12-16T14:56:41.234461+00:00",
     "lane": "ALPHARETTA GA-BELCAMP MD"
   },
   {
