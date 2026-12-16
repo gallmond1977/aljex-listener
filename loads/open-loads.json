@@ -140,23 +140,6 @@
     "lane": "CHARLESTON SC-RIVERTON IL"
   },
   {
-    "pro": "51708",
-    "status": "OPEN",
-    "pu_date": "2026-12-17",
-    "pu_city": "WINCHESTER",
-    "pu_state": "KY",
-    "pu_hours": "1300",
-    "del_date": "2026-12-18",
-    "del_city": "JACKSONVILLE",
-    "del_state": "FL",
-    "del_hours": "1000",
-    "equipment": "Van",
-    "weight_lbs": 4735,
-    "carrier_rate": 2900,
-    "updated_at": "2026-12-14T19:31:16.427908+00:00",
-    "lane": "WINCHESTER KY-JACKSONVILLE FL"
-  },
-  {
     "pro": "51720",
     "status": "OPEN",
     "pu_date": "2026-12-17",
@@ -852,6 +835,23 @@
     "carrier_rate": 1800,
     "updated_at": "2026-12-16T15:24:49.555522+00:00",
     "lane": "HOUSTON TX-SANFORD FL"
+  },
+  {
+    "pro": "51708",
+    "status": "COVERED",
+    "pu_date": "2026-12-17",
+    "pu_city": "WINCHESTER",
+    "pu_state": "KY",
+    "pu_hours": "1300",
+    "del_date": "2026-12-18",
+    "del_city": "JACKSONVILLE",
+    "del_state": "FL",
+    "del_hours": "1000",
+    "equipment": "Van",
+    "weight_lbs": 4735,
+    "carrier_rate": 3000,
+    "updated_at": "2026-12-16T15:39:16.310949+00:00",
+    "lane": "WINCHESTER KY-JACKSONVILLE FL"
   },
   {
     "pro": "51782",
