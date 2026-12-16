@@ -260,23 +260,6 @@
     "lane": "UNION CITY GA-MIAMI FL"
   },
   {
-    "pro": "51844",
-    "status": "OPEN",
-    "pu_date": "2026-12-17",
-    "pu_city": "SUMMERVILLE",
-    "pu_state": "SC",
-    "pu_hours": "0600-1600",
-    "del_date": "2026-12-17",
-    "del_city": "PERRY",
-    "del_state": "GA",
-    "del_hours": "0700-1600",
-    "equipment": "Flatbed Hot Shot",
-    "weight_lbs": 5000,
-    "carrier_rate": 550,
-    "updated_at": "2026-12-16T19:14:05.082848+00:00",
-    "lane": "SUMMERVILLE SC-PERRY GA"
-  },
-  {
     "pro": "51737",
     "status": "OPEN",
     "pu_date": "2026-12-18",
