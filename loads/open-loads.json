@@ -85,6 +85,23 @@
     "lane": "WADESBORO NC-ATLANTA GA"
   },
   {
+    "pro": "51843",
+    "status": "OPEN",
+    "pu_date": "2026-12-16",
+    "pu_city": "MC WILLIAMS",
+    "pu_state": "AL",
+    "pu_hours": "0800-1430",
+    "del_date": "2026-12-17",
+    "del_city": "GAINESVILLE",
+    "del_state": "GA",
+    "del_hours": "0800",
+    "equipment": "Van",
+    "weight_lbs": 42000,
+    "carrier_rate": 1000,
+    "updated_at": "2026-12-16T17:07:09.165272+00:00",
+    "lane": "MC WILLIAMS AL-GAINESVILLE GA"
+  },
+  {
     "pro": "8890498",
     "status": "OPEN",
     "spot": true,
@@ -155,24 +172,6 @@
     "carrier_rate": 2000,
     "updated_at": "2026-12-16T15:33:44.276127+00:00",
     "lane": "CHARLESTON SC-RIVERTON IL"
-  },
-  {
-    "pro": "8890502",
-    "status": "OPEN",
-    "spot": true,
-    "pu_date": "2026-12-16",
-    "pu_city": "MC WILLIAMS",
-    "pu_state": "AL",
-    "pu_hours": "",
-    "del_date": "2026-12-17",
-    "del_city": "GAINESVILLE",
-    "del_state": "GA",
-    "del_hours": "",
-    "equipment": "Van",
-    "weight_lbs": 42000,
-    "carrier_rate": 1000,
-    "updated_at": "2026-12-16T16:39:45.132485+00:00",
-    "lane": "MC WILLIAMS AL-GAINESVILLE GA"
   },
   {
     "pro": "8890503",
