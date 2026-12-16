@@ -30,7 +30,7 @@
     "equipment": "Van",
     "weight_lbs": 3200,
     "carrier_rate": 4600,
-    "updated_at": "2026-12-16T18:04:35.110163+00:00",
+    "updated_at": "2026-12-16T18:05:57.228372+00:00",
     "lane": "JACKSONVILLE FL-PUEBLO CO"
   },
   {
@@ -231,7 +231,7 @@
     "pu_date": "2026-12-18",
     "pu_city": "OLD FORT",
     "pu_state": "NC",
-    "pu_hours": "NEEDS RDY",
+    "pu_hours": "NEEDED",
     "del_date": "2026-12-21",
     "del_city": "COLUMBUS",
     "del_state": "GA",
@@ -239,7 +239,7 @@
     "equipment": "Van",
     "weight_lbs": 41500,
     "carrier_rate": null,
-    "updated_at": "2026-12-10T18:35:01.628670+00:00",
+    "updated_at": "2026-12-16T18:08:39.591139+00:00",
     "lane": "OLD FORT NC-COLUMBUS GA"
   },
   {
@@ -316,7 +316,7 @@
     "pu_date": "2026-12-18",
     "pu_city": "MOUNT STERLING",
     "pu_state": "KY",
-    "pu_hours": "REQ",
+    "pu_hours": "1300",
     "del_date": "2026-12-21",
     "del_city": "MIRA LOMA",
     "del_state": "CA",
@@ -324,7 +324,7 @@
     "equipment": "Van",
     "weight_lbs": 9600,
     "carrier_rate": 4200,
-    "updated_at": "2026-12-14T14:27:50.833933+00:00",
+    "updated_at": "2026-12-16T18:06:58.946279+00:00",
     "lane": "MOUNT STERLING KY-MIRA LOMA CA"
   },
   {
