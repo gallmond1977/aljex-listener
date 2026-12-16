@@ -1,22 +1,5 @@
 [
   {
-    "pro": "51744",
-    "status": "OPEN",
-    "pu_date": "2026-12-16",
-    "pu_city": "JACKSONVILLE",
-    "pu_state": "TX",
-    "pu_hours": "0800-1500",
-    "del_date": "2026-12-17",
-    "del_city": "MACON",
-    "del_state": "GA",
-    "del_hours": "0800-1600",
-    "equipment": "Van",
-    "weight_lbs": 44500,
-    "carrier_rate": 2600,
-    "updated_at": "2026-12-16T15:59:06.861069+00:00",
-    "lane": "JACKSONVILLE TX-MACON GA"
-  },
-  {
     "pro": "51802",
     "status": "OPEN",
     "pu_date": "2026-12-16",
@@ -115,7 +98,7 @@
     "equipment": "Van",
     "weight_lbs": 44000,
     "carrier_rate": 900,
-    "updated_at": "2026-12-16T16:09:55.448996+00:00",
+    "updated_at": "2026-12-16T16:14:54.403648+00:00",
     "lane": "WADESBORO NC-ATLANTA GA"
   },
   {
@@ -974,7 +957,7 @@
   },
   {
     "pro": "51793",
-    "status": "PICKUP",
+    "status": "LOADED",
     "pu_date": "2026-12-16",
     "pu_city": "WADESBORO",
     "pu_state": "NC",
@@ -986,7 +969,7 @@
     "equipment": "Van",
     "weight_lbs": 44000,
     "carrier_rate": 900,
-    "updated_at": "2026-12-16T14:54:51.216888+00:00",
+    "updated_at": "2026-12-16T16:13:01.094239+00:00",
     "lane": "WADESBORO NC-ATLANTA GA"
   },
   {
