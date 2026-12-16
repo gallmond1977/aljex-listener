@@ -100,7 +100,7 @@
     "equipment": "Van",
     "weight_lbs": 44000,
     "carrier_rate": 1800,
-    "updated_at": "2026-12-16T15:25:21.519776+00:00",
+    "updated_at": "2026-12-16T15:33:39.932084+00:00",
     "lane": "CHARLESTON SC-BEDFORD OH"
   },
   {
@@ -118,7 +118,7 @@
     "equipment": "Van",
     "weight_lbs": 44000,
     "carrier_rate": 1800,
-    "updated_at": "2026-12-16T15:26:56.145491+00:00",
+    "updated_at": "2026-12-16T15:33:38.360808+00:00",
     "lane": "CHARLESTON SC-LOXLEY AL"
   },
   {
@@ -136,7 +136,7 @@
     "equipment": "Van",
     "weight_lbs": 44000,
     "carrier_rate": 2000,
-    "updated_at": "2026-12-16T15:27:54.329924+00:00",
+    "updated_at": "2026-12-16T15:33:44.276127+00:00",
     "lane": "CHARLESTON SC-RIVERTON IL"
   },
   {
@@ -189,23 +189,6 @@
     "carrier_rate": 4200,
     "updated_at": "2026-12-14T15:14:20.861585+00:00",
     "lane": "WINCHESTER KY-RIVERSIDE CA"
-  },
-  {
-    "pro": "51821",
-    "status": "OPEN",
-    "pu_date": "2026-12-17",
-    "pu_city": "OAKLAND",
-    "pu_state": "TN",
-    "pu_hours": "0800-1500",
-    "del_date": "2026-12-18",
-    "del_city": "MIDLOTHIAN",
-    "del_state": "TX",
-    "del_hours": "0800-1400",
-    "equipment": "Van Hazmat",
-    "weight_lbs": 44900,
-    "carrier_rate": 2000,
-    "updated_at": "2026-12-15T18:53:15.354234+00:00",
-    "lane": "OAKLAND TN-MIDLOTHIAN TX"
   },
   {
     "pro": "51831",
@@ -599,23 +582,6 @@
     "lane": "MOUNT STERLING KY-MIRA LOMA CA"
   },
   {
-    "pro": "51687",
-    "status": "RELEASED",
-    "pu_date": "2026-12-08",
-    "pu_city": "OAKLAND",
-    "pu_state": "TN",
-    "pu_hours": "0800-1500",
-    "del_date": "2026-12-09",
-    "del_city": "MIDLOTHIAN",
-    "del_state": "TX",
-    "del_hours": "0800-1500",
-    "equipment": "Van Hazmat",
-    "weight_lbs": 44900,
-    "carrier_rate": 2400,
-    "updated_at": "2026-12-10T17:27:55.047596+00:00",
-    "lane": "OAKLAND TN-MIDLOTHIAN TX"
-  },
-  {
     "pro": "51689",
     "status": "RELEASED",
     "pu_date": "2026-12-08",
@@ -855,7 +821,7 @@
   },
   {
     "pro": "51706",
-    "status": "DISPATCHED",
+    "status": "PICKUP",
     "pu_date": "2026-12-16",
     "pu_city": "WINCHESTER",
     "pu_state": "KY",
@@ -867,7 +833,7 @@
     "equipment": "Van",
     "weight_lbs": 5030,
     "carrier_rate": 2600,
-    "updated_at": "2026-12-16T15:11:56.739287+00:00",
+    "updated_at": "2026-12-16T15:32:19.123375+00:00",
     "lane": "WINCHESTER KY-BURLINGTON NJ"
   },
   {
