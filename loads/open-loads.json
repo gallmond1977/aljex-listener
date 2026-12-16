@@ -29,8 +29,8 @@
     "del_hours": "0700-1500",
     "equipment": "26' Straight Box Truck",
     "weight_lbs": 2230,
-    "carrier_rate": null,
-    "updated_at": "2026-12-16T13:54:33.003071+00:00",
+    "carrier_rate": 1100,
+    "updated_at": "2026-12-16T14:00:21.789997+00:00",
     "lane": "TULSA OK-TUSCALOOSA AL"
   },
   {
