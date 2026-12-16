@@ -260,6 +260,23 @@
     "lane": "UNION CITY GA-MIAMI FL"
   },
   {
+    "pro": "51845",
+    "status": "OPEN",
+    "pu_date": "2026-12-17",
+    "pu_city": "RALEIGH",
+    "pu_state": "NC",
+    "pu_hours": "0800",
+    "del_date": "2026-12-17",
+    "del_city": "WINSTON SALEM",
+    "del_state": "NC",
+    "del_hours": "0800-1500",
+    "equipment": "Van",
+    "weight_lbs": 6422,
+    "carrier_rate": null,
+    "updated_at": "2026-12-16T19:23:38.672692+00:00",
+    "lane": "RALEIGH NC-WINSTON SALEM NC"
+  },
+  {
     "pro": "51737",
     "status": "OPEN",
     "pu_date": "2026-12-18",
@@ -600,6 +617,23 @@
     "lane": "BENSENVILLE IL-ALPHARETTA GA"
   },
   {
+    "pro": "51660",
+    "status": "RELEASED",
+    "pu_date": "2026-12-03",
+    "pu_city": "RALEIGH",
+    "pu_state": "NC",
+    "pu_hours": "0800-1200",
+    "del_date": "2026-12-03",
+    "del_city": "WINSTON SALEM",
+    "del_state": "NC",
+    "del_hours": "0800-1500",
+    "equipment": "Van",
+    "weight_lbs": 7238,
+    "carrier_rate": 550,
+    "updated_at": "2026-12-14T14:22:57.358022+00:00",
+    "lane": "RALEIGH NC-WINSTON SALEM NC"
+  },
+  {
     "pro": "51645",
     "status": "RELEASED",
     "pu_date": "2026-12-07",
@@ -683,6 +717,23 @@
     "carrier_rate": 2600,
     "updated_at": "2026-12-11T12:51:52.462588+00:00",
     "lane": "WINCHESTER KY-BURLINGTON NJ"
+  },
+  {
+    "pro": "51728",
+    "status": "RELEASED",
+    "pu_date": "2026-12-10",
+    "pu_city": "RALEIGH",
+    "pu_state": "NC",
+    "pu_hours": "0900",
+    "del_date": "2026-12-10",
+    "del_city": "WINSTON SALEM",
+    "del_state": "NC",
+    "del_hours": "0800-1500",
+    "equipment": "Van",
+    "weight_lbs": 6847,
+    "carrier_rate": 550,
+    "updated_at": "2026-12-14T13:32:29.807772+00:00",
+    "lane": "RALEIGH NC-WINSTON SALEM NC"
   },
   {
     "pro": "51705",
