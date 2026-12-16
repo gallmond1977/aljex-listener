@@ -1,5 +1,22 @@
 [
   {
+    "pro": "50924",
+    "status": "OPEN",
+    "pu_date": "2026-12-16",
+    "pu_city": "OLD FORT",
+    "pu_state": "NC",
+    "pu_hours": "7A-10P",
+    "del_date": "2026-12-17",
+    "del_city": "COLUMBUS",
+    "del_state": "GA",
+    "del_hours": "NEEDED",
+    "equipment": "Van",
+    "weight_lbs": 41500,
+    "carrier_rate": null,
+    "updated_at": "2026-12-16T18:12:11.297423+00:00",
+    "lane": "OLD FORT NC-COLUMBUS GA"
+  },
+  {
     "pro": "51809",
     "status": "OPEN",
     "pu_date": "2026-12-16",
@@ -32,6 +49,23 @@
     "carrier_rate": 4600,
     "updated_at": "2026-12-16T18:05:57.228372+00:00",
     "lane": "JACKSONVILLE FL-PUEBLO CO"
+  },
+  {
+    "pro": "51825",
+    "status": "OPEN",
+    "pu_date": "2026-12-16",
+    "pu_city": "DEMOPOLIS",
+    "pu_state": "AL",
+    "pu_hours": "0800-1500",
+    "del_date": "2026-12-17",
+    "del_city": "CASSVILLE",
+    "del_state": "MO",
+    "del_hours": "0700-1500",
+    "equipment": "Van",
+    "weight_lbs": 43446,
+    "carrier_rate": 1500,
+    "updated_at": "2026-12-16T18:15:20.572240+00:00",
+    "lane": "DEMOPOLIS AL-CASSVILLE MO"
   },
   {
     "pro": "51832",
@@ -224,23 +258,6 @@
     "carrier_rate": 1400,
     "updated_at": "2026-12-16T16:51:54.134816+00:00",
     "lane": "UNION CITY GA-MIAMI FL"
-  },
-  {
-    "pro": "50924",
-    "status": "OPEN",
-    "pu_date": "2026-12-18",
-    "pu_city": "OLD FORT",
-    "pu_state": "NC",
-    "pu_hours": "NEEDED",
-    "del_date": "2026-12-21",
-    "del_city": "COLUMBUS",
-    "del_state": "GA",
-    "del_hours": "NEEDED",
-    "equipment": "Van",
-    "weight_lbs": 41500,
-    "carrier_rate": null,
-    "updated_at": "2026-12-16T18:08:39.591139+00:00",
-    "lane": "OLD FORT NC-COLUMBUS GA"
   },
   {
     "pro": "51737",
