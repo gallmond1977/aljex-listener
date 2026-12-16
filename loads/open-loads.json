@@ -63,8 +63,8 @@
     "del_hours": "0730-1430",
     "equipment": "Flatbed",
     "weight_lbs": 35000,
-    "carrier_rate": 5500,
-    "updated_at": "2026-12-16T14:46:13.508010+00:00",
+    "carrier_rate": 6000,
+    "updated_at": "2026-12-16T16:04:38.557524+00:00",
     "lane": "ROANOKE AL-CONCORD NH"
   },
   {
@@ -90,7 +90,7 @@
     "pu_date": "2026-12-16",
     "pu_city": "POSEN",
     "pu_state": "IL",
-    "pu_hours": "",
+    "pu_hours": "0800-1400",
     "del_date": "2026-12-17",
     "del_city": "COLUMBUS",
     "del_state": "GA",
@@ -98,7 +98,7 @@
     "equipment": "Van",
     "weight_lbs": 7800,
     "carrier_rate": 3100,
-    "updated_at": "2026-12-16T15:59:40.913093+00:00",
+    "updated_at": "2026-12-16T16:04:35.290451+00:00",
     "lane": "POSEN IL-COLUMBUS GA"
   },
   {
