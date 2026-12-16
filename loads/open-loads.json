@@ -137,7 +137,7 @@
     "equipment": "Van",
     "weight_lbs": 9114,
     "carrier_rate": 4200,
-    "updated_at": "2026-12-14T15:14:20.861585+00:00",
+    "updated_at": "2026-12-16T20:33:27.964418+00:00",
     "lane": "WINCHESTER KY-RIVERSIDE CA"
   },
   {
@@ -170,8 +170,8 @@
     "del_hours": "0800-1400",
     "equipment": "Van Hazmat",
     "weight_lbs": 44900,
-    "carrier_rate": 2200,
-    "updated_at": "2026-12-16T20:30:23.150737+00:00",
+    "carrier_rate": 2000,
+    "updated_at": "2026-12-16T20:33:44.643301+00:00",
     "lane": "OAKLAND TN-MIDLOTHIAN TX"
   },
   {
