@@ -51,23 +51,6 @@
     "lane": "JACKSONVILLE FL-PUEBLO CO"
   },
   {
-    "pro": "51825",
-    "status": "OPEN",
-    "pu_date": "2026-12-16",
-    "pu_city": "DEMOPOLIS",
-    "pu_state": "AL",
-    "pu_hours": "0800-1500",
-    "del_date": "2026-12-17",
-    "del_city": "CASSVILLE",
-    "del_state": "MO",
-    "del_hours": "0700-1500",
-    "equipment": "Van",
-    "weight_lbs": 43446,
-    "carrier_rate": 1500,
-    "updated_at": "2026-12-16T18:19:55.206347+00:00",
-    "lane": "DEMOPOLIS AL-CASSVILLE MO"
-  },
-  {
     "pro": "51832",
     "status": "OPEN",
     "pu_date": "2026-12-16",
@@ -224,6 +207,23 @@
     "carrier_rate": 4200,
     "updated_at": "2026-12-14T15:14:20.861585+00:00",
     "lane": "WINCHESTER KY-RIVERSIDE CA"
+  },
+  {
+    "pro": "51825",
+    "status": "OPEN",
+    "pu_date": "2026-12-17",
+    "pu_city": "DEMOPOLIS",
+    "pu_state": "AL",
+    "pu_hours": "0800-1500",
+    "del_date": "2026-12-18",
+    "del_city": "CASSVILLE",
+    "del_state": "MO",
+    "del_hours": "0700-1500",
+    "equipment": "Van",
+    "weight_lbs": 43446,
+    "carrier_rate": 1500,
+    "updated_at": "2026-12-16T18:29:18.839434+00:00",
+    "lane": "DEMOPOLIS AL-CASSVILLE MO"
   },
   {
     "pro": "51831",
