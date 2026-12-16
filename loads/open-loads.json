@@ -191,6 +191,24 @@
     "lane": "CHARLESTON SC-RIVERTON IL"
   },
   {
+    "pro": "8890502",
+    "status": "OPEN",
+    "spot": true,
+    "pu_date": "2026-12-16",
+    "pu_city": "MC WILLIAMS",
+    "pu_state": "AL",
+    "pu_hours": "",
+    "del_date": "2026-12-16",
+    "del_city": "GAINESVILLE",
+    "del_state": "GA",
+    "del_hours": "",
+    "equipment": "Van",
+    "weight_lbs": 42000,
+    "carrier_rate": 900,
+    "updated_at": "2026-12-16T16:29:12.859971+00:00",
+    "lane": "MC WILLIAMS AL-GAINESVILLE GA"
+  },
+  {
     "pro": "51720",
     "status": "OPEN",
     "pu_date": "2026-12-17",
