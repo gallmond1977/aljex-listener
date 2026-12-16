@@ -608,11 +608,11 @@
     "del_date": "2026-12-30",
     "del_city": "UXBRIDGE",
     "del_state": "MA",
-    "del_hours": "REQ",
+    "del_hours": "1500",
     "equipment": "Van",
     "weight_lbs": 4803,
     "carrier_rate": null,
-    "updated_at": "2026-12-15T17:24:01.128809+00:00",
+    "updated_at": "2026-12-16T12:46:26.368978+00:00",
     "lane": "WINCHESTER KY-UXBRIDGE MA"
   },
   {
