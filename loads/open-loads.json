@@ -214,7 +214,7 @@
     "pu_date": "2026-12-17",
     "pu_city": "COLUMBUS",
     "pu_state": "GA",
-    "pu_hours": "0800-1500",
+    "pu_hours": "0800-1200",
     "del_date": "2026-12-17",
     "del_city": "CHATTANOOGA",
     "del_state": "TN",
@@ -222,7 +222,7 @@
     "equipment": "Flatbed Hot Shot",
     "weight_lbs": 12500,
     "carrier_rate": 600,
-    "updated_at": "2026-12-16T20:28:01.380805+00:00",
+    "updated_at": "2026-12-16T20:36:52.726125+00:00",
     "lane": "COLUMBUS GA-CHATTANOOGA TN"
   },
   {
