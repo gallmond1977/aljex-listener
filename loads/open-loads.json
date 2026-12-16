@@ -17,23 +17,6 @@
     "lane": "JACKSONVILLE TX-MACON GA"
   },
   {
-    "pro": "51773",
-    "status": "OPEN",
-    "pu_date": "2026-12-16",
-    "pu_city": "TULSA",
-    "pu_state": "OK",
-    "pu_hours": "0800-1630",
-    "del_date": "2026-12-17",
-    "del_city": "TUSCALOOSA",
-    "del_state": "AL",
-    "del_hours": "0700-1500",
-    "equipment": "26' Straight Box Truck",
-    "weight_lbs": 2230,
-    "carrier_rate": 1000,
-    "updated_at": "2026-12-16T14:11:47.649141+00:00",
-    "lane": "TULSA OK-TUSCALOOSA AL"
-  },
-  {
     "pro": "51809",
     "status": "OPEN",
     "pu_date": "2026-12-16",
@@ -543,23 +526,6 @@
     "carrier_rate": 2700,
     "updated_at": "2026-12-08T15:36:47.820424+00:00",
     "lane": "BENSENVILLE IL-ALPHARETTA GA"
-  },
-  {
-    "pro": "51642",
-    "status": "RELEASED",
-    "pu_date": "2026-12-07",
-    "pu_city": "WINCHESTER",
-    "pu_state": "KY",
-    "pu_hours": "1000-1300",
-    "del_date": "2026-12-08",
-    "del_city": "JACKSONVILLE",
-    "del_state": "FL",
-    "del_hours": "1000",
-    "equipment": "Van",
-    "weight_lbs": 10140,
-    "carrier_rate": 3150,
-    "updated_at": "2026-12-09T14:19:49.529586+00:00",
-    "lane": "WINCHESTER KY-JACKSONVILLE FL"
   },
   {
     "pro": "51643",
