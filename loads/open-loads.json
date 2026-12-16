@@ -205,25 +205,8 @@
     "equipment": "Flatbed Hot Shot",
     "weight_lbs": 12500,
     "carrier_rate": 600,
-    "updated_at": "2026-12-16T20:49:39.848512+00:00",
+    "updated_at": "2026-12-16T21:52:26.253836+00:00",
     "lane": "COLUMBUS GA-CHATTANOOGA TN"
-  },
-  {
-    "pro": "51849",
-    "status": "OPEN",
-    "pu_date": "2026-12-17",
-    "pu_city": "MACON",
-    "pu_state": "GA",
-    "pu_hours": "0800-1500",
-    "del_date": "2026-12-18",
-    "del_city": "JACKSON",
-    "del_state": "MS",
-    "del_hours": "0800-1630",
-    "equipment": "Van",
-    "weight_lbs": 43000,
-    "carrier_rate": 1550,
-    "updated_at": "2026-12-16T21:49:02.742286+00:00",
-    "lane": "MACON GA-JACKSON MS"
   },
   {
     "pro": "51737",
