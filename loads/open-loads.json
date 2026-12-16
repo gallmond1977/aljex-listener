@@ -17,6 +17,23 @@
     "lane": "JACKSONVILLE TX-MACON GA"
   },
   {
+    "pro": "51802",
+    "status": "OPEN",
+    "pu_date": "2026-12-16",
+    "pu_city": "CARTERSVILLE",
+    "pu_state": "GA",
+    "pu_hours": "0800-1500",
+    "del_date": "2026-12-17",
+    "del_city": "MACON",
+    "del_state": "GA",
+    "del_hours": "0730-1630",
+    "equipment": "Van",
+    "weight_lbs": 43000,
+    "carrier_rate": 800,
+    "updated_at": "2026-12-16T14:33:59.541980+00:00",
+    "lane": "CARTERSVILLE GA-MACON GA"
+  },
+  {
     "pro": "51809",
     "status": "OPEN",
     "pu_date": "2026-12-16",
@@ -81,7 +98,7 @@
     "equipment": "26' Straight Box Truck",
     "weight_lbs": 7000,
     "carrier_rate": 1800,
-    "updated_at": "2026-12-16T14:25:01.530869+00:00",
+    "updated_at": "2026-12-16T14:34:08.620365+00:00",
     "lane": "HOUSTON TX-SANFORD FL"
   },
   {
@@ -154,23 +171,6 @@
     "lane": "WINCHESTER KY-RIVERSIDE CA"
   },
   {
-    "pro": "51802",
-    "status": "OPEN",
-    "pu_date": "2026-12-17",
-    "pu_city": "CARTERSVILLE",
-    "pu_state": "GA",
-    "pu_hours": "1400",
-    "del_date": "2026-12-17",
-    "del_city": "MACON",
-    "del_state": "GA",
-    "del_hours": "0730-1630",
-    "equipment": "Van",
-    "weight_lbs": 43000,
-    "carrier_rate": 800,
-    "updated_at": "2026-12-15T14:03:08.719579+00:00",
-    "lane": "CARTERSVILLE GA-MACON GA"
-  },
-  {
     "pro": "51821",
     "status": "OPEN",
     "pu_date": "2026-12-17",
@@ -197,11 +197,11 @@
     "del_date": "2026-12-18",
     "del_city": "SANFORD",
     "del_state": "FL",
-    "del_hours": "0700",
+    "del_hours": "1000",
     "equipment": "26' Straight Box Truck",
     "weight_lbs": 7000,
     "carrier_rate": 1800,
-    "updated_at": "2026-12-16T14:25:40.945036+00:00",
+    "updated_at": "2026-12-16T14:34:35.915405+00:00",
     "lane": "HOUSTON TX-SANFORD FL"
   },
   {
@@ -762,7 +762,7 @@
     "equipment": "Van",
     "weight_lbs": 5030,
     "carrier_rate": 2600,
-    "updated_at": "2026-12-16T13:35:23.976401+00:00",
+    "updated_at": "2026-12-16T14:32:39.812405+00:00",
     "lane": "WINCHESTER KY-BURLINGTON NJ"
   },
   {
