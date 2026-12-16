@@ -68,6 +68,23 @@
     "lane": "ROANOKE AL-CONCORD NH"
   },
   {
+    "pro": "51837",
+    "status": "OPEN",
+    "pu_date": "2026-12-16",
+    "pu_city": "COLUMBUS",
+    "pu_state": "GA",
+    "pu_hours": "0800-1500",
+    "del_date": "2026-12-17",
+    "del_city": "SPRINGBORO",
+    "del_state": "OH",
+    "del_hours": "0800-1500",
+    "equipment": "Reefer",
+    "weight_lbs": 35665,
+    "carrier_rate": 1500,
+    "updated_at": "2026-12-16T15:52:32.004020+00:00",
+    "lane": "COLUMBUS GA-SPRINGBORO OH"
+  },
+  {
     "pro": "8890498",
     "status": "OPEN",
     "spot": true,
@@ -359,6 +376,23 @@
     "carrier_rate": 500,
     "updated_at": "2026-12-16T15:21:23.772374+00:00",
     "lane": "RICHMOND VA-CHARLOTTESVILLE VA"
+  },
+  {
+    "pro": "51836",
+    "status": "OPEN",
+    "pu_date": "2026-12-18",
+    "pu_city": "NEWPORT",
+    "pu_state": "TN",
+    "pu_hours": "0630-1200",
+    "del_date": "2026-12-21",
+    "del_city": "CHICAGO",
+    "del_state": "IL",
+    "del_hours": "0800-1000",
+    "equipment": "Van",
+    "weight_lbs": 43500,
+    "carrier_rate": 1400,
+    "updated_at": "2026-12-16T15:53:55.881273+00:00",
+    "lane": "NEWPORT TN-CHICAGO IL"
   },
   {
     "pro": "51781",
