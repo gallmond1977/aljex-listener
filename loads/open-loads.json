@@ -379,23 +379,6 @@
     "lane": "RICHMOND VA-CHARLOTTESVILLE VA"
   },
   {
-    "pro": "51836",
-    "status": "OPEN",
-    "pu_date": "2026-12-18",
-    "pu_city": "NEWPORT",
-    "pu_state": "TN",
-    "pu_hours": "0630-1200",
-    "del_date": "2026-12-21",
-    "del_city": "CHICAGO",
-    "del_state": "IL",
-    "del_hours": "0800-1000",
-    "equipment": "Van",
-    "weight_lbs": 43500,
-    "carrier_rate": 1400,
-    "updated_at": "2026-12-16T17:42:52.477263+00:00",
-    "lane": "NEWPORT TN-CHICAGO IL"
-  },
-  {
     "pro": "51781",
     "status": "OPEN",
     "pu_date": "2026-12-21",
