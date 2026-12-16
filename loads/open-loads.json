@@ -26,11 +26,11 @@
     "del_date": "2026-12-17",
     "del_city": "TUSCALOOSA",
     "del_state": "AL",
-    "del_hours": "",
-    "equipment": "Flatbed Hot Shot",
+    "del_hours": "0700-1500",
+    "equipment": "26' Straight Box Truck",
     "weight_lbs": 2230,
     "carrier_rate": null,
-    "updated_at": "2026-12-15T19:38:57.206768+00:00",
+    "updated_at": "2026-12-16T13:54:33.003071+00:00",
     "lane": "TULSA OK-TUSCALOOSA AL"
   },
   {
@@ -68,23 +68,6 @@
     "lane": "KITTANNING PA-READING PA"
   },
   {
-    "pro": "51822",
-    "status": "OPEN",
-    "pu_date": "2026-12-16",
-    "pu_city": "JACKSON",
-    "pu_state": "MS",
-    "pu_hours": "0800-1500",
-    "del_date": "2026-12-17",
-    "del_city": "MACON",
-    "del_state": "GA",
-    "del_hours": "0800-1630",
-    "equipment": "Van",
-    "weight_lbs": 35000,
-    "carrier_rate": 1525,
-    "updated_at": "2026-12-16T13:32:30.574757+00:00",
-    "lane": "JACKSON MS-MACON GA"
-  },
-  {
     "pro": "51825",
     "status": "OPEN",
     "pu_date": "2026-12-16",
@@ -115,7 +98,7 @@
     "equipment": "Van",
     "weight_lbs": 44000,
     "carrier_rate": 3500,
-    "updated_at": "2026-12-16T13:44:34.299093+00:00",
+    "updated_at": "2026-12-16T13:50:39.511856+00:00",
     "lane": "JACKSONVILLE TX-MARTINSBURG WV"
   },
   {
