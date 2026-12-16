@@ -30,7 +30,7 @@
     "equipment": "Van",
     "weight_lbs": 43000,
     "carrier_rate": 800,
-    "updated_at": "2026-12-16T14:33:59.541980+00:00",
+    "updated_at": "2026-12-16T14:39:42.698470+00:00",
     "lane": "CARTERSVILLE GA-MACON GA"
   },
   {
@@ -49,40 +49,6 @@
     "carrier_rate": 6000,
     "updated_at": "2026-12-15T14:02:34.322013+00:00",
     "lane": "ROANOKE AL-WATERVILLE ME"
-  },
-  {
-    "pro": "51825",
-    "status": "OPEN",
-    "pu_date": "2026-12-16",
-    "pu_city": "DEMOPOLIS",
-    "pu_state": "AL",
-    "pu_hours": "0800-1400",
-    "del_date": "2026-12-17",
-    "del_city": "CASSVILLE",
-    "del_state": "MO",
-    "del_hours": "0700-1500",
-    "equipment": "Van",
-    "weight_lbs": 43446,
-    "carrier_rate": 1500,
-    "updated_at": "2026-12-16T13:37:46.405423+00:00",
-    "lane": "DEMOPOLIS AL-CASSVILLE MO"
-  },
-  {
-    "pro": "51829",
-    "status": "OPEN",
-    "pu_date": "2026-12-16",
-    "pu_city": "JACKSONVILLE",
-    "pu_state": "TX",
-    "pu_hours": "0800-1500",
-    "del_date": "2026-12-18",
-    "del_city": "MARTINSBURG",
-    "del_state": "WV",
-    "del_hours": "0700-1500",
-    "equipment": "Van",
-    "weight_lbs": 44000,
-    "carrier_rate": 3500,
-    "updated_at": "2026-12-16T13:50:39.511856+00:00",
-    "lane": "JACKSONVILLE TX-MARTINSBURG WV"
   },
   {
     "pro": "51830",
@@ -201,7 +167,7 @@
     "equipment": "26' Straight Box Truck",
     "weight_lbs": 7000,
     "carrier_rate": 1800,
-    "updated_at": "2026-12-16T14:34:35.915405+00:00",
+    "updated_at": "2026-12-16T14:36:15.258172+00:00",
     "lane": "HOUSTON TX-SANFORD FL"
   },
   {
