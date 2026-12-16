@@ -12,8 +12,8 @@
     "del_hours": "0800-1600",
     "equipment": "Van",
     "weight_lbs": 44500,
-    "carrier_rate": 2300,
-    "updated_at": "2026-12-16T13:34:59.358306+00:00",
+    "carrier_rate": 2400,
+    "updated_at": "2026-12-16T14:54:15.993863+00:00",
     "lane": "JACKSONVILLE TX-MACON GA"
   },
   {
@@ -30,7 +30,7 @@
     "equipment": "Van",
     "weight_lbs": 43000,
     "carrier_rate": 800,
-    "updated_at": "2026-12-16T14:39:42.698470+00:00",
+    "updated_at": "2026-12-16T14:53:15.824000+00:00",
     "lane": "CARTERSVILLE GA-MACON GA"
   },
   {
@@ -66,6 +66,23 @@
     "carrier_rate": 5500,
     "updated_at": "2026-12-16T14:46:13.508010+00:00",
     "lane": "ROANOKE AL-CONCORD NH"
+  },
+  {
+    "pro": "51833",
+    "status": "OPEN",
+    "pu_date": "2026-12-16",
+    "pu_city": "ALPHARETTA",
+    "pu_state": "GA",
+    "pu_hours": "0900-1600",
+    "del_date": "2026-12-17",
+    "del_city": "BELCAMP",
+    "del_state": "MD",
+    "del_hours": "0700-0900",
+    "equipment": "Flatbed w/ Tarps",
+    "weight_lbs": 43500,
+    "carrier_rate": 3000,
+    "updated_at": "2026-12-16T14:54:57.236534+00:00",
+    "lane": "ALPHARETTA GA-BELCAMP MD"
   },
   {
     "pro": "8890498",
@@ -511,6 +528,23 @@
     "lane": "WINCHESTER KY-UXBRIDGE MA"
   },
   {
+    "pro": "51673",
+    "status": "RELEASED",
+    "pu_date": "2026-12-07",
+    "pu_city": "ALPHARETTA",
+    "pu_state": "GA",
+    "pu_hours": "0900-1600",
+    "del_date": "2026-12-08",
+    "del_city": "BELCAMP",
+    "del_state": "MD",
+    "del_hours": "0700-1500",
+    "equipment": "Flatbed w/ Tarps",
+    "weight_lbs": 42000,
+    "carrier_rate": 3000,
+    "updated_at": "2026-12-14T14:23:46.632001+00:00",
+    "lane": "ALPHARETTA GA-BELCAMP MD"
+  },
+  {
     "pro": "51640",
     "status": "RELEASED",
     "pu_date": "2026-12-08",
@@ -526,6 +560,23 @@
     "carrier_rate": 4300,
     "updated_at": "2026-12-14T14:20:30.354222+00:00",
     "lane": "MOUNT STERLING KY-MIRA LOMA CA"
+  },
+  {
+    "pro": "51674",
+    "status": "RELEASED",
+    "pu_date": "2026-12-08",
+    "pu_city": "ALPHARETTA",
+    "pu_state": "GA",
+    "pu_hours": "0900-1600",
+    "del_date": "2026-12-09",
+    "del_city": "BELCAMP",
+    "del_state": "MD",
+    "del_hours": "0700-1500",
+    "equipment": "Flatbed w/ Tarps",
+    "weight_lbs": 42000,
+    "carrier_rate": 3000,
+    "updated_at": "2026-12-10T17:32:00.515989+00:00",
+    "lane": "ALPHARETTA GA-BELCAMP MD"
   },
   {
     "pro": "51687",
@@ -630,6 +681,23 @@
     "lane": "WINCHESTER KY-UXBRIDGE MA"
   },
   {
+    "pro": "51732",
+    "status": "RELEASED",
+    "pu_date": "2026-12-11",
+    "pu_city": "ALPHARETTA",
+    "pu_state": "GA",
+    "pu_hours": "0900-1600",
+    "del_date": "2026-12-14",
+    "del_city": "BELCAMP",
+    "del_state": "MD",
+    "del_hours": "0700-1500",
+    "equipment": "Flatbed w/ Tarps",
+    "weight_lbs": 42000,
+    "carrier_rate": 3000,
+    "updated_at": "2026-12-14T20:08:37.795963+00:00",
+    "lane": "ALPHARETTA GA-BELCAMP MD"
+  },
+  {
     "pro": "51745",
     "status": "RELEASED",
     "pu_date": "2026-12-11",
@@ -681,6 +749,40 @@
     "lane": "WINCHESTER KY-MOUNT STERLING IL"
   },
   {
+    "pro": "51733",
+    "status": "RELEASED",
+    "pu_date": "2026-12-14",
+    "pu_city": "ALPHARETTA",
+    "pu_state": "GA",
+    "pu_hours": "0900-1200",
+    "del_date": "2026-12-15",
+    "del_city": "BELCAMP",
+    "del_state": "MD",
+    "del_hours": "0700-1500",
+    "equipment": "Flatbed w/ Tarps",
+    "weight_lbs": 42000,
+    "carrier_rate": 3200,
+    "updated_at": "2026-12-15T21:31:31.326348+00:00",
+    "lane": "ALPHARETTA GA-BELCAMP MD"
+  },
+  {
+    "pro": "51734",
+    "status": "RELEASED",
+    "pu_date": "2026-12-14",
+    "pu_city": "ALPHARETTA",
+    "pu_state": "GA",
+    "pu_hours": "1200-1600",
+    "del_date": "2026-12-15",
+    "del_city": "BELCAMP",
+    "del_state": "MD",
+    "del_hours": "0700-1500",
+    "equipment": "Flatbed w/ Tarps",
+    "weight_lbs": 42000,
+    "carrier_rate": 3000,
+    "updated_at": "2026-12-16T13:47:55.492856+00:00",
+    "lane": "ALPHARETTA GA-BELCAMP MD"
+  },
+  {
     "pro": "51749",
     "status": "RELEASED",
     "pu_date": "2026-12-14",
@@ -730,6 +832,23 @@
     "carrier_rate": 5700,
     "updated_at": "2026-12-16T14:17:30.882029+00:00",
     "lane": "ROANOKE AL-CONCORD NH"
+  },
+  {
+    "pro": "51777",
+    "status": "LOADED",
+    "pu_date": "2026-12-15",
+    "pu_city": "ALPHARETTA",
+    "pu_state": "GA",
+    "pu_hours": "0900-1600",
+    "del_date": "2026-12-16",
+    "del_city": "BELCAMP",
+    "del_state": "MD",
+    "del_hours": "0700-1500",
+    "equipment": "Flatbed w/ Tarps",
+    "weight_lbs": 43500,
+    "carrier_rate": 3000,
+    "updated_at": "2026-12-15T18:24:00.701592+00:00",
+    "lane": "ALPHARETTA GA-BELCAMP MD"
   },
   {
     "pro": "51800",
