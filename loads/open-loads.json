@@ -136,8 +136,8 @@
     "del_hours": "0330",
     "equipment": "Van",
     "weight_lbs": 9114,
-    "carrier_rate": 4200,
-    "updated_at": "2026-12-16T20:33:27.964418+00:00",
+    "carrier_rate": 4300,
+    "updated_at": "2026-12-16T20:49:54.002284+00:00",
     "lane": "WINCHESTER KY-RIVERSIDE CA"
   },
   {
@@ -222,7 +222,7 @@
     "equipment": "Flatbed Hot Shot",
     "weight_lbs": 12500,
     "carrier_rate": 600,
-    "updated_at": "2026-12-16T20:36:52.726125+00:00",
+    "updated_at": "2026-12-16T20:49:39.848512+00:00",
     "lane": "COLUMBUS GA-CHATTANOOGA TN"
   },
   {
