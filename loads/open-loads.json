@@ -51,23 +51,6 @@
     "lane": "TULSA OK-TUSCALOOSA AL"
   },
   {
-    "pro": "51787",
-    "status": "OPEN",
-    "pu_date": "2026-12-16",
-    "pu_city": "MONTEZUMA",
-    "pu_state": "GA",
-    "pu_hours": "1400",
-    "del_date": "2026-12-17",
-    "del_city": "PORT SAINT LUCIE",
-    "del_state": "FL",
-    "del_hours": "0500",
-    "equipment": "Reefer",
-    "weight_lbs": 15600,
-    "carrier_rate": 2300,
-    "updated_at": "2026-12-15T21:22:27.432500+00:00",
-    "lane": "MONTEZUMA GA-PORT SAINT LUCIE FL"
-  },
-  {
     "pro": "51796",
     "status": "OPEN",
     "pu_date": "2026-12-16",
@@ -114,8 +97,8 @@
     "del_hours": "0900",
     "equipment": "26' Straight Box Truck",
     "weight_lbs": 3250,
-    "carrier_rate": 650,
-    "updated_at": "2026-12-15T17:56:49.740866+00:00",
+    "carrier_rate": 700,
+    "updated_at": "2026-12-16T13:05:45.678757+00:00",
     "lane": "KITTANNING PA-READING PA"
   },
   {
@@ -166,7 +149,7 @@
     "equipment": "Van",
     "weight_lbs": 43446,
     "carrier_rate": 1500,
-    "updated_at": "2026-12-15T20:11:17.473695+00:00",
+    "updated_at": "2026-12-16T13:07:03.272299+00:00",
     "lane": "DEMOPOLIS AL-CASSVILLE MO"
   },
   {
