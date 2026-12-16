@@ -221,8 +221,8 @@
     "del_hours": "0800-1500",
     "equipment": "Van",
     "weight_lbs": 6422,
-    "carrier_rate": null,
-    "updated_at": "2026-12-16T19:54:58.521024+00:00",
+    "carrier_rate": 600,
+    "updated_at": "2026-12-16T19:55:30.370715+00:00",
     "lane": "RALEIGH NC-WINSTON SALEM NC"
   },
   {
@@ -237,9 +237,9 @@
     "del_state": "NC",
     "del_hours": "0800-1500",
     "equipment": "Van",
-    "weight_lbs": 5282,
-    "carrier_rate": null,
-    "updated_at": "2026-12-16T19:27:42.645473+00:00",
+    "weight_lbs": 6282,
+    "carrier_rate": 600,
+    "updated_at": "2026-12-16T19:58:27.468705+00:00",
     "lane": "RALEIGH NC-WINSTON SALEM NC"
   },
   {
@@ -388,11 +388,11 @@
     "del_date": "2026-12-18",
     "del_city": "CHARLOTTESVILLE",
     "del_state": "VA",
-    "del_hours": "CALL!",
+    "del_hours": "0700-1200",
     "equipment": "Flatbed Hot Shot",
     "weight_lbs": 11300,
     "carrier_rate": 500,
-    "updated_at": "2026-12-16T15:21:23.772374+00:00",
+    "updated_at": "2026-12-16T19:57:43.075960+00:00",
     "lane": "RICHMOND VA-CHARLOTTESVILLE VA"
   },
   {
