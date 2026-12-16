@@ -34,23 +34,6 @@
     "lane": "ROANOKE AL-WATERVILLE ME"
   },
   {
-    "pro": "51823",
-    "status": "OPEN",
-    "pu_date": "2026-12-16",
-    "pu_city": "JACKSONVILLE",
-    "pu_state": "FL",
-    "pu_hours": "0700-1600",
-    "del_date": "2026-12-18",
-    "del_city": "PUEBLO",
-    "del_state": "CO",
-    "del_hours": "0800-1600",
-    "equipment": "Van",
-    "weight_lbs": 3200,
-    "carrier_rate": 4600,
-    "updated_at": "2026-12-16T18:05:57.228372+00:00",
-    "lane": "JACKSONVILLE FL-PUEBLO CO"
-  },
-  {
     "pro": "51832",
     "status": "OPEN",
     "pu_date": "2026-12-16",
@@ -273,7 +256,24 @@
     "equipment": "Van",
     "weight_lbs": 6422,
     "carrier_rate": null,
-    "updated_at": "2026-12-16T19:23:38.672692+00:00",
+    "updated_at": "2026-12-16T19:26:25.281443+00:00",
+    "lane": "RALEIGH NC-WINSTON SALEM NC"
+  },
+  {
+    "pro": "51846",
+    "status": "OPEN",
+    "pu_date": "2026-12-17",
+    "pu_city": "RALEIGH",
+    "pu_state": "NC",
+    "pu_hours": "0900",
+    "del_date": "2026-12-17",
+    "del_city": "WINSTON SALEM",
+    "del_state": "NC",
+    "del_hours": "0800-1500",
+    "equipment": "Van",
+    "weight_lbs": 5282,
+    "carrier_rate": null,
+    "updated_at": "2026-12-16T19:27:42.645473+00:00",
     "lane": "RALEIGH NC-WINSTON SALEM NC"
   },
   {
