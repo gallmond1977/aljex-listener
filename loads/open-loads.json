@@ -276,23 +276,6 @@
     "lane": "CARTERSVILLE GA-MACON GA"
   },
   {
-    "pro": "51818",
-    "status": "OPEN",
-    "pu_date": "2026-12-17",
-    "pu_city": "RICHMOND",
-    "pu_state": "VA",
-    "pu_hours": "0700-0730",
-    "del_date": "2026-12-17",
-    "del_city": "KESWICK",
-    "del_state": "VA",
-    "del_hours": "CALL!",
-    "equipment": "26' Straight Box Truck",
-    "weight_lbs": 1500,
-    "carrier_rate": 300,
-    "updated_at": "2026-12-15T18:28:53.025418+00:00",
-    "lane": "RICHMOND VA-KESWICK VA"
-  },
-  {
     "pro": "51821",
     "status": "OPEN",
     "pu_date": "2026-12-17",
@@ -940,7 +923,7 @@
   },
   {
     "pro": "51794",
-    "status": "LOADED",
+    "status": "CONSIGNEE",
     "pu_date": "2026-12-15",
     "pu_city": "WADESBORO",
     "pu_state": "NC",
@@ -952,7 +935,7 @@
     "equipment": "Van",
     "weight_lbs": 44000,
     "carrier_rate": 900,
-    "updated_at": "2026-12-15T17:14:28.684084+00:00",
+    "updated_at": "2026-12-16T13:17:04.204825+00:00",
     "lane": "WADESBORO NC-ATLANTA GA"
   },
   {
@@ -986,7 +969,7 @@
     "equipment": "Van",
     "weight_lbs": 5030,
     "carrier_rate": 2600,
-    "updated_at": "2026-12-16T13:15:08.674711+00:00",
+    "updated_at": "2026-12-16T13:15:50.765571+00:00",
     "lane": "WINCHESTER KY-BURLINGTON NJ"
   },
   {
