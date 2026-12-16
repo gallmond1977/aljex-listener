@@ -68,23 +68,6 @@
     "lane": "KITTANNING PA-READING PA"
   },
   {
-    "pro": "51819",
-    "status": "OPEN",
-    "pu_date": "2026-12-16",
-    "pu_city": "MONTGOMERY",
-    "pu_state": "AL",
-    "pu_hours": "1500",
-    "del_date": "2026-12-17",
-    "del_city": "WAYCROSS",
-    "del_state": "GA",
-    "del_hours": "0800-1430",
-    "equipment": "Van",
-    "weight_lbs": 33600,
-    "carrier_rate": 1100,
-    "updated_at": "2026-12-15T19:35:06.453527+00:00",
-    "lane": "MONTGOMERY AL-WAYCROSS GA"
-  },
-  {
     "pro": "51822",
     "status": "OPEN",
     "pu_date": "2026-12-16",
@@ -111,11 +94,11 @@
     "del_date": "2026-12-17",
     "del_city": "CASSVILLE",
     "del_state": "MO",
-    "del_hours": "0700-1400",
+    "del_hours": "0700-1500",
     "equipment": "Van",
     "weight_lbs": 43446,
     "carrier_rate": 1500,
-    "updated_at": "2026-12-16T13:07:03.272299+00:00",
+    "updated_at": "2026-12-16T13:37:46.405423+00:00",
     "lane": "DEMOPOLIS AL-CASSVILLE MO"
   },
   {
@@ -132,26 +115,8 @@
     "equipment": "Van",
     "weight_lbs": 43500,
     "carrier_rate": 1200,
-    "updated_at": "2026-12-16T13:27:48.348174+00:00",
+    "updated_at": "2026-12-16T13:39:16.832167+00:00",
     "lane": "BUENA VISTA GA-INDIAN TRAIL NC"
-  },
-  {
-    "pro": "8890495",
-    "status": "OPEN",
-    "spot": true,
-    "pu_date": "2026-12-16",
-    "pu_city": "MONTGOMERY",
-    "pu_state": "AL",
-    "pu_hours": "",
-    "del_date": "2026-12-17",
-    "del_city": "WAYCROSS",
-    "del_state": "GA",
-    "del_hours": "",
-    "equipment": "Van",
-    "weight_lbs": 33600,
-    "carrier_rate": 1000,
-    "updated_at": "2026-12-15T18:13:53.770290+00:00",
-    "lane": "MONTGOMERY AL-WAYCROSS GA"
   },
   {
     "pro": "8890497",
@@ -883,7 +848,7 @@
     "equipment": "Van",
     "weight_lbs": 5030,
     "carrier_rate": 2600,
-    "updated_at": "2026-12-16T13:34:22.447133+00:00",
+    "updated_at": "2026-12-16T13:35:23.976401+00:00",
     "lane": "WINCHESTER KY-BURLINGTON NJ"
   },
   {
