@@ -12,8 +12,8 @@
     "del_hours": "0400",
     "equipment": "Van",
     "weight_lbs": 5030,
-    "carrier_rate": 2500,
-    "updated_at": "2026-12-15T21:43:41.879635+00:00",
+    "carrier_rate": 2600,
+    "updated_at": "2026-12-16T12:51:09.957850+00:00",
     "lane": "WINCHESTER KY-BURLINGTON NJ"
   },
   {
@@ -342,6 +342,23 @@
     "carrier_rate": 2000,
     "updated_at": "2026-12-15T18:53:15.354234+00:00",
     "lane": "OAKLAND TN-MIDLOTHIAN TX"
+  },
+  {
+    "pro": "51827",
+    "status": "OPEN",
+    "pu_date": "2026-12-17",
+    "pu_city": "VILLA RICA",
+    "pu_state": "GA",
+    "pu_hours": "0800-1500",
+    "del_date": "2026-12-18",
+    "del_city": "STEVENS",
+    "del_state": "PA",
+    "del_hours": "0700-1300",
+    "equipment": "Van",
+    "weight_lbs": 42840,
+    "carrier_rate": 2100,
+    "updated_at": "2026-12-16T12:52:03.476128+00:00",
+    "lane": "VILLA RICA GA-STEVENS PA"
   },
   {
     "pro": "50924",
