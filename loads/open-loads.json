@@ -116,7 +116,7 @@
     "equipment": "Van",
     "weight_lbs": 11500,
     "carrier_rate": 1500,
-    "updated_at": "2026-12-14T19:29:47.930110+00:00",
+    "updated_at": "2026-12-16T15:14:35.201602+00:00",
     "lane": "COLUMBUS GA-VAN WERT OH"
   },
   {
@@ -682,7 +682,7 @@
   },
   {
     "pro": "51730",
-    "status": "DELIVERED",
+    "status": "RELEASED",
     "pu_date": "2026-12-14",
     "pu_city": "WINCHESTER",
     "pu_state": "KY",
@@ -694,7 +694,7 @@
     "equipment": "Van",
     "weight_lbs": 9640,
     "carrier_rate": 2000,
-    "updated_at": "2026-12-15T19:17:48.553667+00:00",
+    "updated_at": "2026-12-16T15:11:02.796056+00:00",
     "lane": "WINCHESTER KY-MOUNT STERLING IL"
   },
   {
@@ -801,7 +801,7 @@
   },
   {
     "pro": "51706",
-    "status": "COVERED",
+    "status": "DISPATCHED",
     "pu_date": "2026-12-16",
     "pu_city": "WINCHESTER",
     "pu_state": "KY",
@@ -813,7 +813,7 @@
     "equipment": "Van",
     "weight_lbs": 5030,
     "carrier_rate": 2600,
-    "updated_at": "2026-12-16T14:32:39.812405+00:00",
+    "updated_at": "2026-12-16T15:11:56.739287+00:00",
     "lane": "WINCHESTER KY-BURLINGTON NJ"
   },
   {
