@@ -12,8 +12,8 @@
     "del_hours": "0800-1600",
     "equipment": "Van",
     "weight_lbs": 44500,
-    "carrier_rate": 2500,
-    "updated_at": "2026-12-16T15:24:44.452752+00:00",
+    "carrier_rate": 2600,
+    "updated_at": "2026-12-16T15:59:06.861069+00:00",
     "lane": "JACKSONVILLE TX-MACON GA"
   },
   {
@@ -83,6 +83,23 @@
     "carrier_rate": 1500,
     "updated_at": "2026-12-16T15:52:32.004020+00:00",
     "lane": "COLUMBUS GA-SPRINGBORO OH"
+  },
+  {
+    "pro": "51838",
+    "status": "OPEN",
+    "pu_date": "2026-12-16",
+    "pu_city": "POSEN",
+    "pu_state": "IL",
+    "pu_hours": "",
+    "del_date": "2026-12-17",
+    "del_city": "COLUMBUS",
+    "del_state": "GA",
+    "del_hours": "0800-1500",
+    "equipment": "Van",
+    "weight_lbs": 7800,
+    "carrier_rate": 3100,
+    "updated_at": "2026-12-16T15:59:40.913093+00:00",
+    "lane": "POSEN IL-COLUMBUS GA"
   },
   {
     "pro": "8890498",
