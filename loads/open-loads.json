@@ -226,23 +226,6 @@
     "lane": "RALEIGH NC-WINSTON SALEM NC"
   },
   {
-    "pro": "51846",
-    "status": "OPEN",
-    "pu_date": "2026-12-17",
-    "pu_city": "RALEIGH",
-    "pu_state": "NC",
-    "pu_hours": "0900",
-    "del_date": "2026-12-17",
-    "del_city": "WINSTON SALEM",
-    "del_state": "NC",
-    "del_hours": "0800-1500",
-    "equipment": "Van",
-    "weight_lbs": 6282,
-    "carrier_rate": 600,
-    "updated_at": "2026-12-16T20:04:21.262812+00:00",
-    "lane": "RALEIGH NC-WINSTON SALEM NC"
-  },
-  {
     "pro": "51737",
     "status": "OPEN",
     "pu_date": "2026-12-18",
@@ -1023,6 +1006,23 @@
     "carrier_rate": 900,
     "updated_at": "2026-12-16T14:34:10.846836+00:00",
     "lane": "WADESBORO NC-ATLANTA GA"
+  },
+  {
+    "pro": "51846",
+    "status": "COVERED",
+    "pu_date": "2026-12-17",
+    "pu_city": "RALEIGH",
+    "pu_state": "NC",
+    "pu_hours": "0900",
+    "del_date": "2026-12-17",
+    "del_city": "WINSTON SALEM",
+    "del_state": "NC",
+    "del_hours": "0800-1500",
+    "equipment": "Van",
+    "weight_lbs": 6282,
+    "carrier_rate": 600,
+    "updated_at": "2026-12-16T20:07:20.766829+00:00",
+    "lane": "RALEIGH NC-WINSTON SALEM NC"
   },
   {
     "pro": "51782",
