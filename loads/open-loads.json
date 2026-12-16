@@ -226,23 +226,6 @@
     "lane": "COLUMBUS GA-CHATTANOOGA TN"
   },
   {
-    "pro": "51848",
-    "status": "OPEN",
-    "pu_date": "2026-12-17",
-    "pu_city": "ROANOKE",
-    "pu_state": "AL",
-    "pu_hours": "0800-1400",
-    "del_date": "2026-12-21",
-    "del_city": "WATERVILLE",
-    "del_state": "ME",
-    "del_hours": "0730-1430",
-    "equipment": "Flatbed",
-    "weight_lbs": 35000,
-    "carrier_rate": 6400,
-    "updated_at": "2026-12-16T20:28:01.772911+00:00",
-    "lane": "ROANOKE AL-WATERVILLE ME"
-  },
-  {
     "pro": "51737",
     "status": "OPEN",
     "pu_date": "2026-12-18",
@@ -955,6 +938,23 @@
     "carrier_rate": 900,
     "updated_at": "2026-12-16T14:34:10.846836+00:00",
     "lane": "WADESBORO NC-ATLANTA GA"
+  },
+  {
+    "pro": "51848",
+    "status": "COVERED",
+    "pu_date": "2026-12-17",
+    "pu_city": "ROANOKE",
+    "pu_state": "AL",
+    "pu_hours": "0800-1400",
+    "del_date": "2026-12-21",
+    "del_city": "WATERVILLE",
+    "del_state": "ME",
+    "del_hours": "0730-1430",
+    "equipment": "Flatbed",
+    "weight_lbs": 35000,
+    "carrier_rate": 6400,
+    "updated_at": "2026-12-16T20:45:04.373666+00:00",
+    "lane": "ROANOKE AL-WATERVILLE ME"
   },
   {
     "pro": "51782",
