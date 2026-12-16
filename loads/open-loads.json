@@ -1,22 +1,5 @@
 [
   {
-    "pro": "51706",
-    "status": "OPEN",
-    "pu_date": "2026-12-16",
-    "pu_city": "WINCHESTER",
-    "pu_state": "KY",
-    "pu_hours": "1300-1500",
-    "del_date": "2026-12-17",
-    "del_city": "BURLINGTON",
-    "del_state": "NJ",
-    "del_hours": "0400",
-    "equipment": "Van",
-    "weight_lbs": 5030,
-    "carrier_rate": 2600,
-    "updated_at": "2026-12-16T12:51:09.957850+00:00",
-    "lane": "WINCHESTER KY-BURLINGTON NJ"
-  },
-  {
     "pro": "51744",
     "status": "OPEN",
     "pu_date": "2026-12-16",
@@ -988,6 +971,23 @@
     "carrier_rate": 5800,
     "updated_at": "2026-12-15T23:15:52.036563+00:00",
     "lane": "ROANOKE AL-WATERVILLE ME"
+  },
+  {
+    "pro": "51706",
+    "status": "COVERED",
+    "pu_date": "2026-12-16",
+    "pu_city": "WINCHESTER",
+    "pu_state": "KY",
+    "pu_hours": "1300-1500",
+    "del_date": "2026-12-17",
+    "del_city": "BURLINGTON",
+    "del_state": "NJ",
+    "del_hours": "0400",
+    "equipment": "Van",
+    "weight_lbs": 5030,
+    "carrier_rate": 2600,
+    "updated_at": "2026-12-16T13:15:08.674711+00:00",
+    "lane": "WINCHESTER KY-BURLINGTON NJ"
   },
   {
     "pro": "51793",
