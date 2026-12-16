@@ -1,39 +1,5 @@
 [
   {
-    "pro": "51809",
-    "status": "OPEN",
-    "pu_date": "2026-12-16",
-    "pu_city": "ROANOKE",
-    "pu_state": "AL",
-    "pu_hours": "0800-1400",
-    "del_date": "2026-12-18",
-    "del_city": "WATERVILLE",
-    "del_state": "ME",
-    "del_hours": "0730-1430",
-    "equipment": "Flatbed",
-    "weight_lbs": 42000,
-    "carrier_rate": 6400,
-    "updated_at": "2026-12-16T16:39:19.070826+00:00",
-    "lane": "ROANOKE AL-WATERVILLE ME"
-  },
-  {
-    "pro": "51832",
-    "status": "OPEN",
-    "pu_date": "2026-12-16",
-    "pu_city": "ROANOKE",
-    "pu_state": "AL",
-    "pu_hours": "0800-1400",
-    "del_date": "2026-12-18",
-    "del_city": "CONCORD",
-    "del_state": "NH",
-    "del_hours": "0730-1430",
-    "equipment": "Flatbed",
-    "weight_lbs": 35000,
-    "carrier_rate": 6200,
-    "updated_at": "2026-12-16T16:39:59.139185+00:00",
-    "lane": "ROANOKE AL-CONCORD NH"
-  },
-  {
     "pro": "51839",
     "status": "OPEN",
     "pu_date": "2026-12-16",
@@ -175,6 +141,23 @@
     "lane": "WINCHESTER KY-RIVERSIDE CA"
   },
   {
+    "pro": "51809",
+    "status": "OPEN",
+    "pu_date": "2026-12-17",
+    "pu_city": "ROANOKE",
+    "pu_state": "AL",
+    "pu_hours": "0800-1400",
+    "del_date": "2026-12-21",
+    "del_city": "WATERVILLE",
+    "del_state": "ME",
+    "del_hours": "0730-1430",
+    "equipment": "Flatbed",
+    "weight_lbs": 42000,
+    "carrier_rate": 6400,
+    "updated_at": "2026-12-16T20:13:59.922314+00:00",
+    "lane": "ROANOKE AL-WATERVILLE ME"
+  },
+  {
     "pro": "51825",
     "status": "OPEN",
     "pu_date": "2026-12-17",
@@ -207,6 +190,23 @@
     "carrier_rate": 1800,
     "updated_at": "2026-12-16T14:36:15.258172+00:00",
     "lane": "HOUSTON TX-SANFORD FL"
+  },
+  {
+    "pro": "51832",
+    "status": "OPEN",
+    "pu_date": "2026-12-17",
+    "pu_city": "ROANOKE",
+    "pu_state": "AL",
+    "pu_hours": "0800-1400",
+    "del_date": "2026-12-21",
+    "del_city": "CONCORD",
+    "del_state": "NH",
+    "del_hours": "0730-1430",
+    "equipment": "Flatbed",
+    "weight_lbs": 35000,
+    "carrier_rate": 6200,
+    "updated_at": "2026-12-16T20:14:34.904994+00:00",
+    "lane": "ROANOKE AL-CONCORD NH"
   },
   {
     "pro": "51845",
