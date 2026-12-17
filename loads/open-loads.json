@@ -90,23 +90,6 @@
     "lane": "COLUMBUS GA-CITY OF INDUSTRY CA"
   },
   {
-    "pro": "51821",
-    "status": "OPEN",
-    "pu_date": "2026-12-17",
-    "pu_city": "OAKLAND",
-    "pu_state": "TN",
-    "pu_hours": "0800-1500",
-    "del_date": "2026-12-18",
-    "del_city": "MIDLOTHIAN",
-    "del_state": "TX",
-    "del_hours": "0800-1400",
-    "equipment": "Van Hazmat",
-    "weight_lbs": 44900,
-    "carrier_rate": 2400,
-    "updated_at": "2026-12-17T15:30:58.000780+00:00",
-    "lane": "OAKLAND TN-MIDLOTHIAN TX"
-  },
-  {
     "pro": "51852",
     "status": "OPEN",
     "pu_date": "2026-12-17",
@@ -429,23 +412,6 @@
     "carrier_rate": 4300,
     "updated_at": "2026-12-14T14:20:30.354222+00:00",
     "lane": "MOUNT STERLING KY-MIRA LOMA CA"
-  },
-  {
-    "pro": "51687",
-    "status": "RELEASED",
-    "pu_date": "2026-12-08",
-    "pu_city": "OAKLAND",
-    "pu_state": "TN",
-    "pu_hours": "0800-1500",
-    "del_date": "2026-12-09",
-    "del_city": "MIDLOTHIAN",
-    "del_state": "TX",
-    "del_hours": "0800-1500",
-    "equipment": "Van Hazmat",
-    "weight_lbs": 44900,
-    "carrier_rate": 2400,
-    "updated_at": "2026-12-10T17:27:55.047596+00:00",
-    "lane": "OAKLAND TN-MIDLOTHIAN TX"
   },
   {
     "pro": "51566",
