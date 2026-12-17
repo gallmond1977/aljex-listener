@@ -118,9 +118,9 @@
     "del_state": "OR",
     "del_hours": "CALL!",
     "equipment": "26' Straight Box Truck",
-    "weight_lbs": 5000,
+    "weight_lbs": 7000,
     "carrier_rate": 4500,
-    "updated_at": "2026-12-17T15:34:51.306487+00:00",
+    "updated_at": "2026-12-17T15:40:33.394237+00:00",
     "lane": "BELCAMP MD-HILLSBORO OR"
   },
   {
