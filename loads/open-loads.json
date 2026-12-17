@@ -158,23 +158,6 @@
     "lane": "MARIETTA GA-SAVANNAH GA"
   },
   {
-    "pro": "51772",
-    "status": "OPEN",
-    "pu_date": "2026-12-18",
-    "pu_city": "WINCHESTER",
-    "pu_state": "KY",
-    "pu_hours": "1300-1500",
-    "del_date": "2026-12-21",
-    "del_city": "RIVERSIDE",
-    "del_state": "CA",
-    "del_hours": "0400",
-    "equipment": "Van",
-    "weight_lbs": 9881,
-    "carrier_rate": 4600,
-    "updated_at": "2026-12-17T14:39:03.456283+00:00",
-    "lane": "WINCHESTER KY-RIVERSIDE CA"
-  },
-  {
     "pro": "51776",
     "status": "OPEN",
     "pu_date": "2026-12-18",
@@ -582,6 +565,23 @@
     "carrier_rate": 3000,
     "updated_at": "2026-12-17T13:06:18.783730+00:00",
     "lane": "WINCHESTER KY-JACKSONVILLE FL"
+  },
+  {
+    "pro": "51772",
+    "status": "COVERED",
+    "pu_date": "2026-12-18",
+    "pu_city": "WINCHESTER",
+    "pu_state": "KY",
+    "pu_hours": "1300-1500",
+    "del_date": "2026-12-21",
+    "del_city": "RIVERSIDE",
+    "del_state": "CA",
+    "del_hours": "0400",
+    "equipment": "Van",
+    "weight_lbs": 9881,
+    "carrier_rate": 4600,
+    "updated_at": "2026-12-17T14:44:58.168997+00:00",
+    "lane": "WINCHESTER KY-RIVERSIDE CA"
   },
   {
     "pro": "51782",
