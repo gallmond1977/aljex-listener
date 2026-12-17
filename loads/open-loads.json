@@ -244,6 +244,23 @@
     "lane": "WINCHESTER KY-MOUNT STERLING IL"
   },
   {
+    "pro": "51854",
+    "status": "OPEN",
+    "pu_date": "2026-12-21",
+    "pu_city": "LAGRANGE",
+    "pu_state": "GA",
+    "pu_hours": "1200-1600",
+    "del_date": "2026-12-23",
+    "del_city": "LAGO VISTA",
+    "del_state": "TX",
+    "del_hours": "0830-1600",
+    "equipment": "Van",
+    "weight_lbs": 32000,
+    "carrier_rate": null,
+    "updated_at": "2026-12-17T17:22:09.619680+00:00",
+    "lane": "LAGRANGE GA-LAGO VISTA TX"
+  },
+  {
     "pro": "51797",
     "status": "OPEN",
     "pu_date": "2026-12-22",
