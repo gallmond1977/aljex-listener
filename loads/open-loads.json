@@ -192,23 +192,6 @@
     "lane": "WADESBORO NC-ATLANTA GA"
   },
   {
-    "pro": "51847",
-    "status": "OPEN",
-    "pu_date": "2026-12-17",
-    "pu_city": "COLUMBUS",
-    "pu_state": "GA",
-    "pu_hours": "0800-1200",
-    "del_date": "2026-12-17",
-    "del_city": "CHATTANOOGA",
-    "del_state": "TN",
-    "del_hours": "0800-1700",
-    "equipment": "Flatbed Hot Shot",
-    "weight_lbs": 12500,
-    "carrier_rate": 700,
-    "updated_at": "2026-12-17T13:03:45.755615+00:00",
-    "lane": "COLUMBUS GA-CHATTANOOGA TN"
-  },
-  {
     "pro": "51741",
     "status": "OPEN",
     "pu_date": "2026-12-18",
@@ -224,23 +207,6 @@
     "carrier_rate": 500,
     "updated_at": "2026-12-15T15:27:09.822809+00:00",
     "lane": "MARIETTA GA-SAVANNAH GA"
-  },
-  {
-    "pro": "51747",
-    "status": "OPEN",
-    "pu_date": "2026-12-18",
-    "pu_city": "WINCHESTER",
-    "pu_state": "KY",
-    "pu_hours": "1300-1500",
-    "del_date": "2026-12-21",
-    "del_city": "BREINIGSVILLE",
-    "del_state": "PA",
-    "del_hours": "0000",
-    "equipment": "Van",
-    "weight_lbs": 5820,
-    "carrier_rate": 2650,
-    "updated_at": "2026-12-17T13:21:30.200826+00:00",
-    "lane": "WINCHESTER KY-BREINIGSVILLE PA"
   },
   {
     "pro": "51772",
