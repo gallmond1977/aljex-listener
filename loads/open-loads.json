@@ -168,10 +168,10 @@
     "del_city": "MONTGOMERY",
     "del_state": "AL",
     "del_hours": "0800-1700",
-    "equipment": "26' Straight Box Truck",
+    "equipment": "Flatbed Hot Shot",
     "weight_lbs": 600,
-    "carrier_rate": 250,
-    "updated_at": "2026-12-17T20:05:24.147834+00:00",
+    "carrier_rate": 275,
+    "updated_at": "2026-12-17T20:33:26.254506+00:00",
     "lane": "COLUMBUS GA-MONTGOMERY AL"
   },
   {
