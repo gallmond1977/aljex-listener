@@ -124,6 +124,23 @@
     "lane": "BELCAMP MD-HILLSBORO OR"
   },
   {
+    "pro": "51853",
+    "status": "OPEN",
+    "pu_date": "2026-12-17",
+    "pu_city": "BELCAMP",
+    "pu_state": "MD",
+    "pu_hours": "1200-1500",
+    "del_date": "2026-12-21",
+    "del_city": "OAKLAND",
+    "del_state": "CA",
+    "del_hours": "0500-1200",
+    "equipment": "26' Straight Box Truck",
+    "weight_lbs": 7000,
+    "carrier_rate": 5000,
+    "updated_at": "2026-12-17T15:40:20.029858+00:00",
+    "lane": "BELCAMP MD-OAKLAND CA"
+  },
+  {
     "pro": "51776",
     "status": "OPEN",
     "pu_date": "2026-12-18",
@@ -529,7 +546,7 @@
     "equipment": "Van",
     "weight_lbs": 4735,
     "carrier_rate": 3000,
-    "updated_at": "2026-12-17T13:06:18.783730+00:00",
+    "updated_at": "2026-12-17T15:36:09.792998+00:00",
     "lane": "WINCHESTER KY-JACKSONVILLE FL"
   },
   {
