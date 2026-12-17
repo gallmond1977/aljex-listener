@@ -119,8 +119,8 @@
     "del_hours": "0500-1200",
     "equipment": "26' Straight Box Truck",
     "weight_lbs": 7000,
-    "carrier_rate": 4500,
-    "updated_at": "2026-12-17T15:57:34.348605+00:00",
+    "carrier_rate": 4800,
+    "updated_at": "2026-12-17T16:19:58.831692+00:00",
     "lane": "BELCAMP MD-OAKLAND CA"
   },
   {
@@ -278,6 +278,23 @@
     "lane": "WINCHESTER KY-MOUNT STERLING IL"
   },
   {
+    "pro": "51815",
+    "status": "OPEN",
+    "pu_date": "2026-12-22",
+    "pu_city": "WINCHESTER",
+    "pu_state": "KY",
+    "pu_hours": "1300-1500",
+    "del_date": "2026-12-23",
+    "del_city": "MOUNT STERLING",
+    "del_state": "IL",
+    "del_hours": "1430",
+    "equipment": "Van",
+    "weight_lbs": 15070,
+    "carrier_rate": 1600,
+    "updated_at": "2026-12-17T16:17:06.938017+00:00",
+    "lane": "WINCHESTER KY-MOUNT STERLING IL"
+  },
+  {
     "pro": "51817",
     "status": "OPEN",
     "pu_date": "2026-12-28",
@@ -293,23 +310,6 @@
     "carrier_rate": 3800,
     "updated_at": "2026-12-16T17:12:56.414413+00:00",
     "lane": "WINCHESTER KY-UXBRIDGE MA"
-  },
-  {
-    "pro": "51815",
-    "status": "OPEN",
-    "pu_date": "2026-12-29",
-    "pu_city": "WINCHESTER",
-    "pu_state": "KY",
-    "pu_hours": "1300-1500",
-    "del_date": "2026-12-30",
-    "del_city": "MOUNT STERLING",
-    "del_state": "IL",
-    "del_hours": "0800",
-    "equipment": "Van",
-    "weight_lbs": 15070,
-    "carrier_rate": null,
-    "updated_at": "2026-12-15T16:46:03.563668+00:00",
-    "lane": "WINCHESTER KY-MOUNT STERLING IL"
   },
   {
     "pro": "51816",
