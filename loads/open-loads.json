@@ -90,6 +90,23 @@
     "lane": "COLUMBUS GA-CITY OF INDUSTRY CA"
   },
   {
+    "pro": "51741",
+    "status": "OPEN",
+    "pu_date": "2026-12-18",
+    "pu_city": "MARIETTA",
+    "pu_state": "GA",
+    "pu_hours": "1400",
+    "del_date": "2026-12-19",
+    "del_city": "SAVANNAH",
+    "del_state": "GA",
+    "del_hours": "0800",
+    "equipment": "26' Straight Box Truck",
+    "weight_lbs": 4000,
+    "carrier_rate": 500,
+    "updated_at": "2026-12-17T20:27:13.538991+00:00",
+    "lane": "MARIETTA GA-SAVANNAH GA"
+  },
+  {
     "pro": "51776",
     "status": "OPEN",
     "pu_date": "2026-12-18",
@@ -136,8 +153,8 @@
     "del_hours": "0700-1200",
     "equipment": "Flatbed Hot Shot",
     "weight_lbs": 11300,
-    "carrier_rate": 600,
-    "updated_at": "2026-12-17T19:57:19.061599+00:00",
+    "carrier_rate": 650,
+    "updated_at": "2026-12-17T20:26:54.767453+00:00",
     "lane": "RICHMOND VA-CHARLOTTESVILLE VA"
   },
   {
@@ -208,7 +225,7 @@
     "equipment": "Van",
     "weight_lbs": 44000,
     "carrier_rate": 1500,
-    "updated_at": "2026-12-17T20:23:36.950289+00:00",
+    "updated_at": "2026-12-17T20:27:10.759109+00:00",
     "lane": "BUENA VISTA GA-RALEIGH NC"
   },
   {
