@@ -99,29 +99,12 @@
     "del_date": "2026-12-21",
     "del_city": "HILLSBORO",
     "del_state": "OR",
-    "del_hours": "CALL!",
+    "del_hours": "0800",
     "equipment": "26' Straight Box Truck",
     "weight_lbs": 7000,
     "carrier_rate": 4500,
-    "updated_at": "2026-12-17T15:40:33.394237+00:00",
+    "updated_at": "2026-12-17T16:51:44.544844+00:00",
     "lane": "BELCAMP MD-HILLSBORO OR"
-  },
-  {
-    "pro": "51853",
-    "status": "OPEN",
-    "pu_date": "2026-12-17",
-    "pu_city": "BELCAMP",
-    "pu_state": "MD",
-    "pu_hours": "1200-1500",
-    "del_date": "2026-12-21",
-    "del_city": "OAKLAND",
-    "del_state": "CA",
-    "del_hours": "0500-1200",
-    "equipment": "26' Straight Box Truck",
-    "weight_lbs": 7000,
-    "carrier_rate": 4800,
-    "updated_at": "2026-12-17T16:31:49.543018+00:00",
-    "lane": "BELCAMP MD-OAKLAND CA"
   },
   {
     "pro": "51776",
@@ -193,23 +176,6 @@
     "lane": "ROCKINGHAM NC-BELMONT NC"
   },
   {
-    "pro": "51781",
-    "status": "OPEN",
-    "pu_date": "2026-12-21",
-    "pu_city": "WINCHESTER",
-    "pu_state": "KY",
-    "pu_hours": "NEEDED",
-    "del_date": "2026-12-22",
-    "del_city": "BURLINGTON",
-    "del_state": "NJ",
-    "del_hours": "REQ",
-    "equipment": "Van",
-    "weight_lbs": 12000,
-    "carrier_rate": null,
-    "updated_at": "2026-12-17T12:45:06.473535+00:00",
-    "lane": "WINCHESTER KY-BURLINGTON NJ"
-  },
-  {
     "pro": "51783",
     "status": "OPEN",
     "pu_date": "2026-12-21",
@@ -223,7 +189,7 @@
     "equipment": "Van",
     "weight_lbs": 3800,
     "carrier_rate": 2900,
-    "updated_at": "2026-12-15T14:20:21.734273+00:00",
+    "updated_at": "2026-12-17T16:52:57.279798+00:00",
     "lane": "WINCHESTER KY-JACKSONVILLE FL"
   },
   {
