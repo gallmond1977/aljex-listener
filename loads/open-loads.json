@@ -141,23 +141,6 @@
     "lane": "DEMOPOLIS AL-CASSVILLE MO"
   },
   {
-    "pro": "51839",
-    "status": "OPEN",
-    "pu_date": "2026-12-17",
-    "pu_city": "WADESBORO",
-    "pu_state": "NC",
-    "pu_hours": "0730-1630",
-    "del_date": "2026-12-18",
-    "del_city": "ATLANTA",
-    "del_state": "GA",
-    "del_hours": "0800-1600",
-    "equipment": "Van",
-    "weight_lbs": 44000,
-    "carrier_rate": 900,
-    "updated_at": "2026-12-17T14:09:46.065069+00:00",
-    "lane": "WADESBORO NC-ATLANTA GA"
-  },
-  {
     "pro": "51840",
     "status": "OPEN",
     "pu_date": "2026-12-17",
@@ -734,6 +717,23 @@
     "weight_lbs": 44000,
     "carrier_rate": 900,
     "updated_at": "2026-12-17T13:21:29.611041+00:00",
+    "lane": "WADESBORO NC-ATLANTA GA"
+  },
+  {
+    "pro": "51839",
+    "status": "COVERED",
+    "pu_date": "2026-12-17",
+    "pu_city": "WADESBORO",
+    "pu_state": "NC",
+    "pu_hours": "0730-1630",
+    "del_date": "2026-12-18",
+    "del_city": "ATLANTA",
+    "del_state": "GA",
+    "del_hours": "0800-1600",
+    "equipment": "Van",
+    "weight_lbs": 44000,
+    "carrier_rate": 900,
+    "updated_at": "2026-12-17T14:11:57.261526+00:00",
     "lane": "WADESBORO NC-ATLANTA GA"
   },
   {
