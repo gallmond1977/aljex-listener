@@ -222,7 +222,7 @@
     "equipment": "26' Straight Box Truck",
     "weight_lbs": 4000,
     "carrier_rate": 1150,
-    "updated_at": "2026-12-10T15:02:18.453842+00:00",
+    "updated_at": "2026-12-17T13:18:38.076433+00:00",
     "lane": "MARIETTA GA-SPRINGDALE AR"
   },
   {
@@ -360,6 +360,24 @@
     "carrier_rate": 500,
     "updated_at": "2026-12-16T19:57:43.075960+00:00",
     "lane": "RICHMOND VA-CHARLOTTESVILLE VA"
+  },
+  {
+    "pro": "8890504",
+    "status": "OPEN",
+    "spot": true,
+    "pu_date": "2026-12-18",
+    "pu_city": "ROCKINGHAM",
+    "pu_state": "NC",
+    "pu_hours": "",
+    "del_date": "2026-12-18",
+    "del_city": "BELMONT",
+    "del_state": "NC",
+    "del_hours": "",
+    "equipment": "Van",
+    "weight_lbs": 40000,
+    "carrier_rate": 600,
+    "updated_at": "2026-12-17T13:16:57.786332+00:00",
+    "lane": "ROCKINGHAM NC-BELMONT NC"
   },
   {
     "pro": "51781",
