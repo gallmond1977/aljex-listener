@@ -273,8 +273,8 @@
     "del_hours": "1330",
     "equipment": "Van",
     "weight_lbs": 11192,
-    "carrier_rate": null,
-    "updated_at": "2026-12-17T16:25:09.522900+00:00",
+    "carrier_rate": 1600,
+    "updated_at": "2026-12-17T16:26:45.358059+00:00",
     "lane": "WINCHESTER KY-MOUNT STERLING IL"
   },
   {
@@ -308,7 +308,7 @@
     "equipment": "Van",
     "weight_lbs": 15070,
     "carrier_rate": 1600,
-    "updated_at": "2026-12-17T16:17:06.938017+00:00",
+    "updated_at": "2026-12-17T16:27:59.390761+00:00",
     "lane": "WINCHESTER KY-MOUNT STERLING IL"
   },
   {
