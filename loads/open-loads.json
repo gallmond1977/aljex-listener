@@ -90,23 +90,6 @@
     "lane": "COLUMBUS GA-CITY OF INDUSTRY CA"
   },
   {
-    "pro": "51746",
-    "status": "OPEN",
-    "pu_date": "2026-12-17",
-    "pu_city": "WINCHESTER",
-    "pu_state": "KY",
-    "pu_hours": "1300-1500",
-    "del_date": "2026-12-21",
-    "del_city": "RIVERSIDE",
-    "del_state": "CA",
-    "del_hours": "0330",
-    "equipment": "Van",
-    "weight_lbs": 9114,
-    "carrier_rate": 4300,
-    "updated_at": "2026-12-16T20:49:54.002284+00:00",
-    "lane": "WINCHESTER KY-RIVERSIDE CA"
-  },
-  {
     "pro": "51821",
     "status": "OPEN",
     "pu_date": "2026-12-17",
@@ -122,23 +105,6 @@
     "carrier_rate": 2200,
     "updated_at": "2026-12-17T13:40:49.220121+00:00",
     "lane": "OAKLAND TN-MIDLOTHIAN TX"
-  },
-  {
-    "pro": "51825",
-    "status": "OPEN",
-    "pu_date": "2026-12-17",
-    "pu_city": "DEMOPOLIS",
-    "pu_state": "AL",
-    "pu_hours": "0800-1500",
-    "del_date": "2026-12-18",
-    "del_city": "CASSVILLE",
-    "del_state": "MO",
-    "del_hours": "0700-1500",
-    "equipment": "Van",
-    "weight_lbs": 43446,
-    "carrier_rate": 1700,
-    "updated_at": "2026-12-17T15:14:28.649824+00:00",
-    "lane": "DEMOPOLIS AL-CASSVILLE MO"
   },
   {
     "pro": "51776",
@@ -548,23 +514,6 @@
     "carrier_rate": 3000,
     "updated_at": "2026-12-17T13:06:18.783730+00:00",
     "lane": "WINCHESTER KY-JACKSONVILLE FL"
-  },
-  {
-    "pro": "51772",
-    "status": "COVERED",
-    "pu_date": "2026-12-18",
-    "pu_city": "WINCHESTER",
-    "pu_state": "KY",
-    "pu_hours": "1300-1500",
-    "del_date": "2026-12-21",
-    "del_city": "RIVERSIDE",
-    "del_state": "CA",
-    "del_hours": "0400",
-    "equipment": "Van",
-    "weight_lbs": 9881,
-    "carrier_rate": 4600,
-    "updated_at": "2026-12-17T14:47:18.658901+00:00",
-    "lane": "WINCHESTER KY-RIVERSIDE CA"
   },
   {
     "pro": "51782",
