@@ -154,25 +154,8 @@
     "equipment": "Flatbed",
     "weight_lbs": 43500,
     "carrier_rate": 6200,
-    "updated_at": "2026-12-17T21:22:50.660671+00:00",
+    "updated_at": "2026-12-17T21:29:54.431260+00:00",
     "lane": "ROANOKE AL-CONCORD NH"
-  },
-  {
-    "pro": "51860",
-    "status": "OPEN",
-    "pu_date": "2026-12-18",
-    "pu_city": "BUENA VISTA",
-    "pu_state": "GA",
-    "pu_hours": "0730-1400",
-    "del_date": "2026-12-21",
-    "del_city": "RALEIGH",
-    "del_state": "NC",
-    "del_hours": "0700-1500",
-    "equipment": "Van",
-    "weight_lbs": 43500,
-    "carrier_rate": 1500,
-    "updated_at": "2026-12-17T21:25:14.652252+00:00",
-    "lane": "BUENA VISTA GA-RALEIGH NC"
   },
   {
     "pro": "8890504",
@@ -225,7 +208,7 @@
     "equipment": "Van",
     "weight_lbs": 44000,
     "carrier_rate": 1500,
-    "updated_at": "2026-12-17T20:27:10.759109+00:00",
+    "updated_at": "2026-12-17T21:28:52.511601+00:00",
     "lane": "BUENA VISTA GA-RALEIGH NC"
   },
   {
@@ -465,23 +448,6 @@
     "carrier_rate": 2600,
     "updated_at": "2026-12-11T12:51:52.462588+00:00",
     "lane": "WINCHESTER KY-BURLINGTON NJ"
-  },
-  {
-    "pro": "51750",
-    "status": "RELEASED",
-    "pu_date": "2026-12-10",
-    "pu_city": "BUENA VISTA",
-    "pu_state": "GA",
-    "pu_hours": "0730-1630",
-    "del_date": "2026-12-11",
-    "del_city": "RALEIGH",
-    "del_state": "NC",
-    "del_hours": "0700-1500",
-    "equipment": "Van",
-    "weight_lbs": 43500,
-    "carrier_rate": 1500,
-    "updated_at": "2026-12-11T14:43:41.901400+00:00",
-    "lane": "BUENA VISTA GA-RALEIGH NC"
   },
   {
     "pro": "51705",
