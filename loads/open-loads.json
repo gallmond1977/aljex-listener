@@ -120,7 +120,7 @@
     "equipment": "26' Straight Box Truck",
     "weight_lbs": 7000,
     "carrier_rate": 4500,
-    "updated_at": "2026-12-17T15:53:34.981644+00:00",
+    "updated_at": "2026-12-17T15:57:34.348605+00:00",
     "lane": "BELCAMP MD-OAKLAND CA"
   },
   {
@@ -466,7 +466,7 @@
   },
   {
     "pro": "51708",
-    "status": "DISPATCHED",
+    "status": "PICKUP",
     "pu_date": "2026-12-17",
     "pu_city": "WINCHESTER",
     "pu_state": "KY",
@@ -478,7 +478,7 @@
     "equipment": "Van",
     "weight_lbs": 4735,
     "carrier_rate": 3000,
-    "updated_at": "2026-12-17T15:36:09.792998+00:00",
+    "updated_at": "2026-12-17T15:55:58.040545+00:00",
     "lane": "WINCHESTER KY-JACKSONVILLE FL"
   },
   {
