@@ -158,6 +158,23 @@
     "lane": "ROANOKE AL-CONCORD NH"
   },
   {
+    "pro": "51861",
+    "status": "OPEN",
+    "pu_date": "2026-12-18",
+    "pu_city": "INMAN",
+    "pu_state": "SC",
+    "pu_hours": "",
+    "del_date": "2026-12-21",
+    "del_city": "OWENSBORO",
+    "del_state": "KY",
+    "del_hours": "0800-1600",
+    "equipment": "26' Straight Box Truck",
+    "weight_lbs": 2000,
+    "carrier_rate": 750,
+    "updated_at": "2026-12-17T21:49:27.926154+00:00",
+    "lane": "INMAN SC-OWENSBORO KY"
+  },
+  {
     "pro": "8890504",
     "status": "OPEN",
     "spot": true,
@@ -684,7 +701,7 @@
     "equipment": "Flatbed",
     "weight_lbs": 35000,
     "carrier_rate": 6400,
-    "updated_at": "2026-12-17T19:03:57.092538+00:00",
+    "updated_at": "2026-12-17T21:45:47.869716+00:00",
     "lane": "ROANOKE AL-WATERVILLE ME"
   },
   {
