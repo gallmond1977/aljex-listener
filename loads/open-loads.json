@@ -90,23 +90,6 @@
     "lane": "COLUMBUS GA-CITY OF INDUSTRY CA"
   },
   {
-    "pro": "51852",
-    "status": "OPEN",
-    "pu_date": "2026-12-17",
-    "pu_city": "BELCAMP",
-    "pu_state": "MD",
-    "pu_hours": "1200-1500",
-    "del_date": "2026-12-21",
-    "del_city": "HILLSBORO",
-    "del_state": "OR",
-    "del_hours": "0800",
-    "equipment": "26' Straight Box Truck",
-    "weight_lbs": 7000,
-    "carrier_rate": 4500,
-    "updated_at": "2026-12-17T17:39:45.805574+00:00",
-    "lane": "BELCAMP MD-HILLSBORO OR"
-  },
-  {
     "pro": "51747",
     "status": "OPEN",
     "pu_date": "2026-12-18",
@@ -259,6 +242,23 @@
     "carrier_rate": 1600,
     "updated_at": "2026-12-17T16:59:16.329129+00:00",
     "lane": "WINCHESTER KY-MOUNT STERLING IL"
+  },
+  {
+    "pro": "51852",
+    "status": "OPEN",
+    "pu_date": "2026-12-21",
+    "pu_city": "BELCAMP",
+    "pu_state": "MD",
+    "pu_hours": "1200-1500",
+    "del_date": "",
+    "del_city": "HILLSBORO",
+    "del_state": "OR",
+    "del_hours": "0800",
+    "equipment": "26' Straight Box Truck",
+    "weight_lbs": 7000,
+    "carrier_rate": 4500,
+    "updated_at": "2026-12-17T18:03:25.010571+00:00",
+    "lane": "BELCAMP MD-HILLSBORO OR"
   },
   {
     "pro": "51854",
