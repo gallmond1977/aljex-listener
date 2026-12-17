@@ -206,7 +206,7 @@
     "equipment": "Van",
     "weight_lbs": 12000,
     "carrier_rate": 2900,
-    "updated_at": "2026-12-15T15:05:05.352009+00:00",
+    "updated_at": "2026-12-17T16:56:47.445855+00:00",
     "lane": "WINCHESTER KY-JACKSONVILLE FL"
   },
   {
@@ -223,7 +223,7 @@
     "equipment": "Van",
     "weight_lbs": 4140,
     "carrier_rate": 2400,
-    "updated_at": "2026-12-15T16:23:16.439579+00:00",
+    "updated_at": "2026-12-17T16:58:18.734073+00:00",
     "lane": "WINCHESTER KY-BURLINGTON NJ"
   },
   {
@@ -240,7 +240,7 @@
     "equipment": "Van",
     "weight_lbs": 11192,
     "carrier_rate": 1600,
-    "updated_at": "2026-12-17T16:26:45.358059+00:00",
+    "updated_at": "2026-12-17T16:59:16.329129+00:00",
     "lane": "WINCHESTER KY-MOUNT STERLING IL"
   },
   {
