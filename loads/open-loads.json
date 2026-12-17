@@ -600,23 +600,6 @@
     "lane": "OAKLAND TN-MIDLOTHIAN TX"
   },
   {
-    "pro": "51530",
-    "status": "RELEASED",
-    "pu_date": "2026-12-09",
-    "pu_city": "WINCHESTER",
-    "pu_state": "KY",
-    "pu_hours": "0900-1130",
-    "del_date": "2026-12-09",
-    "del_city": "JOLIET",
-    "del_state": "IL",
-    "del_hours": "2130",
-    "equipment": "Van",
-    "weight_lbs": 14580,
-    "carrier_rate": 1200,
-    "updated_at": "2026-12-10T12:37:02.083356+00:00",
-    "lane": "WINCHESTER KY-JOLIET IL"
-  },
-  {
     "pro": "51566",
     "status": "RELEASED",
     "pu_date": "2026-12-10",
@@ -720,7 +703,7 @@
   },
   {
     "pro": "51789",
-    "status": "LOADED",
+    "status": "CONSIGNEE",
     "pu_date": "2026-12-14",
     "pu_city": "ROANOKE",
     "pu_state": "AL",
@@ -732,7 +715,7 @@
     "equipment": "Flatbed",
     "weight_lbs": 42000,
     "carrier_rate": 6000,
-    "updated_at": "2026-12-16T14:28:25.301858+00:00",
+    "updated_at": "2026-12-17T12:36:57.056694+00:00",
     "lane": "ROANOKE AL-WATERVILLE ME"
   },
   {
