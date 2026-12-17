@@ -103,7 +103,7 @@
     "equipment": "26' Straight Box Truck",
     "weight_lbs": 4000,
     "carrier_rate": 500,
-    "updated_at": "2026-12-17T20:27:13.538991+00:00",
+    "updated_at": "2026-12-17T20:53:41.405777+00:00",
     "lane": "MARIETTA GA-SAVANNAH GA"
   },
   {
@@ -141,21 +141,21 @@
     "lane": "LAREDO TX-HALEYVILLE AL"
   },
   {
-    "pro": "51834",
+    "pro": "51856",
     "status": "OPEN",
     "pu_date": "2026-12-18",
-    "pu_city": "RICHMOND",
-    "pu_state": "VA",
-    "pu_hours": "0700-0730",
-    "del_date": "2026-12-18",
-    "del_city": "CHARLOTTESVILLE",
-    "del_state": "VA",
-    "del_hours": "0700-1200",
-    "equipment": "Flatbed Hot Shot",
-    "weight_lbs": 11300,
-    "carrier_rate": 800,
-    "updated_at": "2026-12-17T20:48:15.897564+00:00",
-    "lane": "RICHMOND VA-CHARLOTTESVILLE VA"
+    "pu_city": "ROANOKE",
+    "pu_state": "AL",
+    "pu_hours": "0800-1400",
+    "del_date": "2026-12-24",
+    "del_city": "WATERVILLE",
+    "del_state": "ME",
+    "del_hours": "0730-1430",
+    "equipment": "Flatbed",
+    "weight_lbs": 43500,
+    "carrier_rate": null,
+    "updated_at": "2026-12-17T20:54:07.906042+00:00",
+    "lane": "ROANOKE AL-WATERVILLE ME"
   },
   {
     "pro": "8890504",
@@ -261,23 +261,6 @@
     "carrier_rate": 2400,
     "updated_at": "2026-12-17T16:58:18.734073+00:00",
     "lane": "WINCHESTER KY-BURLINGTON NJ"
-  },
-  {
-    "pro": "51816",
-    "status": "OPEN",
-    "pu_date": "2026-12-21",
-    "pu_city": "WINCHESTER",
-    "pu_state": "KY",
-    "pu_hours": "1300-1500",
-    "del_date": "2026-12-22",
-    "del_city": "MOUNT STERLING",
-    "del_state": "IL",
-    "del_hours": "1330",
-    "equipment": "Van",
-    "weight_lbs": 11192,
-    "carrier_rate": 1600,
-    "updated_at": "2026-12-17T16:59:16.329129+00:00",
-    "lane": "WINCHESTER KY-MOUNT STERLING IL"
   },
   {
     "pro": "51854",
@@ -450,6 +433,23 @@
     "lane": "WINCHESTER KY-UXBRIDGE MA"
   },
   {
+    "pro": "51748",
+    "status": "RELEASED",
+    "pu_date": "2026-12-11",
+    "pu_city": "ROANOKE",
+    "pu_state": "AL",
+    "pu_hours": "0800-1430",
+    "del_date": "2026-12-14",
+    "del_city": "WATERVILLE",
+    "del_state": "ME",
+    "del_hours": "0730-1430",
+    "equipment": "Flatbed",
+    "weight_lbs": 42000,
+    "carrier_rate": 6300,
+    "updated_at": "2026-12-15T17:47:46.049494+00:00",
+    "lane": "ROANOKE AL-WATERVILLE ME"
+  },
+  {
     "pro": "51730",
     "status": "RELEASED",
     "pu_date": "2026-12-14",
@@ -465,6 +465,40 @@
     "carrier_rate": 2000,
     "updated_at": "2026-12-16T15:11:02.796056+00:00",
     "lane": "WINCHESTER KY-MOUNT STERLING IL"
+  },
+  {
+    "pro": "51789",
+    "status": "RELEASED",
+    "pu_date": "2026-12-14",
+    "pu_city": "ROANOKE",
+    "pu_state": "AL",
+    "pu_hours": "0800-1430",
+    "del_date": "2026-12-17",
+    "del_city": "WATERVILLE",
+    "del_state": "ME",
+    "del_hours": "0730-1430",
+    "equipment": "Flatbed",
+    "weight_lbs": 42000,
+    "carrier_rate": 6000,
+    "updated_at": "2026-12-17T19:48:05.008788+00:00",
+    "lane": "ROANOKE AL-WATERVILLE ME"
+  },
+  {
+    "pro": "51806",
+    "status": "DELIVERED",
+    "pu_date": "2026-12-15",
+    "pu_city": "ROANOKE",
+    "pu_state": "AL",
+    "pu_hours": "0800-1400",
+    "del_date": "2026-12-17",
+    "del_city": "WATERVILLE",
+    "del_state": "ME",
+    "del_hours": "0730-1430",
+    "equipment": "Flatbed",
+    "weight_lbs": 42000,
+    "carrier_rate": 5800,
+    "updated_at": "2026-12-17T17:40:05.420917+00:00",
+    "lane": "ROANOKE AL-WATERVILLE ME"
   },
   {
     "pro": "51706",
@@ -499,6 +533,40 @@
     "carrier_rate": 3000,
     "updated_at": "2026-12-17T16:49:08.096880+00:00",
     "lane": "WINCHESTER KY-JACKSONVILLE FL"
+  },
+  {
+    "pro": "51809",
+    "status": "PICKUP",
+    "pu_date": "2026-12-17",
+    "pu_city": "ROANOKE",
+    "pu_state": "AL",
+    "pu_hours": "0800-1400",
+    "del_date": "2026-12-21",
+    "del_city": "WATERVILLE",
+    "del_state": "ME",
+    "del_hours": "0730-1430",
+    "equipment": "Flatbed",
+    "weight_lbs": 42000,
+    "carrier_rate": 6400,
+    "updated_at": "2026-12-17T19:13:45.205790+00:00",
+    "lane": "ROANOKE AL-WATERVILLE ME"
+  },
+  {
+    "pro": "51848",
+    "status": "PICKUP",
+    "pu_date": "2026-12-17",
+    "pu_city": "ROANOKE",
+    "pu_state": "AL",
+    "pu_hours": "0800-1400",
+    "del_date": "2026-12-21",
+    "del_city": "WATERVILLE",
+    "del_state": "ME",
+    "del_hours": "0730-1430",
+    "equipment": "Flatbed",
+    "weight_lbs": 35000,
+    "carrier_rate": 6400,
+    "updated_at": "2026-12-17T19:03:57.092538+00:00",
+    "lane": "ROANOKE AL-WATERVILLE ME"
   },
   {
     "pro": "51782",
@@ -549,6 +617,23 @@
     "weight_lbs": 2170,
     "carrier_rate": 1600,
     "updated_at": "2026-12-16T22:11:42.957598+00:00",
+    "lane": "WINCHESTER KY-MOUNT STERLING IL"
+  },
+  {
+    "pro": "51816",
+    "status": "COVERED",
+    "pu_date": "2026-12-21",
+    "pu_city": "WINCHESTER",
+    "pu_state": "KY",
+    "pu_hours": "1300-1500",
+    "del_date": "2026-12-22",
+    "del_city": "MOUNT STERLING",
+    "del_state": "IL",
+    "del_hours": "1330",
+    "equipment": "Van",
+    "weight_lbs": 11192,
+    "carrier_rate": 1650,
+    "updated_at": "2026-12-17T20:54:50.130659+00:00",
     "lane": "WINCHESTER KY-MOUNT STERLING IL"
   }
 ]
