@@ -141,6 +141,23 @@
     "lane": "ROANOKE AL-WATERVILLE ME"
   },
   {
+    "pro": "51858",
+    "status": "OPEN",
+    "pu_date": "2026-12-18",
+    "pu_city": "ROANOKE",
+    "pu_state": "AL",
+    "pu_hours": "0800-1400",
+    "del_date": "2026-12-22",
+    "del_city": "CONCORD",
+    "del_state": "NH",
+    "del_hours": "0730-1430",
+    "equipment": "Flatbed",
+    "weight_lbs": 35000,
+    "carrier_rate": 6200,
+    "updated_at": "2026-12-17T21:19:45.966588+00:00",
+    "lane": "ROANOKE AL-CONCORD NH"
+  },
+  {
     "pro": "8890504",
     "status": "OPEN",
     "spot": true,
@@ -297,6 +314,23 @@
     "lane": "WINCHESTER KY-MOUNT STERLING IL"
   },
   {
+    "pro": "51857",
+    "status": "OPEN",
+    "pu_date": "2026-12-22",
+    "pu_city": "COLUMBUS",
+    "pu_state": "GA",
+    "pu_hours": "1300",
+    "del_date": "2026-12-23",
+    "del_city": "MASON",
+    "del_state": "OH",
+    "del_hours": "0700",
+    "equipment": "Van",
+    "weight_lbs": 10500,
+    "carrier_rate": 1300,
+    "updated_at": "2026-12-17T21:20:39.838393+00:00",
+    "lane": "COLUMBUS GA-MASON OH"
+  },
+  {
     "pro": "51817",
     "status": "OPEN",
     "pu_date": "2026-12-28",
@@ -416,6 +450,23 @@
     "lane": "WINCHESTER KY-UXBRIDGE MA"
   },
   {
+    "pro": "51745",
+    "status": "RELEASED",
+    "pu_date": "2026-12-11",
+    "pu_city": "ROANOKE",
+    "pu_state": "AL",
+    "pu_hours": "0800-1430",
+    "del_date": "2026-12-15",
+    "del_city": "CONCORD",
+    "del_state": "NH",
+    "del_hours": "0730-1430",
+    "equipment": "Flatbed",
+    "weight_lbs": 42500,
+    "carrier_rate": 6200,
+    "updated_at": "2026-12-16T13:48:52.556553+00:00",
+    "lane": "ROANOKE AL-CONCORD NH"
+  },
+  {
     "pro": "51748",
     "status": "RELEASED",
     "pu_date": "2026-12-11",
@@ -467,6 +518,40 @@
     "lane": "ROANOKE AL-WATERVILLE ME"
   },
   {
+    "pro": "51790",
+    "status": "LOADED",
+    "pu_date": "2026-12-14",
+    "pu_city": "ROANOKE",
+    "pu_state": "AL",
+    "pu_hours": "0800-1430",
+    "del_date": "2026-12-16",
+    "del_city": "CONCORD",
+    "del_state": "NH",
+    "del_hours": "0730-1430",
+    "equipment": "Flatbed",
+    "weight_lbs": 42500,
+    "carrier_rate": 5700,
+    "updated_at": "2026-12-17T15:52:34.357716+00:00",
+    "lane": "ROANOKE AL-CONCORD NH"
+  },
+  {
+    "pro": "51800",
+    "status": "LOADED",
+    "pu_date": "2026-12-15",
+    "pu_city": "ROANOKE",
+    "pu_state": "AL",
+    "pu_hours": "0800-1500",
+    "del_date": "2026-12-17",
+    "del_city": "CONCORD",
+    "del_state": "NH",
+    "del_hours": "0730-1430",
+    "equipment": "Flatbed",
+    "weight_lbs": 42500,
+    "carrier_rate": 6000,
+    "updated_at": "2026-12-15T21:22:17.842271+00:00",
+    "lane": "ROANOKE AL-CONCORD NH"
+  },
+  {
     "pro": "51806",
     "status": "DELIVERED",
     "pu_date": "2026-12-15",
@@ -482,6 +567,23 @@
     "carrier_rate": 5800,
     "updated_at": "2026-12-17T17:40:05.420917+00:00",
     "lane": "ROANOKE AL-WATERVILLE ME"
+  },
+  {
+    "pro": "51808",
+    "status": "LOADED",
+    "pu_date": "2026-12-15",
+    "pu_city": "ROANOKE",
+    "pu_state": "AL",
+    "pu_hours": "0800-1400",
+    "del_date": "2026-12-17",
+    "del_city": "CONCORD",
+    "del_state": "NH",
+    "del_hours": "0730-1430",
+    "equipment": "Flatbed",
+    "weight_lbs": 42500,
+    "carrier_rate": 6000,
+    "updated_at": "2026-12-17T15:56:43.640800+00:00",
+    "lane": "ROANOKE AL-CONCORD NH"
   },
   {
     "pro": "51706",
@@ -533,6 +635,23 @@
     "carrier_rate": 6400,
     "updated_at": "2026-12-17T19:13:45.205790+00:00",
     "lane": "ROANOKE AL-WATERVILLE ME"
+  },
+  {
+    "pro": "51832",
+    "status": "PICKUP",
+    "pu_date": "2026-12-17",
+    "pu_city": "ROANOKE",
+    "pu_state": "AL",
+    "pu_hours": "0800-1400",
+    "del_date": "2026-12-22",
+    "del_city": "CONCORD",
+    "del_state": "NH",
+    "del_hours": "0730-1430",
+    "equipment": "Flatbed",
+    "weight_lbs": 35000,
+    "carrier_rate": 6700,
+    "updated_at": "2026-12-17T19:22:05.240364+00:00",
+    "lane": "ROANOKE AL-CONCORD NH"
   },
   {
     "pro": "51848",
