@@ -689,7 +689,7 @@
   },
   {
     "pro": "51848",
-    "status": "PICKUP",
+    "status": "LOADED",
     "pu_date": "2026-12-17",
     "pu_city": "ROANOKE",
     "pu_state": "AL",
@@ -701,7 +701,7 @@
     "equipment": "Flatbed",
     "weight_lbs": 35000,
     "carrier_rate": 6400,
-    "updated_at": "2026-12-17T21:45:47.869716+00:00",
+    "updated_at": "2026-12-17T23:31:42.922381+00:00",
     "lane": "ROANOKE AL-WATERVILLE ME"
   },
   {
