@@ -107,6 +107,23 @@
     "lane": "BELCAMP MD-HILLSBORO OR"
   },
   {
+    "pro": "51747",
+    "status": "OPEN",
+    "pu_date": "2026-12-18",
+    "pu_city": "WINCHESTER",
+    "pu_state": "KY",
+    "pu_hours": "1300-1500",
+    "del_date": "2026-12-21",
+    "del_city": "BREINIGSVILLE",
+    "del_state": "PA",
+    "del_hours": "0000",
+    "equipment": "Van",
+    "weight_lbs": 5820,
+    "carrier_rate": 2650,
+    "updated_at": "2026-12-17T17:29:05.191922+00:00",
+    "lane": "WINCHESTER KY-BREINIGSVILLE PA"
+  },
+  {
     "pro": "51776",
     "status": "OPEN",
     "pu_date": "2026-12-18",
@@ -256,8 +273,8 @@
     "del_hours": "0830-1600",
     "equipment": "Van",
     "weight_lbs": 32000,
-    "carrier_rate": null,
-    "updated_at": "2026-12-17T17:22:09.619680+00:00",
+    "carrier_rate": 2100,
+    "updated_at": "2026-12-17T17:25:33.263587+00:00",
     "lane": "LAGRANGE GA-LAGO VISTA TX"
   },
   {
