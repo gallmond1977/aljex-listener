@@ -102,9 +102,26 @@
     "del_hours": "0800-1400",
     "equipment": "Van Hazmat",
     "weight_lbs": 44900,
-    "carrier_rate": 2200,
-    "updated_at": "2026-12-17T13:40:49.220121+00:00",
+    "carrier_rate": 2400,
+    "updated_at": "2026-12-17T15:30:58.000780+00:00",
     "lane": "OAKLAND TN-MIDLOTHIAN TX"
+  },
+  {
+    "pro": "51852",
+    "status": "OPEN",
+    "pu_date": "2026-12-17",
+    "pu_city": "BELCAMP",
+    "pu_state": "MD",
+    "pu_hours": "1200-1500",
+    "del_date": "2026-12-21",
+    "del_city": "HILLSBORO",
+    "del_state": "OR",
+    "del_hours": "CALL!",
+    "equipment": "26' Straight Box Truck",
+    "weight_lbs": 5000,
+    "carrier_rate": 4500,
+    "updated_at": "2026-12-17T15:34:51.306487+00:00",
+    "lane": "BELCAMP MD-HILLSBORO OR"
   },
   {
     "pro": "51776",
