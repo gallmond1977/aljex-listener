@@ -90,23 +90,6 @@
     "lane": "COLUMBUS GA-CITY OF INDUSTRY CA"
   },
   {
-    "pro": "51852",
-    "status": "OPEN",
-    "pu_date": "2026-12-17",
-    "pu_city": "BELCAMP",
-    "pu_state": "MD",
-    "pu_hours": "1200-1700",
-    "del_date": "2026-12-21",
-    "del_city": "HILLSBORO",
-    "del_state": "OR",
-    "del_hours": "0800-1000",
-    "equipment": "26' Straight Box Truck",
-    "weight_lbs": 7000,
-    "carrier_rate": 5000,
-    "updated_at": "2026-12-17T18:40:23.683704+00:00",
-    "lane": "BELCAMP MD-HILLSBORO OR"
-  },
-  {
     "pro": "51776",
     "status": "OPEN",
     "pu_date": "2026-12-18",
