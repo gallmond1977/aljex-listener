@@ -90,23 +90,6 @@
     "lane": "COLUMBUS GA-CITY OF INDUSTRY CA"
   },
   {
-    "pro": "51747",
-    "status": "OPEN",
-    "pu_date": "2026-12-18",
-    "pu_city": "WINCHESTER",
-    "pu_state": "KY",
-    "pu_hours": "1300-1500",
-    "del_date": "2026-12-21",
-    "del_city": "BREINIGSVILLE",
-    "del_state": "PA",
-    "del_hours": "0000",
-    "equipment": "Van",
-    "weight_lbs": 5820,
-    "carrier_rate": 2650,
-    "updated_at": "2026-12-17T17:32:30.408625+00:00",
-    "lane": "WINCHESTER KY-BREINIGSVILLE PA"
-  },
-  {
     "pro": "51776",
     "status": "OPEN",
     "pu_date": "2026-12-18",
