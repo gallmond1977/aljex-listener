@@ -154,7 +154,7 @@
     "equipment": "Flatbed",
     "weight_lbs": 43500,
     "carrier_rate": null,
-    "updated_at": "2026-12-17T20:54:07.906042+00:00",
+    "updated_at": "2026-12-17T20:57:00.990554+00:00",
     "lane": "ROANOKE AL-WATERVILLE ME"
   },
   {
@@ -633,7 +633,7 @@
     "equipment": "Van",
     "weight_lbs": 11192,
     "carrier_rate": 1650,
-    "updated_at": "2026-12-17T20:54:50.130659+00:00",
+    "updated_at": "2026-12-17T20:57:22.526621+00:00",
     "lane": "WINCHESTER KY-MOUNT STERLING IL"
   }
 ]
