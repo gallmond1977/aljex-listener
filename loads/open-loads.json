@@ -119,8 +119,8 @@
     "del_hours": "0500-1200",
     "equipment": "26' Straight Box Truck",
     "weight_lbs": 7000,
-    "carrier_rate": 5000,
-    "updated_at": "2026-12-17T15:40:20.029858+00:00",
+    "carrier_rate": 4500,
+    "updated_at": "2026-12-17T15:53:34.981644+00:00",
     "lane": "BELCAMP MD-OAKLAND CA"
   },
   {
@@ -156,23 +156,6 @@
     "carrier_rate": 1800,
     "updated_at": "2026-12-14T21:23:33.293099+00:00",
     "lane": "LAREDO TX-HALEYVILLE AL"
-  },
-  {
-    "pro": "51826",
-    "status": "OPEN",
-    "pu_date": "2026-12-18",
-    "pu_city": "WINCHESTER",
-    "pu_state": "KY",
-    "pu_hours": "0900-1100",
-    "del_date": "2026-12-18",
-    "del_city": "JOLIET",
-    "del_state": "IL",
-    "del_hours": "2130",
-    "equipment": "Van",
-    "weight_lbs": 11280,
-    "carrier_rate": 1000,
-    "updated_at": "2026-12-15T20:56:49.223742+00:00",
-    "lane": "WINCHESTER KY-JOLIET IL"
   },
   {
     "pro": "51834",
@@ -463,23 +446,6 @@
     "carrier_rate": 2000,
     "updated_at": "2026-12-16T15:11:02.796056+00:00",
     "lane": "WINCHESTER KY-MOUNT STERLING IL"
-  },
-  {
-    "pro": "51749",
-    "status": "RELEASED",
-    "pu_date": "2026-12-14",
-    "pu_city": "WINCHESTER",
-    "pu_state": "KY",
-    "pu_hours": "0900-1100",
-    "del_date": "2026-12-14",
-    "del_city": "JOLIET",
-    "del_state": "IL",
-    "del_hours": "2130",
-    "equipment": "Van",
-    "weight_lbs": 11280,
-    "carrier_rate": 1200,
-    "updated_at": "2026-12-15T12:55:13.599054+00:00",
-    "lane": "WINCHESTER KY-JOLIET IL"
   },
   {
     "pro": "51706",
