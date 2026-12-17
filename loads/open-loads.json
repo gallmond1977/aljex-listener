@@ -107,23 +107,6 @@
     "lane": "WINCHESTER KY-RIVERSIDE CA"
   },
   {
-    "pro": "51809",
-    "status": "OPEN",
-    "pu_date": "2026-12-17",
-    "pu_city": "ROANOKE",
-    "pu_state": "AL",
-    "pu_hours": "0800-1400",
-    "del_date": "2026-12-21",
-    "del_city": "WATERVILLE",
-    "del_state": "ME",
-    "del_hours": "0730-1430",
-    "equipment": "Flatbed",
-    "weight_lbs": 42000,
-    "carrier_rate": 6400,
-    "updated_at": "2026-12-16T20:51:25.347638+00:00",
-    "lane": "ROANOKE AL-WATERVILLE ME"
-  },
-  {
     "pro": "51821",
     "status": "OPEN",
     "pu_date": "2026-12-17",
@@ -136,8 +119,8 @@
     "del_hours": "0800-1400",
     "equipment": "Van Hazmat",
     "weight_lbs": 44900,
-    "carrier_rate": 2000,
-    "updated_at": "2026-12-16T20:33:44.643301+00:00",
+    "carrier_rate": 2200,
+    "updated_at": "2026-12-17T13:39:51.756347+00:00",
     "lane": "OAKLAND TN-MIDLOTHIAN TX"
   },
   {
@@ -325,7 +308,7 @@
     "equipment": "Van",
     "weight_lbs": 40000,
     "carrier_rate": 600,
-    "updated_at": "2026-12-17T13:16:57.786332+00:00",
+    "updated_at": "2026-12-17T13:36:01.323000+00:00",
     "lane": "ROCKINGHAM NC-BELMONT NC"
   },
   {
@@ -601,23 +584,6 @@
     "lane": "WINCHESTER KY-UXBRIDGE MA"
   },
   {
-    "pro": "51748",
-    "status": "RELEASED",
-    "pu_date": "2026-12-11",
-    "pu_city": "ROANOKE",
-    "pu_state": "AL",
-    "pu_hours": "0800-1430",
-    "del_date": "2026-12-14",
-    "del_city": "WATERVILLE",
-    "del_state": "ME",
-    "del_hours": "0730-1430",
-    "equipment": "Flatbed",
-    "weight_lbs": 42000,
-    "carrier_rate": 6300,
-    "updated_at": "2026-12-15T17:47:46.049494+00:00",
-    "lane": "ROANOKE AL-WATERVILLE ME"
-  },
-  {
     "pro": "51730",
     "status": "RELEASED",
     "pu_date": "2026-12-14",
@@ -669,23 +635,6 @@
     "lane": "WADESBORO NC-ATLANTA GA"
   },
   {
-    "pro": "51789",
-    "status": "CONSIGNEE",
-    "pu_date": "2026-12-14",
-    "pu_city": "ROANOKE",
-    "pu_state": "AL",
-    "pu_hours": "0800-1430",
-    "del_date": "2026-12-16",
-    "del_city": "WATERVILLE",
-    "del_state": "ME",
-    "del_hours": "0730-1430",
-    "equipment": "Flatbed",
-    "weight_lbs": 42000,
-    "carrier_rate": 6000,
-    "updated_at": "2026-12-17T12:41:40.569956+00:00",
-    "lane": "ROANOKE AL-WATERVILLE ME"
-  },
-  {
     "pro": "51792",
     "status": "RELEASED",
     "pu_date": "2026-12-14",
@@ -735,23 +684,6 @@
     "carrier_rate": 900,
     "updated_at": "2026-12-16T14:27:07.527285+00:00",
     "lane": "WADESBORO NC-ATLANTA GA"
-  },
-  {
-    "pro": "51806",
-    "status": "LOADED",
-    "pu_date": "2026-12-15",
-    "pu_city": "ROANOKE",
-    "pu_state": "AL",
-    "pu_hours": "0800-1400",
-    "del_date": "2026-12-17",
-    "del_city": "WATERVILLE",
-    "del_state": "ME",
-    "del_hours": "0730-1430",
-    "equipment": "Flatbed",
-    "weight_lbs": 42000,
-    "carrier_rate": 5800,
-    "updated_at": "2026-12-15T23:15:52.036563+00:00",
-    "lane": "ROANOKE AL-WATERVILLE ME"
   },
   {
     "pro": "51706",
@@ -820,23 +752,6 @@
     "carrier_rate": 900,
     "updated_at": "2026-12-17T13:21:29.611041+00:00",
     "lane": "WADESBORO NC-ATLANTA GA"
-  },
-  {
-    "pro": "51848",
-    "status": "COVERED",
-    "pu_date": "2026-12-17",
-    "pu_city": "ROANOKE",
-    "pu_state": "AL",
-    "pu_hours": "0800-1400",
-    "del_date": "2026-12-21",
-    "del_city": "WATERVILLE",
-    "del_state": "ME",
-    "del_hours": "0730-1430",
-    "equipment": "Flatbed",
-    "weight_lbs": 35000,
-    "carrier_rate": 6400,
-    "updated_at": "2026-12-16T20:45:04.373666+00:00",
-    "lane": "ROANOKE AL-WATERVILLE ME"
   },
   {
     "pro": "51782",
