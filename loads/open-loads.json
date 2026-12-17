@@ -90,23 +90,6 @@
     "lane": "COLUMBUS GA-CITY OF INDUSTRY CA"
   },
   {
-    "pro": "51741",
-    "status": "OPEN",
-    "pu_date": "2026-12-18",
-    "pu_city": "MARIETTA",
-    "pu_state": "GA",
-    "pu_hours": "1400",
-    "del_date": "2026-12-19",
-    "del_city": "SAVANNAH",
-    "del_state": "GA",
-    "del_hours": "0800",
-    "equipment": "26' Straight Box Truck",
-    "weight_lbs": 4000,
-    "carrier_rate": 500,
-    "updated_at": "2026-12-17T20:53:41.405777+00:00",
-    "lane": "MARIETTA GA-SAVANNAH GA"
-  },
-  {
     "pro": "51776",
     "status": "OPEN",
     "pu_date": "2026-12-18",
@@ -633,7 +616,7 @@
     "equipment": "Van",
     "weight_lbs": 11192,
     "carrier_rate": 1650,
-    "updated_at": "2026-12-17T20:57:22.526621+00:00",
+    "updated_at": "2026-12-17T21:01:47.532383+00:00",
     "lane": "WINCHESTER KY-MOUNT STERLING IL"
   }
 ]
