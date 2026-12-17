@@ -375,7 +375,7 @@
     "equipment": "Van",
     "weight_lbs": 12000,
     "carrier_rate": null,
-    "updated_at": "2026-12-15T16:00:19.671951+00:00",
+    "updated_at": "2026-12-17T12:45:06.473535+00:00",
     "lane": "WINCHESTER KY-BURLINGTON NJ"
   },
   {
@@ -715,7 +715,7 @@
     "equipment": "Flatbed",
     "weight_lbs": 42000,
     "carrier_rate": 6000,
-    "updated_at": "2026-12-17T12:36:57.056694+00:00",
+    "updated_at": "2026-12-17T12:41:40.569956+00:00",
     "lane": "ROANOKE AL-WATERVILLE ME"
   },
   {
