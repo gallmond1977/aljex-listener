@@ -152,7 +152,7 @@
     "equipment": "Van",
     "weight_lbs": 12000,
     "carrier_rate": 2400,
-    "updated_at": "2026-12-18T12:46:32.651264+00:00",
+    "updated_at": "2026-12-18T12:52:28.589835+00:00",
     "lane": "WINCHESTER KY-BURLINGTON NJ"
   },
   {
@@ -326,6 +326,23 @@
     "lane": "WINCHESTER KY-BURLINGTON NJ"
   },
   {
+    "pro": "51862",
+    "status": "OPEN",
+    "pu_date": "2026-12-30",
+    "pu_city": "WINCHESTER",
+    "pu_state": "KY",
+    "pu_hours": "1300-1400",
+    "del_date": "2026-12-31",
+    "del_city": "JACKSONVILLE",
+    "del_state": "FL",
+    "del_hours": "REQ",
+    "equipment": "Van",
+    "weight_lbs": 4534,
+    "carrier_rate": null,
+    "updated_at": "2026-12-18T12:54:36.719099+00:00",
+    "lane": "WINCHESTER KY-JACKSONVILLE FL"
+  },
+  {
     "pro": "51711",
     "status": "OPEN",
     "pu_date": "2027-01-04",
@@ -375,23 +392,6 @@
     "carrier_rate": 4300,
     "updated_at": "2026-12-14T14:20:30.354222+00:00",
     "lane": "MOUNT STERLING KY-MIRA LOMA CA"
-  },
-  {
-    "pro": "51566",
-    "status": "RELEASED",
-    "pu_date": "2026-12-10",
-    "pu_city": "WINCHESTER",
-    "pu_state": "KY",
-    "pu_hours": "1300",
-    "del_date": "2026-12-11",
-    "del_city": "BURLINGTON",
-    "del_state": "NJ",
-    "del_hours": "0400",
-    "equipment": "Van",
-    "weight_lbs": 15149,
-    "carrier_rate": 2600,
-    "updated_at": "2026-12-11T12:51:52.462588+00:00",
-    "lane": "WINCHESTER KY-BURLINGTON NJ"
   },
   {
     "pro": "51705",
@@ -599,7 +599,7 @@
   },
   {
     "pro": "51832",
-    "status": "PICKUP",
+    "status": "LOADED",
     "pu_date": "2026-12-17",
     "pu_city": "ROANOKE",
     "pu_state": "AL",
@@ -611,7 +611,7 @@
     "equipment": "Flatbed",
     "weight_lbs": 35000,
     "carrier_rate": 6700,
-    "updated_at": "2026-12-17T19:22:05.240364+00:00",
+    "updated_at": "2026-12-18T12:54:23.370976+00:00",
     "lane": "ROANOKE AL-CONCORD NH"
   },
   {
