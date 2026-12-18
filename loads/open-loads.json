@@ -30,7 +30,7 @@
     "equipment": "Flatbed",
     "weight_lbs": 43500,
     "carrier_rate": 6200,
-    "updated_at": "2026-12-17T21:38:26.000160+00:00",
+    "updated_at": "2026-12-18T14:29:00.500168+00:00",
     "lane": "ROANOKE AL-CONCORD NH"
   },
   {
@@ -615,7 +615,7 @@
   },
   {
     "pro": "51782",
-    "status": "PICKUP",
+    "status": "LOADED",
     "pu_date": "2026-12-18",
     "pu_city": "WINCHESTER",
     "pu_state": "KY",
@@ -627,7 +627,7 @@
     "equipment": "Van",
     "weight_lbs": 4000,
     "carrier_rate": 3800,
-    "updated_at": "2026-12-18T13:48:58.425817+00:00",
+    "updated_at": "2026-12-18T14:28:32.043262+00:00",
     "lane": "WINCHESTER KY-UXBRIDGE MA"
   },
   {
