@@ -13,25 +13,8 @@
     "equipment": "Flatbed",
     "weight_lbs": 43500,
     "carrier_rate": 6200,
-    "updated_at": "2026-12-18T14:48:23.033708+00:00",
+    "updated_at": "2026-12-18T14:53:17.794549+00:00",
     "lane": "ROANOKE AL-WATERVILLE ME"
-  },
-  {
-    "pro": "51861",
-    "status": "OPEN",
-    "pu_date": "2026-12-18",
-    "pu_city": "INMAN",
-    "pu_state": "SC",
-    "pu_hours": "0800-1400",
-    "del_date": "2026-12-21",
-    "del_city": "OWENSBORO",
-    "del_state": "KY",
-    "del_hours": "0800-1600",
-    "equipment": "26' Straight Box Truck",
-    "weight_lbs": 4500,
-    "carrier_rate": 850,
-    "updated_at": "2026-12-18T14:49:51.176972+00:00",
-    "lane": "INMAN SC-OWENSBORO KY"
   },
   {
     "pro": "8890504",
