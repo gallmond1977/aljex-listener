@@ -525,7 +525,7 @@
     "equipment": "Flatbed",
     "weight_lbs": 42500,
     "carrier_rate": 6000,
-    "updated_at": "2026-12-17T15:56:43.640800+00:00",
+    "updated_at": "2026-12-18T13:46:51.496973+00:00",
     "lane": "ROANOKE AL-CONCORD NH"
   },
   {
@@ -627,7 +627,7 @@
     "equipment": "Van",
     "weight_lbs": 4000,
     "carrier_rate": 3800,
-    "updated_at": "2026-12-18T13:33:23.042521+00:00",
+    "updated_at": "2026-12-18T13:48:58.425817+00:00",
     "lane": "WINCHESTER KY-UXBRIDGE MA"
   },
   {
@@ -644,7 +644,7 @@
     "equipment": "Van",
     "weight_lbs": 12000,
     "carrier_rate": 4000,
-    "updated_at": "2026-12-18T13:45:23.948005+00:00",
+    "updated_at": "2026-12-18T13:45:41.642671+00:00",
     "lane": "WINCHESTER KY-UXBRIDGE MA"
   },
   {
