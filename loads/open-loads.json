@@ -219,7 +219,7 @@
     "equipment": "26' Straight Box Truck",
     "weight_lbs": 1100,
     "carrier_rate": 1400,
-    "updated_at": "2026-12-18T14:34:53.081908+00:00",
+    "updated_at": "2026-12-18T14:37:19.292677+00:00",
     "lane": "VILLA RICA GA-MIAMI FL"
   },
   {
@@ -334,11 +334,11 @@
     "del_date": "2026-12-30",
     "del_city": "JACKSONVILLE",
     "del_state": "FL",
-    "del_hours": "REQ",
+    "del_hours": "0900",
     "equipment": "Van",
     "weight_lbs": 4534,
-    "carrier_rate": null,
-    "updated_at": "2026-12-18T12:59:58.909509+00:00",
+    "carrier_rate": 2900,
+    "updated_at": "2026-12-18T14:37:57.856233+00:00",
     "lane": "WINCHESTER KY-JACKSONVILLE FL"
   },
   {
