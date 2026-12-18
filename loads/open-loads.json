@@ -68,23 +68,6 @@
     "lane": "INMAN SC-OWENSBORO KY"
   },
   {
-    "pro": "51863",
-    "status": "OPEN",
-    "pu_date": "2026-12-18",
-    "pu_city": "CLARENCE",
-    "pu_state": "NY",
-    "pu_hours": "0900-1500",
-    "del_date": "2026-12-21",
-    "del_city": "BELCAMP",
-    "del_state": "MD",
-    "del_hours": "0700-1500",
-    "equipment": "26' Straight Box Truck",
-    "weight_lbs": 1000,
-    "carrier_rate": 800,
-    "updated_at": "2026-12-18T13:44:07.214782+00:00",
-    "lane": "CLARENCE NY-BELCAMP MD"
-  },
-  {
     "pro": "8890504",
     "status": "OPEN",
     "spot": true,
@@ -221,6 +204,23 @@
     "carrier_rate": 2100,
     "updated_at": "2026-12-17T18:26:12.060622+00:00",
     "lane": "LAGRANGE GA-LAGO VISTA TX"
+  },
+  {
+    "pro": "51863",
+    "status": "OPEN",
+    "pu_date": "2026-12-21",
+    "pu_city": "CLARENCE",
+    "pu_state": "NY",
+    "pu_hours": "0900-1500",
+    "del_date": "2026-12-22",
+    "del_city": "BELCAMP",
+    "del_state": "MD",
+    "del_hours": "0700-1500",
+    "equipment": "26' Straight Box Truck",
+    "weight_lbs": 1000,
+    "carrier_rate": 800,
+    "updated_at": "2026-12-18T13:54:39.358420+00:00",
+    "lane": "CLARENCE NY-BELCAMP MD"
   },
   {
     "pro": "51797",
