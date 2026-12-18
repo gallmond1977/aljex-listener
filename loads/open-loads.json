@@ -547,7 +547,7 @@
   },
   {
     "pro": "51708",
-    "status": "LOADED",
+    "status": "CONSIGNEE",
     "pu_date": "2026-12-17",
     "pu_city": "WINCHESTER",
     "pu_state": "KY",
@@ -559,7 +559,7 @@
     "equipment": "Van",
     "weight_lbs": 4735,
     "carrier_rate": 3000,
-    "updated_at": "2026-12-17T16:49:08.096880+00:00",
+    "updated_at": "2026-12-18T14:04:35.085348+00:00",
     "lane": "WINCHESTER KY-JACKSONVILLE FL"
   },
   {
