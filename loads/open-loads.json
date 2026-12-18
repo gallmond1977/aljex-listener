@@ -39,15 +39,15 @@
     "pu_date": "2026-12-18",
     "pu_city": "INMAN",
     "pu_state": "SC",
-    "pu_hours": "",
+    "pu_hours": "0800-1400",
     "del_date": "2026-12-21",
     "del_city": "OWENSBORO",
     "del_state": "KY",
     "del_hours": "0800-1600",
     "equipment": "26' Straight Box Truck",
-    "weight_lbs": 2000,
+    "weight_lbs": 4500,
     "carrier_rate": 750,
-    "updated_at": "2026-12-18T13:29:44.189862+00:00",
+    "updated_at": "2026-12-18T13:33:44.757482+00:00",
     "lane": "INMAN SC-OWENSBORO KY"
   },
   {
@@ -581,7 +581,7 @@
   },
   {
     "pro": "51782",
-    "status": "COVERED",
+    "status": "PICKUP",
     "pu_date": "2026-12-18",
     "pu_city": "WINCHESTER",
     "pu_state": "KY",
@@ -593,7 +593,7 @@
     "equipment": "Van",
     "weight_lbs": 4000,
     "carrier_rate": 3800,
-    "updated_at": "2026-12-15T15:58:02.936108+00:00",
+    "updated_at": "2026-12-18T13:33:23.042521+00:00",
     "lane": "WINCHESTER KY-UXBRIDGE MA"
   },
   {
