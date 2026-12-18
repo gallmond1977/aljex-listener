@@ -17,23 +17,6 @@
     "lane": "MOUNT STERLING KY-MIRA LOMA CA"
   },
   {
-    "pro": "51804",
-    "status": "OPEN",
-    "pu_date": "2026-12-18",
-    "pu_city": "LAREDO",
-    "pu_state": "TX",
-    "pu_hours": "",
-    "del_date": "2026-12-21",
-    "del_city": "HALEYVILLE",
-    "del_state": "AL",
-    "del_hours": "0800-1200",
-    "equipment": "26' Straight Box Truck",
-    "weight_lbs": 6000,
-    "carrier_rate": 1800,
-    "updated_at": "2026-12-14T21:23:33.293099+00:00",
-    "lane": "LAREDO TX-HALEYVILLE AL"
-  },
-  {
     "pro": "51856",
     "status": "OPEN",
     "pu_date": "2026-12-18",
@@ -205,6 +188,23 @@
     "carrier_rate": 2400,
     "updated_at": "2026-12-18T13:01:35.221588+00:00",
     "lane": "WINCHESTER KY-BURLINGTON NJ"
+  },
+  {
+    "pro": "51804",
+    "status": "OPEN",
+    "pu_date": "2026-12-21",
+    "pu_city": "LAREDO",
+    "pu_state": "TX",
+    "pu_hours": "",
+    "del_date": "",
+    "del_city": "HALEYVILLE",
+    "del_state": "AL",
+    "del_hours": "0800-1200",
+    "equipment": "26' Straight Box Truck",
+    "weight_lbs": 6000,
+    "carrier_rate": 1800,
+    "updated_at": "2026-12-18T13:15:43.662902+00:00",
+    "lane": "LAREDO TX-HALEYVILLE AL"
   },
   {
     "pro": "51854",
