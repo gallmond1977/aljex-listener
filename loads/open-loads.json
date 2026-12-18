@@ -117,7 +117,7 @@
     "equipment": "Conestoga",
     "weight_lbs": 44000,
     "carrier_rate": 5000,
-    "updated_at": "2026-12-17T19:15:00.076356+00:00",
+    "updated_at": "2026-12-18T13:04:17.909542+00:00",
     "lane": "WHITEHALL NY-HOLLYWOOD FL"
   },
   {
@@ -152,7 +152,7 @@
     "equipment": "Van",
     "weight_lbs": 12000,
     "carrier_rate": 2400,
-    "updated_at": "2026-12-18T12:58:46.298972+00:00",
+    "updated_at": "2026-12-18T13:01:36.813179+00:00",
     "lane": "WINCHESTER KY-BURLINGTON NJ"
   },
   {
@@ -203,7 +203,7 @@
     "equipment": "Van",
     "weight_lbs": 4140,
     "carrier_rate": 2400,
-    "updated_at": "2026-12-17T16:58:18.734073+00:00",
+    "updated_at": "2026-12-18T13:01:35.221588+00:00",
     "lane": "WINCHESTER KY-BURLINGTON NJ"
   },
   {
@@ -509,7 +509,7 @@
     "equipment": "Flatbed",
     "weight_lbs": 42500,
     "carrier_rate": 6000,
-    "updated_at": "2026-12-15T21:22:17.842271+00:00",
+    "updated_at": "2026-12-18T13:02:27.017028+00:00",
     "lane": "ROANOKE AL-CONCORD NH"
   },
   {
