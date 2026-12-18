@@ -48,8 +48,8 @@
     "del_hours": "0800",
     "equipment": "Van",
     "weight_lbs": 12000,
-    "carrier_rate": 2400,
-    "updated_at": "2026-12-18T13:01:36.813179+00:00",
+    "carrier_rate": 2500,
+    "updated_at": "2026-12-18T20:07:55.917178+00:00",
     "lane": "WINCHESTER KY-BURLINGTON NJ"
   },
   {
@@ -82,8 +82,8 @@
     "del_hours": "0700",
     "equipment": "Van",
     "weight_lbs": 4140,
-    "carrier_rate": 2400,
-    "updated_at": "2026-12-18T13:01:35.221588+00:00",
+    "carrier_rate": 2500,
+    "updated_at": "2026-12-18T20:07:53.894944+00:00",
     "lane": "WINCHESTER KY-BURLINGTON NJ"
   },
   {
@@ -253,7 +253,7 @@
     "equipment": "Van",
     "weight_lbs": 4534,
     "carrier_rate": 2900,
-    "updated_at": "2026-12-18T15:14:45.622279+00:00",
+    "updated_at": "2026-12-18T20:06:26.414500+00:00",
     "lane": "WINCHESTER KY-JACKSONVILLE FL"
   },
   {
@@ -406,7 +406,7 @@
     "equipment": "Van",
     "weight_lbs": 4000,
     "carrier_rate": 3800,
-    "updated_at": "2026-12-18T16:52:49.781641+00:00",
+    "updated_at": "2026-12-18T20:07:10.836646+00:00",
     "lane": "WINCHESTER KY-UXBRIDGE MA"
   },
   {
