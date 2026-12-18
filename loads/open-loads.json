@@ -134,7 +134,7 @@
     "equipment": "Van",
     "weight_lbs": 32000,
     "carrier_rate": 2200,
-    "updated_at": "2026-12-18T14:55:19.799430+00:00",
+    "updated_at": "2026-12-18T15:50:24.850477+00:00",
     "lane": "LAGRANGE GA-LAGO VISTA TX"
   },
   {
@@ -406,7 +406,7 @@
     "equipment": "Van",
     "weight_lbs": 9881,
     "carrier_rate": 4600,
-    "updated_at": "2026-12-18T15:08:14.098244+00:00",
+    "updated_at": "2026-12-18T15:53:43.242921+00:00",
     "lane": "WINCHESTER KY-RIVERSIDE CA"
   },
   {
