@@ -1,22 +1,5 @@
 [
   {
-    "pro": "51776",
-    "status": "OPEN",
-    "pu_date": "2026-12-18",
-    "pu_city": "MOUNT STERLING",
-    "pu_state": "KY",
-    "pu_hours": "1300",
-    "del_date": "2026-12-21",
-    "del_city": "MIRA LOMA",
-    "del_state": "CA",
-    "del_hours": "1130",
-    "equipment": "Van",
-    "weight_lbs": 9600,
-    "carrier_rate": 4200,
-    "updated_at": "2026-12-17T19:25:19.958551+00:00",
-    "lane": "MOUNT STERLING KY-MIRA LOMA CA"
-  },
-  {
     "pro": "51856",
     "status": "OPEN",
     "pu_date": "2026-12-18",
@@ -64,7 +47,7 @@
     "equipment": "26' Straight Box Truck",
     "weight_lbs": 2000,
     "carrier_rate": 750,
-    "updated_at": "2026-12-18T13:18:08.645552+00:00",
+    "updated_at": "2026-12-18T13:29:44.189862+00:00",
     "lane": "INMAN SC-OWENSBORO KY"
   },
   {
@@ -357,23 +340,6 @@
     "carrier_rate": 4000,
     "updated_at": "2026-12-14T20:08:45.879365+00:00",
     "lane": "WINCHESTER KY-UXBRIDGE MA"
-  },
-  {
-    "pro": "51640",
-    "status": "RELEASED",
-    "pu_date": "2026-12-08",
-    "pu_city": "MOUNT STERLING",
-    "pu_state": "KY",
-    "pu_hours": "0900",
-    "del_date": "2026-12-10",
-    "del_city": "MIRA LOMA",
-    "del_state": "CA",
-    "del_hours": "0430",
-    "equipment": "Van",
-    "weight_lbs": 9600,
-    "carrier_rate": 4300,
-    "updated_at": "2026-12-14T14:20:30.354222+00:00",
-    "lane": "MOUNT STERLING KY-MIRA LOMA CA"
   },
   {
     "pro": "51705",
