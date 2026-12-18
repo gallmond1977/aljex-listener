@@ -377,7 +377,7 @@
   },
   {
     "pro": "51772",
-    "status": "DISPATCHED",
+    "status": "PICKUP",
     "pu_date": "2026-12-18",
     "pu_city": "WINCHESTER",
     "pu_state": "KY",
@@ -389,7 +389,7 @@
     "equipment": "Van",
     "weight_lbs": 9881,
     "carrier_rate": 4600,
-    "updated_at": "2026-12-18T17:02:21.369748+00:00",
+    "updated_at": "2026-12-18T17:44:51.763791+00:00",
     "lane": "WINCHESTER KY-RIVERSIDE CA"
   },
   {
