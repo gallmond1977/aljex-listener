@@ -1,22 +1,5 @@
 [
   {
-    "pro": "51836",
-    "status": "OPEN",
-    "pu_date": "2026-12-18",
-    "pu_city": "NEWPORT",
-    "pu_state": "TN",
-    "pu_hours": "0630-1200",
-    "del_date": "2026-12-21",
-    "del_city": "CHICAGO",
-    "del_state": "IL",
-    "del_hours": "0800-1000",
-    "equipment": "Van",
-    "weight_lbs": 43500,
-    "carrier_rate": 1400,
-    "updated_at": "2026-12-18T13:42:33.031005+00:00",
-    "lane": "NEWPORT TN-CHICAGO IL"
-  },
-  {
     "pro": "51858",
     "status": "OPEN",
     "pu_date": "2026-12-18",
@@ -30,7 +13,7 @@
     "equipment": "Flatbed",
     "weight_lbs": 43500,
     "carrier_rate": 6200,
-    "updated_at": "2026-12-18T14:29:00.500168+00:00",
+    "updated_at": "2026-12-18T14:34:10.747519+00:00",
     "lane": "ROANOKE AL-CONCORD NH"
   },
   {
@@ -221,6 +204,23 @@
     "carrier_rate": 800,
     "updated_at": "2026-12-18T13:54:39.358420+00:00",
     "lane": "CLARENCE NY-BELCAMP MD"
+  },
+  {
+    "pro": "51864",
+    "status": "OPEN",
+    "pu_date": "2026-12-21",
+    "pu_city": "VILLA RICA",
+    "pu_state": "GA",
+    "pu_hours": "0800-1500",
+    "del_date": "2026-12-22",
+    "del_city": "MIAMI",
+    "del_state": "FL",
+    "del_hours": "CALL!",
+    "equipment": "26' Straight Box Truck",
+    "weight_lbs": 1100,
+    "carrier_rate": 1400,
+    "updated_at": "2026-12-18T14:34:53.081908+00:00",
+    "lane": "VILLA RICA GA-MIAMI FL"
   },
   {
     "pro": "51797",
@@ -513,7 +513,7 @@
   },
   {
     "pro": "51808",
-    "status": "LOADED",
+    "status": "CONSIGNEE",
     "pu_date": "2026-12-15",
     "pu_city": "ROANOKE",
     "pu_state": "AL",
@@ -525,7 +525,7 @@
     "equipment": "Flatbed",
     "weight_lbs": 42500,
     "carrier_rate": 6000,
-    "updated_at": "2026-12-18T13:46:51.496973+00:00",
+    "updated_at": "2026-12-18T14:31:16.534849+00:00",
     "lane": "ROANOKE AL-CONCORD NH"
   },
   {
