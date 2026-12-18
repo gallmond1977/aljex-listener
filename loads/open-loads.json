@@ -70,23 +70,6 @@
     "lane": "WINCHESTER KY-JACKSONVILLE FL"
   },
   {
-    "pro": "51786",
-    "status": "OPEN",
-    "pu_date": "2026-12-21",
-    "pu_city": "WINCHESTER",
-    "pu_state": "KY",
-    "pu_hours": "1330-1430",
-    "del_date": "2026-12-22",
-    "del_city": "BURLINGTON",
-    "del_state": "NJ",
-    "del_hours": "0700",
-    "equipment": "Van",
-    "weight_lbs": 4140,
-    "carrier_rate": 2500,
-    "updated_at": "2026-12-18T20:42:22.718269+00:00",
-    "lane": "WINCHESTER KY-BURLINGTON NJ"
-  },
-  {
     "pro": "51804",
     "status": "OPEN",
     "pu_date": "2026-12-21",
@@ -442,6 +425,23 @@
     "carrier_rate": 3100,
     "updated_at": "2026-12-18T17:02:07.056999+00:00",
     "lane": "WINCHESTER KY-JACKSONVILLE FL"
+  },
+  {
+    "pro": "51786",
+    "status": "COVERED",
+    "pu_date": "2026-12-21",
+    "pu_city": "WINCHESTER",
+    "pu_state": "KY",
+    "pu_hours": "1330-1430",
+    "del_date": "2026-12-22",
+    "del_city": "BURLINGTON",
+    "del_state": "NJ",
+    "del_hours": "0700",
+    "equipment": "Van",
+    "weight_lbs": 4140,
+    "carrier_rate": 2600,
+    "updated_at": "2026-12-18T20:50:09.213777+00:00",
+    "lane": "WINCHESTER KY-BURLINGTON NJ"
   },
   {
     "pro": "51801",
