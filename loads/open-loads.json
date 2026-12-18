@@ -64,7 +64,7 @@
     "equipment": "26' Straight Box Truck",
     "weight_lbs": 2000,
     "carrier_rate": 750,
-    "updated_at": "2026-12-17T21:54:14.119280+00:00",
+    "updated_at": "2026-12-18T13:18:08.645552+00:00",
     "lane": "INMAN SC-OWENSBORO KY"
   },
   {
@@ -480,7 +480,7 @@
   },
   {
     "pro": "51790",
-    "status": "LOADED",
+    "status": "CONSIGNEE",
     "pu_date": "2026-12-14",
     "pu_city": "ROANOKE",
     "pu_state": "AL",
@@ -492,7 +492,7 @@
     "equipment": "Flatbed",
     "weight_lbs": 42500,
     "carrier_rate": 5700,
-    "updated_at": "2026-12-17T15:52:34.357716+00:00",
+    "updated_at": "2026-12-18T13:18:47.117657+00:00",
     "lane": "ROANOKE AL-CONCORD NH"
   },
   {
