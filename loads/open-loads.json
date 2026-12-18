@@ -406,12 +406,12 @@
     "equipment": "Van",
     "weight_lbs": 9881,
     "carrier_rate": 4600,
-    "updated_at": "2026-12-18T16:38:35.094777+00:00",
+    "updated_at": "2026-12-18T16:54:49.179396+00:00",
     "lane": "WINCHESTER KY-RIVERSIDE CA"
   },
   {
     "pro": "51782",
-    "status": "PICKUP",
+    "status": "LOADED",
     "pu_date": "2026-12-18",
     "pu_city": "WINCHESTER",
     "pu_state": "KY",
@@ -423,7 +423,7 @@
     "equipment": "Van",
     "weight_lbs": 4000,
     "carrier_rate": 3800,
-    "updated_at": "2026-12-18T15:13:01.165241+00:00",
+    "updated_at": "2026-12-18T16:52:49.781641+00:00",
     "lane": "WINCHESTER KY-UXBRIDGE MA"
   },
   {
