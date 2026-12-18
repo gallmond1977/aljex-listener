@@ -46,9 +46,26 @@
     "del_hours": "0800-1600",
     "equipment": "26' Straight Box Truck",
     "weight_lbs": 4500,
-    "carrier_rate": 750,
-    "updated_at": "2026-12-18T13:33:44.757482+00:00",
+    "carrier_rate": 700,
+    "updated_at": "2026-12-18T13:39:11.739279+00:00",
     "lane": "INMAN SC-OWENSBORO KY"
+  },
+  {
+    "pro": "51863",
+    "status": "OPEN",
+    "pu_date": "2026-12-18",
+    "pu_city": "CLARENCE",
+    "pu_state": "NY",
+    "pu_hours": "1000-1500",
+    "del_date": "2026-12-21",
+    "del_city": "BELCAMP",
+    "del_state": "MD",
+    "del_hours": "0700-1500",
+    "equipment": "26' Straight Box Truck",
+    "weight_lbs": 1000,
+    "carrier_rate": null,
+    "updated_at": "2026-12-18T13:39:33.606662+00:00",
+    "lane": "CLARENCE NY-BELCAMP MD"
   },
   {
     "pro": "8890504",
