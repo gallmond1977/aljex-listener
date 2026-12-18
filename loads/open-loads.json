@@ -360,7 +360,7 @@
   },
   {
     "pro": "51708",
-    "status": "CONSIGNEE",
+    "status": "DELIVERED",
     "pu_date": "2026-12-17",
     "pu_city": "WINCHESTER",
     "pu_state": "KY",
@@ -372,7 +372,7 @@
     "equipment": "Van",
     "weight_lbs": 4735,
     "carrier_rate": 3000,
-    "updated_at": "2026-12-18T14:04:35.085348+00:00",
+    "updated_at": "2026-12-18T16:04:36.656770+00:00",
     "lane": "WINCHESTER KY-JACKSONVILLE FL"
   },
   {
@@ -428,7 +428,7 @@
   },
   {
     "pro": "51785",
-    "status": "COVERED",
+    "status": "DISPATCHED",
     "pu_date": "2026-12-18",
     "pu_city": "WINCHESTER",
     "pu_state": "KY",
@@ -440,7 +440,7 @@
     "equipment": "Van",
     "weight_lbs": 12000,
     "carrier_rate": 4000,
-    "updated_at": "2026-12-18T15:31:24.141728+00:00",
+    "updated_at": "2026-12-18T16:03:38.526232+00:00",
     "lane": "WINCHESTER KY-UXBRIDGE MA"
   },
   {
