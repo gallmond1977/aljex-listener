@@ -428,7 +428,7 @@
   },
   {
     "pro": "51785",
-    "status": "DISPATCHED",
+    "status": "PICKUP",
     "pu_date": "2026-12-18",
     "pu_city": "WINCHESTER",
     "pu_state": "KY",
@@ -440,7 +440,7 @@
     "equipment": "Van",
     "weight_lbs": 12000,
     "carrier_rate": 4000,
-    "updated_at": "2026-12-18T16:03:38.526232+00:00",
+    "updated_at": "2026-12-18T16:07:24.165902+00:00",
     "lane": "WINCHESTER KY-UXBRIDGE MA"
   },
   {
