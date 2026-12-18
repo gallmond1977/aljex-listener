@@ -191,7 +191,7 @@
   {
     "pro": "51817",
     "status": "OPEN",
-    "pu_date": "2026-12-28",
+    "pu_date": "2026-12-29",
     "pu_city": "WINCHESTER",
     "pu_state": "KY",
     "pu_hours": "1300",
@@ -202,7 +202,7 @@
     "equipment": "Van",
     "weight_lbs": 10186,
     "carrier_rate": 3800,
-    "updated_at": "2026-12-18T13:09:36.283510+00:00",
+    "updated_at": "2026-12-18T19:07:55.644589+00:00",
     "lane": "WINCHESTER KY-UXBRIDGE MA"
   },
   {
