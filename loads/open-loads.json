@@ -168,7 +168,7 @@
     "equipment": "26' Straight Box Truck",
     "weight_lbs": 1000,
     "carrier_rate": 800,
-    "updated_at": "2026-12-18T15:12:25.983276+00:00",
+    "updated_at": "2026-12-18T15:24:21.259974+00:00",
     "lane": "CLARENCE NY-BELCAMP MD"
   },
   {
@@ -238,6 +238,23 @@
     "carrier_rate": 1300,
     "updated_at": "2026-12-17T21:23:20.718957+00:00",
     "lane": "COLUMBUS GA-MASON OH"
+  },
+  {
+    "pro": "51865",
+    "status": "OPEN",
+    "pu_date": "2026-12-23",
+    "pu_city": "WINCHESTER",
+    "pu_state": "KY",
+    "pu_hours": "1300-1500",
+    "del_date": "2026-12-29",
+    "del_city": "RIVERSIDE",
+    "del_state": "CA",
+    "del_hours": "0100",
+    "equipment": "Van",
+    "weight_lbs": 10400,
+    "carrier_rate": null,
+    "updated_at": "2026-12-18T15:24:09.831393+00:00",
+    "lane": "WINCHESTER KY-RIVERSIDE CA"
   },
   {
     "pro": "51817",
@@ -444,6 +461,23 @@
     "lane": "WINCHESTER KY-JACKSONVILLE FL"
   },
   {
+    "pro": "51746",
+    "status": "LOADED",
+    "pu_date": "2026-12-17",
+    "pu_city": "WINCHESTER",
+    "pu_state": "KY",
+    "pu_hours": "1300-1500",
+    "del_date": "2026-12-21",
+    "del_city": "RIVERSIDE",
+    "del_state": "CA",
+    "del_hours": "0330",
+    "equipment": "Van",
+    "weight_lbs": 9114,
+    "carrier_rate": 4600,
+    "updated_at": "2026-12-17T17:24:40.609768+00:00",
+    "lane": "WINCHESTER KY-RIVERSIDE CA"
+  },
+  {
     "pro": "51809",
     "status": "LOADED",
     "pu_date": "2026-12-17",
@@ -476,6 +510,23 @@
     "carrier_rate": 6400,
     "updated_at": "2026-12-17T23:31:42.922381+00:00",
     "lane": "ROANOKE AL-WATERVILLE ME"
+  },
+  {
+    "pro": "51772",
+    "status": "COVERED",
+    "pu_date": "2026-12-18",
+    "pu_city": "WINCHESTER",
+    "pu_state": "KY",
+    "pu_hours": "1300-1500",
+    "del_date": "2026-12-21",
+    "del_city": "RIVERSIDE",
+    "del_state": "CA",
+    "del_hours": "0400",
+    "equipment": "Van",
+    "weight_lbs": 9881,
+    "carrier_rate": 4600,
+    "updated_at": "2026-12-18T15:08:14.098244+00:00",
+    "lane": "WINCHESTER KY-RIVERSIDE CA"
   },
   {
     "pro": "51782",
