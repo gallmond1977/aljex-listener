@@ -1,5 +1,22 @@
 [
   {
+    "pro": "51856",
+    "status": "OPEN",
+    "pu_date": "2026-12-18",
+    "pu_city": "ROANOKE",
+    "pu_state": "AL",
+    "pu_hours": "0800-1400",
+    "del_date": "2026-12-21",
+    "del_city": "WATERVILLE",
+    "del_state": "ME",
+    "del_hours": "0730-1000",
+    "equipment": "Flatbed",
+    "weight_lbs": 43500,
+    "carrier_rate": 6200,
+    "updated_at": "2026-12-18T14:48:23.033708+00:00",
+    "lane": "ROANOKE AL-WATERVILLE ME"
+  },
+  {
     "pro": "51861",
     "status": "OPEN",
     "pu_date": "2026-12-18",
@@ -12,8 +29,8 @@
     "del_hours": "0800-1600",
     "equipment": "26' Straight Box Truck",
     "weight_lbs": 4500,
-    "carrier_rate": 700,
-    "updated_at": "2026-12-18T13:39:11.739279+00:00",
+    "carrier_rate": 850,
+    "updated_at": "2026-12-18T14:49:51.176972+00:00",
     "lane": "INMAN SC-OWENSBORO KY"
   },
   {
@@ -155,23 +172,6 @@
     "lane": "LAGRANGE GA-LAGO VISTA TX"
   },
   {
-    "pro": "51856",
-    "status": "OPEN",
-    "pu_date": "2026-12-21",
-    "pu_city": "ROANOKE",
-    "pu_state": "AL",
-    "pu_hours": "0800-1400",
-    "del_date": "2026-12-24",
-    "del_city": "WATERVILLE",
-    "del_state": "ME",
-    "del_hours": "0730-1000",
-    "equipment": "Flatbed",
-    "weight_lbs": 43500,
-    "carrier_rate": null,
-    "updated_at": "2026-12-18T14:22:18.544502+00:00",
-    "lane": "ROANOKE AL-WATERVILLE ME"
-  },
-  {
     "pro": "51863",
     "status": "OPEN",
     "pu_date": "2026-12-21",
@@ -202,7 +202,7 @@
     "equipment": "26' Straight Box Truck",
     "weight_lbs": 2200,
     "carrier_rate": 1400,
-    "updated_at": "2026-12-18T14:42:29.412699+00:00",
+    "updated_at": "2026-12-18T14:49:58.957737+00:00",
     "lane": "VILLA RICA GA-MIAMI FL"
   },
   {
