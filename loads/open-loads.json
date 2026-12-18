@@ -1,5 +1,22 @@
 [
   {
+    "pro": "51836",
+    "status": "OPEN",
+    "pu_date": "2026-12-18",
+    "pu_city": "NEWPORT",
+    "pu_state": "TN",
+    "pu_hours": "0630-1200",
+    "del_date": "2026-12-21",
+    "del_city": "CHICAGO",
+    "del_state": "IL",
+    "del_hours": "0800-1000",
+    "equipment": "Van",
+    "weight_lbs": 43500,
+    "carrier_rate": 1400,
+    "updated_at": "2026-12-18T13:42:33.031005+00:00",
+    "lane": "NEWPORT TN-CHICAGO IL"
+  },
+  {
     "pro": "51856",
     "status": "OPEN",
     "pu_date": "2026-12-18",
@@ -56,15 +73,15 @@
     "pu_date": "2026-12-18",
     "pu_city": "CLARENCE",
     "pu_state": "NY",
-    "pu_hours": "1000-1500",
+    "pu_hours": "0900-1500",
     "del_date": "2026-12-21",
     "del_city": "BELCAMP",
     "del_state": "MD",
     "del_hours": "0700-1500",
     "equipment": "26' Straight Box Truck",
     "weight_lbs": 1000,
-    "carrier_rate": null,
-    "updated_at": "2026-12-18T13:39:33.606662+00:00",
+    "carrier_rate": 800,
+    "updated_at": "2026-12-18T13:44:07.214782+00:00",
     "lane": "CLARENCE NY-BELCAMP MD"
   },
   {
@@ -627,7 +644,7 @@
     "equipment": "Van",
     "weight_lbs": 12000,
     "carrier_rate": 4000,
-    "updated_at": "2026-12-17T14:09:07.533552+00:00",
+    "updated_at": "2026-12-18T13:45:23.948005+00:00",
     "lane": "WINCHESTER KY-UXBRIDGE MA"
   },
   {
