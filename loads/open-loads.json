@@ -1,23 +1,5 @@
 [
   {
-    "pro": "8890504",
-    "status": "OPEN",
-    "spot": true,
-    "pu_date": "2026-12-18",
-    "pu_city": "ROCKINGHAM",
-    "pu_state": "NC",
-    "pu_hours": "",
-    "del_date": "2026-12-18",
-    "del_city": "BELMONT",
-    "del_state": "NC",
-    "del_hours": "",
-    "equipment": "Van",
-    "weight_lbs": 40000,
-    "carrier_rate": 600,
-    "updated_at": "2026-12-17T13:36:01.323000+00:00",
-    "lane": "ROCKINGHAM NC-BELMONT NC"
-  },
-  {
     "pro": "8890505",
     "status": "OPEN",
     "spot": true,
