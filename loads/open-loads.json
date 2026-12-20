@@ -1,23 +1,5 @@
 [
   {
-    "pro": "8890505",
-    "status": "OPEN",
-    "spot": true,
-    "pu_date": "2026-12-18",
-    "pu_city": "WHITEHALL",
-    "pu_state": "NY",
-    "pu_hours": "",
-    "del_date": "2026-12-19",
-    "del_city": "HOLLYWOOD",
-    "del_state": "FL",
-    "del_hours": "",
-    "equipment": "Conestoga",
-    "weight_lbs": 44000,
-    "carrier_rate": 5000,
-    "updated_at": "2026-12-18T13:04:17.909542+00:00",
-    "lane": "WHITEHALL NY-HOLLYWOOD FL"
-  },
-  {
     "pro": "51781",
     "status": "OPEN",
     "pu_date": "2026-12-21",
