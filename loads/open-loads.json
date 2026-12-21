@@ -478,7 +478,7 @@
   },
   {
     "pro": "51786",
-    "status": "DISPATCHED",
+    "status": "PICKUP",
     "pu_date": "2026-12-21",
     "pu_city": "WINCHESTER",
     "pu_state": "KY",
@@ -490,7 +490,7 @@
     "equipment": "Van",
     "weight_lbs": 4140,
     "carrier_rate": 2600,
-    "updated_at": "2026-12-21T14:33:09.670312+00:00",
+    "updated_at": "2026-12-21T15:08:03.028539+00:00",
     "lane": "WINCHESTER KY-BURLINGTON NJ"
   },
   {
@@ -512,7 +512,7 @@
   },
   {
     "pro": "51816",
-    "status": "PICKUP",
+    "status": "LOADED",
     "pu_date": "2026-12-21",
     "pu_city": "WINCHESTER",
     "pu_state": "KY",
@@ -524,7 +524,7 @@
     "equipment": "Van",
     "weight_lbs": 11192,
     "carrier_rate": 1650,
-    "updated_at": "2026-12-21T14:27:44.652761+00:00",
+    "updated_at": "2026-12-21T15:08:38.058310+00:00",
     "lane": "WINCHESTER KY-MOUNT STERLING IL"
   }
 ]
