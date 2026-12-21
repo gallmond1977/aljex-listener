@@ -108,7 +108,7 @@
     "pu_date": "2026-12-23",
     "pu_city": "WINCHESTER",
     "pu_state": "KY",
-    "pu_hours": "",
+    "pu_hours": "1100-1200",
     "del_date": "2026-12-23",
     "del_city": "JOLIET",
     "del_state": "IL",
@@ -116,7 +116,7 @@
     "equipment": "Van",
     "weight_lbs": 11280,
     "carrier_rate": 1100,
-    "updated_at": "2026-12-21T19:12:03.253341+00:00",
+    "updated_at": "2026-12-21T19:22:12.325106+00:00",
     "lane": "WINCHESTER KY-JOLIET IL"
   },
   {
@@ -237,6 +237,23 @@
     "carrier_rate": 2700,
     "updated_at": "2026-12-08T15:36:47.820424+00:00",
     "lane": "BENSENVILLE IL-ALPHARETTA GA"
+  },
+  {
+    "pro": "51597",
+    "status": "DELIVERED",
+    "pu_date": "2026-12-01",
+    "pu_city": "WINCHESTER",
+    "pu_state": "KY",
+    "pu_hours": "0900-1130",
+    "del_date": "2026-12-01",
+    "del_city": "JOLIET",
+    "del_state": "IL",
+    "del_hours": "2130",
+    "equipment": "Van",
+    "weight_lbs": 11280,
+    "carrier_rate": 1100,
+    "updated_at": "2026-12-21T19:25:03.587428+00:00",
+    "lane": "WINCHESTER KY-JOLIET IL"
   },
   {
     "pro": "51645",
@@ -444,7 +461,7 @@
   },
   {
     "pro": "51781",
-    "status": "PICKUP",
+    "status": "LOADED",
     "pu_date": "2026-12-21",
     "pu_city": "WINCHESTER",
     "pu_state": "KY",
@@ -456,7 +473,7 @@
     "equipment": "Van",
     "weight_lbs": 12000,
     "carrier_rate": 2600,
-    "updated_at": "2026-12-21T17:23:39.132313+00:00",
+    "updated_at": "2026-12-21T19:23:31.485598+00:00",
     "lane": "WINCHESTER KY-BURLINGTON NJ"
   },
   {
