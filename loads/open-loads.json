@@ -81,7 +81,7 @@
     "equipment": "26' Straight Box Truck",
     "weight_lbs": 1500,
     "carrier_rate": 300,
-    "updated_at": "2026-12-21T19:40:30.854355+00:00",
+    "updated_at": "2026-12-21T19:57:58.999887+00:00",
     "lane": "RICHMOND VA-CHARLOTTESVILLE VA"
   },
   {
@@ -444,7 +444,7 @@
   },
   {
     "pro": "51785",
-    "status": "LOADED",
+    "status": "CONSIGNEE",
     "pu_date": "2026-12-18",
     "pu_city": "WINCHESTER",
     "pu_state": "KY",
@@ -456,7 +456,7 @@
     "equipment": "Van",
     "weight_lbs": 12000,
     "carrier_rate": 4000,
-    "updated_at": "2026-12-21T16:30:02.472727+00:00",
+    "updated_at": "2026-12-21T20:00:23.992924+00:00",
     "lane": "WINCHESTER KY-UXBRIDGE MA"
   },
   {
