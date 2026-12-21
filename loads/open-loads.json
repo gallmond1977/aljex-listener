@@ -30,7 +30,7 @@
     "equipment": "Van Hazmat",
     "weight_lbs": 44900,
     "carrier_rate": 2200,
-    "updated_at": "2026-12-21T14:31:49.908703+00:00",
+    "updated_at": "2026-12-21T14:50:02.023665+00:00",
     "lane": "OAKLAND TN-MIDLOTHIAN TX"
   },
   {
@@ -203,6 +203,23 @@
     "carrier_rate": 2900,
     "updated_at": "2026-12-21T13:38:14.383320+00:00",
     "lane": "WINCHESTER KY-JACKSONVILLE FL"
+  },
+  {
+    "pro": "51872",
+    "status": "OPEN",
+    "pu_date": "2026-12-29",
+    "pu_city": "OAKLAND",
+    "pu_state": "TN",
+    "pu_hours": "0800-1500",
+    "del_date": "2026-12-30",
+    "del_city": "MIDLOTHIAN",
+    "del_state": "TX",
+    "del_hours": "0800-1400",
+    "equipment": "Van Hazmat",
+    "weight_lbs": 44900,
+    "carrier_rate": 2000,
+    "updated_at": "2026-12-21T14:48:34.352588+00:00",
+    "lane": "OAKLAND TN-MIDLOTHIAN TX"
   },
   {
     "pro": "51711",
