@@ -68,6 +68,23 @@
     "lane": "HIGH POINT NC-FREDERICKSBURG VA"
   },
   {
+    "pro": "51878",
+    "status": "OPEN",
+    "pu_date": "2026-12-22",
+    "pu_city": "RICHMOND",
+    "pu_state": "VA",
+    "pu_hours": "0700-0800",
+    "del_date": "2026-12-22",
+    "del_city": "CHARLOTTESVILLE",
+    "del_state": "VA",
+    "del_hours": "CALL!",
+    "equipment": "26' Straight Box Truck",
+    "weight_lbs": 1500,
+    "carrier_rate": 300,
+    "updated_at": "2026-12-21T19:34:56.130622+00:00",
+    "lane": "RICHMOND VA-CHARLOTTESVILLE VA"
+  },
+  {
     "pro": "8890507",
     "status": "OPEN",
     "spot": true,
@@ -460,6 +477,23 @@
     "lane": "WINCHESTER KY-JOLIET IL"
   },
   {
+    "pro": "51834",
+    "status": "RELEASED",
+    "pu_date": "2026-12-18",
+    "pu_city": "RICHMOND",
+    "pu_state": "VA",
+    "pu_hours": "0700-0730",
+    "del_date": "2026-12-18",
+    "del_city": "CHARLOTTESVILLE",
+    "del_state": "VA",
+    "del_hours": "0700-1200",
+    "equipment": "Flatbed Hot Shot",
+    "weight_lbs": 11300,
+    "carrier_rate": 800,
+    "updated_at": "2026-12-21T13:06:58.553736+00:00",
+    "lane": "RICHMOND VA-CHARLOTTESVILLE VA"
+  },
+  {
     "pro": "51781",
     "status": "LOADED",
     "pu_date": "2026-12-21",
@@ -473,7 +507,7 @@
     "equipment": "Van",
     "weight_lbs": 12000,
     "carrier_rate": 2600,
-    "updated_at": "2026-12-21T19:27:16.986565+00:00",
+    "updated_at": "2026-12-21T19:33:13.331615+00:00",
     "lane": "WINCHESTER KY-BURLINGTON NJ"
   },
   {
