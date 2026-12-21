@@ -103,23 +103,6 @@
     "lane": "WINCHESTER KY-RIVERSIDE CA"
   },
   {
-    "pro": "51867",
-    "status": "OPEN",
-    "pu_date": "2026-12-23",
-    "pu_city": "WINCHESTER",
-    "pu_state": "KY",
-    "pu_hours": "0800-1100",
-    "del_date": "2026-12-23",
-    "del_city": "JOLIET",
-    "del_state": "IL",
-    "del_hours": "2130",
-    "equipment": "Van",
-    "weight_lbs": 11280,
-    "carrier_rate": 1100,
-    "updated_at": "2026-12-21T12:54:13.348862+00:00",
-    "lane": "WINCHESTER KY-JOLIET IL"
-  },
-  {
     "pro": "51868",
     "status": "OPEN",
     "pu_date": "2026-12-23",
@@ -507,7 +490,7 @@
     "equipment": "Van",
     "weight_lbs": 12000,
     "carrier_rate": 2600,
-    "updated_at": "2026-12-21T16:00:17.112557+00:00",
+    "updated_at": "2026-12-21T17:23:39.132313+00:00",
     "lane": "WINCHESTER KY-BURLINGTON NJ"
   },
   {
@@ -524,7 +507,7 @@
     "equipment": "Van",
     "weight_lbs": 12000,
     "carrier_rate": 3100,
-    "updated_at": "2026-12-21T14:25:59.956941+00:00",
+    "updated_at": "2026-12-21T17:24:16.331527+00:00",
     "lane": "WINCHESTER KY-JACKSONVILLE FL"
   },
   {
@@ -594,5 +577,22 @@
     "carrier_rate": 1800,
     "updated_at": "2026-12-21T16:06:07.024535+00:00",
     "lane": "WINCHESTER KY-MOUNT STERLING IL"
+  },
+  {
+    "pro": "51867",
+    "status": "COVERED",
+    "pu_date": "2026-12-23",
+    "pu_city": "WINCHESTER",
+    "pu_state": "KY",
+    "pu_hours": "0800-1100",
+    "del_date": "2026-12-23",
+    "del_city": "JOLIET",
+    "del_state": "IL",
+    "del_hours": "2130",
+    "equipment": "Van",
+    "weight_lbs": 11280,
+    "carrier_rate": 1100,
+    "updated_at": "2026-12-21T17:22:37.658818+00:00",
+    "lane": "WINCHESTER KY-JOLIET IL"
   }
 ]
