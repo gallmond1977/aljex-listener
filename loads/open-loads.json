@@ -507,7 +507,7 @@
     "equipment": "Van",
     "weight_lbs": 4140,
     "carrier_rate": 2600,
-    "updated_at": "2026-12-21T20:06:10.124537+00:00",
+    "updated_at": "2026-12-21T20:14:13.010515+00:00",
     "lane": "WINCHESTER KY-BURLINGTON NJ"
   },
   {
@@ -546,7 +546,7 @@
   },
   {
     "pro": "51870",
-    "status": "PICKUP",
+    "status": "LOADED",
     "pu_date": "2026-12-21",
     "pu_city": "OAKLAND",
     "pu_state": "TN",
@@ -558,7 +558,7 @@
     "equipment": "Van Hazmat",
     "weight_lbs": 44900,
     "carrier_rate": 2500,
-    "updated_at": "2026-12-21T19:11:34.451592+00:00",
+    "updated_at": "2026-12-21T20:12:27.997298+00:00",
     "lane": "OAKLAND TN-MIDLOTHIAN TX"
   },
   {
