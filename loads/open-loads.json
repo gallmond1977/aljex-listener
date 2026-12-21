@@ -68,6 +68,23 @@
     "lane": "OAKLAND TN-MIDLOTHIAN TX"
   },
   {
+    "pro": "51871",
+    "status": "OPEN",
+    "pu_date": "2026-12-21",
+    "pu_city": "JACKSONVILLE",
+    "pu_state": "FL",
+    "pu_hours": "1300-1600",
+    "del_date": "2026-12-22",
+    "del_city": "DULUTH",
+    "del_state": "GA",
+    "del_hours": "0800-1100",
+    "equipment": "Van",
+    "weight_lbs": 6800,
+    "carrier_rate": 600,
+    "updated_at": "2026-12-21T13:54:12.979130+00:00",
+    "lane": "JACKSONVILLE FL-DULUTH GA"
+  },
+  {
     "pro": "8890507",
     "status": "OPEN",
     "spot": true,
@@ -507,7 +524,7 @@
     "equipment": "Van",
     "weight_lbs": 12000,
     "carrier_rate": 3100,
-    "updated_at": "2026-12-21T13:49:00.440227+00:00",
+    "updated_at": "2026-12-21T13:50:48.357903+00:00",
     "lane": "WINCHESTER KY-JACKSONVILLE FL"
   },
   {
