@@ -34,6 +34,23 @@
     "lane": "WINCHESTER KY-MOUNT STERLING IL"
   },
   {
+    "pro": "51857",
+    "status": "OPEN",
+    "pu_date": "2026-12-22",
+    "pu_city": "COLUMBUS",
+    "pu_state": "GA",
+    "pu_hours": "1300",
+    "del_date": "2026-12-23",
+    "del_city": "MASON",
+    "del_state": "OH",
+    "del_hours": "0700",
+    "equipment": "Van",
+    "weight_lbs": 10500,
+    "carrier_rate": 1300,
+    "updated_at": "2026-12-21T18:30:10.529874+00:00",
+    "lane": "COLUMBUS GA-MASON OH"
+  },
+  {
     "pro": "51869",
     "status": "OPEN",
     "pu_date": "2026-12-22",
@@ -456,7 +473,7 @@
     "equipment": "Van",
     "weight_lbs": 4140,
     "carrier_rate": 2600,
-    "updated_at": "2026-12-21T16:01:04.758251+00:00",
+    "updated_at": "2026-12-21T18:28:06.855770+00:00",
     "lane": "WINCHESTER KY-BURLINGTON NJ"
   },
   {
@@ -526,6 +543,23 @@
     "carrier_rate": 1800,
     "updated_at": "2026-12-21T16:06:07.024535+00:00",
     "lane": "WINCHESTER KY-MOUNT STERLING IL"
+  },
+  {
+    "pro": "51859",
+    "status": "COVERED",
+    "pu_date": "2026-12-22",
+    "pu_city": "COLUMBUS",
+    "pu_state": "GA",
+    "pu_hours": "1430",
+    "del_date": "2026-12-23",
+    "del_city": "MASON",
+    "del_state": "OH",
+    "del_hours": "0900",
+    "equipment": "Van",
+    "weight_lbs": 10500,
+    "carrier_rate": 1500,
+    "updated_at": "2026-12-21T16:14:29.930098+00:00",
+    "lane": "COLUMBUS GA-MASON OH"
   },
   {
     "pro": "51867",
