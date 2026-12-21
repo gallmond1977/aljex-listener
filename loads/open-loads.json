@@ -80,8 +80,8 @@
     "del_hours": "0800-1400",
     "equipment": "Van Hazmat",
     "weight_lbs": 44900,
-    "carrier_rate": null,
-    "updated_at": "2026-12-21T13:30:11.009363+00:00",
+    "carrier_rate": 2000,
+    "updated_at": "2026-12-21T13:35:14.615843+00:00",
     "lane": "OAKLAND TN-MIDLOTHIAN TX"
   },
   {
@@ -269,7 +269,7 @@
     "equipment": "Van",
     "weight_lbs": 4534,
     "carrier_rate": 2900,
-    "updated_at": "2026-12-21T13:27:21.363798+00:00",
+    "updated_at": "2026-12-21T13:32:33.004986+00:00",
     "lane": "WINCHESTER KY-JACKSONVILLE FL"
   },
   {
