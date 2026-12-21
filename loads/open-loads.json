@@ -109,14 +109,14 @@
     "pu_city": "WINCHESTER",
     "pu_state": "KY",
     "pu_hours": "",
-    "del_date": "",
+    "del_date": "2026-12-23",
     "del_city": "JOLIET",
     "del_state": "IL",
-    "del_hours": "",
+    "del_hours": "2230",
     "equipment": "Van",
     "weight_lbs": 11280,
-    "carrier_rate": null,
-    "updated_at": "2026-12-21T19:02:16.909431+00:00",
+    "carrier_rate": 1100,
+    "updated_at": "2026-12-21T19:12:03.253341+00:00",
     "lane": "WINCHESTER KY-JOLIET IL"
   },
   {
@@ -529,7 +529,7 @@
   },
   {
     "pro": "51870",
-    "status": "DISPATCHED",
+    "status": "PICKUP",
     "pu_date": "2026-12-21",
     "pu_city": "OAKLAND",
     "pu_state": "TN",
@@ -541,7 +541,7 @@
     "equipment": "Van Hazmat",
     "weight_lbs": 44900,
     "carrier_rate": 2500,
-    "updated_at": "2026-12-21T18:50:02.671849+00:00",
+    "updated_at": "2026-12-21T19:11:34.451592+00:00",
     "lane": "OAKLAND TN-MIDLOTHIAN TX"
   },
   {
