@@ -1,22 +1,5 @@
 [
   {
-    "pro": "51784",
-    "status": "OPEN",
-    "pu_date": "2026-12-21",
-    "pu_city": "WINCHESTER",
-    "pu_state": "KY",
-    "pu_hours": "1400-1500",
-    "del_date": "2026-12-22",
-    "del_city": "JACKSONVILLE",
-    "del_state": "FL",
-    "del_hours": "2100",
-    "equipment": "Van",
-    "weight_lbs": 12000,
-    "carrier_rate": 2900,
-    "updated_at": "2026-12-21T13:38:29.001702+00:00",
-    "lane": "WINCHESTER KY-JACKSONVILLE FL"
-  },
-  {
     "pro": "51804",
     "status": "OPEN",
     "pu_date": "2026-12-21",
@@ -47,7 +30,7 @@
     "equipment": "Van",
     "weight_lbs": 32000,
     "carrier_rate": 2200,
-    "updated_at": "2026-12-18T15:50:24.850477+00:00",
+    "updated_at": "2026-12-21T13:43:12.768237+00:00",
     "lane": "LAGRANGE GA-LAGO VISTA TX"
   },
   {
@@ -98,8 +81,8 @@
     "del_hours": "",
     "equipment": "Van",
     "weight_lbs": 44000,
-    "carrier_rate": 2400,
-    "updated_at": "2026-12-21T13:27:35.263874+00:00",
+    "carrier_rate": 2500,
+    "updated_at": "2026-12-21T13:42:01.141427+00:00",
     "lane": "SOUTHAVEN MS-CHARLESTON SC"
   },
   {
@@ -511,20 +494,20 @@
     "lane": "WINCHESTER KY-BURLINGTON NJ"
   },
   {
-    "pro": "51783",
+    "pro": "51784",
     "status": "COVERED",
     "pu_date": "2026-12-21",
     "pu_city": "WINCHESTER",
     "pu_state": "KY",
-    "pu_hours": "1300-1400",
+    "pu_hours": "1400-1500",
     "del_date": "2026-12-22",
     "del_city": "JACKSONVILLE",
     "del_state": "FL",
-    "del_hours": "1000",
+    "del_hours": "2100",
     "equipment": "Van",
-    "weight_lbs": 3800,
-    "carrier_rate": 3100,
-    "updated_at": "2026-12-18T17:02:07.056999+00:00",
+    "weight_lbs": 12000,
+    "carrier_rate": 2900,
+    "updated_at": "2026-12-21T13:45:08.744117+00:00",
     "lane": "WINCHESTER KY-JACKSONVILLE FL"
   },
   {
