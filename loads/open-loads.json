@@ -325,7 +325,7 @@
   },
   {
     "pro": "51746",
-    "status": "CONSIGNEE",
+    "status": "DELIVERED",
     "pu_date": "2026-12-17",
     "pu_city": "WINCHESTER",
     "pu_state": "KY",
@@ -337,7 +337,7 @@
     "equipment": "Van",
     "weight_lbs": 9114,
     "carrier_rate": 4600,
-    "updated_at": "2026-12-21T14:44:47.334602+00:00",
+    "updated_at": "2026-12-21T17:54:11.162845+00:00",
     "lane": "WINCHESTER KY-RIVERSIDE CA"
   },
   {
@@ -558,7 +558,7 @@
     "equipment": "Van Hazmat",
     "weight_lbs": 44900,
     "carrier_rate": 2500,
-    "updated_at": "2026-12-21T17:49:44.032417+00:00",
+    "updated_at": "2026-12-21T17:52:12.887292+00:00",
     "lane": "OAKLAND TN-MIDLOTHIAN TX"
   },
   {
