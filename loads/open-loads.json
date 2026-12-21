@@ -17,23 +17,6 @@
     "lane": "LAREDO TX-HALEYVILLE AL"
   },
   {
-    "pro": "51854",
-    "status": "OPEN",
-    "pu_date": "2026-12-21",
-    "pu_city": "LAGRANGE",
-    "pu_state": "GA",
-    "pu_hours": "1200-1600",
-    "del_date": "2026-12-23",
-    "del_city": "LAGO VISTA",
-    "del_state": "TX",
-    "del_hours": "0830-1600",
-    "equipment": "Van",
-    "weight_lbs": 32000,
-    "carrier_rate": 2200,
-    "updated_at": "2026-12-21T14:32:00.598643+00:00",
-    "lane": "LAGRANGE GA-LAGO VISTA TX"
-  },
-  {
     "pro": "51870",
     "status": "OPEN",
     "pu_date": "2026-12-21",
@@ -49,24 +32,6 @@
     "carrier_rate": 2200,
     "updated_at": "2026-12-21T14:31:49.908703+00:00",
     "lane": "OAKLAND TN-MIDLOTHIAN TX"
-  },
-  {
-    "pro": "8890507",
-    "status": "OPEN",
-    "spot": true,
-    "pu_date": "2026-12-21",
-    "pu_city": "SOUTHAVEN",
-    "pu_state": "MS",
-    "pu_hours": "",
-    "del_date": "2026-12-22",
-    "del_city": "CHARLESTON",
-    "del_state": "SC",
-    "del_hours": "",
-    "equipment": "Van",
-    "weight_lbs": 44000,
-    "carrier_rate": 2500,
-    "updated_at": "2026-12-21T13:42:01.141427+00:00",
-    "lane": "SOUTHAVEN MS-CHARLESTON SC"
   },
   {
     "pro": "51797",
@@ -120,6 +85,24 @@
     "lane": "HIGH POINT NC-FREDERICKSBURG VA"
   },
   {
+    "pro": "8890507",
+    "status": "OPEN",
+    "spot": true,
+    "pu_date": "2026-12-22",
+    "pu_city": "SOUTHAVEN",
+    "pu_state": "MS",
+    "pu_hours": "",
+    "del_date": "2026-12-23",
+    "del_city": "CHARLESTON",
+    "del_state": "SC",
+    "del_hours": "",
+    "equipment": "Van",
+    "weight_lbs": 44000,
+    "carrier_rate": 2500,
+    "updated_at": "2026-12-21T14:38:44.951087+00:00",
+    "lane": "SOUTHAVEN MS-CHARLESTON SC"
+  },
+  {
     "pro": "51865",
     "status": "OPEN",
     "pu_date": "2026-12-23",
@@ -133,7 +116,7 @@
     "equipment": "Van",
     "weight_lbs": 10400,
     "carrier_rate": 4400,
-    "updated_at": "2026-12-21T13:12:59.180833+00:00",
+    "updated_at": "2026-12-21T14:35:56.574718+00:00",
     "lane": "WINCHESTER KY-RIVERSIDE CA"
   },
   {
