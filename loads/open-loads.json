@@ -13,7 +13,7 @@
     "equipment": "Van",
     "weight_lbs": 12000,
     "carrier_rate": 2900,
-    "updated_at": "2026-12-21T13:27:19.700585+00:00",
+    "updated_at": "2026-12-21T13:38:29.001702+00:00",
     "lane": "WINCHESTER KY-JACKSONVILLE FL"
   },
   {
@@ -81,7 +81,7 @@
     "equipment": "Van Hazmat",
     "weight_lbs": 44900,
     "carrier_rate": 2000,
-    "updated_at": "2026-12-21T13:35:14.615843+00:00",
+    "updated_at": "2026-12-21T13:35:26.698985+00:00",
     "lane": "OAKLAND TN-MIDLOTHIAN TX"
   },
   {
@@ -267,9 +267,9 @@
     "del_state": "FL",
     "del_hours": "0900",
     "equipment": "Van",
-    "weight_lbs": 4534,
+    "weight_lbs": 8334,
     "carrier_rate": 2900,
-    "updated_at": "2026-12-21T13:32:33.004986+00:00",
+    "updated_at": "2026-12-21T13:38:14.383320+00:00",
     "lane": "WINCHESTER KY-JACKSONVILLE FL"
   },
   {
