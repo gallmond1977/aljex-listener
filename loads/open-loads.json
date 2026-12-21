@@ -69,23 +69,6 @@
     "lane": "SOUTHAVEN MS-CHARLESTON SC"
   },
   {
-    "pro": "51865",
-    "status": "OPEN",
-    "pu_date": "2026-12-23",
-    "pu_city": "WINCHESTER",
-    "pu_state": "KY",
-    "pu_hours": "1300-1500",
-    "del_date": "2026-12-29",
-    "del_city": "RIVERSIDE",
-    "del_state": "CA",
-    "del_hours": "0100",
-    "equipment": "Van",
-    "weight_lbs": 10400,
-    "carrier_rate": 4400,
-    "updated_at": "2026-12-21T14:35:56.574718+00:00",
-    "lane": "WINCHESTER KY-RIVERSIDE CA"
-  },
-  {
     "pro": "51868",
     "status": "OPEN",
     "pu_date": "2026-12-23",
@@ -324,23 +307,6 @@
     "lane": "WINCHESTER KY-JACKSONVILLE FL"
   },
   {
-    "pro": "51746",
-    "status": "DELIVERED",
-    "pu_date": "2026-12-17",
-    "pu_city": "WINCHESTER",
-    "pu_state": "KY",
-    "pu_hours": "1300-1500",
-    "del_date": "2026-12-21",
-    "del_city": "RIVERSIDE",
-    "del_state": "CA",
-    "del_hours": "0330",
-    "equipment": "Van",
-    "weight_lbs": 9114,
-    "carrier_rate": 4600,
-    "updated_at": "2026-12-21T17:54:11.162845+00:00",
-    "lane": "WINCHESTER KY-RIVERSIDE CA"
-  },
-  {
     "pro": "51821",
     "status": "RELEASED",
     "pu_date": "2026-12-17",
@@ -390,23 +356,6 @@
     "carrier_rate": 1550,
     "updated_at": "2026-12-18T16:12:11.846539+00:00",
     "lane": "MACON GA-JACKSON MS"
-  },
-  {
-    "pro": "51772",
-    "status": "CONSIGNEE",
-    "pu_date": "2026-12-18",
-    "pu_city": "WINCHESTER",
-    "pu_state": "KY",
-    "pu_hours": "1300-1500",
-    "del_date": "2026-12-21",
-    "del_city": "RIVERSIDE",
-    "del_state": "CA",
-    "del_hours": "0400",
-    "equipment": "Van",
-    "weight_lbs": 9881,
-    "carrier_rate": 4600,
-    "updated_at": "2026-12-21T01:53:52.616376+00:00",
-    "lane": "WINCHESTER KY-RIVERSIDE CA"
   },
   {
     "pro": "51782",
