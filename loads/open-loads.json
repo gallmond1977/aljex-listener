@@ -136,6 +136,23 @@
     "lane": "COLUMBUS GA-MASON OH"
   },
   {
+    "pro": "51867",
+    "status": "OPEN",
+    "pu_date": "2026-12-22",
+    "pu_city": "WINCHESTER",
+    "pu_state": "KY",
+    "pu_hours": "",
+    "del_date": "",
+    "del_city": "JOLIET",
+    "del_state": "IL",
+    "del_hours": "",
+    "equipment": "Van",
+    "weight_lbs": 11280,
+    "carrier_rate": null,
+    "updated_at": "2026-12-21T12:35:05.797276+00:00",
+    "lane": "WINCHESTER KY-JOLIET IL"
+  },
+  {
     "pro": "51865",
     "status": "OPEN",
     "pu_date": "2026-12-23",
@@ -272,6 +289,23 @@
     "lane": "WINCHESTER KY-MOUNT STERLING IL"
   },
   {
+    "pro": "51749",
+    "status": "RELEASED",
+    "pu_date": "2026-12-14",
+    "pu_city": "WINCHESTER",
+    "pu_state": "KY",
+    "pu_hours": "0900-1100",
+    "del_date": "2026-12-14",
+    "del_city": "JOLIET",
+    "del_state": "IL",
+    "del_hours": "2130",
+    "equipment": "Van",
+    "weight_lbs": 11280,
+    "carrier_rate": 1200,
+    "updated_at": "2026-12-15T12:55:13.599054+00:00",
+    "lane": "WINCHESTER KY-JOLIET IL"
+  },
+  {
     "pro": "51706",
     "status": "RELEASED",
     "pu_date": "2026-12-16",
@@ -372,6 +406,23 @@
     "carrier_rate": 4000,
     "updated_at": "2026-12-18T19:17:20.082593+00:00",
     "lane": "WINCHESTER KY-UXBRIDGE MA"
+  },
+  {
+    "pro": "51826",
+    "status": "DELIVERED",
+    "pu_date": "2026-12-18",
+    "pu_city": "WINCHESTER",
+    "pu_state": "KY",
+    "pu_hours": "0900-1100",
+    "del_date": "2026-12-18",
+    "del_city": "JOLIET",
+    "del_state": "IL",
+    "del_hours": "2130",
+    "equipment": "Van",
+    "weight_lbs": 11280,
+    "carrier_rate": 1100,
+    "updated_at": "2026-12-18T22:01:39.687405+00:00",
+    "lane": "WINCHESTER KY-JOLIET IL"
   },
   {
     "pro": "51783",
