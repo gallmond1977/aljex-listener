@@ -34,23 +34,6 @@
     "lane": "OAKLAND TN-MIDLOTHIAN TX"
   },
   {
-    "pro": "51797",
-    "status": "OPEN",
-    "pu_date": "2026-12-22",
-    "pu_city": "WINCHESTER",
-    "pu_state": "KY",
-    "pu_hours": "1300-1500",
-    "del_date": "2026-12-23",
-    "del_city": "MOUNT STERLING",
-    "del_state": "IL",
-    "del_hours": "0700",
-    "equipment": "Van",
-    "weight_lbs": 12861,
-    "carrier_rate": 1600,
-    "updated_at": "2026-12-14T16:25:44.323154+00:00",
-    "lane": "WINCHESTER KY-MOUNT STERLING IL"
-  },
-  {
     "pro": "51815",
     "status": "OPEN",
     "pu_date": "2026-12-22",
@@ -542,6 +525,23 @@
     "weight_lbs": 11192,
     "carrier_rate": 1650,
     "updated_at": "2026-12-21T15:10:31.311448+00:00",
+    "lane": "WINCHESTER KY-MOUNT STERLING IL"
+  },
+  {
+    "pro": "51797",
+    "status": "COVERED",
+    "pu_date": "2026-12-22",
+    "pu_city": "WINCHESTER",
+    "pu_state": "KY",
+    "pu_hours": "1300-1500",
+    "del_date": "2026-12-23",
+    "del_city": "MOUNT STERLING",
+    "del_state": "IL",
+    "del_hours": "0700",
+    "equipment": "Van",
+    "weight_lbs": 12861,
+    "carrier_rate": 1800,
+    "updated_at": "2026-12-21T15:55:00.396168+00:00",
     "lane": "WINCHESTER KY-MOUNT STERLING IL"
   },
   {
