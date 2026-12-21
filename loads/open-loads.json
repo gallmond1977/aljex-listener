@@ -167,7 +167,7 @@
     "equipment": "Van",
     "weight_lbs": 43000,
     "carrier_rate": 1200,
-    "updated_at": "2026-12-21T16:54:48.347860+00:00",
+    "updated_at": "2026-12-21T16:58:15.342430+00:00",
     "lane": "MACON GA-JACKSON MS"
   },
   {
@@ -546,7 +546,7 @@
   },
   {
     "pro": "51801",
-    "status": "DISPATCHED",
+    "status": "PICKUP",
     "pu_date": "2026-12-21",
     "pu_city": "WINCHESTER",
     "pu_state": "KY",
@@ -558,7 +558,7 @@
     "equipment": "Van",
     "weight_lbs": 2170,
     "carrier_rate": 1700,
-    "updated_at": "2026-12-21T16:23:17.307496+00:00",
+    "updated_at": "2026-12-21T16:57:06.407233+00:00",
     "lane": "WINCHESTER KY-MOUNT STERLING IL"
   },
   {
