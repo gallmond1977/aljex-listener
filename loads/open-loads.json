@@ -30,7 +30,7 @@
     "equipment": "Van",
     "weight_lbs": 32000,
     "carrier_rate": 2200,
-    "updated_at": "2026-12-21T14:28:26.209929+00:00",
+    "updated_at": "2026-12-21T14:32:00.598643+00:00",
     "lane": "LAGRANGE GA-LAGO VISTA TX"
   },
   {
@@ -47,7 +47,7 @@
     "equipment": "Van Hazmat",
     "weight_lbs": 44900,
     "carrier_rate": 2200,
-    "updated_at": "2026-12-21T14:26:20.901342+00:00",
+    "updated_at": "2026-12-21T14:31:49.908703+00:00",
     "lane": "OAKLAND TN-MIDLOTHIAN TX"
   },
   {
@@ -478,7 +478,7 @@
   },
   {
     "pro": "51786",
-    "status": "COVERED",
+    "status": "DISPATCHED",
     "pu_date": "2026-12-21",
     "pu_city": "WINCHESTER",
     "pu_state": "KY",
@@ -490,7 +490,7 @@
     "equipment": "Van",
     "weight_lbs": 4140,
     "carrier_rate": 2600,
-    "updated_at": "2026-12-21T14:09:13.499294+00:00",
+    "updated_at": "2026-12-21T14:33:09.670312+00:00",
     "lane": "WINCHESTER KY-BURLINGTON NJ"
   },
   {
