@@ -478,7 +478,7 @@
   },
   {
     "pro": "51801",
-    "status": "PICKUP",
+    "status": "LOADED",
     "pu_date": "2026-12-21",
     "pu_city": "WINCHESTER",
     "pu_state": "KY",
@@ -490,7 +490,7 @@
     "equipment": "Van",
     "weight_lbs": 2170,
     "carrier_rate": 1700,
-    "updated_at": "2026-12-21T16:57:06.407233+00:00",
+    "updated_at": "2026-12-21T18:50:02.783712+00:00",
     "lane": "WINCHESTER KY-MOUNT STERLING IL"
   },
   {
@@ -524,7 +524,7 @@
     "equipment": "Van Hazmat",
     "weight_lbs": 44900,
     "carrier_rate": 2500,
-    "updated_at": "2026-12-21T18:04:12.607426+00:00",
+    "updated_at": "2026-12-21T18:50:02.671849+00:00",
     "lane": "OAKLAND TN-MIDLOTHIAN TX"
   },
   {
