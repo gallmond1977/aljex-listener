@@ -147,9 +147,9 @@
     "del_state": "VA",
     "del_hours": "0700-1600",
     "equipment": "26' Straight Box Truck",
-    "weight_lbs": 1260,
-    "carrier_rate": null,
-    "updated_at": "2026-12-21T13:00:07.722913+00:00",
+    "weight_lbs": 1925,
+    "carrier_rate": 500,
+    "updated_at": "2026-12-21T13:04:54.544710+00:00",
     "lane": "HIGH POINT NC-FREDERICKSBURG VA"
   },
   {
@@ -200,7 +200,7 @@
     "equipment": "Van",
     "weight_lbs": 11280,
     "carrier_rate": 1100,
-    "updated_at": "2026-12-21T12:54:39.911351+00:00",
+    "updated_at": "2026-12-21T13:01:09.140166+00:00",
     "lane": "WINCHESTER KY-JOLIET IL"
   },
   {
@@ -523,7 +523,7 @@
     "equipment": "Van",
     "weight_lbs": 11192,
     "carrier_rate": 1650,
-    "updated_at": "2026-12-17T21:06:50.037726+00:00",
+    "updated_at": "2026-12-21T13:04:54.392838+00:00",
     "lane": "WINCHESTER KY-MOUNT STERLING IL"
   },
   {
