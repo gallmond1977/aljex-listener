@@ -512,7 +512,7 @@
   },
   {
     "pro": "51801",
-    "status": "COVERED",
+    "status": "DISPATCHED",
     "pu_date": "2026-12-21",
     "pu_city": "WINCHESTER",
     "pu_state": "KY",
@@ -524,7 +524,7 @@
     "equipment": "Van",
     "weight_lbs": 2170,
     "carrier_rate": 1700,
-    "updated_at": "2026-12-21T15:24:52.071031+00:00",
+    "updated_at": "2026-12-21T16:23:17.307496+00:00",
     "lane": "WINCHESTER KY-MOUNT STERLING IL"
   },
   {
