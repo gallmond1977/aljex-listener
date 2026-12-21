@@ -46,8 +46,8 @@
     "del_hours": "0800-1400",
     "equipment": "Van Hazmat",
     "weight_lbs": 44900,
-    "carrier_rate": 2000,
-    "updated_at": "2026-12-21T13:35:26.698985+00:00",
+    "carrier_rate": 2200,
+    "updated_at": "2026-12-21T14:09:54.546341+00:00",
     "lane": "OAKLAND TN-MIDLOTHIAN TX"
   },
   {
@@ -132,8 +132,8 @@
     "del_hours": "0900",
     "equipment": "Van",
     "weight_lbs": 10500,
-    "carrier_rate": 1400,
-    "updated_at": "2026-12-21T13:30:02.795101+00:00",
+    "carrier_rate": 1500,
+    "updated_at": "2026-12-21T14:07:22.141788+00:00",
     "lane": "COLUMBUS GA-MASON OH"
   },
   {
@@ -507,7 +507,7 @@
     "equipment": "Van",
     "weight_lbs": 12000,
     "carrier_rate": 3100,
-    "updated_at": "2026-12-21T13:50:48.357903+00:00",
+    "updated_at": "2026-12-21T14:10:04.621493+00:00",
     "lane": "WINCHESTER KY-JACKSONVILLE FL"
   },
   {
@@ -524,7 +524,7 @@
     "equipment": "Van",
     "weight_lbs": 4140,
     "carrier_rate": 2600,
-    "updated_at": "2026-12-21T13:08:27.474559+00:00",
+    "updated_at": "2026-12-21T14:09:13.499294+00:00",
     "lane": "WINCHESTER KY-BURLINGTON NJ"
   },
   {
@@ -541,12 +541,12 @@
     "equipment": "Van",
     "weight_lbs": 2170,
     "carrier_rate": 1700,
-    "updated_at": "2026-12-21T13:56:08.804403+00:00",
+    "updated_at": "2026-12-21T14:08:22.603976+00:00",
     "lane": "WINCHESTER KY-MOUNT STERLING IL"
   },
   {
     "pro": "51816",
-    "status": "COVERED",
+    "status": "DISPATCHED",
     "pu_date": "2026-12-21",
     "pu_city": "WINCHESTER",
     "pu_state": "KY",
@@ -558,7 +558,7 @@
     "equipment": "Van",
     "weight_lbs": 11192,
     "carrier_rate": 1650,
-    "updated_at": "2026-12-21T13:07:37.333461+00:00",
+    "updated_at": "2026-12-21T14:06:44.656796+00:00",
     "lane": "WINCHESTER KY-MOUNT STERLING IL"
   },
   {
