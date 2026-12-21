@@ -223,7 +223,7 @@
   },
   {
     "pro": "51597",
-    "status": "DELIVERED",
+    "status": "RELEASED",
     "pu_date": "2026-12-01",
     "pu_city": "WINCHESTER",
     "pu_state": "KY",
@@ -235,7 +235,7 @@
     "equipment": "Van",
     "weight_lbs": 11280,
     "carrier_rate": 1100,
-    "updated_at": "2026-12-21T19:25:03.587428+00:00",
+    "updated_at": "2026-12-21T20:49:37.443068+00:00",
     "lane": "WINCHESTER KY-JOLIET IL"
   },
   {
