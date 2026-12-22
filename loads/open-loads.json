@@ -219,7 +219,7 @@
     "equipment": "Reefer",
     "weight_lbs": 21264,
     "carrier_rate": 450,
-    "updated_at": "2026-12-22T19:41:51.265438+00:00",
+    "updated_at": "2026-12-22T20:24:07.871345+00:00",
     "lane": "ATLANTA GA-DECATUR GA"
   },
   {
@@ -255,6 +255,23 @@
     "carrier_rate": 2700,
     "updated_at": "2026-12-08T15:36:47.820424+00:00",
     "lane": "BENSENVILLE IL-ALPHARETTA GA"
+  },
+  {
+    "pro": "51895",
+    "status": "OPEN",
+    "pu_date": "2027-01-04",
+    "pu_city": "JACKSONVILLE",
+    "pu_state": "FL",
+    "pu_hours": "0700-1200",
+    "del_date": "2027-01-05",
+    "del_city": "MANASSAS",
+    "del_state": "VA",
+    "del_hours": "CALL!",
+    "equipment": "Van",
+    "weight_lbs": 3200,
+    "carrier_rate": 1800,
+    "updated_at": "2026-12-22T20:22:11.303838+00:00",
+    "lane": "JACKSONVILLE FL-MANASSAS VA"
   },
   {
     "pro": "51597",
