@@ -121,6 +121,23 @@
     "lane": "TUSCALOOSA AL-JACKSONVILLE TX"
   },
   {
+    "pro": "51896",
+    "status": "OPEN",
+    "pu_date": "2026-12-28",
+    "pu_city": "RICHMOND",
+    "pu_state": "VA",
+    "pu_hours": "0700-0800",
+    "del_date": "2026-12-28",
+    "del_city": "CHARLOTTESVILLE",
+    "del_state": "VA",
+    "del_hours": "0800-1200",
+    "equipment": "26' Straight Box Truck",
+    "weight_lbs": 6000,
+    "carrier_rate": 400,
+    "updated_at": "2026-12-22T20:29:58.214391+00:00",
+    "lane": "RICHMOND VA-CHARLOTTESVILLE VA"
+  },
+  {
     "pro": "51835",
     "status": "OPEN",
     "pu_date": "2026-12-29",
@@ -427,6 +444,23 @@
     "lane": "WINCHESTER KY-JOLIET IL"
   },
   {
+    "pro": "51834",
+    "status": "RELEASED",
+    "pu_date": "2026-12-18",
+    "pu_city": "RICHMOND",
+    "pu_state": "VA",
+    "pu_hours": "0700-0730",
+    "del_date": "2026-12-18",
+    "del_city": "CHARLOTTESVILLE",
+    "del_state": "VA",
+    "del_hours": "0700-1200",
+    "equipment": "Flatbed Hot Shot",
+    "weight_lbs": 11300,
+    "carrier_rate": 800,
+    "updated_at": "2026-12-21T13:06:58.553736+00:00",
+    "lane": "RICHMOND VA-CHARLOTTESVILLE VA"
+  },
+  {
     "pro": "51781",
     "status": "RELEASED",
     "pu_date": "2026-12-21",
@@ -493,6 +527,23 @@
     "carrier_rate": 2500,
     "updated_at": "2026-12-22T19:22:13.849650+00:00",
     "lane": "OAKLAND TN-MIDLOTHIAN TX"
+  },
+  {
+    "pro": "51878",
+    "status": "DELIVERED",
+    "pu_date": "2026-12-22",
+    "pu_city": "RICHMOND",
+    "pu_state": "VA",
+    "pu_hours": "0700-0800",
+    "del_date": "2026-12-22",
+    "del_city": "CHARLOTTESVILLE",
+    "del_state": "VA",
+    "del_hours": "0800-1200",
+    "equipment": "26' Straight Box Truck",
+    "weight_lbs": 1500,
+    "carrier_rate": 300,
+    "updated_at": "2026-12-22T15:35:18.089416+00:00",
+    "lane": "RICHMOND VA-CHARLOTTESVILLE VA"
   },
   {
     "pro": "51867",
