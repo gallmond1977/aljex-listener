@@ -34,23 +34,6 @@
     "lane": "WINCHESTER KY-MOUNT STERLING IL"
   },
   {
-    "pro": "51869",
-    "status": "OPEN",
-    "pu_date": "2026-12-22",
-    "pu_city": "HIGH POINT",
-    "pu_state": "NC",
-    "pu_hours": "0700-1400",
-    "del_date": "2026-12-22",
-    "del_city": "FREDERICKSBURG",
-    "del_state": "VA",
-    "del_hours": "0700-1600",
-    "equipment": "26' Straight Box Truck",
-    "weight_lbs": 1925,
-    "carrier_rate": 600,
-    "updated_at": "2026-12-21T21:16:06.272287+00:00",
-    "lane": "HIGH POINT NC-FREDERICKSBURG VA"
-  },
-  {
     "pro": "51879",
     "status": "OPEN",
     "pu_date": "2026-12-22",
@@ -98,7 +81,7 @@
     "equipment": "Van or Reefer",
     "weight_lbs": 42500,
     "carrier_rate": 1600,
-    "updated_at": "2026-12-22T12:54:58.443746+00:00",
+    "updated_at": "2026-12-22T12:55:34.634412+00:00",
     "lane": "ELLAVILLE GA-GREENFIELD IN"
   },
   {
@@ -135,6 +118,23 @@
     "carrier_rate": 1100,
     "updated_at": "2026-12-21T13:01:09.140166+00:00",
     "lane": "WINCHESTER KY-JOLIET IL"
+  },
+  {
+    "pro": "51869",
+    "status": "OPEN",
+    "pu_date": "2026-12-23",
+    "pu_city": "HIGH POINT",
+    "pu_state": "NC",
+    "pu_hours": "0700-1400",
+    "del_date": "2026-12-23",
+    "del_city": "FREDERICKSBURG",
+    "del_state": "VA",
+    "del_hours": "0700-1600",
+    "equipment": "26' Straight Box Truck",
+    "weight_lbs": 1925,
+    "carrier_rate": 600,
+    "updated_at": "2026-12-22T12:58:21.190413+00:00",
+    "lane": "HIGH POINT NC-FREDERICKSBURG VA"
   },
   {
     "pro": "51876",
@@ -512,7 +512,7 @@
   },
   {
     "pro": "51781",
-    "status": "DELIVERED",
+    "status": "RELEASED",
     "pu_date": "2026-12-21",
     "pu_city": "WINCHESTER",
     "pu_state": "KY",
@@ -524,7 +524,7 @@
     "equipment": "Van",
     "weight_lbs": 12000,
     "carrier_rate": 2600,
-    "updated_at": "2026-12-22T11:04:00.628983+00:00",
+    "updated_at": "2026-12-22T12:57:31.869921+00:00",
     "lane": "WINCHESTER KY-BURLINGTON NJ"
   },
   {
