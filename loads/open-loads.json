@@ -137,6 +137,23 @@
     "lane": "WINCHESTER KY-JOLIET IL"
   },
   {
+    "pro": "51881",
+    "status": "OPEN",
+    "pu_date": "2026-12-23",
+    "pu_city": "JOLIET",
+    "pu_state": "IL",
+    "pu_hours": "",
+    "del_date": "",
+    "del_city": "WINCHESTER",
+    "del_state": "KY",
+    "del_hours": "",
+    "equipment": "Van",
+    "weight_lbs": 11280,
+    "carrier_rate": null,
+    "updated_at": "2026-12-22T00:27:21.186338+00:00",
+    "lane": "JOLIET IL-WINCHESTER KY"
+  },
+  {
     "pro": "51873",
     "status": "OPEN",
     "pu_date": "2026-12-28",
