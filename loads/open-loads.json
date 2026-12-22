@@ -35,23 +35,6 @@
     "lane": "WINCHESTER KY-JOLIET IL"
   },
   {
-    "pro": "51869",
-    "status": "OPEN",
-    "pu_date": "2026-12-23",
-    "pu_city": "HIGH POINT",
-    "pu_state": "NC",
-    "pu_hours": "0700-1400",
-    "del_date": "2026-12-24",
-    "del_city": "FREDERICKSBURG",
-    "del_state": "VA",
-    "del_hours": "0700-1600",
-    "equipment": "26' Straight Box Truck",
-    "weight_lbs": 1925,
-    "carrier_rate": 600,
-    "updated_at": "2026-12-22T15:08:41.193683+00:00",
-    "lane": "HIGH POINT NC-FREDERICKSBURG VA"
-  },
-  {
     "pro": "51804",
     "status": "OPEN",
     "pu_date": "2026-12-28",
