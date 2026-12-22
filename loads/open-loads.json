@@ -1,22 +1,5 @@
 [
   {
-    "pro": "51890",
-    "status": "OPEN",
-    "pu_date": "2026-12-22",
-    "pu_city": "GAINESVILLE",
-    "pu_state": "GA",
-    "pu_hours": "0800-1600",
-    "del_date": "2026-12-23",
-    "del_city": "GLENNVILLE",
-    "del_state": "GA",
-    "del_hours": "0800-1700",
-    "equipment": "26' Straight Box Truck",
-    "weight_lbs": 5611,
-    "carrier_rate": 600,
-    "updated_at": "2026-12-22T16:59:38.778562+00:00",
-    "lane": "GAINESVILLE GA-GLENNVILLE GA"
-  },
-  {
     "pro": "8890509",
     "status": "OPEN",
     "spot": true,
@@ -64,8 +47,8 @@
     "del_hours": "0800-1700",
     "equipment": "Van",
     "weight_lbs": 12480,
-    "carrier_rate": null,
-    "updated_at": "2026-12-22T16:45:46.488886+00:00",
+    "carrier_rate": 2000,
+    "updated_at": "2026-12-22T17:01:58.828687+00:00",
     "lane": "JOLIET IL-WINCHESTER KY"
   },
   {
