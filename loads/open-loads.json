@@ -39,7 +39,7 @@
     "pu_date": "2026-12-22",
     "pu_city": "MONCURE",
     "pu_state": "NC",
-    "pu_hours": "CALL!",
+    "pu_hours": "0730-1600",
     "del_date": "2026-12-23",
     "del_city": "ATLANTA",
     "del_state": "GA",
@@ -47,7 +47,7 @@
     "equipment": "Van",
     "weight_lbs": 44000,
     "carrier_rate": 900,
-    "updated_at": "2026-12-21T21:19:40.080987+00:00",
+    "updated_at": "2026-12-22T13:03:12.408914+00:00",
     "lane": "MONCURE NC-ATLANTA GA"
   },
   {
@@ -56,7 +56,7 @@
     "pu_date": "2026-12-22",
     "pu_city": "MONCURE",
     "pu_state": "NC",
-    "pu_hours": "CALL!",
+    "pu_hours": "0730-1600",
     "del_date": "2026-12-23",
     "del_city": "ATLANTA",
     "del_state": "GA",
@@ -64,7 +64,7 @@
     "equipment": "Van",
     "weight_lbs": 44000,
     "carrier_rate": 900,
-    "updated_at": "2026-12-21T21:18:40.854110+00:00",
+    "updated_at": "2026-12-22T13:03:56.880856+00:00",
     "lane": "MONCURE NC-ATLANTA GA"
   },
   {
@@ -580,19 +580,19 @@
   },
   {
     "pro": "51816",
-    "status": "DELIVERED",
+    "status": "CONSIGNEE",
     "pu_date": "2026-12-21",
     "pu_city": "WINCHESTER",
     "pu_state": "KY",
     "pu_hours": "1300-1500",
-    "del_date": "2026-12-21",
+    "del_date": "2026-12-22",
     "del_city": "MOUNT STERLING",
     "del_state": "IL",
     "del_hours": "1330",
     "equipment": "Van",
     "weight_lbs": 11192,
     "carrier_rate": 1650,
-    "updated_at": "2026-12-22T04:00:31.879021+00:00",
+    "updated_at": "2026-12-22T13:04:37.217652+00:00",
     "lane": "WINCHESTER KY-MOUNT STERLING IL"
   },
   {
@@ -626,7 +626,7 @@
     "equipment": "Van",
     "weight_lbs": 12861,
     "carrier_rate": 1800,
-    "updated_at": "2026-12-21T16:06:07.024535+00:00",
+    "updated_at": "2026-12-22T13:03:33.258046+00:00",
     "lane": "WINCHESTER KY-MOUNT STERLING IL"
   },
   {
