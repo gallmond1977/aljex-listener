@@ -68,23 +68,6 @@
     "lane": "WINCHESTER KY-JOLIET IL"
   },
   {
-    "pro": "51884",
-    "status": "OPEN",
-    "pu_date": "2026-12-24",
-    "pu_city": "UNION CITY",
-    "pu_state": "GA",
-    "pu_hours": "0800",
-    "del_date": "2026-12-28",
-    "del_city": "HOUSTON",
-    "del_state": "TX",
-    "del_hours": "0700-1500",
-    "equipment": "26' Straight Box Truck",
-    "weight_lbs": 8000,
-    "carrier_rate": 1400,
-    "updated_at": "2026-12-22T14:12:22.003917+00:00",
-    "lane": "UNION CITY GA-HOUSTON TX"
-  },
-  {
     "pro": "51804",
     "status": "OPEN",
     "pu_date": "2026-12-28",
