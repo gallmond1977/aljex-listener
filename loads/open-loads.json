@@ -85,6 +85,23 @@
     "lane": "MONCURE NC-ATLANTA GA"
   },
   {
+    "pro": "51882",
+    "status": "OPEN",
+    "pu_date": "2026-12-22",
+    "pu_city": "ELLAVILLE",
+    "pu_state": "GA",
+    "pu_hours": "0800-1500",
+    "del_date": "2026-12-23",
+    "del_city": "GREENFIELD",
+    "del_state": "IN",
+    "del_hours": "BY APPT",
+    "equipment": "Van or Reefer",
+    "weight_lbs": 42500,
+    "carrier_rate": 1600,
+    "updated_at": "2026-12-22T12:54:58.443746+00:00",
+    "lane": "ELLAVILLE GA-GREENFIELD IN"
+  },
+  {
     "pro": "8890507",
     "status": "OPEN",
     "spot": true,
@@ -339,23 +356,6 @@
     "carrier_rate": 2000,
     "updated_at": "2026-12-16T15:11:02.796056+00:00",
     "lane": "WINCHESTER KY-MOUNT STERLING IL"
-  },
-  {
-    "pro": "51749",
-    "status": "RELEASED",
-    "pu_date": "2026-12-14",
-    "pu_city": "WINCHESTER",
-    "pu_state": "KY",
-    "pu_hours": "0900-1100",
-    "del_date": "2026-12-14",
-    "del_city": "JOLIET",
-    "del_state": "IL",
-    "del_hours": "2130",
-    "equipment": "Van",
-    "weight_lbs": 11280,
-    "carrier_rate": 1200,
-    "updated_at": "2026-12-15T12:55:13.599054+00:00",
-    "lane": "WINCHESTER KY-JOLIET IL"
   },
   {
     "pro": "51765",
