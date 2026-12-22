@@ -102,6 +102,23 @@
     "lane": "MACON GA-JACKSON MS"
   },
   {
+    "pro": "51887",
+    "status": "OPEN",
+    "pu_date": "2026-12-28",
+    "pu_city": "TUSCALOOSA",
+    "pu_state": "AL",
+    "pu_hours": "0800-1530",
+    "del_date": "2026-12-29",
+    "del_city": "JACKSONVILLE",
+    "del_state": "TX",
+    "del_hours": "0800-1400",
+    "equipment": "Van",
+    "weight_lbs": 41000,
+    "carrier_rate": 1500,
+    "updated_at": "2026-12-22T15:25:11.384072+00:00",
+    "lane": "TUSCALOOSA AL-JACKSONVILLE TX"
+  },
+  {
     "pro": "51835",
     "status": "OPEN",
     "pu_date": "2026-12-29",
