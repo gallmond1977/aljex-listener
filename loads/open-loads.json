@@ -14,7 +14,7 @@
     "equipment": "Van",
     "weight_lbs": 15000,
     "carrier_rate": 2300,
-    "updated_at": "2026-12-22T15:41:49.041397+00:00",
+    "updated_at": "2026-12-22T16:27:17.710001+00:00",
     "lane": "PARIS ON-GREENCASTLE PA"
   },
   {
@@ -371,7 +371,7 @@
     "equipment": "Van Hazmat",
     "weight_lbs": 44900,
     "carrier_rate": 2500,
-    "updated_at": "2026-12-22T16:11:06.015544+00:00",
+    "updated_at": "2026-12-22T16:29:21.250100+00:00",
     "lane": "OAKLAND TN-MIDLOTHIAN TX"
   },
   {
