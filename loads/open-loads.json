@@ -17,23 +17,6 @@
     "lane": "MONCURE NC-ATLANTA GA"
   },
   {
-    "pro": "51880",
-    "status": "OPEN",
-    "pu_date": "2026-12-22",
-    "pu_city": "MONCURE",
-    "pu_state": "NC",
-    "pu_hours": "0730-1600",
-    "del_date": "2026-12-23",
-    "del_city": "ATLANTA",
-    "del_state": "GA",
-    "del_hours": "CALL!",
-    "equipment": "Van",
-    "weight_lbs": 44000,
-    "carrier_rate": 900,
-    "updated_at": "2026-12-22T13:03:56.880856+00:00",
-    "lane": "MONCURE NC-ATLANTA GA"
-  },
-  {
     "pro": "51868",
     "status": "OPEN",
     "pu_date": "2026-12-23",
@@ -98,7 +81,7 @@
     "equipment": "26' Straight Box Truck",
     "weight_lbs": 8000,
     "carrier_rate": 1400,
-    "updated_at": "2026-12-22T14:10:23.122257+00:00",
+    "updated_at": "2026-12-22T14:12:22.003917+00:00",
     "lane": "UNION CITY GA-HOUSTON TX"
   },
   {
@@ -307,7 +290,7 @@
   },
   {
     "pro": "51708",
-    "status": "DELIVERED",
+    "status": "RELEASED",
     "pu_date": "2026-12-17",
     "pu_city": "WINCHESTER",
     "pu_state": "KY",
@@ -319,7 +302,7 @@
     "equipment": "Van",
     "weight_lbs": 4735,
     "carrier_rate": 3000,
-    "updated_at": "2026-12-18T16:04:36.656770+00:00",
+    "updated_at": "2026-12-22T14:11:01.274820+00:00",
     "lane": "WINCHESTER KY-JACKSONVILLE FL"
   },
   {
@@ -474,5 +457,22 @@
     "carrier_rate": 1100,
     "updated_at": "2026-12-21T17:22:37.658818+00:00",
     "lane": "WINCHESTER KY-JOLIET IL"
+  },
+  {
+    "pro": "51880",
+    "status": "COVERED",
+    "pu_date": "2026-12-23",
+    "pu_city": "MONCURE",
+    "pu_state": "NC",
+    "pu_hours": "0730-1600",
+    "del_date": "2026-12-28",
+    "del_city": "ATLANTA",
+    "del_state": "GA",
+    "del_hours": "0800-1600",
+    "equipment": "Van",
+    "weight_lbs": 44000,
+    "carrier_rate": 900,
+    "updated_at": "2026-12-22T14:12:56.592214+00:00",
+    "lane": "MONCURE NC-ATLANTA GA"
   }
 ]
