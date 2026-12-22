@@ -17,6 +17,23 @@
     "lane": "MONCURE NC-ATLANTA GA"
   },
   {
+    "pro": "51886",
+    "status": "OPEN",
+    "pu_date": "2026-12-22",
+    "pu_city": "DAVENPORT",
+    "pu_state": "IA",
+    "pu_hours": "0800-1400",
+    "del_date": "2026-12-22",
+    "del_city": "MONTICELLO",
+    "del_state": "IL",
+    "del_hours": "0800-1600",
+    "equipment": "Power Only",
+    "weight_lbs": 10,
+    "carrier_rate": 1000,
+    "updated_at": "2026-12-22T14:40:12.703582+00:00",
+    "lane": "DAVENPORT IA-MONTICELLO IL"
+  },
+  {
     "pro": "51868",
     "status": "OPEN",
     "pu_date": "2026-12-23",
