@@ -546,7 +546,7 @@
   },
   {
     "pro": "51786",
-    "status": "LOADED",
+    "status": "CONSIGNEE",
     "pu_date": "2026-12-21",
     "pu_city": "WINCHESTER",
     "pu_state": "KY",
@@ -558,7 +558,7 @@
     "equipment": "Van",
     "weight_lbs": 4140,
     "carrier_rate": 2600,
-    "updated_at": "2026-12-21T20:14:13.010515+00:00",
+    "updated_at": "2026-12-22T07:14:07.400244+00:00",
     "lane": "WINCHESTER KY-BURLINGTON NJ"
   },
   {
