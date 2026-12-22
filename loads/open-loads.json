@@ -1,22 +1,5 @@
 [
   {
-    "pro": "51815",
-    "status": "OPEN",
-    "pu_date": "2026-12-22",
-    "pu_city": "WINCHESTER",
-    "pu_state": "KY",
-    "pu_hours": "1300-1500",
-    "del_date": "2026-12-23",
-    "del_city": "MOUNT STERLING",
-    "del_state": "IL",
-    "del_hours": "1430",
-    "equipment": "Van",
-    "weight_lbs": 15070,
-    "carrier_rate": 1600,
-    "updated_at": "2026-12-21T18:33:27.613509+00:00",
-    "lane": "WINCHESTER KY-MOUNT STERLING IL"
-  },
-  {
     "pro": "51879",
     "status": "OPEN",
     "pu_date": "2026-12-22",
@@ -49,23 +32,6 @@
     "carrier_rate": 900,
     "updated_at": "2026-12-22T13:03:56.880856+00:00",
     "lane": "MONCURE NC-ATLANTA GA"
-  },
-  {
-    "pro": "51883",
-    "status": "OPEN",
-    "pu_date": "2026-12-22",
-    "pu_city": "GAINESVILLE",
-    "pu_state": "GA",
-    "pu_hours": "0800-1600",
-    "del_date": "2026-12-23",
-    "del_city": "BROADWAY",
-    "del_state": "VA",
-    "del_hours": "0700-1500",
-    "equipment": "Van",
-    "weight_lbs": 27256,
-    "carrier_rate": 1600,
-    "updated_at": "2026-12-22T13:39:44.009301+00:00",
-    "lane": "GAINESVILLE GA-BROADWAY VA"
   },
   {
     "pro": "51868",
@@ -117,6 +83,23 @@
     "carrier_rate": 1100,
     "updated_at": "2026-12-21T21:11:01.665946+00:00",
     "lane": "WINCHESTER KY-JOLIET IL"
+  },
+  {
+    "pro": "51884",
+    "status": "OPEN",
+    "pu_date": "2026-12-24",
+    "pu_city": "UNION CITY",
+    "pu_state": "GA",
+    "pu_hours": "0800",
+    "del_date": "2026-12-28",
+    "del_city": "HOUSTON",
+    "del_state": "TX",
+    "del_hours": "0700-1500",
+    "equipment": "26' Straight Box Truck",
+    "weight_lbs": 8000,
+    "carrier_rate": 1400,
+    "updated_at": "2026-12-22T14:10:23.122257+00:00",
+    "lane": "UNION CITY GA-HOUSTON TX"
   },
   {
     "pro": "51804",
@@ -289,23 +272,6 @@
     "lane": "MONCURE NC-ATLANTA GA"
   },
   {
-    "pro": "51730",
-    "status": "RELEASED",
-    "pu_date": "2026-12-14",
-    "pu_city": "WINCHESTER",
-    "pu_state": "KY",
-    "pu_hours": "1300-1500",
-    "del_date": "2026-12-15",
-    "del_city": "MOUNT STERLING",
-    "del_state": "IL",
-    "del_hours": "1430",
-    "equipment": "Van",
-    "weight_lbs": 9640,
-    "carrier_rate": 2000,
-    "updated_at": "2026-12-16T15:11:02.796056+00:00",
-    "lane": "WINCHESTER KY-MOUNT STERLING IL"
-  },
-  {
     "pro": "51765",
     "status": "RELEASED",
     "pu_date": "2026-12-14",
@@ -476,23 +442,6 @@
     "lane": "WINCHESTER KY-BURLINGTON NJ"
   },
   {
-    "pro": "51801",
-    "status": "DELIVERED",
-    "pu_date": "2026-12-21",
-    "pu_city": "WINCHESTER",
-    "pu_state": "KY",
-    "pu_hours": "1300-1500",
-    "del_date": "2026-12-22",
-    "del_city": "MOUNT STERLING",
-    "del_state": "IL",
-    "del_hours": "0800",
-    "equipment": "Van",
-    "weight_lbs": 2170,
-    "carrier_rate": 1700,
-    "updated_at": "2026-12-22T13:34:31.576894+00:00",
-    "lane": "WINCHESTER KY-MOUNT STERLING IL"
-  },
-  {
     "pro": "51870",
     "status": "LOADED",
     "pu_date": "2026-12-21",
@@ -508,23 +457,6 @@
     "carrier_rate": 2500,
     "updated_at": "2026-12-22T14:02:51.384678+00:00",
     "lane": "OAKLAND TN-MIDLOTHIAN TX"
-  },
-  {
-    "pro": "51797",
-    "status": "COVERED",
-    "pu_date": "2026-12-22",
-    "pu_city": "WINCHESTER",
-    "pu_state": "KY",
-    "pu_hours": "1300-1500",
-    "del_date": "2026-12-23",
-    "del_city": "MOUNT STERLING",
-    "del_state": "IL",
-    "del_hours": "0700",
-    "equipment": "Van",
-    "weight_lbs": 12861,
-    "carrier_rate": 1800,
-    "updated_at": "2026-12-22T13:27:22.915551+00:00",
-    "lane": "WINCHESTER KY-MOUNT STERLING IL"
   },
   {
     "pro": "51867",
