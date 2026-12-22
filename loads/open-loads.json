@@ -291,7 +291,7 @@
   },
   {
     "pro": "51849",
-    "status": "DELIVERED",
+    "status": "RELEASED",
     "pu_date": "2026-12-17",
     "pu_city": "MACON",
     "pu_state": "GA",
@@ -303,7 +303,7 @@
     "equipment": "Van",
     "weight_lbs": 43000,
     "carrier_rate": 1550,
-    "updated_at": "2026-12-18T16:12:11.846539+00:00",
+    "updated_at": "2026-12-22T15:46:40.465326+00:00",
     "lane": "MACON GA-JACKSON MS"
   },
   {
