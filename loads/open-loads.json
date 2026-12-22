@@ -18,6 +18,23 @@
     "lane": "PARIS ON-GREENCASTLE PA"
   },
   {
+    "pro": "51897",
+    "status": "OPEN",
+    "pu_date": "2026-12-23",
+    "pu_city": "COLUMBIA",
+    "pu_state": "SC",
+    "pu_hours": "CALL!!!",
+    "del_date": "2026-12-23",
+    "del_city": "ATLANTA",
+    "del_state": "GA",
+    "del_hours": "0800-1600",
+    "equipment": "Van",
+    "weight_lbs": 44000,
+    "carrier_rate": 800,
+    "updated_at": "2026-12-22T20:59:33.221000+00:00",
+    "lane": "COLUMBIA SC-ATLANTA GA"
+  },
+  {
     "pro": "8890510",
     "status": "OPEN",
     "spot": true,
