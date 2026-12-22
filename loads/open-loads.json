@@ -31,7 +31,7 @@
     "equipment": "Van",
     "weight_lbs": 11280,
     "carrier_rate": 1100,
-    "updated_at": "2026-12-22T14:01:28.787338+00:00",
+    "updated_at": "2026-12-22T16:48:28.977210+00:00",
     "lane": "WINCHESTER KY-JOLIET IL"
   },
   {
@@ -46,9 +46,9 @@
     "del_state": "KY",
     "del_hours": "0800-1700",
     "equipment": "Van",
-    "weight_lbs": 11280,
+    "weight_lbs": 12480,
     "carrier_rate": null,
-    "updated_at": "2026-12-22T16:41:27.729843+00:00",
+    "updated_at": "2026-12-22T16:45:46.488886+00:00",
     "lane": "JOLIET IL-WINCHESTER KY"
   },
   {
