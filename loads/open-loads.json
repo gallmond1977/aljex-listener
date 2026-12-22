@@ -68,21 +68,21 @@
     "lane": "MONCURE NC-ATLANTA GA"
   },
   {
-    "pro": "51882",
+    "pro": "51883",
     "status": "OPEN",
     "pu_date": "2026-12-22",
-    "pu_city": "ELLAVILLE",
+    "pu_city": "GAINESVILLE",
     "pu_state": "GA",
-    "pu_hours": "0800-1500",
+    "pu_hours": "0800-1645",
     "del_date": "2026-12-23",
-    "del_city": "GREENFIELD",
-    "del_state": "IN",
-    "del_hours": "BY APPT",
-    "equipment": "Van or Reefer",
-    "weight_lbs": 42500,
-    "carrier_rate": 1600,
-    "updated_at": "2026-12-22T12:55:34.634412+00:00",
-    "lane": "ELLAVILLE GA-GREENFIELD IN"
+    "del_city": "BROADWAY",
+    "del_state": "VA",
+    "del_hours": "0700-1530",
+    "equipment": "Van",
+    "weight_lbs": 10147,
+    "carrier_rate": 1650,
+    "updated_at": "2026-12-22T13:29:24.119712+00:00",
+    "lane": "GAINESVILLE GA-BROADWAY VA"
   },
   {
     "pro": "51868",
@@ -591,7 +591,7 @@
     "equipment": "Van",
     "weight_lbs": 12861,
     "carrier_rate": 1800,
-    "updated_at": "2026-12-22T13:03:33.258046+00:00",
+    "updated_at": "2026-12-22T13:27:22.915551+00:00",
     "lane": "WINCHESTER KY-MOUNT STERLING IL"
   },
   {
