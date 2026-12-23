@@ -745,12 +745,12 @@
     "equipment": "Van",
     "weight_lbs": 11280,
     "carrier_rate": 1200,
-    "updated_at": "2026-12-23T13:33:31.915666+00:00",
+    "updated_at": "2026-12-23T14:54:00.988841+00:00",
     "lane": "WINCHESTER KY-JOLIET IL"
   },
   {
     "pro": "51897",
-    "status": "DISPATCHED",
+    "status": "PICKUP",
     "pu_date": "2026-12-23",
     "pu_city": "COLUMBIA",
     "pu_state": "SC",
@@ -762,7 +762,7 @@
     "equipment": "Flatbed",
     "weight_lbs": 44000,
     "carrier_rate": 800,
-    "updated_at": "2026-12-23T14:13:41.444976+00:00",
+    "updated_at": "2026-12-23T14:54:38.379220+00:00",
     "lane": "COLUMBIA SC-ATLANTA GA"
   }
 ]
