@@ -177,14 +177,14 @@
     "pu_city": "OAKLAND",
     "pu_state": "TN",
     "pu_hours": "1000-1500",
-    "del_date": "",
+    "del_date": "2026-12-29",
     "del_city": "SALISBURY",
     "del_state": "NC",
     "del_hours": "0600-1100",
     "equipment": "Van Hazmat",
     "weight_lbs": 44900,
     "carrier_rate": 2800,
-    "updated_at": "2026-12-23T13:35:08.174924+00:00",
+    "updated_at": "2026-12-23T13:47:40.646944+00:00",
     "lane": "OAKLAND TN-SALISBURY NC"
   },
   {
