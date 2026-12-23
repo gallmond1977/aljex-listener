@@ -23,7 +23,7 @@
     "pu_date": "2026-12-23",
     "pu_city": "COLUMBIA",
     "pu_state": "SC",
-    "pu_hours": "CALL!!!",
+    "pu_hours": "0800-1500",
     "del_date": "2026-12-23",
     "del_city": "ATLANTA",
     "del_state": "GA",
@@ -31,7 +31,7 @@
     "equipment": "Van",
     "weight_lbs": 44000,
     "carrier_rate": 800,
-    "updated_at": "2026-12-23T12:51:59.892160+00:00",
+    "updated_at": "2026-12-23T13:24:21.409360+00:00",
     "lane": "COLUMBIA SC-ATLANTA GA"
   },
   {
@@ -40,15 +40,15 @@
     "pu_date": "2026-12-23",
     "pu_city": "COLUMBIA",
     "pu_state": "SC",
-    "pu_hours": "CALL!!!",
+    "pu_hours": "0800-1500",
     "del_date": "2026-12-24",
     "del_city": "ATLANTA",
     "del_state": "GA",
-    "del_hours": "0800-1600",
+    "del_hours": "0800-1200",
     "equipment": "Van",
     "weight_lbs": 44000,
     "carrier_rate": 800,
-    "updated_at": "2026-12-23T12:52:05.248431+00:00",
+    "updated_at": "2026-12-23T13:25:08.427537+00:00",
     "lane": "COLUMBIA SC-ATLANTA GA"
   },
   {
@@ -597,7 +597,7 @@
   },
   {
     "pro": "51867",
-    "status": "COVERED",
+    "status": "DISPATCHED",
     "pu_date": "2026-12-23",
     "pu_city": "WINCHESTER",
     "pu_state": "KY",
@@ -609,7 +609,7 @@
     "equipment": "Van",
     "weight_lbs": 11280,
     "carrier_rate": 1100,
-    "updated_at": "2026-12-23T13:15:22.488002+00:00",
+    "updated_at": "2026-12-23T13:24:52.150689+00:00",
     "lane": "WINCHESTER KY-JOLIET IL"
   },
   {
