@@ -108,15 +108,15 @@
     "pu_date": "2026-12-28",
     "pu_city": "RICHMOND",
     "pu_state": "VA",
-    "pu_hours": "0700-0800",
+    "pu_hours": "0700-1000",
     "del_date": "2026-12-28",
     "del_city": "LEXINGTON",
     "del_state": "VA",
-    "del_hours": "CALL!",
+    "del_hours": "1200-1600",
     "equipment": "26' Straight Box Truck",
     "weight_lbs": 6000,
     "carrier_rate": 400,
-    "updated_at": "2026-12-23T16:19:44.995932+00:00",
+    "updated_at": "2026-12-23T16:24:03.906955+00:00",
     "lane": "RICHMOND VA-LEXINGTON VA"
   },
   {
@@ -184,7 +184,7 @@
     "equipment": "Reefer",
     "weight_lbs": 17550,
     "carrier_rate": null,
-    "updated_at": "2026-12-23T16:18:28.176852+00:00",
+    "updated_at": "2026-12-23T16:24:53.380236+00:00",
     "lane": "MONTEZUMA GA-PORT SAINT LUCIE FL"
   },
   {
