@@ -20,18 +20,18 @@
   {
     "pro": "51711",
     "status": "OPEN",
-    "pu_date": "2026-12-28",
+    "pu_date": "2026-12-23",
     "pu_city": "BENSENVILLE",
     "pu_state": "IL",
-    "pu_hours": "1000-1500",
-    "del_date": "2026-12-29",
+    "pu_hours": "1000-1400",
+    "del_date": "2026-12-28",
     "del_city": "ALPHARETTA",
     "del_state": "GA",
     "del_hours": "0900-1500",
     "equipment": "Van",
     "weight_lbs": 30000,
     "carrier_rate": 2700,
-    "updated_at": "2026-12-23T15:44:08.192829+00:00",
+    "updated_at": "2026-12-23T15:47:01.745669+00:00",
     "lane": "BENSENVILLE IL-ALPHARETTA GA"
   },
   {
@@ -254,6 +254,23 @@
     "carrier_rate": 2000,
     "updated_at": "2026-12-21T14:48:34.352588+00:00",
     "lane": "OAKLAND TN-MIDLOTHIAN TX"
+  },
+  {
+    "pro": "51904",
+    "status": "OPEN",
+    "pu_date": "2026-12-30",
+    "pu_city": "MOUNT PLEASANT",
+    "pu_state": "TN",
+    "pu_hours": "0800-1500",
+    "del_date": "2027-01-04",
+    "del_city": "BEAN STATION",
+    "del_state": "TN",
+    "del_hours": "0800",
+    "equipment": "Van",
+    "weight_lbs": 15000,
+    "carrier_rate": 1000,
+    "updated_at": "2026-12-23T15:49:29.921068+00:00",
+    "lane": "MOUNT PLEASANT TN-BEAN STATION TN"
   },
   {
     "pro": "51891",
