@@ -18,6 +18,23 @@
     "lane": "PARIS ON-GREENCASTLE PA"
   },
   {
+    "pro": "51880",
+    "status": "OPEN",
+    "pu_date": "2026-12-23",
+    "pu_city": "MONCURE",
+    "pu_state": "NC",
+    "pu_hours": "0730-1600",
+    "del_date": "2026-12-24",
+    "del_city": "ATLANTA",
+    "del_state": "GA",
+    "del_hours": "0800-1200",
+    "equipment": "Van",
+    "weight_lbs": 44000,
+    "carrier_rate": 900,
+    "updated_at": "2026-12-23T14:49:29.121578+00:00",
+    "lane": "MONCURE NC-ATLANTA GA"
+  },
+  {
     "pro": "51898",
     "status": "OPEN",
     "pu_date": "2026-12-23",
@@ -375,6 +392,40 @@
     "lane": "WINCHESTER KY-JOLIET IL"
   },
   {
+    "pro": "51686",
+    "status": "RELEASED",
+    "pu_date": "2026-12-08",
+    "pu_city": "MONCURE",
+    "pu_state": "NC",
+    "pu_hours": "0730-1600",
+    "del_date": "2026-12-09",
+    "del_city": "ATLANTA",
+    "del_state": "GA",
+    "del_hours": "0800-1600",
+    "equipment": "Van",
+    "weight_lbs": 44000,
+    "carrier_rate": 900,
+    "updated_at": "2026-12-21T14:58:13.299016+00:00",
+    "lane": "MONCURE NC-ATLANTA GA"
+  },
+  {
+    "pro": "51765",
+    "status": "RELEASED",
+    "pu_date": "2026-12-14",
+    "pu_city": "MONCURE",
+    "pu_state": "NC",
+    "pu_hours": "0730-1600",
+    "del_date": "2026-12-15",
+    "del_city": "ATLANTA",
+    "del_state": "GA",
+    "del_hours": "0800-1600",
+    "equipment": "Van",
+    "weight_lbs": 44000,
+    "carrier_rate": 900,
+    "updated_at": "2026-12-17T15:16:26.992952+00:00",
+    "lane": "MONCURE NC-ATLANTA GA"
+  },
+  {
     "pro": "51706",
     "status": "RELEASED",
     "pu_date": "2026-12-16",
@@ -647,8 +698,25 @@
     "lane": "RICHMOND VA-CHARLOTTESVILLE VA"
   },
   {
+    "pro": "51879",
+    "status": "LOADED",
+    "pu_date": "2026-12-22",
+    "pu_city": "MONCURE",
+    "pu_state": "NC",
+    "pu_hours": "0730-1600",
+    "del_date": "2026-12-23",
+    "del_city": "ATLANTA",
+    "del_state": "GA",
+    "del_hours": "0800-1500",
+    "equipment": "Flatbed",
+    "weight_lbs": 44000,
+    "carrier_rate": 900,
+    "updated_at": "2026-12-23T13:17:56.744836+00:00",
+    "lane": "MONCURE NC-ATLANTA GA"
+  },
+  {
     "pro": "51867",
-    "status": "PICKUP",
+    "status": "LOADED",
     "pu_date": "2026-12-23",
     "pu_city": "WINCHESTER",
     "pu_state": "KY",
@@ -660,7 +728,7 @@
     "equipment": "Van",
     "weight_lbs": 11280,
     "carrier_rate": 1100,
-    "updated_at": "2026-12-23T14:06:03.345003+00:00",
+    "updated_at": "2026-12-23T14:46:46.501170+00:00",
     "lane": "WINCHESTER KY-JOLIET IL"
   },
   {
