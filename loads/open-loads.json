@@ -18,23 +18,6 @@
     "lane": "PARIS ON-GREENCASTLE PA"
   },
   {
-    "pro": "51711",
-    "status": "OPEN",
-    "pu_date": "2026-12-23",
-    "pu_city": "BENSENVILLE",
-    "pu_state": "IL",
-    "pu_hours": "1000-1400",
-    "del_date": "2026-12-28",
-    "del_city": "ALPHARETTA",
-    "del_state": "GA",
-    "del_hours": "0900-1500",
-    "equipment": "Van",
-    "weight_lbs": 30000,
-    "carrier_rate": 2700,
-    "updated_at": "2026-12-23T15:47:01.745669+00:00",
-    "lane": "BENSENVILLE IL-ALPHARETTA GA"
-  },
-  {
     "pro": "51804",
     "status": "OPEN",
     "pu_date": "2026-12-28",
@@ -269,7 +252,7 @@
     "equipment": "Van",
     "weight_lbs": 15000,
     "carrier_rate": 1000,
-    "updated_at": "2026-12-23T15:49:29.921068+00:00",
+    "updated_at": "2026-12-23T15:54:19.918313+00:00",
     "lane": "MOUNT PLEASANT TN-BEAN STATION TN"
   },
   {
@@ -580,19 +563,19 @@
   },
   {
     "pro": "51784",
-    "status": "DELIVERED",
+    "status": "CONSIGNEE",
     "pu_date": "2026-12-21",
     "pu_city": "WINCHESTER",
     "pu_state": "KY",
     "pu_hours": "1400-1500",
-    "del_date": "2026-12-23",
+    "del_date": "2026-12-22",
     "del_city": "JACKSONVILLE",
     "del_state": "FL",
     "del_hours": "2100",
     "equipment": "Van",
     "weight_lbs": 12000,
     "carrier_rate": 3100,
-    "updated_at": "2026-12-23T13:27:19.451663+00:00",
+    "updated_at": "2026-12-23T15:54:59.400265+00:00",
     "lane": "WINCHESTER KY-JACKSONVILLE FL"
   },
   {
