@@ -35,23 +35,6 @@
     "lane": "MONCURE NC-ATLANTA GA"
   },
   {
-    "pro": "51898",
-    "status": "OPEN",
-    "pu_date": "2026-12-23",
-    "pu_city": "COLUMBIA",
-    "pu_state": "SC",
-    "pu_hours": "0800-1500",
-    "del_date": "2026-12-24",
-    "del_city": "ATLANTA",
-    "del_state": "GA",
-    "del_hours": "0800-1200",
-    "equipment": "Van",
-    "weight_lbs": 44000,
-    "carrier_rate": 800,
-    "updated_at": "2026-12-23T13:29:18.717949+00:00",
-    "lane": "COLUMBIA SC-ATLANTA GA"
-  },
-  {
     "pro": "51804",
     "status": "OPEN",
     "pu_date": "2026-12-28",
@@ -747,22 +730,5 @@
     "carrier_rate": 1200,
     "updated_at": "2026-12-23T14:54:00.988841+00:00",
     "lane": "WINCHESTER KY-JOLIET IL"
-  },
-  {
-    "pro": "51897",
-    "status": "PICKUP",
-    "pu_date": "2026-12-23",
-    "pu_city": "COLUMBIA",
-    "pu_state": "SC",
-    "pu_hours": "0800-1500",
-    "del_date": "2026-12-23",
-    "del_city": "ATLANTA",
-    "del_state": "GA",
-    "del_hours": "0800-1600",
-    "equipment": "Flatbed",
-    "weight_lbs": 44000,
-    "carrier_rate": 800,
-    "updated_at": "2026-12-23T14:54:38.379220+00:00",
-    "lane": "COLUMBIA SC-ATLANTA GA"
   }
 ]
