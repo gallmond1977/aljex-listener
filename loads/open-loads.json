@@ -592,7 +592,7 @@
     "equipment": "Van",
     "weight_lbs": 12000,
     "carrier_rate": 3100,
-    "updated_at": "2026-12-23T16:07:13.335262+00:00",
+    "updated_at": "2026-12-23T17:11:07.435417+00:00",
     "lane": "WINCHESTER KY-JACKSONVILLE FL"
   },
   {
@@ -648,7 +648,7 @@
   },
   {
     "pro": "51876",
-    "status": "PICKUP",
+    "status": "LOADED",
     "pu_date": "2026-12-23",
     "pu_city": "WINCHESTER",
     "pu_state": "KY",
@@ -660,7 +660,7 @@
     "equipment": "Van",
     "weight_lbs": 11280,
     "carrier_rate": 1200,
-    "updated_at": "2026-12-23T15:39:58.427782+00:00",
+    "updated_at": "2026-12-23T17:14:57.733167+00:00",
     "lane": "WINCHESTER KY-JOLIET IL"
   }
 ]
