@@ -375,6 +375,23 @@
     "lane": "JACKSONVILLE FL-MANASSAS VA"
   },
   {
+    "pro": "51903",
+    "status": "OPEN",
+    "pu_date": "2027-01-07",
+    "pu_city": "WINCHESTER",
+    "pu_state": "KY",
+    "pu_hours": "1300-1400",
+    "del_date": "2027-01-08",
+    "del_city": "BURLINGTON",
+    "del_state": "NJ",
+    "del_hours": "",
+    "equipment": "Van",
+    "weight_lbs": 4588,
+    "carrier_rate": null,
+    "updated_at": "2026-12-23T14:24:06.772560+00:00",
+    "lane": "WINCHESTER KY-BURLINGTON NJ"
+  },
+  {
     "pro": "51597",
     "status": "RELEASED",
     "pu_date": "2026-12-01",
