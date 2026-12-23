@@ -52,24 +52,6 @@
     "lane": "COLUMBIA SC-ATLANTA GA"
   },
   {
-    "pro": "8890510",
-    "status": "OPEN",
-    "spot": true,
-    "pu_date": "2026-12-23",
-    "pu_city": "NEWNAN",
-    "pu_state": "GA",
-    "pu_hours": "",
-    "del_date": "2026-12-23",
-    "del_city": "KNOXVILLE",
-    "del_state": "TN",
-    "del_hours": "",
-    "equipment": "26' Straight Box Truck",
-    "weight_lbs": 4000,
-    "carrier_rate": 500,
-    "updated_at": "2026-12-22T20:02:44.539337+00:00",
-    "lane": "NEWNAN GA-KNOXVILLE TN"
-  },
-  {
     "pro": "51804",
     "status": "OPEN",
     "pu_date": "2026-12-28",
@@ -593,7 +575,7 @@
     "equipment": "Van",
     "weight_lbs": 11280,
     "carrier_rate": 1100,
-    "updated_at": "2026-12-23T12:54:31.634950+00:00",
+    "updated_at": "2026-12-23T12:56:52.632065+00:00",
     "lane": "WINCHESTER KY-JOLIET IL"
   },
   {
