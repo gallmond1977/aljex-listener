@@ -263,14 +263,14 @@
     "pu_city": "ATLANTA",
     "pu_state": "GA",
     "pu_hours": "",
-    "del_date": "",
+    "del_date": "2026-12-31",
     "del_city": "DECATUR",
     "del_state": "GA",
-    "del_hours": "REQ",
+    "del_hours": "1000",
     "equipment": "Reefer",
     "weight_lbs": 21264,
     "carrier_rate": 450,
-    "updated_at": "2026-12-22T20:24:07.871345+00:00",
+    "updated_at": "2026-12-23T12:47:58.686128+00:00",
     "lane": "ATLANTA GA-DECATUR GA"
   },
   {
