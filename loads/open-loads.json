@@ -18,6 +18,23 @@
     "lane": "PARIS ON-GREENCASTLE PA"
   },
   {
+    "pro": "51711",
+    "status": "OPEN",
+    "pu_date": "2026-12-28",
+    "pu_city": "BENSENVILLE",
+    "pu_state": "IL",
+    "pu_hours": "1000-1500",
+    "del_date": "2026-12-29",
+    "del_city": "ALPHARETTA",
+    "del_state": "GA",
+    "del_hours": "0900-1500",
+    "equipment": "Van",
+    "weight_lbs": 30000,
+    "carrier_rate": 2700,
+    "updated_at": "2026-12-23T15:44:08.192829+00:00",
+    "lane": "BENSENVILLE IL-ALPHARETTA GA"
+  },
+  {
     "pro": "51804",
     "status": "OPEN",
     "pu_date": "2026-12-28",
@@ -288,23 +305,6 @@
     "carrier_rate": 450,
     "updated_at": "2026-12-22T19:20:37.190611+00:00",
     "lane": "ATLANTA GA-DECATUR GA"
-  },
-  {
-    "pro": "51711",
-    "status": "OPEN",
-    "pu_date": "2027-01-04",
-    "pu_city": "BENSENVILLE",
-    "pu_state": "IL",
-    "pu_hours": "1000-1500",
-    "del_date": "2027-01-05",
-    "del_city": "ALPHARETTA",
-    "del_state": "GA",
-    "del_hours": "0900-1500",
-    "equipment": "Van",
-    "weight_lbs": 25000,
-    "carrier_rate": 2700,
-    "updated_at": "2026-12-08T15:36:47.820424+00:00",
-    "lane": "BENSENVILLE IL-ALPHARETTA GA"
   },
   {
     "pro": "51895",
