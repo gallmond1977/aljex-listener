@@ -176,15 +176,15 @@
     "pu_date": "2026-12-28",
     "pu_city": "MONTEZUMA",
     "pu_state": "GA",
-    "pu_hours": "",
+    "pu_hours": "1400",
     "del_date": "2026-12-29",
     "del_city": "PORT SAINT LUCIE",
     "del_state": "FL",
     "del_hours": "0500",
     "equipment": "Reefer",
     "weight_lbs": 17550,
-    "carrier_rate": null,
-    "updated_at": "2026-12-23T16:26:49.079428+00:00",
+    "carrier_rate": 2200,
+    "updated_at": "2026-12-23T16:52:20.163507+00:00",
     "lane": "MONTEZUMA GA-PORT SAINT LUCIE FL"
   },
   {
@@ -278,7 +278,7 @@
     "pu_date": "2026-12-31",
     "pu_city": "ATLANTA",
     "pu_state": "GA",
-    "pu_hours": "",
+    "pu_hours": "0700",
     "del_date": "",
     "del_city": "DECATUR",
     "del_state": "GA",
@@ -286,7 +286,7 @@
     "equipment": "Reefer",
     "weight_lbs": 22150,
     "carrier_rate": 450,
-    "updated_at": "2026-12-23T16:34:01.624926+00:00",
+    "updated_at": "2026-12-23T16:53:30.946396+00:00",
     "lane": "ATLANTA GA-DECATUR GA"
   },
   {
@@ -295,7 +295,7 @@
     "pu_date": "2026-12-31",
     "pu_city": "ATLANTA",
     "pu_state": "GA",
-    "pu_hours": "",
+    "pu_hours": "0700",
     "del_date": "2026-12-31",
     "del_city": "DECATUR",
     "del_state": "GA",
@@ -303,7 +303,7 @@
     "equipment": "Reefer",
     "weight_lbs": 21264,
     "carrier_rate": 450,
-    "updated_at": "2026-12-23T16:33:39.395106+00:00",
+    "updated_at": "2026-12-23T16:53:39.547124+00:00",
     "lane": "ATLANTA GA-DECATUR GA"
   },
   {
@@ -312,7 +312,7 @@
     "pu_date": "2026-12-31",
     "pu_city": "ATLANTA",
     "pu_state": "GA",
-    "pu_hours": "",
+    "pu_hours": "0730",
     "del_date": "",
     "del_city": "DECATUR",
     "del_state": "GA",
@@ -320,7 +320,7 @@
     "equipment": "Reefer",
     "weight_lbs": 21264,
     "carrier_rate": 450,
-    "updated_at": "2026-12-23T16:35:19.863437+00:00",
+    "updated_at": "2026-12-23T16:53:52.968431+00:00",
     "lane": "ATLANTA GA-DECATUR GA"
   },
   {
