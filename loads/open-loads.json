@@ -171,6 +171,23 @@
     "lane": "BUENA VISTA GA-INDIAN TRAIL NC"
   },
   {
+    "pro": "51900",
+    "status": "OPEN",
+    "pu_date": "2026-12-28",
+    "pu_city": "OAKLAND",
+    "pu_state": "TN",
+    "pu_hours": "1000-1500",
+    "del_date": "",
+    "del_city": "SALISBURY",
+    "del_state": "NC",
+    "del_hours": "0600-1100",
+    "equipment": "Van Hazmat",
+    "weight_lbs": 44900,
+    "carrier_rate": 2800,
+    "updated_at": "2026-12-23T13:35:08.174924+00:00",
+    "lane": "OAKLAND TN-SALISBURY NC"
+  },
+  {
     "pro": "51835",
     "status": "OPEN",
     "pu_date": "2026-12-29",
@@ -356,6 +373,23 @@
     "carrier_rate": 2600,
     "updated_at": "2026-12-17T12:47:56.995641+00:00",
     "lane": "WINCHESTER KY-BURLINGTON NJ"
+  },
+  {
+    "pro": "51820",
+    "status": "RELEASED",
+    "pu_date": "2026-12-16",
+    "pu_city": "OAKLAND",
+    "pu_state": "TN",
+    "pu_hours": "1000-1500",
+    "del_date": "2026-12-17",
+    "del_city": "SALISBURY",
+    "del_state": "NC",
+    "del_hours": "0600-1100",
+    "equipment": "Van Hazmat",
+    "weight_lbs": 44900,
+    "carrier_rate": 3000,
+    "updated_at": "2026-12-21T14:46:59.311750+00:00",
+    "lane": "OAKLAND TN-SALISBURY NC"
   },
   {
     "pro": "51828",
@@ -614,7 +648,7 @@
   },
   {
     "pro": "51876",
-    "status": "COVERED",
+    "status": "DISPATCHED",
     "pu_date": "2026-12-23",
     "pu_city": "WINCHESTER",
     "pu_state": "KY",
@@ -626,7 +660,7 @@
     "equipment": "Van",
     "weight_lbs": 11280,
     "carrier_rate": 1200,
-    "updated_at": "2026-12-23T13:05:19.601541+00:00",
+    "updated_at": "2026-12-23T13:33:31.915666+00:00",
     "lane": "WINCHESTER KY-JOLIET IL"
   }
 ]
