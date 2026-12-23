@@ -31,7 +31,7 @@
     "equipment": "Van",
     "weight_lbs": 44000,
     "carrier_rate": 800,
-    "updated_at": "2026-12-22T21:05:22.114282+00:00",
+    "updated_at": "2026-12-23T12:51:59.892160+00:00",
     "lane": "COLUMBIA SC-ATLANTA GA"
   },
   {
@@ -48,7 +48,7 @@
     "equipment": "Van",
     "weight_lbs": 44000,
     "carrier_rate": 800,
-    "updated_at": "2026-12-22T21:06:52.629211+00:00",
+    "updated_at": "2026-12-23T12:52:05.248431+00:00",
     "lane": "COLUMBIA SC-ATLANTA GA"
   },
   {
@@ -270,7 +270,7 @@
     "equipment": "Reefer",
     "weight_lbs": 21264,
     "carrier_rate": 450,
-    "updated_at": "2026-12-23T12:47:58.686128+00:00",
+    "updated_at": "2026-12-23T12:52:44.013994+00:00",
     "lane": "ATLANTA GA-DECATUR GA"
   },
   {
@@ -593,7 +593,7 @@
     "equipment": "Van",
     "weight_lbs": 11280,
     "carrier_rate": 1100,
-    "updated_at": "2026-12-21T17:22:37.658818+00:00",
+    "updated_at": "2026-12-23T12:54:31.634950+00:00",
     "lane": "WINCHESTER KY-JOLIET IL"
   },
   {
