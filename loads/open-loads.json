@@ -24,32 +24,15 @@
     "pu_city": "MONCURE",
     "pu_state": "NC",
     "pu_hours": "0730-1600",
-    "del_date": "2026-12-28",
+    "del_date": "2026-12-24",
     "del_city": "ATLANTA",
     "del_state": "GA",
-    "del_hours": "0800-1600",
+    "del_hours": "0800-1200",
     "equipment": "Van",
     "weight_lbs": 44000,
     "carrier_rate": 900,
-    "updated_at": "2026-12-23T14:05:07.376667+00:00",
+    "updated_at": "2026-12-23T14:08:15.982907+00:00",
     "lane": "MONCURE NC-ATLANTA GA"
-  },
-  {
-    "pro": "51897",
-    "status": "OPEN",
-    "pu_date": "2026-12-23",
-    "pu_city": "COLUMBIA",
-    "pu_state": "SC",
-    "pu_hours": "0800-1500",
-    "del_date": "2026-12-23",
-    "del_city": "ATLANTA",
-    "del_state": "GA",
-    "del_hours": "0800-1600",
-    "equipment": "Van",
-    "weight_lbs": 44000,
-    "carrier_rate": 800,
-    "updated_at": "2026-12-23T13:57:41.838738+00:00",
-    "lane": "COLUMBIA SC-ATLANTA GA"
   },
   {
     "pro": "51898",
@@ -733,7 +716,7 @@
   },
   {
     "pro": "51867",
-    "status": "DISPATCHED",
+    "status": "PICKUP",
     "pu_date": "2026-12-23",
     "pu_city": "WINCHESTER",
     "pu_state": "KY",
@@ -745,7 +728,7 @@
     "equipment": "Van",
     "weight_lbs": 11280,
     "carrier_rate": 1100,
-    "updated_at": "2026-12-23T13:25:50.947773+00:00",
+    "updated_at": "2026-12-23T14:06:03.345003+00:00",
     "lane": "WINCHESTER KY-JOLIET IL"
   },
   {
@@ -764,5 +747,22 @@
     "carrier_rate": 1200,
     "updated_at": "2026-12-23T13:33:31.915666+00:00",
     "lane": "WINCHESTER KY-JOLIET IL"
+  },
+  {
+    "pro": "51897",
+    "status": "COVERED",
+    "pu_date": "2026-12-23",
+    "pu_city": "COLUMBIA",
+    "pu_state": "SC",
+    "pu_hours": "0800-1500",
+    "del_date": "2026-12-23",
+    "del_city": "ATLANTA",
+    "del_state": "GA",
+    "del_hours": "0800-1600",
+    "equipment": "Flatbed",
+    "weight_lbs": 44000,
+    "carrier_rate": 800,
+    "updated_at": "2026-12-23T14:10:21.318183+00:00",
+    "lane": "COLUMBIA SC-ATLANTA GA"
   }
 ]
