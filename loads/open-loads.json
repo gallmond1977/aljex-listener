@@ -110,14 +110,14 @@
     "pu_state": "VA",
     "pu_hours": "0700-0800",
     "del_date": "2026-12-28",
-    "del_city": "CHARLOTTESVILLE",
+    "del_city": "LEXINGTON",
     "del_state": "VA",
     "del_hours": "CALL!",
     "equipment": "26' Straight Box Truck",
     "weight_lbs": 6000,
     "carrier_rate": 400,
-    "updated_at": "2026-12-23T15:15:37.131131+00:00",
-    "lane": "RICHMOND VA-CHARLOTTESVILLE VA"
+    "updated_at": "2026-12-23T16:19:44.995932+00:00",
+    "lane": "RICHMOND VA-LEXINGTON VA"
   },
   {
     "pro": "51899",
@@ -169,6 +169,23 @@
     "carrier_rate": 2400,
     "updated_at": "2026-12-23T13:37:13.169867+00:00",
     "lane": "OAKLAND TN-PHENIX CITY AL"
+  },
+  {
+    "pro": "51905",
+    "status": "OPEN",
+    "pu_date": "2026-12-28",
+    "pu_city": "MONTEZUMA",
+    "pu_state": "GA",
+    "pu_hours": "",
+    "del_date": "2026-12-29",
+    "del_city": "PORT SAINT LUCIE",
+    "del_state": "FL",
+    "del_hours": "0500",
+    "equipment": "Reefer",
+    "weight_lbs": 17550,
+    "carrier_rate": null,
+    "updated_at": "2026-12-23T16:18:28.176852+00:00",
+    "lane": "MONTEZUMA GA-PORT SAINT LUCIE FL"
   },
   {
     "pro": "51835",
@@ -375,6 +392,23 @@
     "lane": "WINCHESTER KY-BURLINGTON NJ"
   },
   {
+    "pro": "51787",
+    "status": "RELEASED",
+    "pu_date": "2026-12-16",
+    "pu_city": "MONTEZUMA",
+    "pu_state": "GA",
+    "pu_hours": "1400",
+    "del_date": "2026-12-17",
+    "del_city": "PORT SAINT LUCIE",
+    "del_state": "FL",
+    "del_hours": "0500",
+    "equipment": "Reefer",
+    "weight_lbs": 15600,
+    "carrier_rate": 2500,
+    "updated_at": "2026-12-17T19:59:23.515239+00:00",
+    "lane": "MONTEZUMA GA-PORT SAINT LUCIE FL"
+  },
+  {
     "pro": "51820",
     "status": "RELEASED",
     "pu_date": "2026-12-16",
@@ -528,23 +562,6 @@
     "lane": "WINCHESTER KY-JOLIET IL"
   },
   {
-    "pro": "51834",
-    "status": "RELEASED",
-    "pu_date": "2026-12-18",
-    "pu_city": "RICHMOND",
-    "pu_state": "VA",
-    "pu_hours": "0700-0730",
-    "del_date": "2026-12-18",
-    "del_city": "CHARLOTTESVILLE",
-    "del_state": "VA",
-    "del_hours": "0700-1200",
-    "equipment": "Flatbed Hot Shot",
-    "weight_lbs": 11300,
-    "carrier_rate": 800,
-    "updated_at": "2026-12-21T13:06:58.553736+00:00",
-    "lane": "RICHMOND VA-CHARLOTTESVILLE VA"
-  },
-  {
     "pro": "51781",
     "status": "RELEASED",
     "pu_date": "2026-12-21",
@@ -611,23 +628,6 @@
     "carrier_rate": 2500,
     "updated_at": "2026-12-22T19:22:13.849650+00:00",
     "lane": "OAKLAND TN-MIDLOTHIAN TX"
-  },
-  {
-    "pro": "51878",
-    "status": "DELIVERED",
-    "pu_date": "2026-12-22",
-    "pu_city": "RICHMOND",
-    "pu_state": "VA",
-    "pu_hours": "0700-0800",
-    "del_date": "2026-12-22",
-    "del_city": "CHARLOTTESVILLE",
-    "del_state": "VA",
-    "del_hours": "0800-1200",
-    "equipment": "26' Straight Box Truck",
-    "weight_lbs": 1500,
-    "carrier_rate": 300,
-    "updated_at": "2026-12-22T15:35:18.089416+00:00",
-    "lane": "RICHMOND VA-CHARLOTTESVILLE VA"
   },
   {
     "pro": "51867",
