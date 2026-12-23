@@ -286,7 +286,7 @@
     "equipment": "Reefer",
     "weight_lbs": 22150,
     "carrier_rate": 450,
-    "updated_at": "2026-12-22T19:17:46.014155+00:00",
+    "updated_at": "2026-12-23T16:34:01.624926+00:00",
     "lane": "ATLANTA GA-DECATUR GA"
   },
   {
@@ -303,7 +303,7 @@
     "equipment": "Reefer",
     "weight_lbs": 21264,
     "carrier_rate": 450,
-    "updated_at": "2026-12-23T12:52:44.013994+00:00",
+    "updated_at": "2026-12-23T16:33:39.395106+00:00",
     "lane": "ATLANTA GA-DECATUR GA"
   },
   {
@@ -320,7 +320,7 @@
     "equipment": "Reefer",
     "weight_lbs": 21264,
     "carrier_rate": 450,
-    "updated_at": "2026-12-22T19:20:37.190611+00:00",
+    "updated_at": "2026-12-23T16:35:08.204541+00:00",
     "lane": "ATLANTA GA-DECATUR GA"
   },
   {
