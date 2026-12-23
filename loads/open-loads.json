@@ -129,11 +129,11 @@
     "del_date": "2026-12-28",
     "del_city": "CHARLOTTESVILLE",
     "del_state": "VA",
-    "del_hours": "0800-1200",
+    "del_hours": "CALL!",
     "equipment": "26' Straight Box Truck",
     "weight_lbs": 6000,
     "carrier_rate": 400,
-    "updated_at": "2026-12-23T13:10:50.465102+00:00",
+    "updated_at": "2026-12-23T15:15:37.131131+00:00",
     "lane": "RICHMOND VA-CHARLOTTESVILLE VA"
   },
   {
