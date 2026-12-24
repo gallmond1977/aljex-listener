@@ -540,7 +540,7 @@
     "equipment": "Van",
     "weight_lbs": 12000,
     "carrier_rate": 3100,
-    "updated_at": "2026-12-24T16:24:44.875120+00:00",
+    "updated_at": "2026-12-24T16:25:51.982139+00:00",
     "lane": "WINCHESTER KY-JACKSONVILLE FL"
   },
   {
@@ -579,7 +579,7 @@
   },
   {
     "pro": "51867",
-    "status": "CONSIGNEE",
+    "status": "DELIVERED",
     "pu_date": "2026-12-23",
     "pu_city": "WINCHESTER",
     "pu_state": "KY",
@@ -591,24 +591,24 @@
     "equipment": "Van",
     "weight_lbs": 11280,
     "carrier_rate": 1100,
-    "updated_at": "2026-12-24T03:18:21.928927+00:00",
+    "updated_at": "2026-12-24T16:26:12.809170+00:00",
     "lane": "WINCHESTER KY-JOLIET IL"
   },
   {
     "pro": "51876",
-    "status": "CONSIGNEE",
+    "status": "DELIVERED",
     "pu_date": "2026-12-23",
     "pu_city": "WINCHESTER",
     "pu_state": "KY",
     "pu_hours": "1100-1200",
-    "del_date": "2026-12-23",
+    "del_date": "2026-12-24",
     "del_city": "JOLIET",
     "del_state": "IL",
     "del_hours": "2230",
     "equipment": "Van",
     "weight_lbs": 11280,
     "carrier_rate": 1200,
-    "updated_at": "2026-12-24T03:19:03.749609+00:00",
+    "updated_at": "2026-12-24T16:27:41.858930+00:00",
     "lane": "WINCHESTER KY-JOLIET IL"
   },
   {
