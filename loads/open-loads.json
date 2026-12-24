@@ -340,23 +340,6 @@
     "lane": "WINCHESTER KY-JOLIET IL"
   },
   {
-    "pro": "51787",
-    "status": "RELEASED",
-    "pu_date": "2026-12-16",
-    "pu_city": "MONTEZUMA",
-    "pu_state": "GA",
-    "pu_hours": "1400",
-    "del_date": "2026-12-17",
-    "del_city": "PORT SAINT LUCIE",
-    "del_state": "FL",
-    "del_hours": "0500",
-    "equipment": "Reefer",
-    "weight_lbs": 15600,
-    "carrier_rate": 2500,
-    "updated_at": "2026-12-17T19:59:23.515239+00:00",
-    "lane": "MONTEZUMA GA-PORT SAINT LUCIE FL"
-  },
-  {
     "pro": "51820",
     "status": "RELEASED",
     "pu_date": "2026-12-16",
