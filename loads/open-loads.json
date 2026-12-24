@@ -1,23 +1,5 @@
 [
   {
-    "pro": "8890509",
-    "status": "OPEN",
-    "spot": true,
-    "pu_date": "2026-12-22",
-    "pu_city": "PARIS",
-    "pu_state": "ON",
-    "pu_hours": "",
-    "del_date": "2026-12-23",
-    "del_city": "GREENCASTLE",
-    "del_state": "PA",
-    "del_hours": "",
-    "equipment": "Van",
-    "weight_lbs": 15000,
-    "carrier_rate": 2300,
-    "updated_at": "2026-12-22T16:27:17.710001+00:00",
-    "lane": "PARIS ON-GREENCASTLE PA"
-  },
-  {
     "pro": "51804",
     "status": "OPEN",
     "pu_date": "2026-12-28",
