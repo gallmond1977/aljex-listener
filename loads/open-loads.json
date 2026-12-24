@@ -357,23 +357,6 @@
     "lane": "OAKLAND TN-SALISBURY NC"
   },
   {
-    "pro": "51828",
-    "status": "RELEASED",
-    "pu_date": "2026-12-16",
-    "pu_city": "BUENA VISTA",
-    "pu_state": "GA",
-    "pu_hours": "1200-1600",
-    "del_date": "2026-12-17",
-    "del_city": "INDIAN TRAIL",
-    "del_state": "NC",
-    "del_hours": "0800-1200",
-    "equipment": "Van",
-    "weight_lbs": 43500,
-    "carrier_rate": 1300,
-    "updated_at": "2026-12-17T20:17:51.789590+00:00",
-    "lane": "BUENA VISTA GA-INDIAN TRAIL NC"
-  },
-  {
     "pro": "51708",
     "status": "RELEASED",
     "pu_date": "2026-12-17",
