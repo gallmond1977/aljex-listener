@@ -221,6 +221,23 @@
     "lane": "OAKLAND TN-MIDLOTHIAN TX"
   },
   {
+    "pro": "51906",
+    "status": "OPEN",
+    "pu_date": "2026-12-29",
+    "pu_city": "MOUNT STERLING",
+    "pu_state": "KY",
+    "pu_hours": "1300",
+    "del_date": "2027-01-02",
+    "del_city": "MIRA LOMA",
+    "del_state": "CA",
+    "del_hours": "REQ",
+    "equipment": "Van",
+    "weight_lbs": 9600,
+    "carrier_rate": null,
+    "updated_at": "2026-12-27T19:10:16.232157+00:00",
+    "lane": "MOUNT STERLING KY-MIRA LOMA CA"
+  },
+  {
     "pro": "51904",
     "status": "OPEN",
     "pu_date": "2026-12-30",
@@ -457,6 +474,23 @@
     "carrier_rate": 450,
     "updated_at": "2026-12-21T15:05:44.942426+00:00",
     "lane": "ATLANTA GA-DECATUR GA"
+  },
+  {
+    "pro": "51776",
+    "status": "DELIVERED",
+    "pu_date": "2026-12-18",
+    "pu_city": "MOUNT STERLING",
+    "pu_state": "KY",
+    "pu_hours": "1300",
+    "del_date": "2026-12-21",
+    "del_city": "MIRA LOMA",
+    "del_state": "CA",
+    "del_hours": "1130",
+    "equipment": "Van",
+    "weight_lbs": 9600,
+    "carrier_rate": 4400,
+    "updated_at": "2026-12-22T00:37:35.395077+00:00",
+    "lane": "MOUNT STERLING KY-MIRA LOMA CA"
   },
   {
     "pro": "51826",
