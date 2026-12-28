@@ -132,7 +132,7 @@
     "equipment": "Van",
     "weight_lbs": 5000,
     "carrier_rate": 2500,
-    "updated_at": "2026-12-28T14:44:18.325259+00:00",
+    "updated_at": "2026-12-28T15:05:00.447316+00:00",
     "lane": "JACKSONVILLE FL-DES MOINES IA"
   },
   {
@@ -234,8 +234,8 @@
     "del_hours": "0800-1400",
     "equipment": "Flatbed w/ Tarps",
     "weight_lbs": 42000,
-    "carrier_rate": null,
-    "updated_at": "2026-12-28T14:59:11.695841+00:00",
+    "carrier_rate": 5000,
+    "updated_at": "2026-12-28T15:02:05.883948+00:00",
     "lane": "ALPHARETTA GA-AMARILLO TX"
   },
   {
