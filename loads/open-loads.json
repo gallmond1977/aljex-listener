@@ -136,23 +136,6 @@
     "lane": "MONTEZUMA GA-PORT SAINT LUCIE FL"
   },
   {
-    "pro": "51907",
-    "status": "OPEN",
-    "pu_date": "2026-12-28",
-    "pu_city": "EASTLAKE",
-    "pu_state": "OH",
-    "pu_hours": "0800-1400",
-    "del_date": "2026-12-30",
-    "del_city": "TAMPA",
-    "del_state": "FL",
-    "del_hours": "0700-1500",
-    "equipment": "26' Straight Box Truck",
-    "weight_lbs": 2400,
-    "carrier_rate": 2000,
-    "updated_at": "2026-12-28T13:30:04.725719+00:00",
-    "lane": "EASTLAKE OH-TAMPA FL"
-  },
-  {
     "pro": "51908",
     "status": "OPEN",
     "pu_date": "2026-12-28",
@@ -182,8 +165,8 @@
     "del_hours": "0700-1500",
     "equipment": "Van",
     "weight_lbs": 10350,
-    "carrier_rate": 1800,
-    "updated_at": "2026-12-28T13:04:42.905243+00:00",
+    "carrier_rate": 1900,
+    "updated_at": "2026-12-28T13:39:05.096448+00:00",
     "lane": "BUFFALO NY-BELCAMP MD"
   },
   {
@@ -307,23 +290,6 @@
     "lane": "RICHMOND VA-LEXINGTON VA"
   },
   {
-    "pro": "51906",
-    "status": "OPEN",
-    "pu_date": "2026-12-29",
-    "pu_city": "MOUNT STERLING",
-    "pu_state": "KY",
-    "pu_hours": "NEEDED",
-    "del_date": "2027-01-02",
-    "del_city": "MIRA LOMA",
-    "del_state": "CA",
-    "del_hours": "REQ",
-    "equipment": "Van",
-    "weight_lbs": 9600,
-    "carrier_rate": 4300,
-    "updated_at": "2026-12-28T12:41:20.385561+00:00",
-    "lane": "MOUNT STERLING KY-MIRA LOMA CA"
-  },
-  {
     "pro": "51904",
     "status": "OPEN",
     "pu_date": "2026-12-30",
@@ -339,6 +305,23 @@
     "carrier_rate": 1000,
     "updated_at": "2026-12-23T15:59:04.386419+00:00",
     "lane": "MOUNT PLEASANT TN-BEAN STATION TN"
+  },
+  {
+    "pro": "51906",
+    "status": "OPEN",
+    "pu_date": "2026-12-30",
+    "pu_city": "MOUNT STERLING",
+    "pu_state": "KY",
+    "pu_hours": "NEEDED",
+    "del_date": "2027-01-02",
+    "del_city": "MIRA LOMA",
+    "del_state": "CA",
+    "del_hours": "0730",
+    "equipment": "Van",
+    "weight_lbs": 9600,
+    "carrier_rate": 4300,
+    "updated_at": "2026-12-28T13:39:49.999732+00:00",
+    "lane": "MOUNT STERLING KY-MIRA LOMA CA"
   },
   {
     "pro": "51891",
