@@ -145,11 +145,11 @@
     "del_date": "2026-12-30",
     "del_city": "TAMPA",
     "del_state": "FL",
-    "del_hours": "0800-1500",
+    "del_hours": "0700-1500",
     "equipment": "26' Straight Box Truck",
     "weight_lbs": 2400,
     "carrier_rate": 2000,
-    "updated_at": "2026-12-28T13:24:24.164766+00:00",
+    "updated_at": "2026-12-28T13:30:04.725719+00:00",
     "lane": "EASTLAKE OH-TAMPA FL"
   },
   {
@@ -202,6 +202,24 @@
     "carrier_rate": 1400,
     "updated_at": "2026-12-28T13:10:58.609748+00:00",
     "lane": "UNION CITY GA-HOUSTON TX"
+  },
+  {
+    "pro": "8890511",
+    "status": "OPEN",
+    "spot": true,
+    "pu_date": "2026-12-28",
+    "pu_city": "JACKSONVILLE",
+    "pu_state": "FL",
+    "pu_hours": "",
+    "del_date": "2026-12-29",
+    "del_city": "DES MOINES",
+    "del_state": "IA",
+    "del_hours": "",
+    "equipment": "Van",
+    "weight_lbs": 10000,
+    "carrier_rate": 2300,
+    "updated_at": "2026-12-28T13:29:26.954008+00:00",
+    "lane": "JACKSONVILLE FL-DES MOINES IA"
   },
   {
     "pro": "51835",
