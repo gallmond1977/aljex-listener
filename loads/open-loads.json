@@ -136,21 +136,20 @@
     "lane": "BUFFALO NY-BELCAMP MD"
   },
   {
-    "pro": "8890511",
+    "pro": "51913",
     "status": "OPEN",
-    "spot": true,
     "pu_date": "2026-12-28",
     "pu_city": "JACKSONVILLE",
     "pu_state": "FL",
-    "pu_hours": "",
+    "pu_hours": "1100-1700",
     "del_date": "2026-12-29",
     "del_city": "DES MOINES",
     "del_state": "IA",
-    "del_hours": "",
+    "del_hours": "0800-1500",
     "equipment": "Van",
-    "weight_lbs": 10000,
-    "carrier_rate": 2300,
-    "updated_at": "2026-12-28T13:29:26.954008+00:00",
+    "weight_lbs": 6480,
+    "carrier_rate": 2500,
+    "updated_at": "2026-12-28T14:33:16.222388+00:00",
     "lane": "JACKSONVILLE FL-DES MOINES IA"
   },
   {
