@@ -320,7 +320,7 @@
     "equipment": "Van",
     "weight_lbs": 9600,
     "carrier_rate": 4300,
-    "updated_at": "2026-12-28T13:39:49.999732+00:00",
+    "updated_at": "2026-12-28T13:41:35.281091+00:00",
     "lane": "MOUNT STERLING KY-MIRA LOMA CA"
   },
   {
@@ -716,7 +716,7 @@
   },
   {
     "pro": "51887",
-    "status": "COVERED",
+    "status": "DISPATCHED",
     "pu_date": "2026-12-28",
     "pu_city": "TUSCALOOSA",
     "pu_state": "AL",
@@ -728,7 +728,7 @@
     "equipment": "Van",
     "weight_lbs": 41000,
     "carrier_rate": 1550,
-    "updated_at": "2026-12-23T17:35:48.941540+00:00",
+    "updated_at": "2026-12-28T13:45:08.364275+00:00",
     "lane": "TUSCALOOSA AL-JACKSONVILLE TX"
   }
 ]
