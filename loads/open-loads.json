@@ -279,7 +279,7 @@
     "pu_date": "2027-01-06",
     "pu_city": "WINCHESTER",
     "pu_state": "KY",
-    "pu_hours": "0900-1100",
+    "pu_hours": "0900-1030",
     "del_date": "2027-01-06",
     "del_city": "JOLIET",
     "del_state": "IL",
@@ -287,7 +287,7 @@
     "equipment": "Van",
     "weight_lbs": 11280,
     "carrier_rate": 1000,
-    "updated_at": "2026-12-28T15:42:07.566620+00:00",
+    "updated_at": "2026-12-28T15:46:21.258086+00:00",
     "lane": "WINCHESTER KY-JOLIET IL"
   },
   {
