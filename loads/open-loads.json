@@ -81,7 +81,7 @@
     "equipment": "Van",
     "weight_lbs": 15650,
     "carrier_rate": 2100,
-    "updated_at": "2026-12-28T15:09:00.452573+00:00",
+    "updated_at": "2026-12-28T15:35:47.852464+00:00",
     "lane": "BUFFALO NY-BELCAMP MD"
   },
   {
@@ -308,6 +308,23 @@
     "lane": "UNION CITY GA-MIAMI FL"
   },
   {
+    "pro": "51868",
+    "status": "OPEN",
+    "pu_date": "2027-01-06",
+    "pu_city": "WINCHESTER",
+    "pu_state": "KY",
+    "pu_hours": "0900-1100",
+    "del_date": "2027-01-06",
+    "del_city": "JOLIET",
+    "del_state": "IL",
+    "del_hours": "2100",
+    "equipment": "Van",
+    "weight_lbs": 11280,
+    "carrier_rate": 1000,
+    "updated_at": "2026-12-28T15:39:57.041041+00:00",
+    "lane": "WINCHESTER KY-JOLIET IL"
+  },
+  {
     "pro": "51903",
     "status": "OPEN",
     "pu_date": "2027-01-07",
@@ -323,6 +340,23 @@
     "carrier_rate": 2400,
     "updated_at": "2026-12-28T12:54:15.346770+00:00",
     "lane": "WINCHESTER KY-BURLINGTON NJ"
+  },
+  {
+    "pro": "51597",
+    "status": "RELEASED",
+    "pu_date": "2026-12-01",
+    "pu_city": "WINCHESTER",
+    "pu_state": "KY",
+    "pu_hours": "0900-1130",
+    "del_date": "2026-12-01",
+    "del_city": "JOLIET",
+    "del_state": "IL",
+    "del_hours": "2130",
+    "equipment": "Van",
+    "weight_lbs": 11280,
+    "carrier_rate": 1100,
+    "updated_at": "2026-12-21T20:49:37.443068+00:00",
+    "lane": "WINCHESTER KY-JOLIET IL"
   },
   {
     "pro": "51708",
@@ -357,6 +391,23 @@
     "carrier_rate": 4400,
     "updated_at": "2026-12-22T00:37:35.395077+00:00",
     "lane": "MOUNT STERLING KY-MIRA LOMA CA"
+  },
+  {
+    "pro": "51826",
+    "status": "RELEASED",
+    "pu_date": "2026-12-18",
+    "pu_city": "WINCHESTER",
+    "pu_state": "KY",
+    "pu_hours": "0900-1100",
+    "del_date": "2026-12-18",
+    "del_city": "JOLIET",
+    "del_state": "IL",
+    "del_hours": "2130",
+    "equipment": "Van",
+    "weight_lbs": 11280,
+    "carrier_rate": 1100,
+    "updated_at": "2026-12-22T19:17:39.431498+00:00",
+    "lane": "WINCHESTER KY-JOLIET IL"
   },
   {
     "pro": "51781",
@@ -427,6 +478,40 @@
     "lane": "OAKLAND TN-MIDLOTHIAN TX"
   },
   {
+    "pro": "51867",
+    "status": "RELEASED",
+    "pu_date": "2026-12-23",
+    "pu_city": "WINCHESTER",
+    "pu_state": "KY",
+    "pu_hours": "0800-1100",
+    "del_date": "2026-12-23",
+    "del_city": "JOLIET",
+    "del_state": "IL",
+    "del_hours": "2130",
+    "equipment": "Van",
+    "weight_lbs": 11280,
+    "carrier_rate": 1100,
+    "updated_at": "2026-12-28T12:50:45.730287+00:00",
+    "lane": "WINCHESTER KY-JOLIET IL"
+  },
+  {
+    "pro": "51876",
+    "status": "DELIVERED",
+    "pu_date": "2026-12-23",
+    "pu_city": "WINCHESTER",
+    "pu_state": "KY",
+    "pu_hours": "1100-1200",
+    "del_date": "2026-12-24",
+    "del_city": "JOLIET",
+    "del_state": "IL",
+    "del_hours": "2230",
+    "equipment": "Van",
+    "weight_lbs": 11280,
+    "carrier_rate": 1200,
+    "updated_at": "2026-12-24T16:27:41.858930+00:00",
+    "lane": "WINCHESTER KY-JOLIET IL"
+  },
+  {
     "pro": "51887",
     "status": "PICKUP",
     "pu_date": "2026-12-28",
@@ -457,7 +542,7 @@
     "equipment": "Van",
     "weight_lbs": 17855,
     "carrier_rate": 2100,
-    "updated_at": "2026-12-28T15:34:16.318180+00:00",
+    "updated_at": "2026-12-28T15:38:22.260079+00:00",
     "lane": "BUFFALO NY-BELCAMP MD"
   },
   {
@@ -474,7 +559,7 @@
     "equipment": "Van",
     "weight_lbs": 10350,
     "carrier_rate": 2000,
-    "updated_at": "2026-12-28T15:20:20.396967+00:00",
+    "updated_at": "2026-12-28T15:35:36.859931+00:00",
     "lane": "BUFFALO NY-BELCAMP MD"
   },
   {
