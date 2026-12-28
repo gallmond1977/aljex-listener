@@ -147,9 +147,9 @@
     "del_state": "IA",
     "del_hours": "0800-1500",
     "equipment": "Van",
-    "weight_lbs": 6480,
+    "weight_lbs": 10000,
     "carrier_rate": 2500,
-    "updated_at": "2026-12-28T14:33:16.222388+00:00",
+    "updated_at": "2026-12-28T14:40:06.544823+00:00",
     "lane": "JACKSONVILLE FL-DES MOINES IA"
   },
   {
@@ -664,7 +664,7 @@
   },
   {
     "pro": "51887",
-    "status": "DISPATCHED",
+    "status": "PICKUP",
     "pu_date": "2026-12-28",
     "pu_city": "TUSCALOOSA",
     "pu_state": "AL",
@@ -676,7 +676,7 @@
     "equipment": "Van",
     "weight_lbs": 41000,
     "carrier_rate": 1550,
-    "updated_at": "2026-12-28T13:46:16.478412+00:00",
+    "updated_at": "2026-12-28T14:38:37.549083+00:00",
     "lane": "TUSCALOOSA AL-JACKSONVILLE TX"
   },
   {
