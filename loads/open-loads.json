@@ -51,23 +51,6 @@
     "lane": "OAKLAND TN-PHENIX CITY AL"
   },
   {
-    "pro": "51905",
-    "status": "OPEN",
-    "pu_date": "2026-12-28",
-    "pu_city": "MONTEZUMA",
-    "pu_state": "GA",
-    "pu_hours": "1400",
-    "del_date": "2026-12-29",
-    "del_city": "PORT SAINT LUCIE",
-    "del_state": "FL",
-    "del_hours": "0500",
-    "equipment": "Reefer",
-    "weight_lbs": 17550,
-    "carrier_rate": 2800,
-    "updated_at": "2026-12-28T15:23:44.629613+00:00",
-    "lane": "MONTEZUMA GA-PORT SAINT LUCIE FL"
-  },
-  {
     "pro": "51912",
     "status": "OPEN",
     "pu_date": "2026-12-28",
@@ -223,23 +206,6 @@
     "lane": "COOPERSVILLE MI-GLASGOW KY"
   },
   {
-    "pro": "51904",
-    "status": "OPEN",
-    "pu_date": "2026-12-30",
-    "pu_city": "MOUNT PLEASANT",
-    "pu_state": "TN",
-    "pu_hours": "0800-1500",
-    "del_date": "2027-01-04",
-    "del_city": "BEAN STATION",
-    "del_state": "TN",
-    "del_hours": "0800",
-    "equipment": "Van",
-    "weight_lbs": 15000,
-    "carrier_rate": 1000,
-    "updated_at": "2026-12-23T15:59:04.386419+00:00",
-    "lane": "MOUNT PLEASANT TN-BEAN STATION TN"
-  },
-  {
     "pro": "51906",
     "status": "OPEN",
     "pu_date": "2026-12-30",
@@ -321,7 +287,7 @@
     "equipment": "Van",
     "weight_lbs": 11280,
     "carrier_rate": 1000,
-    "updated_at": "2026-12-28T15:39:57.041041+00:00",
+    "updated_at": "2026-12-28T15:42:07.566620+00:00",
     "lane": "WINCHESTER KY-JOLIET IL"
   },
   {
@@ -377,7 +343,7 @@
   },
   {
     "pro": "51776",
-    "status": "DELIVERED",
+    "status": "RELEASED",
     "pu_date": "2026-12-18",
     "pu_city": "MOUNT STERLING",
     "pu_state": "KY",
@@ -389,7 +355,7 @@
     "equipment": "Van",
     "weight_lbs": 9600,
     "carrier_rate": 4400,
-    "updated_at": "2026-12-22T00:37:35.395077+00:00",
+    "updated_at": "2026-12-28T15:43:11.173519+00:00",
     "lane": "MOUNT STERLING KY-MIRA LOMA CA"
   },
   {
