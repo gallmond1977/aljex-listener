@@ -51,23 +51,6 @@
     "lane": "OAKLAND TN-PHENIX CITY AL"
   },
   {
-    "pro": "51912",
-    "status": "OPEN",
-    "pu_date": "2026-12-28",
-    "pu_city": "BUFFALO",
-    "pu_state": "NY",
-    "pu_hours": "0900-1500",
-    "del_date": "2026-12-29",
-    "del_city": "BELCAMP",
-    "del_state": "MD",
-    "del_hours": "0700-1500",
-    "equipment": "Van",
-    "weight_lbs": 15650,
-    "carrier_rate": 2200,
-    "updated_at": "2026-12-28T16:21:00.044829+00:00",
-    "lane": "BUFFALO NY-BELCAMP MD"
-  },
-  {
     "pro": "51913",
     "status": "OPEN",
     "pu_date": "2026-12-28",
@@ -169,23 +152,6 @@
     "carrier_rate": 400,
     "updated_at": "2026-12-28T12:48:58.499556+00:00",
     "lane": "RICHMOND VA-LEXINGTON VA"
-  },
-  {
-    "pro": "51914",
-    "status": "OPEN",
-    "pu_date": "2026-12-29",
-    "pu_city": "ALPHARETTA",
-    "pu_state": "GA",
-    "pu_hours": "0900-1700",
-    "del_date": "2026-12-31",
-    "del_city": "AMARILLO",
-    "del_state": "TX",
-    "del_hours": "0800-1400",
-    "equipment": "Flatbed w/ Tarps",
-    "weight_lbs": 42000,
-    "carrier_rate": 5000,
-    "updated_at": "2026-12-28T15:02:05.883948+00:00",
-    "lane": "ALPHARETTA GA-AMARILLO TX"
   },
   {
     "pro": "51916",
@@ -308,6 +274,23 @@
     "lane": "UNION CITY GA-MIAMI FL"
   },
   {
+    "pro": "51914",
+    "status": "OPEN",
+    "pu_date": "2027-01-04",
+    "pu_city": "ALPHARETTA",
+    "pu_state": "GA",
+    "pu_hours": "0900-1700",
+    "del_date": "2027-01-06",
+    "del_city": "AMARILLO",
+    "del_state": "TX",
+    "del_hours": "0800-1400",
+    "equipment": "Flatbed w/ Tarps",
+    "weight_lbs": 42000,
+    "carrier_rate": 5000,
+    "updated_at": "2026-12-28T16:37:55.171020+00:00",
+    "lane": "ALPHARETTA GA-AMARILLO TX"
+  },
+  {
     "pro": "51917",
     "status": "OPEN",
     "pu_date": "2027-01-05",
@@ -321,7 +304,7 @@
     "equipment": "Van",
     "weight_lbs": 9111,
     "carrier_rate": 1500,
-    "updated_at": "2026-12-28T16:30:55.149714+00:00",
+    "updated_at": "2026-12-28T16:36:35.740891+00:00",
     "lane": "WINCHESTER KY-MOUNT STERLING IL"
   },
   {
@@ -389,7 +372,7 @@
     "equipment": "Van",
     "weight_lbs": 6922,
     "carrier_rate": 1500,
-    "updated_at": "2026-12-28T16:34:33.457108+00:00",
+    "updated_at": "2026-12-28T16:36:48.378261+00:00",
     "lane": "WINCHESTER KY-MOUNT STERLING IL"
   },
   {
@@ -713,6 +696,23 @@
     "weight_lbs": 10350,
     "carrier_rate": 2000,
     "updated_at": "2026-12-28T16:35:07.448925+00:00",
+    "lane": "BUFFALO NY-BELCAMP MD"
+  },
+  {
+    "pro": "51912",
+    "status": "COVERED",
+    "pu_date": "2026-12-28",
+    "pu_city": "BUFFALO",
+    "pu_state": "NY",
+    "pu_hours": "0900-1500",
+    "del_date": "2026-12-29",
+    "del_city": "BELCAMP",
+    "del_state": "MD",
+    "del_hours": "0700-1500",
+    "equipment": "Van",
+    "weight_lbs": 15650,
+    "carrier_rate": 2200,
+    "updated_at": "2026-12-28T16:38:43.589861+00:00",
     "lane": "BUFFALO NY-BELCAMP MD"
   },
   {
