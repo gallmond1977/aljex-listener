@@ -1,22 +1,5 @@
 [
   {
-    "pro": "51888",
-    "status": "OPEN",
-    "pu_date": "2026-12-28",
-    "pu_city": "TUSCALOOSA",
-    "pu_state": "AL",
-    "pu_hours": "0800-1530",
-    "del_date": "2026-12-29",
-    "del_city": "JACKSONVILLE",
-    "del_state": "TX",
-    "del_hours": "0800-1400",
-    "equipment": "Van",
-    "weight_lbs": 41000,
-    "carrier_rate": 1600,
-    "updated_at": "2026-12-28T17:36:20.749761+00:00",
-    "lane": "TUSCALOOSA AL-JACKSONVILLE TX"
-  },
-  {
     "pro": "51900",
     "status": "OPEN",
     "pu_date": "2026-12-28",
@@ -80,8 +63,8 @@
     "del_hours": "0800-1600",
     "equipment": "Van",
     "weight_lbs": 44000,
-    "carrier_rate": null,
-    "updated_at": "2026-12-28T18:37:01.436919+00:00",
+    "carrier_rate": 900,
+    "updated_at": "2026-12-28T18:45:24.076825+00:00",
     "lane": "MONCURE NC-ATLANTA GA"
   },
   {
@@ -98,7 +81,7 @@
     "equipment": "Van",
     "weight_lbs": 44000,
     "carrier_rate": 900,
-    "updated_at": "2026-12-28T18:39:07.262794+00:00",
+    "updated_at": "2026-12-28T18:42:15.683996+00:00",
     "lane": "MONCURE NC-ATLANTA GA"
   },
   {
@@ -201,7 +184,7 @@
     "equipment": "Van",
     "weight_lbs": 44000,
     "carrier_rate": null,
-    "updated_at": "2026-12-28T18:40:24.000972+00:00",
+    "updated_at": "2026-12-28T18:44:57.275144+00:00",
     "lane": "MONCURE NC-ATLANTA GA"
   },
   {
@@ -270,7 +253,7 @@
     "equipment": "Reefer",
     "weight_lbs": 42000,
     "carrier_rate": 1700,
-    "updated_at": "2026-12-28T17:00:11.992913+00:00",
+    "updated_at": "2026-12-28T18:43:21.340525+00:00",
     "lane": "CALHOUN GA-LINCOLNTON NC"
   },
   {
@@ -714,23 +697,6 @@
     "carrier_rate": 1600,
     "updated_at": "2026-12-28T17:01:00.343035+00:00",
     "lane": "MACON GA-JACKSON MS"
-  },
-  {
-    "pro": "51887",
-    "status": "LOADED",
-    "pu_date": "2026-12-28",
-    "pu_city": "TUSCALOOSA",
-    "pu_state": "AL",
-    "pu_hours": "0800-1530",
-    "del_date": "2026-12-29",
-    "del_city": "JACKSONVILLE",
-    "del_state": "TX",
-    "del_hours": "0800-1400",
-    "equipment": "Van",
-    "weight_lbs": 41000,
-    "carrier_rate": 1550,
-    "updated_at": "2026-12-28T16:11:46.034726+00:00",
-    "lane": "TUSCALOOSA AL-JACKSONVILLE TX"
   },
   {
     "pro": "51835",
