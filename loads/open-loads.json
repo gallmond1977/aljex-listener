@@ -68,24 +68,6 @@
     "lane": "MONCURE NC-ATLANTA GA"
   },
   {
-    "pro": "8890512",
-    "status": "OPEN",
-    "spot": true,
-    "pu_date": "2026-12-28",
-    "pu_city": "PERRYVILLE",
-    "pu_state": "MO",
-    "pu_hours": "",
-    "del_date": "2026-12-29",
-    "del_city": "KANSAS CITY",
-    "del_state": "MO",
-    "del_hours": "",
-    "equipment": "Flatbed",
-    "weight_lbs": 47000,
-    "carrier_rate": 1500,
-    "updated_at": "2026-12-28T16:47:46.324990+00:00",
-    "lane": "PERRYVILLE MO-KANSAS CITY MO"
-  },
-  {
     "pro": "51862",
     "status": "OPEN",
     "pu_date": "2026-12-29",
@@ -149,8 +131,8 @@
     "del_hours": "0800-1500",
     "equipment": "Van",
     "weight_lbs": 5631,
-    "carrier_rate": 550,
-    "updated_at": "2026-12-28T20:45:48.968402+00:00",
+    "carrier_rate": 600,
+    "updated_at": "2026-12-28T21:00:50.245805+00:00",
     "lane": "RALEIGH NC-WINSTON SALEM NC"
   },
   {
@@ -169,6 +151,24 @@
     "carrier_rate": null,
     "updated_at": "2026-12-28T18:52:55.766181+00:00",
     "lane": "MONCURE NC-ATLANTA GA"
+  },
+  {
+    "pro": "8890512",
+    "status": "OPEN",
+    "spot": true,
+    "pu_date": "2026-12-29",
+    "pu_city": "PERRYVILLE",
+    "pu_state": "MO",
+    "pu_hours": "",
+    "del_date": "2026-12-29",
+    "del_city": "KANSAS CITY",
+    "del_state": "MO",
+    "del_hours": "",
+    "equipment": "Flatbed",
+    "weight_lbs": 47000,
+    "carrier_rate": 1500,
+    "updated_at": "2026-12-28T21:00:10.207867+00:00",
+    "lane": "PERRYVILLE MO-KANSAS CITY MO"
   },
   {
     "pro": "8890513",
