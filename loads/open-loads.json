@@ -97,8 +97,8 @@
     "del_hours": "0500",
     "equipment": "Reefer",
     "weight_lbs": 17550,
-    "carrier_rate": 2300,
-    "updated_at": "2026-12-28T13:49:15.393399+00:00",
+    "carrier_rate": 2400,
+    "updated_at": "2026-12-28T14:17:15.299679+00:00",
     "lane": "MONTEZUMA GA-PORT SAINT LUCIE FL"
   },
   {
@@ -269,7 +269,7 @@
     "equipment": "Van",
     "weight_lbs": 9600,
     "carrier_rate": 4300,
-    "updated_at": "2026-12-28T13:51:31.587999+00:00",
+    "updated_at": "2026-12-28T14:18:56.242758+00:00",
     "lane": "MOUNT STERLING KY-MIRA LOMA CA"
   },
   {
@@ -710,8 +710,8 @@
     "del_hours": "0700",
     "equipment": "Van",
     "weight_lbs": 4603,
-    "carrier_rate": 2400,
-    "updated_at": "2026-12-28T14:11:42.072921+00:00",
+    "carrier_rate": 2500,
+    "updated_at": "2026-12-28T14:17:41.404464+00:00",
     "lane": "WINCHESTER KY-BURLINGTON NJ"
   }
 ]
