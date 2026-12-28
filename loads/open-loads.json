@@ -81,7 +81,24 @@
     "equipment": "Van",
     "weight_lbs": 44000,
     "carrier_rate": null,
-    "updated_at": "2026-12-28T18:34:32.828076+00:00",
+    "updated_at": "2026-12-28T18:37:01.436919+00:00",
+    "lane": "MONCURE NC-ATLANTA GA"
+  },
+  {
+    "pro": "51922",
+    "status": "OPEN",
+    "pu_date": "2026-12-28",
+    "pu_city": "MONCURE",
+    "pu_state": "NC",
+    "pu_hours": "0730-1600",
+    "del_date": "2026-12-29",
+    "del_city": "ATLANTA",
+    "del_state": "GA",
+    "del_hours": "0800-1600",
+    "equipment": "Van",
+    "weight_lbs": 44000,
+    "carrier_rate": 900,
+    "updated_at": "2026-12-28T18:39:07.262794+00:00",
     "lane": "MONCURE NC-ATLANTA GA"
   },
   {
@@ -169,6 +186,23 @@
     "carrier_rate": 500,
     "updated_at": "2026-12-28T16:29:22.382724+00:00",
     "lane": "RALEIGH NC-WINSTON SALEM NC"
+  },
+  {
+    "pro": "51923",
+    "status": "OPEN",
+    "pu_date": "2026-12-29",
+    "pu_city": "MONCURE",
+    "pu_state": "NC",
+    "pu_hours": "0730-1600",
+    "del_date": "2026-12-30",
+    "del_city": "ATLANTA",
+    "del_state": "GA",
+    "del_hours": "0800-1600",
+    "equipment": "Van",
+    "weight_lbs": 44000,
+    "carrier_rate": null,
+    "updated_at": "2026-12-28T18:40:24.000972+00:00",
+    "lane": "MONCURE NC-ATLANTA GA"
   },
   {
     "pro": "8890513",
