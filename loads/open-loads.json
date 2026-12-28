@@ -34,23 +34,6 @@
     "lane": "OAKLAND TN-PHENIX CITY AL"
   },
   {
-    "pro": "51913",
-    "status": "OPEN",
-    "pu_date": "2026-12-28",
-    "pu_city": "JACKSONVILLE",
-    "pu_state": "FL",
-    "pu_hours": "1100-1700",
-    "del_date": "2026-12-30",
-    "del_city": "DES MOINES",
-    "del_state": "IA",
-    "del_hours": "0800-1600",
-    "equipment": "Van",
-    "weight_lbs": 5000,
-    "carrier_rate": 2800,
-    "updated_at": "2026-12-28T18:13:16.048024+00:00",
-    "lane": "JACKSONVILLE FL-DES MOINES IA"
-  },
-  {
     "pro": "51921",
     "status": "OPEN",
     "pu_date": "2026-12-28",
