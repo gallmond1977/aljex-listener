@@ -391,6 +391,23 @@
     "lane": "JACKSONVILLE FL-MANASSAS VA"
   },
   {
+    "pro": "51911",
+    "status": "OPEN",
+    "pu_date": "2027-01-04",
+    "pu_city": "UNION CITY",
+    "pu_state": "GA",
+    "pu_hours": "1230",
+    "del_date": "2027-01-05",
+    "del_city": "MIAMI",
+    "del_state": "FL",
+    "del_hours": "1400",
+    "equipment": "26' Straight Box Truck",
+    "weight_lbs": 7000,
+    "carrier_rate": 1400,
+    "updated_at": "2026-12-28T13:19:53.885446+00:00",
+    "lane": "UNION CITY GA-MIAMI FL"
+  },
+  {
     "pro": "51903",
     "status": "OPEN",
     "pu_date": "2027-01-07",
