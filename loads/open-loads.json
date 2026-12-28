@@ -80,8 +80,8 @@
     "del_hours": "0500",
     "equipment": "Reefer",
     "weight_lbs": 17550,
-    "carrier_rate": 2500,
-    "updated_at": "2026-12-28T14:50:56.228593+00:00",
+    "carrier_rate": 2600,
+    "updated_at": "2026-12-28T15:13:40.676216+00:00",
     "lane": "MONTEZUMA GA-PORT SAINT LUCIE FL"
   },
   {
@@ -356,23 +356,6 @@
     "carrier_rate": 3000,
     "updated_at": "2026-12-22T14:11:01.274820+00:00",
     "lane": "WINCHESTER KY-JACKSONVILLE FL"
-  },
-  {
-    "pro": "51842",
-    "status": "RELEASED",
-    "pu_date": "2026-12-17",
-    "pu_city": "CALHOUN",
-    "pu_state": "GA",
-    "pu_hours": "0800-1400",
-    "del_date": "2026-12-18",
-    "del_city": "LINCOLNTON",
-    "del_state": "NC",
-    "del_hours": "0700-1200",
-    "equipment": "Reefer",
-    "weight_lbs": 42000,
-    "carrier_rate": 1700,
-    "updated_at": "2026-12-21T15:13:25.508785+00:00",
-    "lane": "CALHOUN GA-LINCOLNTON NC"
   },
   {
     "pro": "51849",
