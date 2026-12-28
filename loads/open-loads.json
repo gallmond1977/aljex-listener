@@ -171,23 +171,6 @@
     "lane": "RALEIGH NC-WINSTON SALEM NC"
   },
   {
-    "pro": "51920",
-    "status": "OPEN",
-    "pu_date": "2026-12-29",
-    "pu_city": "MENASHA",
-    "pu_state": "WI",
-    "pu_hours": "",
-    "del_date": "",
-    "del_city": "JACKSONVILLE",
-    "del_state": "TX",
-    "del_hours": "0800-1400",
-    "equipment": "Van",
-    "weight_lbs": 41000,
-    "carrier_rate": 4100,
-    "updated_at": "2026-12-28T17:46:36.370220+00:00",
-    "lane": "MENASHA WI-JACKSONVILLE TX"
-  },
-  {
     "pro": "8890513",
     "status": "OPEN",
     "spot": true,
@@ -729,7 +712,7 @@
     "equipment": "Van",
     "weight_lbs": 15650,
     "carrier_rate": 2200,
-    "updated_at": "2026-12-28T17:21:21.265597+00:00",
+    "updated_at": "2026-12-28T17:53:19.317323+00:00",
     "lane": "BUFFALO NY-BELCAMP MD"
   },
   {
