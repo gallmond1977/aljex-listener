@@ -1,22 +1,5 @@
 [
   {
-    "pro": "51875",
-    "status": "OPEN",
-    "pu_date": "2026-12-28",
-    "pu_city": "MACON",
-    "pu_state": "GA",
-    "pu_hours": "0800-1500",
-    "del_date": "2026-12-29",
-    "del_city": "JACKSON",
-    "del_state": "MS",
-    "del_hours": "0800-1200",
-    "equipment": "Van",
-    "weight_lbs": 43500,
-    "carrier_rate": 1400,
-    "updated_at": "2026-12-28T14:14:53.883590+00:00",
-    "lane": "MACON GA-JACKSON MS"
-  },
-  {
     "pro": "51888",
     "status": "OPEN",
     "pu_date": "2026-12-28",
@@ -80,8 +63,8 @@
     "del_hours": "0500",
     "equipment": "Reefer",
     "weight_lbs": 17550,
-    "carrier_rate": 2600,
-    "updated_at": "2026-12-28T15:13:40.676216+00:00",
+    "carrier_rate": 2800,
+    "updated_at": "2026-12-28T15:23:44.629613+00:00",
     "lane": "MONTEZUMA GA-PORT SAINT LUCIE FL"
   },
   {
@@ -98,7 +81,7 @@
     "equipment": "Van",
     "weight_lbs": 17855,
     "carrier_rate": 2100,
-    "updated_at": "2026-12-28T15:08:47.289060+00:00",
+    "updated_at": "2026-12-28T15:24:33.303904+00:00",
     "lane": "BUFFALO NY-BELCAMP MD"
   },
   {
@@ -239,6 +222,24 @@
     "lane": "ALPHARETTA GA-AMARILLO TX"
   },
   {
+    "pro": "8890513",
+    "status": "OPEN",
+    "spot": true,
+    "pu_date": "2026-12-29",
+    "pu_city": "COOPERSVILLE",
+    "pu_state": "MI",
+    "pu_hours": "",
+    "del_date": "2026-12-30",
+    "del_city": "GLASGOW",
+    "del_state": "KY",
+    "del_hours": "",
+    "equipment": "Reefer",
+    "weight_lbs": 43500,
+    "carrier_rate": 2600,
+    "updated_at": "2026-12-28T15:24:38.976055+00:00",
+    "lane": "COOPERSVILLE MI-GLASGOW KY"
+  },
+  {
     "pro": "51904",
     "status": "OPEN",
     "pu_date": "2026-12-30",
@@ -356,23 +357,6 @@
     "carrier_rate": 3000,
     "updated_at": "2026-12-22T14:11:01.274820+00:00",
     "lane": "WINCHESTER KY-JACKSONVILLE FL"
-  },
-  {
-    "pro": "51849",
-    "status": "RELEASED",
-    "pu_date": "2026-12-17",
-    "pu_city": "MACON",
-    "pu_state": "GA",
-    "pu_hours": "0800-1500",
-    "del_date": "2026-12-18",
-    "del_city": "JACKSON",
-    "del_state": "MS",
-    "del_hours": "0800-1200",
-    "equipment": "Van",
-    "weight_lbs": 43000,
-    "carrier_rate": 1550,
-    "updated_at": "2026-12-22T15:46:40.465326+00:00",
-    "lane": "MACON GA-JACKSON MS"
   },
   {
     "pro": "51776",
