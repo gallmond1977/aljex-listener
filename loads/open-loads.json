@@ -1,5 +1,22 @@
 [
   {
+    "pro": "51804",
+    "status": "OPEN",
+    "pu_date": "2026-12-28",
+    "pu_city": "LAREDO",
+    "pu_state": "TX",
+    "pu_hours": "",
+    "del_date": "2026-12-30",
+    "del_city": "HALEYVILLE",
+    "del_state": "AL",
+    "del_hours": "0800-1200",
+    "equipment": "26' Straight Box Truck",
+    "weight_lbs": 6000,
+    "carrier_rate": 1800,
+    "updated_at": "2026-12-28T16:48:40.880140+00:00",
+    "lane": "LAREDO TX-HALEYVILLE AL"
+  },
+  {
     "pro": "51888",
     "status": "OPEN",
     "pu_date": "2026-12-28",
@@ -81,8 +98,8 @@
     "del_hours": "",
     "equipment": "Flatbed",
     "weight_lbs": 47000,
-    "carrier_rate": 1400,
-    "updated_at": "2026-12-28T16:09:57.937925+00:00",
+    "carrier_rate": 1500,
+    "updated_at": "2026-12-28T16:47:46.324990+00:00",
     "lane": "PERRYVILLE MO-KANSAS CITY MO"
   },
   {
@@ -201,8 +218,8 @@
     "del_hours": "",
     "equipment": "Reefer",
     "weight_lbs": 43500,
-    "carrier_rate": 2600,
-    "updated_at": "2026-12-28T15:29:15.039993+00:00",
+    "carrier_rate": 2700,
+    "updated_at": "2026-12-28T16:47:37.692329+00:00",
     "lane": "COOPERSVILLE MI-GLASGOW KY"
   },
   {
@@ -221,23 +238,6 @@
     "carrier_rate": 4300,
     "updated_at": "2026-12-28T14:18:56.242758+00:00",
     "lane": "MOUNT STERLING KY-MIRA LOMA CA"
-  },
-  {
-    "pro": "51804",
-    "status": "OPEN",
-    "pu_date": "2027-01-04",
-    "pu_city": "LAREDO",
-    "pu_state": "TX",
-    "pu_hours": "",
-    "del_date": "",
-    "del_city": "HALEYVILLE",
-    "del_state": "AL",
-    "del_hours": "0800-1200",
-    "equipment": "26' Straight Box Truck",
-    "weight_lbs": 6000,
-    "carrier_rate": 1800,
-    "updated_at": "2026-12-28T13:55:02.595490+00:00",
-    "lane": "LAREDO TX-HALEYVILLE AL"
   },
   {
     "pro": "51895",
@@ -632,7 +632,7 @@
   },
   {
     "pro": "51875",
-    "status": "COVERED",
+    "status": "DISPATCHED",
     "pu_date": "2026-12-28",
     "pu_city": "MACON",
     "pu_state": "GA",
@@ -644,7 +644,7 @@
     "equipment": "Van",
     "weight_lbs": 43500,
     "carrier_rate": 1600,
-    "updated_at": "2026-12-28T16:44:37.993878+00:00",
+    "updated_at": "2026-12-28T16:48:26.212455+00:00",
     "lane": "MACON GA-JACKSON MS"
   },
   {
