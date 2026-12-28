@@ -90,7 +90,7 @@
     "pu_date": "2026-12-28",
     "pu_city": "BUENA VISTA",
     "pu_state": "GA",
-    "pu_hours": "1200-1430",
+    "pu_hours": "1200-1600",
     "del_date": "2026-12-29",
     "del_city": "INDIAN TRAIL",
     "del_state": "NC",
@@ -98,7 +98,7 @@
     "equipment": "Van",
     "weight_lbs": 43500,
     "carrier_rate": 1100,
-    "updated_at": "2026-12-23T13:09:53.513968+00:00",
+    "updated_at": "2026-12-28T12:40:50.831531+00:00",
     "lane": "BUENA VISTA GA-INDIAN TRAIL NC"
   },
   {
@@ -234,7 +234,7 @@
     "equipment": "Van",
     "weight_lbs": 9600,
     "carrier_rate": 4300,
-    "updated_at": "2026-12-27T19:12:15.124835+00:00",
+    "updated_at": "2026-12-28T12:41:20.385561+00:00",
     "lane": "MOUNT STERLING KY-MIRA LOMA CA"
   },
   {
