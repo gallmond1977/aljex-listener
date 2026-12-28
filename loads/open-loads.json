@@ -97,8 +97,8 @@
     "del_hours": "0700-1500",
     "equipment": "Van",
     "weight_lbs": 17855,
-    "carrier_rate": 2000,
-    "updated_at": "2026-12-28T13:53:01.743847+00:00",
+    "carrier_rate": 2100,
+    "updated_at": "2026-12-28T15:08:47.289060+00:00",
     "lane": "BUFFALO NY-BELCAMP MD"
   },
   {
@@ -114,8 +114,8 @@
     "del_hours": "0700-1500",
     "equipment": "Van",
     "weight_lbs": 15650,
-    "carrier_rate": 2000,
-    "updated_at": "2026-12-28T13:52:35.967182+00:00",
+    "carrier_rate": 2100,
+    "updated_at": "2026-12-28T15:09:00.452573+00:00",
     "lane": "BUFFALO NY-BELCAMP MD"
   },
   {
