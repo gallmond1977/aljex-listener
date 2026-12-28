@@ -12,8 +12,8 @@
     "del_hours": "0800-1200",
     "equipment": "Van",
     "weight_lbs": 43500,
-    "carrier_rate": 1200,
-    "updated_at": "2026-12-28T13:11:35.383932+00:00",
+    "carrier_rate": 1400,
+    "updated_at": "2026-12-28T14:14:53.883590+00:00",
     "lane": "MACON GA-JACKSON MS"
   },
   {
@@ -152,23 +152,6 @@
     "carrier_rate": 2300,
     "updated_at": "2026-12-28T13:29:26.954008+00:00",
     "lane": "JACKSONVILLE FL-DES MOINES IA"
-  },
-  {
-    "pro": "51835",
-    "status": "OPEN",
-    "pu_date": "2026-12-29",
-    "pu_city": "WINCHESTER",
-    "pu_state": "KY",
-    "pu_hours": "1300-1400",
-    "del_date": "2026-12-30",
-    "del_city": "BURLINGTON",
-    "del_state": "NJ",
-    "del_hours": "0700",
-    "equipment": "Van",
-    "weight_lbs": 4603,
-    "carrier_rate": 2400,
-    "updated_at": "2026-12-17T14:47:52.149687+00:00",
-    "lane": "WINCHESTER KY-BURLINGTON NJ"
   },
   {
     "pro": "51862",
@@ -711,7 +694,24 @@
     "equipment": "Van",
     "weight_lbs": 10350,
     "carrier_rate": 2000,
-    "updated_at": "2026-12-28T13:55:18.311515+00:00",
+    "updated_at": "2026-12-28T14:14:15.718686+00:00",
     "lane": "BUFFALO NY-BELCAMP MD"
+  },
+  {
+    "pro": "51835",
+    "status": "COVERED",
+    "pu_date": "2026-12-29",
+    "pu_city": "WINCHESTER",
+    "pu_state": "KY",
+    "pu_hours": "1300-1400",
+    "del_date": "2026-12-30",
+    "del_city": "BURLINGTON",
+    "del_state": "NJ",
+    "del_hours": "0700",
+    "equipment": "Van",
+    "weight_lbs": 4603,
+    "carrier_rate": 2400,
+    "updated_at": "2026-12-28T14:11:42.072921+00:00",
+    "lane": "WINCHESTER KY-BURLINGTON NJ"
   }
 ]
