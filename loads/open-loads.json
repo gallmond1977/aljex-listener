@@ -68,23 +68,6 @@
     "lane": "TUSCALOOSA AL-JACKSONVILLE TX"
   },
   {
-    "pro": "51896",
-    "status": "OPEN",
-    "pu_date": "2026-12-28",
-    "pu_city": "RICHMOND",
-    "pu_state": "VA",
-    "pu_hours": "0700-1000",
-    "del_date": "2026-12-28",
-    "del_city": "LEXINGTON",
-    "del_state": "VA",
-    "del_hours": "1200-1600",
-    "equipment": "26' Straight Box Truck",
-    "weight_lbs": 6000,
-    "carrier_rate": 400,
-    "updated_at": "2026-12-28T11:14:22.339374+00:00",
-    "lane": "RICHMOND VA-LEXINGTON VA"
-  },
-  {
     "pro": "51899",
     "status": "OPEN",
     "pu_date": "2026-12-28",
@@ -219,6 +202,23 @@
     "carrier_rate": 2000,
     "updated_at": "2026-12-21T14:48:34.352588+00:00",
     "lane": "OAKLAND TN-MIDLOTHIAN TX"
+  },
+  {
+    "pro": "51896",
+    "status": "OPEN",
+    "pu_date": "2026-12-29",
+    "pu_city": "RICHMOND",
+    "pu_state": "VA",
+    "pu_hours": "0700-1000",
+    "del_date": "2026-12-29",
+    "del_city": "LEXINGTON",
+    "del_state": "VA",
+    "del_hours": "1200-1600",
+    "equipment": "26' Straight Box Truck",
+    "weight_lbs": 6000,
+    "carrier_rate": 400,
+    "updated_at": "2026-12-28T12:48:58.499556+00:00",
+    "lane": "RICHMOND VA-LEXINGTON VA"
   },
   {
     "pro": "51906",
@@ -591,7 +591,7 @@
     "equipment": "Van",
     "weight_lbs": 11280,
     "carrier_rate": 1100,
-    "updated_at": "2026-12-24T16:26:12.809170+00:00",
+    "updated_at": "2026-12-28T12:50:44.498425+00:00",
     "lane": "WINCHESTER KY-JOLIET IL"
   },
   {
