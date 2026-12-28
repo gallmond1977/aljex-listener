@@ -63,8 +63,8 @@
     "del_hours": "0700-1500",
     "equipment": "Van",
     "weight_lbs": 15650,
-    "carrier_rate": 2100,
-    "updated_at": "2026-12-28T15:35:47.852464+00:00",
+    "carrier_rate": 2200,
+    "updated_at": "2026-12-28T16:13:19.195496+00:00",
     "lane": "BUFFALO NY-BELCAMP MD"
   },
   {
@@ -80,8 +80,8 @@
     "del_hours": "0800-1500",
     "equipment": "Van",
     "weight_lbs": 5000,
-    "carrier_rate": 2500,
-    "updated_at": "2026-12-28T15:05:00.447316+00:00",
+    "carrier_rate": 2600,
+    "updated_at": "2026-12-28T16:13:38.808458+00:00",
     "lane": "JACKSONVILLE FL-DES MOINES IA"
   },
   {
@@ -547,7 +547,7 @@
   },
   {
     "pro": "51887",
-    "status": "PICKUP",
+    "status": "LOADED",
     "pu_date": "2026-12-28",
     "pu_city": "TUSCALOOSA",
     "pu_state": "AL",
@@ -559,7 +559,7 @@
     "equipment": "Van",
     "weight_lbs": 41000,
     "carrier_rate": 1550,
-    "updated_at": "2026-12-28T14:58:31.851910+00:00",
+    "updated_at": "2026-12-28T16:11:46.034726+00:00",
     "lane": "TUSCALOOSA AL-JACKSONVILLE TX"
   },
   {
