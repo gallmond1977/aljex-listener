@@ -132,7 +132,7 @@
     "equipment": "Reefer",
     "weight_lbs": 17550,
     "carrier_rate": 2300,
-    "updated_at": "2026-12-28T13:04:53.304788+00:00",
+    "updated_at": "2026-12-28T13:05:23.483470+00:00",
     "lane": "MONTEZUMA GA-PORT SAINT LUCIE FL"
   },
   {
@@ -187,6 +187,23 @@
     "lane": "BUFFALO NY-BELCAMP MD"
   },
   {
+    "pro": "51910",
+    "status": "OPEN",
+    "pu_date": "2026-12-28",
+    "pu_city": "UNION CITY",
+    "pu_state": "GA",
+    "pu_hours": "0800-1200",
+    "del_date": "2026-12-29",
+    "del_city": "HOUSTON",
+    "del_state": "TX",
+    "del_hours": "0700-1500",
+    "equipment": "26' Straight Box Truck",
+    "weight_lbs": 8000,
+    "carrier_rate": 1400,
+    "updated_at": "2026-12-28T13:10:19.518183+00:00",
+    "lane": "UNION CITY GA-HOUSTON TX"
+  },
+  {
     "pro": "51835",
     "status": "OPEN",
     "pu_date": "2026-12-29",
@@ -234,7 +251,7 @@
     "equipment": "Van",
     "weight_lbs": 11280,
     "carrier_rate": 1000,
-    "updated_at": "2026-12-22T20:10:56.370923+00:00",
+    "updated_at": "2026-12-28T13:06:33.146358+00:00",
     "lane": "WINCHESTER KY-JOLIET IL"
   },
   {
@@ -661,6 +678,23 @@
     "carrier_rate": 1200,
     "updated_at": "2026-12-24T16:27:41.858930+00:00",
     "lane": "WINCHESTER KY-JOLIET IL"
+  },
+  {
+    "pro": "51884",
+    "status": "LOADED",
+    "pu_date": "2026-12-24",
+    "pu_city": "UNION CITY",
+    "pu_state": "GA",
+    "pu_hours": "0800",
+    "del_date": "2026-12-28",
+    "del_city": "HOUSTON",
+    "del_state": "TX",
+    "del_hours": "0700-1500",
+    "equipment": "26' Straight Box Truck",
+    "weight_lbs": 8000,
+    "carrier_rate": 1500,
+    "updated_at": "2026-12-24T14:30:37.295755+00:00",
+    "lane": "UNION CITY GA-HOUSTON TX"
   },
   {
     "pro": "51887",
