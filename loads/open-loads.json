@@ -85,23 +85,6 @@
     "lane": "OAKLAND TN-PHENIX CITY AL"
   },
   {
-    "pro": "51918",
-    "status": "OPEN",
-    "pu_date": "2026-12-29",
-    "pu_city": "RALEIGH",
-    "pu_state": "NC",
-    "pu_hours": "0800-0900",
-    "del_date": "2026-12-29",
-    "del_city": "WINSTON SALEM",
-    "del_state": "NC",
-    "del_hours": "0800-1500",
-    "equipment": "Van",
-    "weight_lbs": 5631,
-    "carrier_rate": 600,
-    "updated_at": "2026-12-28T21:01:16.225564+00:00",
-    "lane": "RALEIGH NC-WINSTON SALEM NC"
-  },
-  {
     "pro": "51921",
     "status": "OPEN",
     "pu_date": "2026-12-29",
