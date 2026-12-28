@@ -13,7 +13,7 @@
     "equipment": "Van",
     "weight_lbs": 41000,
     "carrier_rate": 1600,
-    "updated_at": "2026-12-28T16:22:31.032027+00:00",
+    "updated_at": "2026-12-28T16:32:09.530971+00:00",
     "lane": "TUSCALOOSA AL-JACKSONVILLE TX"
   },
   {
@@ -201,7 +201,7 @@
     "equipment": "Van",
     "weight_lbs": 14370,
     "carrier_rate": 2000,
-    "updated_at": "2026-12-28T16:03:21.839025+00:00",
+    "updated_at": "2026-12-28T16:31:25.465617+00:00",
     "lane": "BUFFALO NY-BELCAMP MD"
   },
   {
@@ -374,6 +374,23 @@
     "carrier_rate": 1200,
     "updated_at": "2026-12-28T16:01:03.478529+00:00",
     "lane": "MACON GA-JACKSON MS"
+  },
+  {
+    "pro": "51919",
+    "status": "OPEN",
+    "pu_date": "2027-01-12",
+    "pu_city": "WINCHESTER",
+    "pu_state": "KY",
+    "pu_hours": "1300-1500",
+    "del_date": "2027-01-13",
+    "del_city": "MOUNT STERLING",
+    "del_state": "IL",
+    "del_hours": "0700",
+    "equipment": "Van",
+    "weight_lbs": 6922,
+    "carrier_rate": 1500,
+    "updated_at": "2026-12-28T16:34:33.457108+00:00",
+    "lane": "WINCHESTER KY-MOUNT STERLING IL"
   },
   {
     "pro": "51597",
@@ -683,7 +700,7 @@
   },
   {
     "pro": "51909",
-    "status": "PICKUP",
+    "status": "LOADED",
     "pu_date": "2026-12-28",
     "pu_city": "BUFFALO",
     "pu_state": "NY",
@@ -695,7 +712,7 @@
     "equipment": "Van",
     "weight_lbs": 10350,
     "carrier_rate": 2000,
-    "updated_at": "2026-12-28T15:35:36.859931+00:00",
+    "updated_at": "2026-12-28T16:35:07.448925+00:00",
     "lane": "BUFFALO NY-BELCAMP MD"
   },
   {
