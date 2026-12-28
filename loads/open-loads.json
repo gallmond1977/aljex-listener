@@ -149,8 +149,25 @@
     "equipment": "26' Straight Box Truck",
     "weight_lbs": 2400,
     "carrier_rate": 2000,
-    "updated_at": "2026-12-28T12:54:01.095644+00:00",
+    "updated_at": "2026-12-28T12:55:52.992105+00:00",
     "lane": "EASTLAKE OH-TAMPA FL"
+  },
+  {
+    "pro": "51908",
+    "status": "OPEN",
+    "pu_date": "2026-12-28",
+    "pu_city": "BUFFALO",
+    "pu_state": "NY",
+    "pu_hours": "0800-1400",
+    "del_date": "2026-12-29",
+    "del_city": "BELCAMP",
+    "del_state": "MD",
+    "del_hours": "0700-1500",
+    "equipment": "Van",
+    "weight_lbs": 17855,
+    "carrier_rate": 1800,
+    "updated_at": "2026-12-28T12:58:25.715974+00:00",
+    "lane": "BUFFALO NY-BELCAMP MD"
   },
   {
     "pro": "51835",
@@ -374,6 +391,23 @@
     "lane": "WINCHESTER KY-JOLIET IL"
   },
   {
+    "pro": "51812",
+    "status": "RELEASED",
+    "pu_date": "2026-12-16",
+    "pu_city": "BUFFALO",
+    "pu_state": "NY",
+    "pu_hours": "1300-1500",
+    "del_date": "2026-12-16",
+    "del_city": "BELCAMP",
+    "del_state": "MD",
+    "del_hours": "0700-0900",
+    "equipment": "Van",
+    "weight_lbs": 18124,
+    "carrier_rate": 1800,
+    "updated_at": "2026-12-21T14:50:37.244451+00:00",
+    "lane": "BUFFALO NY-BELCAMP MD"
+  },
+  {
     "pro": "51820",
     "status": "RELEASED",
     "pu_date": "2026-12-16",
@@ -406,23 +440,6 @@
     "carrier_rate": 3000,
     "updated_at": "2026-12-22T14:11:01.274820+00:00",
     "lane": "WINCHESTER KY-JACKSONVILLE FL"
-  },
-  {
-    "pro": "51821",
-    "status": "RELEASED",
-    "pu_date": "2026-12-17",
-    "pu_city": "OAKLAND",
-    "pu_state": "TN",
-    "pu_hours": "0800-1500",
-    "del_date": "2026-12-18",
-    "del_city": "MIDLOTHIAN",
-    "del_state": "TX",
-    "del_hours": "0800-1400",
-    "equipment": "Van Hazmat",
-    "weight_lbs": 44900,
-    "carrier_rate": 2600,
-    "updated_at": "2026-12-21T12:58:13.217027+00:00",
-    "lane": "OAKLAND TN-MIDLOTHIAN TX"
   },
   {
     "pro": "51842",
