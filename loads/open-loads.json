@@ -47,7 +47,7 @@
     "equipment": "Van Hazmat",
     "weight_lbs": 44900,
     "carrier_rate": 3000,
-    "updated_at": "2026-12-28T16:57:10.857258+00:00",
+    "updated_at": "2026-12-28T17:01:20.314669+00:00",
     "lane": "OAKLAND TN-SALISBURY NC"
   },
   {
@@ -81,7 +81,7 @@
     "equipment": "Van",
     "weight_lbs": 5000,
     "carrier_rate": 2600,
-    "updated_at": "2026-12-28T16:29:22.486148+00:00",
+    "updated_at": "2026-12-28T17:04:18.601825+00:00",
     "lane": "JACKSONVILLE FL-DES MOINES IA"
   },
   {
@@ -632,7 +632,7 @@
   },
   {
     "pro": "51875",
-    "status": "DISPATCHED",
+    "status": "PICKUP",
     "pu_date": "2026-12-28",
     "pu_city": "MACON",
     "pu_state": "GA",
@@ -644,7 +644,7 @@
     "equipment": "Van",
     "weight_lbs": 43500,
     "carrier_rate": 1600,
-    "updated_at": "2026-12-28T16:48:26.212455+00:00",
+    "updated_at": "2026-12-28T17:01:00.343035+00:00",
     "lane": "MACON GA-JACKSON MS"
   },
   {
