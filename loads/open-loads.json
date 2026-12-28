@@ -222,6 +222,23 @@
     "lane": "RICHMOND VA-LEXINGTON VA"
   },
   {
+    "pro": "51914",
+    "status": "OPEN",
+    "pu_date": "2026-12-29",
+    "pu_city": "ALPHARETTA",
+    "pu_state": "GA",
+    "pu_hours": "0900-1700",
+    "del_date": "2026-12-31",
+    "del_city": "AMARILLO",
+    "del_state": "TX",
+    "del_hours": "0800-1400",
+    "equipment": "Flatbed w/ Tarps",
+    "weight_lbs": 42000,
+    "carrier_rate": null,
+    "updated_at": "2026-12-28T14:59:11.695841+00:00",
+    "lane": "ALPHARETTA GA-AMARILLO TX"
+  },
+  {
     "pro": "51904",
     "status": "OPEN",
     "pu_date": "2026-12-30",
@@ -473,7 +490,7 @@
     "equipment": "Van",
     "weight_lbs": 41000,
     "carrier_rate": 1550,
-    "updated_at": "2026-12-28T14:38:37.549083+00:00",
+    "updated_at": "2026-12-28T14:58:31.851910+00:00",
     "lane": "TUSCALOOSA AL-JACKSONVILLE TX"
   },
   {
