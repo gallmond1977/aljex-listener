@@ -141,15 +141,15 @@
     "pu_date": "2026-12-28",
     "pu_city": "EASTLAKE",
     "pu_state": "OH",
-    "pu_hours": "0800-1500",
+    "pu_hours": "0800-1400",
     "del_date": "2026-12-30",
     "del_city": "TAMPA",
     "del_state": "FL",
-    "del_hours": "0630-1500",
+    "del_hours": "0800-1500",
     "equipment": "26' Straight Box Truck",
     "weight_lbs": 2400,
     "carrier_rate": 2000,
-    "updated_at": "2026-12-28T12:55:52.992105+00:00",
+    "updated_at": "2026-12-28T13:24:24.164766+00:00",
     "lane": "EASTLAKE OH-TAMPA FL"
   },
   {
@@ -404,7 +404,7 @@
     "equipment": "26' Straight Box Truck",
     "weight_lbs": 7000,
     "carrier_rate": 1400,
-    "updated_at": "2026-12-28T13:19:53.885446+00:00",
+    "updated_at": "2026-12-28T13:20:37.379693+00:00",
     "lane": "UNION CITY GA-MIAMI FL"
   },
   {
