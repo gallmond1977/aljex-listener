@@ -132,7 +132,7 @@
     "equipment": "Reefer",
     "weight_lbs": 17550,
     "carrier_rate": 2300,
-    "updated_at": "2026-12-28T13:05:23.483470+00:00",
+    "updated_at": "2026-12-28T13:49:15.393399+00:00",
     "lane": "MONTEZUMA GA-PORT SAINT LUCIE FL"
   },
   {
@@ -728,7 +728,7 @@
     "equipment": "Van",
     "weight_lbs": 41000,
     "carrier_rate": 1550,
-    "updated_at": "2026-12-28T13:45:08.364275+00:00",
+    "updated_at": "2026-12-28T13:46:16.478412+00:00",
     "lane": "TUSCALOOSA AL-JACKSONVILLE TX"
   }
 ]
