@@ -393,23 +393,6 @@
     "lane": "WINCHESTER KY-MOUNT STERLING IL"
   },
   {
-    "pro": "51597",
-    "status": "RELEASED",
-    "pu_date": "2026-12-01",
-    "pu_city": "WINCHESTER",
-    "pu_state": "KY",
-    "pu_hours": "0900-1130",
-    "del_date": "2026-12-01",
-    "del_city": "JOLIET",
-    "del_state": "IL",
-    "del_hours": "2130",
-    "equipment": "Van",
-    "weight_lbs": 11280,
-    "carrier_rate": 1100,
-    "updated_at": "2026-12-21T20:49:37.443068+00:00",
-    "lane": "WINCHESTER KY-JOLIET IL"
-  },
-  {
     "pro": "51708",
     "status": "RELEASED",
     "pu_date": "2026-12-17",
