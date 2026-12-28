@@ -478,7 +478,7 @@
   },
   {
     "pro": "51909",
-    "status": "COVERED",
+    "status": "PICKUP",
     "pu_date": "2026-12-28",
     "pu_city": "BUFFALO",
     "pu_state": "NY",
@@ -490,7 +490,7 @@
     "equipment": "Van",
     "weight_lbs": 10350,
     "carrier_rate": 2000,
-    "updated_at": "2026-12-28T14:14:15.718686+00:00",
+    "updated_at": "2026-12-28T15:20:20.396967+00:00",
     "lane": "BUFFALO NY-BELCAMP MD"
   },
   {
