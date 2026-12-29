@@ -114,8 +114,8 @@
     "del_hours": "0800-1600",
     "equipment": "Van",
     "weight_lbs": 44000,
-    "carrier_rate": null,
-    "updated_at": "2026-12-29T13:56:17.983895+00:00",
+    "carrier_rate": 900,
+    "updated_at": "2026-12-29T14:01:42.996892+00:00",
     "lane": "WADESBORO NC-ATLANTA GA"
   },
   {
@@ -132,7 +132,7 @@
     "equipment": "Van",
     "weight_lbs": 44000,
     "carrier_rate": 900,
-    "updated_at": "2026-12-29T14:01:11.040031+00:00",
+    "updated_at": "2026-12-29T14:01:20.009391+00:00",
     "lane": "WADESBORO NC-ATLANTA GA"
   },
   {
