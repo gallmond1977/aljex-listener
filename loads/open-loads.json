@@ -240,6 +240,23 @@
     "lane": "PENDERGRASS GA-ZEBULON NC"
   },
   {
+    "pro": "51932",
+    "status": "OPEN",
+    "pu_date": "2027-01-04",
+    "pu_city": "MOUNT STERLING",
+    "pu_state": "KY",
+    "pu_hours": "",
+    "del_date": "2027-01-07",
+    "del_city": "MIRA LOMA",
+    "del_state": "CA",
+    "del_hours": "",
+    "equipment": "Van",
+    "weight_lbs": 6540,
+    "carrier_rate": null,
+    "updated_at": "2026-12-29T17:58:25.795253+00:00",
+    "lane": "MOUNT STERLING KY-MIRA LOMA CA"
+  },
+  {
     "pro": "51917",
     "status": "OPEN",
     "pu_date": "2027-01-05",
@@ -357,6 +374,23 @@
     "carrier_rate": 900,
     "updated_at": "2026-12-28T15:30:07.291787+00:00",
     "lane": "WADESBORO NC-ATLANTA GA"
+  },
+  {
+    "pro": "51776",
+    "status": "RELEASED",
+    "pu_date": "2026-12-18",
+    "pu_city": "MOUNT STERLING",
+    "pu_state": "KY",
+    "pu_hours": "1300",
+    "del_date": "2026-12-21",
+    "del_city": "MIRA LOMA",
+    "del_state": "CA",
+    "del_hours": "1130",
+    "equipment": "Van",
+    "weight_lbs": 9600,
+    "carrier_rate": 4400,
+    "updated_at": "2026-12-28T15:43:11.173519+00:00",
+    "lane": "MOUNT STERLING KY-MIRA LOMA CA"
   },
   {
     "pro": "51826",
@@ -598,7 +632,7 @@
   },
   {
     "pro": "51926",
-    "status": "PICKUP",
+    "status": "LOADED",
     "pu_date": "2026-12-29",
     "pu_city": "WADESBORO",
     "pu_state": "NC",
@@ -610,7 +644,7 @@
     "equipment": "Flatbed",
     "weight_lbs": 44000,
     "carrier_rate": 900,
-    "updated_at": "2026-12-29T16:33:38.951392+00:00",
+    "updated_at": "2026-12-29T17:57:26.364665+00:00",
     "lane": "WADESBORO NC-ATLANTA GA"
   },
   {
@@ -629,5 +663,22 @@
     "carrier_rate": 900,
     "updated_at": "2026-12-29T17:50:11.975349+00:00",
     "lane": "WADESBORO NC-ATLANTA GA"
+  },
+  {
+    "pro": "51906",
+    "status": "COVERED",
+    "pu_date": "2026-12-30",
+    "pu_city": "MOUNT STERLING",
+    "pu_state": "KY",
+    "pu_hours": "1300",
+    "del_date": "2027-01-02",
+    "del_city": "MIRA LOMA",
+    "del_state": "CA",
+    "del_hours": "0730",
+    "equipment": "Van",
+    "weight_lbs": 9600,
+    "carrier_rate": 4350,
+    "updated_at": "2026-12-29T13:49:14.983851+00:00",
+    "lane": "MOUNT STERLING KY-MIRA LOMA CA"
   }
 ]
