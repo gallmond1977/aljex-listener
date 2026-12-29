@@ -245,15 +245,15 @@
     "pu_date": "2027-01-04",
     "pu_city": "MOUNT STERLING",
     "pu_state": "KY",
-    "pu_hours": "",
+    "pu_hours": "NEEDED",
     "del_date": "2027-01-07",
     "del_city": "MIRA LOMA",
     "del_state": "CA",
-    "del_hours": "",
+    "del_hours": "REQ",
     "equipment": "Van",
     "weight_lbs": 6540,
     "carrier_rate": null,
-    "updated_at": "2026-12-29T17:58:25.795253+00:00",
+    "updated_at": "2026-12-29T18:02:33.719870+00:00",
     "lane": "MOUNT STERLING KY-MIRA LOMA CA"
   },
   {
@@ -661,7 +661,7 @@
     "equipment": "Van",
     "weight_lbs": 44000,
     "carrier_rate": 900,
-    "updated_at": "2026-12-29T17:50:11.975349+00:00",
+    "updated_at": "2026-12-29T18:01:49.619058+00:00",
     "lane": "WADESBORO NC-ATLANTA GA"
   },
   {
