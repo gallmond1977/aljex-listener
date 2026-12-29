@@ -1,22 +1,5 @@
 [
   {
-    "pro": "51900",
-    "status": "OPEN",
-    "pu_date": "2026-12-29",
-    "pu_city": "OAKLAND",
-    "pu_state": "TN",
-    "pu_hours": "1000-1500",
-    "del_date": "2026-12-30",
-    "del_city": "SALISBURY",
-    "del_state": "NC",
-    "del_hours": "0600-1100",
-    "equipment": "Van Hazmat",
-    "weight_lbs": 44900,
-    "carrier_rate": 3000,
-    "updated_at": "2026-12-28T21:06:04.969934+00:00",
-    "lane": "OAKLAND TN-SALISBURY NC"
-  },
-  {
     "pro": "51922",
     "status": "OPEN",
     "pu_date": "2026-12-29",
@@ -119,6 +102,23 @@
     "carrier_rate": 2700,
     "updated_at": "2026-12-29T13:10:17.928613+00:00",
     "lane": "COOPERSVILLE MI-GLASGOW KY"
+  },
+  {
+    "pro": "51900",
+    "status": "OPEN",
+    "pu_date": "2026-12-30",
+    "pu_city": "OAKLAND",
+    "pu_state": "TN",
+    "pu_hours": "1000-1500",
+    "del_date": "",
+    "del_city": "SALISBURY",
+    "del_state": "NC",
+    "del_hours": "0600-1100",
+    "equipment": "Van Hazmat",
+    "weight_lbs": 44900,
+    "carrier_rate": 3000,
+    "updated_at": "2026-12-29T20:30:10.740246+00:00",
+    "lane": "OAKLAND TN-SALISBURY NC"
   },
   {
     "pro": "51925",
@@ -255,6 +255,23 @@
     "carrier_rate": null,
     "updated_at": "2026-12-29T18:02:33.719870+00:00",
     "lane": "MOUNT STERLING KY-MIRA LOMA CA"
+  },
+  {
+    "pro": "51933",
+    "status": "OPEN",
+    "pu_date": "2027-01-04",
+    "pu_city": "LITHONIA",
+    "pu_state": "GA",
+    "pu_hours": "",
+    "del_date": "2026-12-04",
+    "del_city": "CONYERS",
+    "del_state": "GA",
+    "del_hours": "0800-1430",
+    "equipment": "Flatbed Hot Shot",
+    "weight_lbs": 11500,
+    "carrier_rate": null,
+    "updated_at": "2026-12-29T20:30:39.687967+00:00",
+    "lane": "LITHONIA GA-CONYERS GA"
   },
   {
     "pro": "51917",
