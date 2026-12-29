@@ -598,7 +598,7 @@
   },
   {
     "pro": "51876",
-    "status": "DELIVERED",
+    "status": "RELEASED",
     "pu_date": "2026-12-23",
     "pu_city": "WINCHESTER",
     "pu_state": "KY",
@@ -610,7 +610,7 @@
     "equipment": "Van",
     "weight_lbs": 11280,
     "carrier_rate": 1200,
-    "updated_at": "2026-12-24T16:27:41.858930+00:00",
+    "updated_at": "2026-12-29T14:38:06.371617+00:00",
     "lane": "WINCHESTER KY-JOLIET IL"
   },
   {
@@ -666,7 +666,7 @@
   },
   {
     "pro": "51921",
-    "status": "COVERED",
+    "status": "DISPATCHED",
     "pu_date": "2026-12-29",
     "pu_city": "MONCURE",
     "pu_state": "NC",
@@ -678,7 +678,7 @@
     "equipment": "Flatbed",
     "weight_lbs": 44000,
     "carrier_rate": 900,
-    "updated_at": "2026-12-29T14:12:14.430860+00:00",
+    "updated_at": "2026-12-29T14:38:53.889520+00:00",
     "lane": "MONCURE NC-ATLANTA GA"
   },
   {
