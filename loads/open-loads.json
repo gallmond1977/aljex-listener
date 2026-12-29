@@ -46,8 +46,8 @@
     "del_hours": "1200-1600",
     "equipment": "26' Straight Box Truck",
     "weight_lbs": 6000,
-    "carrier_rate": 400,
-    "updated_at": "2026-12-29T12:56:42.210699+00:00",
+    "carrier_rate": 425,
+    "updated_at": "2026-12-29T13:20:18.913880+00:00",
     "lane": "RICHMOND VA-LEXINGTON VA"
   },
   {
@@ -746,7 +746,7 @@
     "equipment": "Van",
     "weight_lbs": 4603,
     "carrier_rate": 2500,
-    "updated_at": "2026-12-29T12:54:24.631414+00:00",
+    "updated_at": "2026-12-29T13:18:39.121431+00:00",
     "lane": "WINCHESTER KY-BURLINGTON NJ"
   }
 ]
