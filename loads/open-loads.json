@@ -51,23 +51,6 @@
     "lane": "OAKLAND TN-SALISBURY NC"
   },
   {
-    "pro": "51921",
-    "status": "OPEN",
-    "pu_date": "2026-12-29",
-    "pu_city": "MONCURE",
-    "pu_state": "NC",
-    "pu_hours": "0730-1600",
-    "del_date": "2026-12-30",
-    "del_city": "ATLANTA",
-    "del_state": "GA",
-    "del_hours": "0800-1600",
-    "equipment": "Van",
-    "weight_lbs": 44000,
-    "carrier_rate": 900,
-    "updated_at": "2026-12-28T21:06:42.146894+00:00",
-    "lane": "MONCURE NC-ATLANTA GA"
-  },
-  {
     "pro": "51922",
     "status": "OPEN",
     "pu_date": "2026-12-29",
@@ -170,23 +153,6 @@
     "carrier_rate": 2700,
     "updated_at": "2026-12-29T13:10:17.928613+00:00",
     "lane": "COOPERSVILLE MI-GLASGOW KY"
-  },
-  {
-    "pro": "51906",
-    "status": "OPEN",
-    "pu_date": "2026-12-30",
-    "pu_city": "MOUNT STERLING",
-    "pu_state": "KY",
-    "pu_hours": "1300",
-    "del_date": "2027-01-02",
-    "del_city": "MIRA LOMA",
-    "del_state": "CA",
-    "del_hours": "0730",
-    "equipment": "Van",
-    "weight_lbs": 9600,
-    "carrier_rate": 4300,
-    "updated_at": "2026-12-28T19:47:56.271141+00:00",
-    "lane": "MOUNT STERLING KY-MIRA LOMA CA"
   },
   {
     "pro": "51925",
@@ -461,23 +427,6 @@
     "lane": "WINCHESTER KY-RIVERSIDE CA"
   },
   {
-    "pro": "51776",
-    "status": "RELEASED",
-    "pu_date": "2026-12-18",
-    "pu_city": "MOUNT STERLING",
-    "pu_state": "KY",
-    "pu_hours": "1300",
-    "del_date": "2026-12-21",
-    "del_city": "MIRA LOMA",
-    "del_state": "CA",
-    "del_hours": "1130",
-    "equipment": "Van",
-    "weight_lbs": 9600,
-    "carrier_rate": 4400,
-    "updated_at": "2026-12-28T15:43:11.173519+00:00",
-    "lane": "MOUNT STERLING KY-MIRA LOMA CA"
-  },
-  {
     "pro": "51826",
     "status": "RELEASED",
     "pu_date": "2026-12-18",
@@ -714,5 +663,22 @@
     "carrier_rate": 2500,
     "updated_at": "2026-12-29T13:31:19.295635+00:00",
     "lane": "WINCHESTER KY-BURLINGTON NJ"
+  },
+  {
+    "pro": "51921",
+    "status": "COVERED",
+    "pu_date": "2026-12-29",
+    "pu_city": "MONCURE",
+    "pu_state": "NC",
+    "pu_hours": "0730-1600",
+    "del_date": "2026-12-30",
+    "del_city": "ATLANTA",
+    "del_state": "GA",
+    "del_hours": "0800-1600",
+    "equipment": "Flatbed",
+    "weight_lbs": 44000,
+    "carrier_rate": 900,
+    "updated_at": "2026-12-29T13:50:06.789842+00:00",
+    "lane": "MONCURE NC-ATLANTA GA"
   }
 ]
