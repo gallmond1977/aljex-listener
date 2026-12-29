@@ -34,23 +34,6 @@
     "lane": "OAKLAND TN-MIDLOTHIAN TX"
   },
   {
-    "pro": "51896",
-    "status": "OPEN",
-    "pu_date": "2026-12-29",
-    "pu_city": "RICHMOND",
-    "pu_state": "VA",
-    "pu_hours": "0700-1000",
-    "del_date": "2026-12-29",
-    "del_city": "LEXINGTON",
-    "del_state": "VA",
-    "del_hours": "1200-1600",
-    "equipment": "26' Straight Box Truck",
-    "weight_lbs": 6000,
-    "carrier_rate": 425,
-    "updated_at": "2026-12-29T13:20:18.913880+00:00",
-    "lane": "RICHMOND VA-LEXINGTON VA"
-  },
-  {
     "pro": "51900",
     "status": "OPEN",
     "pu_date": "2026-12-29",
