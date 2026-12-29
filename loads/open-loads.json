@@ -134,7 +134,7 @@
     "equipment": "Van",
     "weight_lbs": 12357,
     "carrier_rate": 4300,
-    "updated_at": "2026-12-29T13:10:18.412563+00:00",
+    "updated_at": "2026-12-29T17:36:58.939915+00:00",
     "lane": "WINCHESTER KY-RIVERSIDE CA"
   },
   {
@@ -287,7 +287,7 @@
     "equipment": "Van",
     "weight_lbs": 11280,
     "carrier_rate": 1000,
-    "updated_at": "2026-12-28T15:46:21.258086+00:00",
+    "updated_at": "2026-12-29T17:39:22.754639+00:00",
     "lane": "WINCHESTER KY-JOLIET IL"
   },
   {
@@ -296,7 +296,7 @@
     "pu_date": "2027-01-07",
     "pu_city": "WINCHESTER",
     "pu_state": "KY",
-    "pu_hours": "NEEDED",
+    "pu_hours": "1300-1400",
     "del_date": "2027-01-08",
     "del_city": "BURLINGTON",
     "del_state": "NJ",
@@ -304,7 +304,7 @@
     "equipment": "Van",
     "weight_lbs": 4588,
     "carrier_rate": 2400,
-    "updated_at": "2026-12-28T12:54:15.346770+00:00",
+    "updated_at": "2026-12-29T17:37:21.890767+00:00",
     "lane": "WINCHESTER KY-BURLINGTON NJ"
   },
   {
@@ -627,7 +627,7 @@
     "equipment": "Van",
     "weight_lbs": 44000,
     "carrier_rate": 900,
-    "updated_at": "2026-12-29T17:32:52.286393+00:00",
+    "updated_at": "2026-12-29T17:39:33.344714+00:00",
     "lane": "WADESBORO NC-ATLANTA GA"
   }
 ]
