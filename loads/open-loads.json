@@ -12,8 +12,8 @@
     "del_hours": "0800-1400",
     "equipment": "Van Hazmat",
     "weight_lbs": 44900,
-    "carrier_rate": 2250,
-    "updated_at": "2026-12-29T14:09:44.424845+00:00",
+    "carrier_rate": 2400,
+    "updated_at": "2026-12-29T14:19:14.734637+00:00",
     "lane": "OAKLAND TN-MIDLOTHIAN TX"
   },
   {
@@ -262,7 +262,7 @@
     "pu_date": "2027-01-04",
     "pu_city": "PENDERGRASS",
     "pu_state": "GA",
-    "pu_hours": "",
+    "pu_hours": "REQ",
     "del_date": "2027-01-05",
     "del_city": "ZEBULON",
     "del_state": "NC",
@@ -270,7 +270,7 @@
     "equipment": "Van",
     "weight_lbs": 40124,
     "carrier_rate": 1200,
-    "updated_at": "2026-12-29T14:11:20.855961+00:00",
+    "updated_at": "2026-12-29T14:17:16.818293+00:00",
     "lane": "PENDERGRASS GA-ZEBULON NC"
   },
   {
