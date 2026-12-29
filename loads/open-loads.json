@@ -17,23 +17,6 @@
     "lane": "MONCURE NC-ATLANTA GA"
   },
   {
-    "pro": "51923",
-    "status": "OPEN",
-    "pu_date": "2026-12-29",
-    "pu_city": "MONCURE",
-    "pu_state": "NC",
-    "pu_hours": "0730-1600",
-    "del_date": "2026-12-30",
-    "del_city": "ATLANTA",
-    "del_state": "GA",
-    "del_hours": "0800-1600",
-    "equipment": "Van",
-    "weight_lbs": 44000,
-    "carrier_rate": null,
-    "updated_at": "2026-12-28T18:52:55.766181+00:00",
-    "lane": "MONCURE NC-ATLANTA GA"
-  },
-  {
     "pro": "51928",
     "status": "OPEN",
     "pu_date": "2026-12-29",
@@ -315,14 +298,14 @@
     "pu_state": "TN",
     "pu_hours": "0800-1530",
     "del_date": "2027-01-06",
-    "del_city": "SHEFFIELD",
-    "del_state": "AL",
+    "del_city": "SOCIAL CIRCLE",
+    "del_state": "GA",
     "del_hours": "0700-1500",
     "equipment": "Van",
     "weight_lbs": 15000,
     "carrier_rate": 1000,
-    "updated_at": "2026-12-29T20:43:34.591843+00:00",
-    "lane": "MOUNT PLEASANT TN-SHEFFIELD AL"
+    "updated_at": "2026-12-29T20:47:44.624160+00:00",
+    "lane": "MOUNT PLEASANT TN-SOCIAL CIRCLE GA"
   },
   {
     "pro": "51868",
@@ -680,5 +663,22 @@
     "carrier_rate": 4350,
     "updated_at": "2026-12-29T13:49:14.983851+00:00",
     "lane": "MOUNT STERLING KY-MIRA LOMA CA"
+  },
+  {
+    "pro": "51923",
+    "status": "COVERED",
+    "pu_date": "2027-01-04",
+    "pu_city": "MONCURE",
+    "pu_state": "NC",
+    "pu_hours": "0730-1600",
+    "del_date": "2027-01-05",
+    "del_city": "ATLANTA",
+    "del_state": "GA",
+    "del_hours": "0800-1600",
+    "equipment": "Van",
+    "weight_lbs": 44000,
+    "carrier_rate": 900,
+    "updated_at": "2026-12-29T20:48:18.092554+00:00",
+    "lane": "MONCURE NC-ATLANTA GA"
   }
 ]
