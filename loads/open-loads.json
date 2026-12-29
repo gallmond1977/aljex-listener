@@ -262,7 +262,7 @@
     "pu_date": "2027-01-04",
     "pu_city": "PENDERGRASS",
     "pu_state": "GA",
-    "pu_hours": "REQ",
+    "pu_hours": "1300",
     "del_date": "2027-01-05",
     "del_city": "ZEBULON",
     "del_state": "NC",
@@ -270,7 +270,7 @@
     "equipment": "Van",
     "weight_lbs": 40124,
     "carrier_rate": 1200,
-    "updated_at": "2026-12-29T14:17:16.818293+00:00",
+    "updated_at": "2026-12-29T14:46:52.988212+00:00",
     "lane": "PENDERGRASS GA-ZEBULON NC"
   },
   {
@@ -661,7 +661,7 @@
     "equipment": "Van",
     "weight_lbs": 4603,
     "carrier_rate": 2500,
-    "updated_at": "2026-12-29T13:58:14.530705+00:00",
+    "updated_at": "2026-12-29T14:50:05.238973+00:00",
     "lane": "WINCHESTER KY-BURLINGTON NJ"
   },
   {
