@@ -291,6 +291,23 @@
     "lane": "WINCHESTER KY-MOUNT STERLING IL"
   },
   {
+    "pro": "51931",
+    "status": "OPEN",
+    "pu_date": "2027-01-05",
+    "pu_city": "AMORY",
+    "pu_state": "MS",
+    "pu_hours": "0700-1600",
+    "del_date": "",
+    "del_city": "FLORA",
+    "del_state": "MS",
+    "del_hours": "CALL!",
+    "equipment": "Flatbed",
+    "weight_lbs": 20000,
+    "carrier_rate": null,
+    "updated_at": "2026-12-29T15:20:32.772775+00:00",
+    "lane": "AMORY MS-FLORA MS"
+  },
+  {
     "pro": "51868",
     "status": "OPEN",
     "pu_date": "2027-01-06",
