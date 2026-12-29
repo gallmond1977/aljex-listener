@@ -270,7 +270,7 @@
     "equipment": "Flatbed Hot Shot",
     "weight_lbs": 11500,
     "carrier_rate": null,
-    "updated_at": "2026-12-29T20:35:45.224008+00:00",
+    "updated_at": "2026-12-29T20:40:32.031238+00:00",
     "lane": "LITHONIA GA-CONYERS GA"
   },
   {
@@ -306,6 +306,23 @@
     "carrier_rate": 900,
     "updated_at": "2026-12-29T15:27:59.351166+00:00",
     "lane": "AMORY MS-FLORA MS"
+  },
+  {
+    "pro": "51934",
+    "status": "OPEN",
+    "pu_date": "2027-01-05",
+    "pu_city": "MOUNT PLEASANT",
+    "pu_state": "TN",
+    "pu_hours": "0800-1530",
+    "del_date": "2027-01-06",
+    "del_city": "SHEFFIELD",
+    "del_state": "AL",
+    "del_hours": "0700-1500",
+    "equipment": "Van",
+    "weight_lbs": 15000,
+    "carrier_rate": 1000,
+    "updated_at": "2026-12-29T20:43:34.591843+00:00",
+    "lane": "MOUNT PLEASANT TN-SHEFFIELD AL"
   },
   {
     "pro": "51868",
