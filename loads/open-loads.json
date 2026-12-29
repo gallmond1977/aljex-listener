@@ -185,7 +185,7 @@
     "equipment": "Reefer",
     "weight_lbs": 43500,
     "carrier_rate": 2700,
-    "updated_at": "2026-12-28T20:26:58.598532+00:00",
+    "updated_at": "2026-12-29T13:10:17.928613+00:00",
     "lane": "COOPERSVILLE MI-GLASGOW KY"
   },
   {
@@ -219,7 +219,7 @@
     "equipment": "Van",
     "weight_lbs": 12357,
     "carrier_rate": 4300,
-    "updated_at": "2026-12-28T21:47:49.696372+00:00",
+    "updated_at": "2026-12-29T13:10:18.412563+00:00",
     "lane": "WINCHESTER KY-RIVERSIDE CA"
   },
   {
