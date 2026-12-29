@@ -85,23 +85,6 @@
     "lane": "MONCURE NC-ATLANTA GA"
   },
   {
-    "pro": "51926",
-    "status": "OPEN",
-    "pu_date": "2026-12-29",
-    "pu_city": "WADESBORO",
-    "pu_state": "NC",
-    "pu_hours": "0730-1630",
-    "del_date": "2026-12-30",
-    "del_city": "ATLANTA",
-    "del_state": "GA",
-    "del_hours": "0800-1600",
-    "equipment": "Van",
-    "weight_lbs": 44000,
-    "carrier_rate": 900,
-    "updated_at": "2026-12-28T21:47:52.068879+00:00",
-    "lane": "WADESBORO NC-ATLANTA GA"
-  },
-  {
     "pro": "51927",
     "status": "OPEN",
     "pu_date": "2026-12-29",
@@ -116,6 +99,23 @@
     "weight_lbs": 44000,
     "carrier_rate": 900,
     "updated_at": "2026-12-28T21:50:01.651813+00:00",
+    "lane": "WADESBORO NC-ATLANTA GA"
+  },
+  {
+    "pro": "51928",
+    "status": "OPEN",
+    "pu_date": "2026-12-29",
+    "pu_city": "WADESBORO",
+    "pu_state": "NC",
+    "pu_hours": "0730-1630",
+    "del_date": "2026-12-30",
+    "del_city": "ATLANTA",
+    "del_state": "GA",
+    "del_hours": "0800-1600",
+    "equipment": "Van",
+    "weight_lbs": 44000,
+    "carrier_rate": null,
+    "updated_at": "2026-12-29T13:51:08.344018+00:00",
     "lane": "WADESBORO NC-ATLANTA GA"
   },
   {
@@ -255,6 +255,23 @@
     "carrier_rate": 5000,
     "updated_at": "2026-12-28T16:37:55.171020+00:00",
     "lane": "ALPHARETTA GA-AMARILLO TX"
+  },
+  {
+    "pro": "51929",
+    "status": "OPEN",
+    "pu_date": "2027-01-04",
+    "pu_city": "PENDERGRASS",
+    "pu_state": "GA",
+    "pu_hours": "",
+    "del_date": "2027-01-05",
+    "del_city": "ZEBULON",
+    "del_state": "NC",
+    "del_hours": "0700-0900",
+    "equipment": "Van",
+    "weight_lbs": 40124,
+    "carrier_rate": 1200,
+    "updated_at": "2026-12-29T13:53:51.072505+00:00",
+    "lane": "PENDERGRASS GA-ZEBULON NC"
   },
   {
     "pro": "51917",
@@ -478,6 +495,23 @@
     "lane": "WINCHESTER KY-BURLINGTON NJ"
   },
   {
+    "pro": "51801",
+    "status": "DELIVERED",
+    "pu_date": "2026-12-21",
+    "pu_city": "WINCHESTER",
+    "pu_state": "KY",
+    "pu_hours": "1300-1500",
+    "del_date": "2026-12-22",
+    "del_city": "MOUNT STERLING",
+    "del_state": "IL",
+    "del_hours": "0800",
+    "equipment": "Van",
+    "weight_lbs": 2170,
+    "carrier_rate": 1700,
+    "updated_at": "2026-12-29T13:55:07.429610+00:00",
+    "lane": "WINCHESTER KY-MOUNT STERLING IL"
+  },
+  {
     "pro": "51816",
     "status": "DELIVERED",
     "pu_date": "2026-12-21",
@@ -678,7 +712,24 @@
     "equipment": "Flatbed",
     "weight_lbs": 44000,
     "carrier_rate": 900,
-    "updated_at": "2026-12-29T13:50:06.789842+00:00",
+    "updated_at": "2026-12-29T13:50:18.188362+00:00",
     "lane": "MONCURE NC-ATLANTA GA"
+  },
+  {
+    "pro": "51926",
+    "status": "COVERED",
+    "pu_date": "2026-12-29",
+    "pu_city": "WADESBORO",
+    "pu_state": "NC",
+    "pu_hours": "0730-1630",
+    "del_date": "2026-12-30",
+    "del_city": "ATLANTA",
+    "del_state": "GA",
+    "del_hours": "0800-1600",
+    "equipment": "Flatbed",
+    "weight_lbs": 44000,
+    "carrier_rate": 900,
+    "updated_at": "2026-12-29T13:55:05.472788+00:00",
+    "lane": "WADESBORO NC-ATLANTA GA"
   }
 ]
