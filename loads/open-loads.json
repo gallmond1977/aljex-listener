@@ -491,7 +491,7 @@
     "equipment": "Van",
     "weight_lbs": 10400,
     "carrier_rate": 4700,
-    "updated_at": "2026-12-29T17:24:05.589076+00:00",
+    "updated_at": "2026-12-29T17:27:03.649492+00:00",
     "lane": "WINCHESTER KY-RIVERSIDE CA"
   },
   {
@@ -627,7 +627,7 @@
     "equipment": "Van",
     "weight_lbs": 44000,
     "carrier_rate": 900,
-    "updated_at": "2026-12-29T17:19:25.139430+00:00",
+    "updated_at": "2026-12-29T17:29:33.913104+00:00",
     "lane": "WADESBORO NC-ATLANTA GA"
   }
 ]
