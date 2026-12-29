@@ -121,23 +121,6 @@
     "lane": "COOPERSVILLE MI-GLASGOW KY"
   },
   {
-    "pro": "51925",
-    "status": "OPEN",
-    "pu_date": "2026-12-30",
-    "pu_city": "WINCHESTER",
-    "pu_state": "KY",
-    "pu_hours": "1300-1500",
-    "del_date": "2027-01-04",
-    "del_city": "RIVERSIDE",
-    "del_state": "CA",
-    "del_hours": "0330",
-    "equipment": "Van",
-    "weight_lbs": 12357,
-    "carrier_rate": 4300,
-    "updated_at": "2026-12-29T17:36:58.939915+00:00",
-    "lane": "WINCHESTER KY-RIVERSIDE CA"
-  },
-  {
     "pro": "51804",
     "status": "OPEN",
     "pu_date": "2027-01-04",
@@ -476,23 +459,6 @@
     "carrier_rate": 900,
     "updated_at": "2026-12-28T12:57:53.360031+00:00",
     "lane": "MONCURE NC-ATLANTA GA"
-  },
-  {
-    "pro": "51865",
-    "status": "DELIVERED",
-    "pu_date": "2026-12-23",
-    "pu_city": "WINCHESTER",
-    "pu_state": "KY",
-    "pu_hours": "1300-1500",
-    "del_date": "2026-12-29",
-    "del_city": "RIVERSIDE",
-    "del_state": "CA",
-    "del_hours": "0100",
-    "equipment": "Van",
-    "weight_lbs": 10400,
-    "carrier_rate": 4700,
-    "updated_at": "2026-12-29T17:27:03.649492+00:00",
-    "lane": "WINCHESTER KY-RIVERSIDE CA"
   },
   {
     "pro": "51867",
