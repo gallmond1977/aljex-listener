@@ -393,23 +393,6 @@
     "lane": "WINCHESTER KY-RIVERSIDE CA"
   },
   {
-    "pro": "51849",
-    "status": "RELEASED",
-    "pu_date": "2026-12-17",
-    "pu_city": "MACON",
-    "pu_state": "GA",
-    "pu_hours": "0800-1500",
-    "del_date": "2026-12-18",
-    "del_city": "JACKSON",
-    "del_state": "MS",
-    "del_hours": "0800-1200",
-    "equipment": "Van",
-    "weight_lbs": 43000,
-    "carrier_rate": 1550,
-    "updated_at": "2026-12-22T15:46:40.465326+00:00",
-    "lane": "MACON GA-JACKSON MS"
-  },
-  {
     "pro": "51772",
     "status": "RELEASED",
     "pu_date": "2026-12-18",
