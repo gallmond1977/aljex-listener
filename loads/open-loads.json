@@ -597,7 +597,7 @@
   },
   {
     "pro": "51926",
-    "status": "LOADED",
+    "status": "CONSIGNEE",
     "pu_date": "2026-12-29",
     "pu_city": "WADESBORO",
     "pu_state": "NC",
@@ -609,7 +609,7 @@
     "equipment": "Flatbed",
     "weight_lbs": 44000,
     "carrier_rate": 900,
-    "updated_at": "2026-12-29T17:57:26.364665+00:00",
+    "updated_at": "2026-12-30T12:12:13.837293+00:00",
     "lane": "WADESBORO NC-ATLANTA GA"
   },
   {
