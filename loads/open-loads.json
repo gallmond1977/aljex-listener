@@ -45,10 +45,10 @@
     "del_city": "ATLANTA",
     "del_state": "GA",
     "del_hours": "0800-1600",
-    "equipment": "Conestoga",
+    "equipment": "Van",
     "weight_lbs": 44000,
     "carrier_rate": 900,
-    "updated_at": "2026-12-29T21:03:08.439312+00:00",
+    "updated_at": "2026-12-30T14:05:18.603077+00:00",
     "lane": "MONCURE NC-ATLANTA GA"
   },
   {
@@ -564,7 +564,7 @@
   },
   {
     "pro": "51835",
-    "status": "DELIVERED",
+    "status": "RELEASED",
     "pu_date": "2026-12-29",
     "pu_city": "WINCHESTER",
     "pu_state": "KY",
@@ -576,7 +576,7 @@
     "equipment": "Van",
     "weight_lbs": 4603,
     "carrier_rate": 2500,
-    "updated_at": "2026-12-30T14:05:05.842897+00:00",
+    "updated_at": "2026-12-30T14:05:19.288476+00:00",
     "lane": "WINCHESTER KY-BURLINGTON NJ"
   },
   {
