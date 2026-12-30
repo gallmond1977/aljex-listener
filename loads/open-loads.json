@@ -205,23 +205,6 @@
     "lane": "PENDERGRASS GA-ZEBULON NC"
   },
   {
-    "pro": "51932",
-    "status": "OPEN",
-    "pu_date": "2027-01-04",
-    "pu_city": "MOUNT STERLING",
-    "pu_state": "KY",
-    "pu_hours": "NEEDED",
-    "del_date": "2027-01-09",
-    "del_city": "MIRA LOMA",
-    "del_state": "CA",
-    "del_hours": "0630",
-    "equipment": "Van",
-    "weight_lbs": 6540,
-    "carrier_rate": null,
-    "updated_at": "2026-12-30T12:47:33.170045+00:00",
-    "lane": "MOUNT STERLING KY-MIRA LOMA CA"
-  },
-  {
     "pro": "51933",
     "status": "OPEN",
     "pu_date": "2027-01-04",
@@ -305,6 +288,23 @@
     "carrier_rate": 1000,
     "updated_at": "2026-12-29T17:39:22.754639+00:00",
     "lane": "WINCHESTER KY-JOLIET IL"
+  },
+  {
+    "pro": "51932",
+    "status": "OPEN",
+    "pu_date": "2027-01-06",
+    "pu_city": "MOUNT STERLING",
+    "pu_state": "KY",
+    "pu_hours": "NEEDED",
+    "del_date": "2027-01-09",
+    "del_city": "MIRA LOMA",
+    "del_state": "CA",
+    "del_hours": "0630",
+    "equipment": "Van",
+    "weight_lbs": 6540,
+    "carrier_rate": 4200,
+    "updated_at": "2026-12-30T12:53:08.741372+00:00",
+    "lane": "MOUNT STERLING KY-MIRA LOMA CA"
   },
   {
     "pro": "51903",
