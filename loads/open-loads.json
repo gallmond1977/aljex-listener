@@ -565,7 +565,7 @@
   },
   {
     "pro": "51928",
-    "status": "COVERED",
+    "status": "DISPATCHED",
     "pu_date": "2026-12-30",
     "pu_city": "WADESBORO",
     "pu_state": "NC",
@@ -577,7 +577,7 @@
     "equipment": "Van",
     "weight_lbs": 44000,
     "carrier_rate": 950,
-    "updated_at": "2026-12-30T16:48:57.036762+00:00",
+    "updated_at": "2026-12-30T17:29:47.492444+00:00",
     "lane": "WADESBORO NC-ATLANTA GA"
   },
   {
