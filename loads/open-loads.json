@@ -52,23 +52,6 @@
     "lane": "MONCURE NC-ATLANTA GA"
   },
   {
-    "pro": "51928",
-    "status": "OPEN",
-    "pu_date": "2026-12-30",
-    "pu_city": "WADESBORO",
-    "pu_state": "NC",
-    "pu_hours": "0730-1630",
-    "del_date": "2026-12-31",
-    "del_city": "ATLANTA",
-    "del_state": "GA",
-    "del_hours": "0800-1200",
-    "equipment": "Van",
-    "weight_lbs": 44000,
-    "carrier_rate": 900,
-    "updated_at": "2026-12-30T14:48:45.394905+00:00",
-    "lane": "WADESBORO NC-ATLANTA GA"
-  },
-  {
     "pro": "51930",
     "status": "OPEN",
     "pu_date": "2026-12-30",
@@ -99,7 +82,7 @@
     "equipment": "26' Straight Box Truck",
     "weight_lbs": 2000,
     "carrier_rate": null,
-    "updated_at": "2026-12-30T14:28:54.399317+00:00",
+    "updated_at": "2026-12-30T14:50:36.515495+00:00",
     "lane": "ONEONTA AL-FORT WORTH TX"
   },
   {
@@ -630,6 +613,23 @@
     "carrier_rate": 4350,
     "updated_at": "2026-12-30T14:43:34.334587+00:00",
     "lane": "MOUNT STERLING KY-MIRA LOMA CA"
+  },
+  {
+    "pro": "51928",
+    "status": "COVERED",
+    "pu_date": "2026-12-30",
+    "pu_city": "WADESBORO",
+    "pu_state": "NC",
+    "pu_hours": "0730-1630",
+    "del_date": "2026-12-31",
+    "del_city": "ATLANTA",
+    "del_state": "GA",
+    "del_hours": "0800-1200",
+    "equipment": "Van",
+    "weight_lbs": 44000,
+    "carrier_rate": 950,
+    "updated_at": "2026-12-30T14:53:25.413834+00:00",
+    "lane": "WADESBORO NC-ATLANTA GA"
   },
   {
     "pro": "51923",
