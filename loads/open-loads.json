@@ -31,7 +31,7 @@
     "equipment": "Van",
     "weight_lbs": 44000,
     "carrier_rate": 900,
-    "updated_at": "2026-12-30T14:05:18.603077+00:00",
+    "updated_at": "2026-12-30T18:27:29.185045+00:00",
     "lane": "MONCURE NC-ATLANTA GA"
   },
   {
@@ -69,6 +69,24 @@
     "carrier_rate": 5000,
     "updated_at": "2026-12-30T15:07:33.898731+00:00",
     "lane": "LITTLEFIELD TX-SPRINGFIELD KY"
+  },
+  {
+    "pro": "8890516",
+    "status": "OPEN",
+    "spot": true,
+    "pu_date": "2026-12-31",
+    "pu_city": "BUENA VISTA",
+    "pu_state": "GA",
+    "pu_hours": "",
+    "del_date": "2026-12-31",
+    "del_city": "DALLAS",
+    "del_state": "TX",
+    "del_hours": "",
+    "equipment": "Van",
+    "weight_lbs": 43500,
+    "carrier_rate": 2300,
+    "updated_at": "2026-12-30T18:29:15.647832+00:00",
+    "lane": "BUENA VISTA GA-DALLAS TX"
   },
   {
     "pro": "51804",
