@@ -18,23 +18,6 @@
     "lane": "COOPERSVILLE MI-GLASGOW KY"
   },
   {
-    "pro": "51900",
-    "status": "OPEN",
-    "pu_date": "2026-12-30",
-    "pu_city": "OAKLAND",
-    "pu_state": "TN",
-    "pu_hours": "1000-1500",
-    "del_date": "2027-01-04",
-    "del_city": "SALISBURY",
-    "del_state": "NC",
-    "del_hours": "0500-0800",
-    "equipment": "Van Hazmat",
-    "weight_lbs": 44900,
-    "carrier_rate": 3500,
-    "updated_at": "2026-12-30T15:19:56.513739+00:00",
-    "lane": "OAKLAND TN-SALISBURY NC"
-  },
-  {
     "pro": "51922",
     "status": "OPEN",
     "pu_date": "2026-12-30",
@@ -81,8 +64,8 @@
     "del_hours": "1200",
     "equipment": "26' Straight Box Truck",
     "weight_lbs": 2000,
-    "carrier_rate": null,
-    "updated_at": "2026-12-30T15:25:04.897061+00:00",
+    "carrier_rate": 1300,
+    "updated_at": "2026-12-30T15:28:57.379892+00:00",
     "lane": "ONEONTA AL-FORT WORTH TX"
   },
   {
