@@ -172,23 +172,6 @@
     "lane": "JACKSONVILLE FL-MANASSAS VA"
   },
   {
-    "pro": "51911",
-    "status": "OPEN",
-    "pu_date": "2027-01-04",
-    "pu_city": "UNION CITY",
-    "pu_state": "GA",
-    "pu_hours": "1230",
-    "del_date": "2027-01-05",
-    "del_city": "MIAMI",
-    "del_state": "FL",
-    "del_hours": "1400",
-    "equipment": "26' Straight Box Truck",
-    "weight_lbs": 7000,
-    "carrier_rate": 1400,
-    "updated_at": "2026-12-28T13:20:37.379693+00:00",
-    "lane": "UNION CITY GA-MIAMI FL"
-  },
-  {
     "pro": "51914",
     "status": "OPEN",
     "pu_date": "2027-01-04",
@@ -598,7 +581,7 @@
   },
   {
     "pro": "51921",
-    "status": "CONSIGNEE",
+    "status": "RELEASED",
     "pu_date": "2026-12-29",
     "pu_city": "MONCURE",
     "pu_state": "NC",
@@ -610,7 +593,7 @@
     "equipment": "Flatbed",
     "weight_lbs": 44000,
     "carrier_rate": 900,
-    "updated_at": "2026-12-30T13:27:51.388661+00:00",
+    "updated_at": "2026-12-30T13:34:08.397225+00:00",
     "lane": "MONCURE NC-ATLANTA GA"
   },
   {
