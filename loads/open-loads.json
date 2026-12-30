@@ -35,6 +35,23 @@
     "lane": "MONCURE NC-ATLANTA GA"
   },
   {
+    "pro": "51939",
+    "status": "OPEN",
+    "pu_date": "2026-12-31",
+    "pu_city": "ROANOKE",
+    "pu_state": "AL",
+    "pu_hours": "0600-0800",
+    "del_date": "2026-12-31",
+    "del_city": "ROSWELL",
+    "del_state": "GA",
+    "del_hours": "0800-1200",
+    "equipment": "Flatbed Hot Shot",
+    "weight_lbs": 5500,
+    "carrier_rate": 650,
+    "updated_at": "2026-12-30T22:05:11.785867+00:00",
+    "lane": "ROANOKE AL-ROSWELL GA"
+  },
+  {
     "pro": "8890514",
     "status": "OPEN",
     "spot": true,
