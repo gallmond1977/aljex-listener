@@ -191,6 +191,23 @@
     "lane": "LITHONIA GA-CONYERS GA"
   },
   {
+    "pro": "51938",
+    "status": "OPEN",
+    "pu_date": "2027-01-04",
+    "pu_city": "MACON",
+    "pu_state": "GA",
+    "pu_hours": "1300-1700",
+    "del_date": "2027-01-05",
+    "del_city": "RALEIGH",
+    "del_state": "NC",
+    "del_hours": "0800",
+    "equipment": "Flatbed Hot Shot",
+    "weight_lbs": 6400,
+    "carrier_rate": 850,
+    "updated_at": "2026-12-30T20:48:37.855413+00:00",
+    "lane": "MACON GA-RALEIGH NC"
+  },
+  {
     "pro": "51917",
     "status": "OPEN",
     "pu_date": "2027-01-05",
