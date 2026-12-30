@@ -24,14 +24,14 @@
     "pu_city": "OAKLAND",
     "pu_state": "TN",
     "pu_hours": "1000-1500",
-    "del_date": "2026-12-31",
+    "del_date": "2027-01-04",
     "del_city": "SALISBURY",
     "del_state": "NC",
-    "del_hours": "0600-1000",
+    "del_hours": "0500-0800",
     "equipment": "Van Hazmat",
     "weight_lbs": 44900,
-    "carrier_rate": 3200,
-    "updated_at": "2026-12-30T13:28:22.740782+00:00",
+    "carrier_rate": 3500,
+    "updated_at": "2026-12-30T15:19:56.513739+00:00",
     "lane": "OAKLAND TN-SALISBURY NC"
   },
   {
@@ -425,23 +425,6 @@
     "weight_lbs": 12861,
     "carrier_rate": 1800,
     "updated_at": "2026-12-30T14:27:50.331521+00:00",
-    "lane": "WINCHESTER KY-MOUNT STERLING IL"
-  },
-  {
-    "pro": "51815",
-    "status": "RELEASED",
-    "pu_date": "2026-12-22",
-    "pu_city": "WINCHESTER",
-    "pu_state": "KY",
-    "pu_hours": "1300-1500",
-    "del_date": "2026-12-23",
-    "del_city": "MOUNT STERLING",
-    "del_state": "IL",
-    "del_hours": "1430",
-    "equipment": "Van",
-    "weight_lbs": 15070,
-    "carrier_rate": 1800,
-    "updated_at": "2026-12-23T15:17:54.896701+00:00",
     "lane": "WINCHESTER KY-MOUNT STERLING IL"
   },
   {
