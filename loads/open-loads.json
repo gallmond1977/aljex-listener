@@ -20,7 +20,7 @@
   {
     "pro": "51922",
     "status": "OPEN",
-    "pu_date": "2026-12-30",
+    "pu_date": "2026-12-31",
     "pu_city": "MONCURE",
     "pu_state": "NC",
     "pu_hours": "0730-1600",
@@ -31,7 +31,7 @@
     "equipment": "Van",
     "weight_lbs": 44000,
     "carrier_rate": 900,
-    "updated_at": "2026-12-30T18:27:29.185045+00:00",
+    "updated_at": "2026-12-30T20:44:25.311743+00:00",
     "lane": "MONCURE NC-ATLANTA GA"
   },
   {
