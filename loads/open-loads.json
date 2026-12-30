@@ -31,7 +31,7 @@
     "equipment": "Van Hazmat",
     "weight_lbs": 44900,
     "carrier_rate": 3200,
-    "updated_at": "2026-12-30T13:23:01.853537+00:00",
+    "updated_at": "2026-12-30T13:28:22.740782+00:00",
     "lane": "OAKLAND TN-SALISBURY NC"
   },
   {
@@ -610,7 +610,7 @@
     "equipment": "Flatbed",
     "weight_lbs": 44000,
     "carrier_rate": 900,
-    "updated_at": "2026-12-30T12:19:01.051565+00:00",
+    "updated_at": "2026-12-30T13:27:51.388661+00:00",
     "lane": "MONCURE NC-ATLANTA GA"
   },
   {
