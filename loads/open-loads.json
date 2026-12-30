@@ -121,6 +121,24 @@
     "lane": "BUENA VISTA GA-RALEIGH NC"
   },
   {
+    "pro": "8890515",
+    "status": "OPEN",
+    "spot": true,
+    "pu_date": "2026-12-31",
+    "pu_city": "LITTLEFIELD",
+    "pu_state": "TX",
+    "pu_hours": "",
+    "del_date": "2027-01-04",
+    "del_city": "SPRINGFIELD",
+    "del_state": "KY",
+    "del_hours": "",
+    "equipment": "Reefer",
+    "weight_lbs": 43500,
+    "carrier_rate": 5000,
+    "updated_at": "2026-12-30T14:34:16.742583+00:00",
+    "lane": "LITTLEFIELD TX-SPRINGFIELD KY"
+  },
+  {
     "pro": "51804",
     "status": "OPEN",
     "pu_date": "2027-01-04",
