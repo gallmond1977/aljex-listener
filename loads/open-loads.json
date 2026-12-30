@@ -24,14 +24,14 @@
     "pu_city": "OAKLAND",
     "pu_state": "TN",
     "pu_hours": "1000-1500",
-    "del_date": "",
+    "del_date": "2026-12-31",
     "del_city": "SALISBURY",
     "del_state": "NC",
     "del_hours": "0600-1000",
     "equipment": "Van Hazmat",
     "weight_lbs": 44900,
-    "carrier_rate": 3000,
-    "updated_at": "2026-12-30T13:19:02.003329+00:00",
+    "carrier_rate": 3200,
+    "updated_at": "2026-12-30T13:23:01.853537+00:00",
     "lane": "OAKLAND TN-SALISBURY NC"
   },
   {
@@ -101,23 +101,6 @@
     "carrier_rate": 900,
     "updated_at": "2026-12-29T21:03:31.921421+00:00",
     "lane": "WADESBORO NC-ATLANTA GA"
-  },
-  {
-    "pro": "51936",
-    "status": "OPEN",
-    "pu_date": "2026-12-31",
-    "pu_city": "BUENA VISTA",
-    "pu_state": "GA",
-    "pu_hours": "1100",
-    "del_date": "2027-01-04",
-    "del_city": "RALEIGH",
-    "del_state": "NC",
-    "del_hours": "0700-1500",
-    "equipment": "Van",
-    "weight_lbs": 43500,
-    "carrier_rate": 1500,
-    "updated_at": "2026-12-30T13:18:13.993266+00:00",
-    "lane": "BUENA VISTA GA-RALEIGH NC"
   },
   {
     "pro": "8890514",
@@ -330,7 +313,7 @@
     "pu_date": "2027-01-06",
     "pu_city": "MOUNT STERLING",
     "pu_state": "KY",
-    "pu_hours": "NEEDED",
+    "pu_hours": "1200",
     "del_date": "2027-01-09",
     "del_city": "MIRA LOMA",
     "del_state": "CA",
@@ -338,7 +321,7 @@
     "equipment": "Van",
     "weight_lbs": 6540,
     "carrier_rate": 4200,
-    "updated_at": "2026-12-30T12:53:08.741372+00:00",
+    "updated_at": "2026-12-30T13:23:24.386180+00:00",
     "lane": "MOUNT STERLING KY-MIRA LOMA CA"
   },
   {
@@ -666,7 +649,7 @@
   },
   {
     "pro": "51906",
-    "status": "COVERED",
+    "status": "DISPATCHED",
     "pu_date": "2026-12-30",
     "pu_city": "MOUNT STERLING",
     "pu_state": "KY",
@@ -678,7 +661,7 @@
     "equipment": "Van",
     "weight_lbs": 9600,
     "carrier_rate": 4350,
-    "updated_at": "2026-12-30T13:19:55.397561+00:00",
+    "updated_at": "2026-12-30T13:22:49.253141+00:00",
     "lane": "MOUNT STERLING KY-MIRA LOMA CA"
   },
   {
