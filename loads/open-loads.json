@@ -27,11 +27,11 @@
     "del_date": "",
     "del_city": "SALISBURY",
     "del_state": "NC",
-    "del_hours": "0600-1100",
+    "del_hours": "0600-1000",
     "equipment": "Van Hazmat",
     "weight_lbs": 44900,
     "carrier_rate": 3000,
-    "updated_at": "2026-12-29T20:30:10.740246+00:00",
+    "updated_at": "2026-12-30T13:19:02.003329+00:00",
     "lane": "OAKLAND TN-SALISBURY NC"
   },
   {
@@ -65,7 +65,7 @@
     "equipment": "Van",
     "weight_lbs": 12357,
     "carrier_rate": 4300,
-    "updated_at": "2026-12-29T20:23:39.185966+00:00",
+    "updated_at": "2026-12-30T13:17:21.185674+00:00",
     "lane": "WINCHESTER KY-RIVERSIDE CA"
   },
   {
@@ -101,6 +101,23 @@
     "carrier_rate": 900,
     "updated_at": "2026-12-29T21:03:31.921421+00:00",
     "lane": "WADESBORO NC-ATLANTA GA"
+  },
+  {
+    "pro": "51936",
+    "status": "OPEN",
+    "pu_date": "2026-12-31",
+    "pu_city": "BUENA VISTA",
+    "pu_state": "GA",
+    "pu_hours": "1100",
+    "del_date": "2027-01-04",
+    "del_city": "RALEIGH",
+    "del_state": "NC",
+    "del_hours": "0700-1500",
+    "equipment": "Van",
+    "weight_lbs": 43500,
+    "carrier_rate": 1500,
+    "updated_at": "2026-12-30T13:18:13.993266+00:00",
+    "lane": "BUENA VISTA GA-RALEIGH NC"
   },
   {
     "pro": "8890514",
@@ -661,7 +678,7 @@
     "equipment": "Van",
     "weight_lbs": 9600,
     "carrier_rate": 4350,
-    "updated_at": "2026-12-30T13:04:27.166812+00:00",
+    "updated_at": "2026-12-30T13:19:55.397561+00:00",
     "lane": "MOUNT STERLING KY-MIRA LOMA CA"
   },
   {
