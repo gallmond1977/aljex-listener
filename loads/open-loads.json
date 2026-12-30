@@ -1,23 +1,5 @@
 [
   {
-    "pro": "8890512",
-    "status": "OPEN",
-    "spot": true,
-    "pu_date": "2026-12-29",
-    "pu_city": "PERRYVILLE",
-    "pu_state": "MO",
-    "pu_hours": "",
-    "del_date": "2026-12-29",
-    "del_city": "KANSAS CITY",
-    "del_state": "MO",
-    "del_hours": "",
-    "equipment": "Flatbed",
-    "weight_lbs": 47000,
-    "carrier_rate": 1500,
-    "updated_at": "2026-12-28T21:00:10.207867+00:00",
-    "lane": "PERRYVILLE MO-KANSAS CITY MO"
-  },
-  {
     "pro": "8890513",
     "status": "OPEN",
     "spot": true,
