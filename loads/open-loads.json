@@ -35,23 +35,6 @@
     "lane": "MONCURE NC-ATLANTA GA"
   },
   {
-    "pro": "51930",
-    "status": "OPEN",
-    "pu_date": "2026-12-30",
-    "pu_city": "WADESBORO",
-    "pu_state": "NC",
-    "pu_hours": "0730-1630",
-    "del_date": "",
-    "del_city": "ATLANTA",
-    "del_state": "GA",
-    "del_hours": "0800-1200",
-    "equipment": "Van",
-    "weight_lbs": 44000,
-    "carrier_rate": 900,
-    "updated_at": "2026-12-30T14:49:01.218796+00:00",
-    "lane": "WADESBORO NC-ATLANTA GA"
-  },
-  {
     "pro": "8890514",
     "status": "OPEN",
     "spot": true,
@@ -326,23 +309,6 @@
     "lane": "WINCHESTER KY-MOUNT STERLING IL"
   },
   {
-    "pro": "51794",
-    "status": "RELEASED",
-    "pu_date": "2026-12-15",
-    "pu_city": "WADESBORO",
-    "pu_state": "NC",
-    "pu_hours": "0730-1630",
-    "del_date": "2026-12-16",
-    "del_city": "ATLANTA",
-    "del_state": "GA",
-    "del_hours": "0800-1600",
-    "equipment": "Van",
-    "weight_lbs": 44000,
-    "carrier_rate": 900,
-    "updated_at": "2026-12-28T15:30:07.291787+00:00",
-    "lane": "WADESBORO NC-ATLANTA GA"
-  },
-  {
     "pro": "51776",
     "status": "RELEASED",
     "pu_date": "2026-12-18",
@@ -513,40 +479,6 @@
     "lane": "MONCURE NC-ATLANTA GA"
   },
   {
-    "pro": "51926",
-    "status": "DELIVERED",
-    "pu_date": "2026-12-29",
-    "pu_city": "WADESBORO",
-    "pu_state": "NC",
-    "pu_hours": "0730-1630",
-    "del_date": "2026-12-30",
-    "del_city": "ATLANTA",
-    "del_state": "GA",
-    "del_hours": "0800-1600",
-    "equipment": "Flatbed",
-    "weight_lbs": 44000,
-    "carrier_rate": 900,
-    "updated_at": "2026-12-30T13:04:56.225125+00:00",
-    "lane": "WADESBORO NC-ATLANTA GA"
-  },
-  {
-    "pro": "51927",
-    "status": "DELIVERED",
-    "pu_date": "2026-12-29",
-    "pu_city": "WADESBORO",
-    "pu_state": "NC",
-    "pu_hours": "0730-1630",
-    "del_date": "2026-12-30",
-    "del_city": "ATLANTA",
-    "del_state": "GA",
-    "del_hours": "0800-1600",
-    "equipment": "Van",
-    "weight_lbs": 44000,
-    "carrier_rate": 900,
-    "updated_at": "2026-12-30T12:35:24.552277+00:00",
-    "lane": "WADESBORO NC-ATLANTA GA"
-  },
-  {
     "pro": "51906",
     "status": "PICKUP",
     "pu_date": "2026-12-30",
@@ -562,23 +494,6 @@
     "carrier_rate": 4350,
     "updated_at": "2026-12-30T16:42:21.069805+00:00",
     "lane": "MOUNT STERLING KY-MIRA LOMA CA"
-  },
-  {
-    "pro": "51928",
-    "status": "DISPATCHED",
-    "pu_date": "2026-12-30",
-    "pu_city": "WADESBORO",
-    "pu_state": "NC",
-    "pu_hours": "0730-1630",
-    "del_date": "2026-12-31",
-    "del_city": "ATLANTA",
-    "del_state": "GA",
-    "del_hours": "0800-1200",
-    "equipment": "Van",
-    "weight_lbs": 44000,
-    "carrier_rate": 950,
-    "updated_at": "2026-12-30T17:29:47.492444+00:00",
-    "lane": "WADESBORO NC-ATLANTA GA"
   },
   {
     "pro": "51923",
