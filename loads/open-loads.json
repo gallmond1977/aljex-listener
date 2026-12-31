@@ -1,23 +1,5 @@
 [
   {
-    "pro": "8890513",
-    "status": "OPEN",
-    "spot": true,
-    "pu_date": "2026-12-29",
-    "pu_city": "COOPERSVILLE",
-    "pu_state": "MI",
-    "pu_hours": "",
-    "del_date": "2026-12-30",
-    "del_city": "GLASGOW",
-    "del_state": "KY",
-    "del_hours": "",
-    "equipment": "Reefer",
-    "weight_lbs": 43500,
-    "carrier_rate": 2700,
-    "updated_at": "2026-12-29T13:10:17.928613+00:00",
-    "lane": "COOPERSVILLE MI-GLASGOW KY"
-  },
-  {
     "pro": "51922",
     "status": "OPEN",
     "pu_date": "2026-12-31",
