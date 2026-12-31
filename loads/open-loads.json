@@ -142,7 +142,7 @@
     "pu_date": "2027-01-04",
     "pu_city": "BUFFALO",
     "pu_state": "NY",
-    "pu_hours": "1000-1400",
+    "pu_hours": "0900-1500",
     "del_date": "2027-01-05",
     "del_city": "BELCAMP",
     "del_state": "MD",
@@ -150,7 +150,7 @@
     "equipment": "26' Straight Box Truck",
     "weight_lbs": 3875,
     "carrier_rate": 750,
-    "updated_at": "2026-12-31T15:30:38.264448+00:00",
+    "updated_at": "2026-12-31T15:36:56.493673+00:00",
     "lane": "BUFFALO NY-BELCAMP MD"
   },
   {
