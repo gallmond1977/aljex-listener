@@ -17,24 +17,6 @@
     "lane": "MONCURE NC-ATLANTA GA"
   },
   {
-    "pro": "8890514",
-    "status": "OPEN",
-    "spot": true,
-    "pu_date": "2026-12-31",
-    "pu_city": "BUENA VISTA",
-    "pu_state": "GA",
-    "pu_hours": "",
-    "del_date": "2027-01-01",
-    "del_city": "RALEIGH",
-    "del_state": "NC",
-    "del_hours": "",
-    "equipment": "Van",
-    "weight_lbs": 43500,
-    "carrier_rate": 1500,
-    "updated_at": "2026-12-30T14:36:27.409386+00:00",
-    "lane": "BUENA VISTA GA-RALEIGH NC"
-  },
-  {
     "pro": "8890515",
     "status": "OPEN",
     "spot": true,
