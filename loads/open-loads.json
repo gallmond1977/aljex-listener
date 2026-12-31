@@ -1,5 +1,22 @@
 [
   {
+    "pro": "51940",
+    "status": "OPEN",
+    "pu_date": "2026-12-31",
+    "pu_city": "BUENA VISTA",
+    "pu_state": "GA",
+    "pu_hours": "BY 12",
+    "del_date": "",
+    "del_city": "DALLAS",
+    "del_state": "TX",
+    "del_hours": "",
+    "equipment": "Van",
+    "weight_lbs": 43500,
+    "carrier_rate": 2800,
+    "updated_at": "2026-12-31T14:39:38.898613+00:00",
+    "lane": "BUENA VISTA GA-DALLAS TX"
+  },
+  {
     "pro": "8890515",
     "status": "OPEN",
     "spot": true,
@@ -16,24 +33,6 @@
     "carrier_rate": 5000,
     "updated_at": "2026-12-30T15:07:33.898731+00:00",
     "lane": "LITTLEFIELD TX-SPRINGFIELD KY"
-  },
-  {
-    "pro": "8890516",
-    "status": "OPEN",
-    "spot": true,
-    "pu_date": "2026-12-31",
-    "pu_city": "BUENA VISTA",
-    "pu_state": "GA",
-    "pu_hours": "",
-    "del_date": "2026-12-31",
-    "del_city": "DALLAS",
-    "del_state": "TX",
-    "del_hours": "",
-    "equipment": "Van",
-    "weight_lbs": 43500,
-    "carrier_rate": 2700,
-    "updated_at": "2026-12-30T20:28:08.381430+00:00",
-    "lane": "BUENA VISTA GA-DALLAS TX"
   },
   {
     "pro": "51804",
