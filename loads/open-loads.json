@@ -495,7 +495,7 @@
   },
   {
     "pro": "51906",
-    "status": "LOADED",
+    "status": "CONSIGNEE",
     "pu_date": "2026-12-30",
     "pu_city": "MOUNT STERLING",
     "pu_state": "KY",
@@ -507,7 +507,7 @@
     "equipment": "Van",
     "weight_lbs": 9600,
     "carrier_rate": 4350,
-    "updated_at": "2026-12-31T13:24:28.355115+00:00",
+    "updated_at": "2027-01-02T04:22:18.910778+00:00",
     "lane": "MOUNT STERLING KY-MIRA LOMA CA"
   }
 ]
